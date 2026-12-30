@@ -1,0 +1,77 @@
+{
+  "model_name": "mic_escherichia_coli_random_forest_baseline",
+  "version": "v2.0-local-baseline",
+  "task": "MIC regression baseline, measured against Escherichia coli",
+  "training_dataset": "repository_local_APD_DRAMP_DBAASP_curated_metadata",
+  "organism": "escherichia coli",
+  "match_terms": [
+    "escherichia coli",
+    "e. coli",
+    "e.coli",
+    "ecoli",
+    "大肠杆菌",
+    "大肠埃希菌"
+  ],
+  "pooled_comparison": {
+    "measured_gain_in_rank_correlation": 0.085,
+    "gain_ci95": [
+      0.055,
+      0.114
+    ],
+    "what": "Rank correlation of this model minus the pooled MIC model's, both scored on this organism's own held-out split, with a paired bootstrap over that split. Only organisms whose interval excluded zero are served."
+  },
+  "train_size": 4395,
+  "valid_size": 1473,
+  "test_size": 1474,
+  "split_strategy": "similarity_cluster_components_train_calibration_test_v2",
+  "validation_provenance": {
+    "label_parser": "endpoint_bound_v2",
+    "sequence_split": "similarity_components_v2",
+    "similarity_metric": "normalized_levenshtein",
+    "similarity_threshold": 0.8,
+    "calibration_disjoint_from_test": true
+  },
+  "metrics": {
+    "mae": 28.2052,
+    "rmse": 72.5392,
+    "r2": 0.0527,
+    "spearman": 0.5069,
+    "target_space": "log10",
+    "r2_in_fitted_space": 0.2059,
+    "median_fold_error_x": 3.1212
+  },
+  "training_recipe": {
+    "target_space": "log10",
+    "extra_features": "aac",
+    "max_features": "sqrt",
+    "feature_count": 34,
+    "why": "Each setting was measured on this split over 10 seeds; see docs/evaluation.md. log10 for concentrations and not for the bounded percentage; amino-acid composition only where it improved R-squared, rank correlation and fold error together; max_features='sqrt' only where its interval excluded zero."
+  },
+  "valid_sequence_length": [
+    5,
+    80
+  ],
+  "supports_modification": false,
+  "out_of_domain_warning": "Flags sequences outside local metadata distribution or with unsupported modifications.",
+  "calibration_status": "split_conformal_residual_calibrated_v1",
+  "calibration": {
+    "method": "independent_split_conformal_residual_quantiles_v2",
+    "holdout_size": 1473,
+    "absolute_error_quantiles": {
+      "q50": 8.2698,
+      "q80": 33.9568,
+      "q90": 61.0717,
+      "q95": 97.8349
+    },
+    "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+    "partition": "independent_calibration"
+  },
+  "evidence_grade": "E4",
+  "model_artifact": "backend/amp/data/trained_models/mic_escherichia_coli_regressor.joblib",
+  "limitations": [
+    "Baseline model trained from local metadata labels only.",
+    "Assay conditions are heterogeneous and not interchangeable.",
+    "Predictions are decision support and not experimental facts.",
+    "Trained only on measurements against Escherichia coli; it says nothing about any other species, and it is used only when the request names that organism."
+  ]
+}

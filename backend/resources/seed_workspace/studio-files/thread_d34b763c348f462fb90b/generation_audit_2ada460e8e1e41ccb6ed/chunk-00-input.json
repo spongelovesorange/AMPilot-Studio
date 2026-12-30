@@ -1,0 +1,88 @@
+{
+  "condition": {
+    "activity": "unknown",
+    "adapter_attrs": null,
+    "attribute_sources": {
+      "activity": "unknown",
+      "charge_bin": "explicit_research_constraint",
+      "cys_bin": "explicit_research_constraint",
+      "hydrophobicity_bin": "explicit_research_constraint",
+      "kr_bin": "unknown",
+      "length_bin": "measured_delivered_length_medians",
+      "target_context": "explicit_research_constraint"
+    },
+    "brief_condition_attrs": null,
+    "charge_bin": "positive",
+    "condition_id": "COND-ec634e0b7f",
+    "confidence": {
+      "activity": 0.0,
+      "charge_bin": 0.9,
+      "cys_bin": 0.9,
+      "hydrophobicity_bin": 0.9,
+      "kr_bin": 0.0,
+      "length_bin": 0.0
+    },
+    "conflicts": [],
+    "constraints": {
+      "design_space": {
+        "generation_routes": [
+          "tc_srf_attr_generator"
+        ],
+        "length_range": [
+          12,
+          24
+        ]
+      },
+      "environment": {
+        "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+        "ph": 7,
+        "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+      },
+      "evidence": {
+        "directives": {},
+        "flags": {},
+        "review_requirements": []
+      },
+      "scenario": {
+        "assay_capabilities": [],
+        "max_length": 24,
+        "min_length": 12,
+        "priority_objectives": []
+      }
+    },
+    "created_at": "2026-12-23T21:37:56Z",
+    "cys_bin": "none",
+    "evidence_design_context": null,
+    "hydrophobicity_bin": "medium",
+    "kr_bin": "unknown",
+    "length_bin": "medium",
+    "parser_attrs": {
+      "activity": "unknown",
+      "charge_bin": "positive",
+      "confidence": {
+        "charge_bin": 0.9,
+        "cys_bin": 0.9,
+        "hydrophobicity_bin": 0.9
+      },
+      "constraints": {},
+      "cys_bin": "none",
+      "hydrophobicity_bin": "medium",
+      "kr_bin": "unknown",
+      "length_bin": "unknown",
+      "target_context": "gram_negative",
+      "toxicity_objective": "screen_later",
+      "unresolved_constraints": []
+    },
+    "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+    "safety_scope": null,
+    "source": "rule_parser",
+    "target_context": "gram_negative",
+    "toxicity_objective": "screen_later",
+    "unresolved_constraints": [
+      "gram_negative_context_not_generator_specific"
+    ]
+  },
+  "length_bin": "medium",
+  "requested": 16,
+  "seed": 42
+}

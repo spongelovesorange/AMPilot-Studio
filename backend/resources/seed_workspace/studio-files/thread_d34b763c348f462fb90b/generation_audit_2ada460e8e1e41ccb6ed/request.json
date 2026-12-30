@@ -1,0 +1,63 @@
+{
+  "constrained_decoding": true,
+  "constraints": {
+    "charge_bin": "positive",
+    "cys_bin": "none",
+    "hydrophobicity_bin": "medium",
+    "target_context": "gram_negative"
+  },
+  "count": 16,
+  "design_constraints": {
+    "c_terminal_amide": false,
+    "counts": {
+      "C": [
+        0,
+        0
+      ]
+    },
+    "net_charge": [
+      3,
+      7
+    ]
+  },
+  "environment": {
+    "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+    "ph": 7,
+    "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+  },
+  "max_attempts": 6,
+  "max_chunk": 64,
+  "max_length": 24,
+  "min_length": 12,
+  "model_provenance": {
+    "backend": "local_subprocess",
+    "checkpoint": {
+      "file": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "sha256": "7844641c72de4dc16978c1ee2f898651ae85bd31d4d3c46e33ecd6cd354410d6"
+    },
+    "model": "TC-SRF",
+    "script": {
+      "file": "/project/AMPilot/models/tc_srf_amp/prot_flow/scripts/run_strict_nl_prompt_benchmark.py",
+      "sha256": "3099030e4f46200b585f59425d58b491a39edf96b5853569fd15f3224f27a879"
+    }
+  },
+  "platform": "macOS-26.0-arm64-arm-64bit",
+  "research_context": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+  "seed_policy": {
+    "base_seed": 42,
+    "source": "request",
+    "version": "increment-mod-2^32-v1",
+    "wall_time_limit_enabled": false
+  },
+  "soft_deadline_seconds": 120.0,
+  "source_sha256": {
+    "amp/generation/generator.py": "4301cc3e4b16bbbf8a40dc772191c52198a4ff52bc054008fd96624be4a80765",
+    "amp/generation/sanity.py": "508e4aa5ca3226b6f6c2d87479345f4b2b4d69c25e6c796103b08580ad381c79",
+    "amp/tools/generation_conditions.py": "a880aac143ca88064ec81099daaa39ff3e994afaae6c73c2b58e121f566404d0",
+    "amp/tools/sequence_constraints.py": "aecfe089cad75723a99a0199aaff0824241426a1116b6fcd32e11d89c4ca1a6a",
+    "amp/tools/tc_srf_attr_generator.py": "6e9aa7d0f83a433d52df79987c28ba322f31be72c105475277b04fc59f66a2f8",
+    "studio/candidates.py": "4cb13a6cf106862cb9bb20d7949772142471c7c11fdb7a827eea7ab5ecf3e5f9",
+    "studio/tools.py": "fb75583cb8c3a9a87fbd32fc84554d60b4d80efc7dabb67ab5087f5bb07ead73"
+  },
+  "wrapper_python": "3.11.16 (main, Aug 12 2026, 23:03:19) [Clang 21.0.0 (clang-2100.1.1.101)]"
+}

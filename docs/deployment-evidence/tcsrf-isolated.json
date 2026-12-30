@@ -1,0 +1,63 @@
+{
+  "schema": "ampilot-deployment-smoke-v1",
+  "python": "3.11.16",
+  "platform": "macOS-26.0-arm64-arm-64bit",
+  "checks": {
+    "tcsrf": {
+      "status": "passed",
+      "result": {
+        "records": [
+          {
+            "prompt_name": "mas_condition",
+            "natural_prompt": "activity: None; target: unknown; length_bin: None; charge: high_positive; kr_ratio: None; hydrophobicity: None; cys: none; toxicity: unknown",
+            "structured_prompt": "activity: active; target: unknown; length_bin: medium; charge: high_positive; kr_ratio: medium; hydrophobicity: medium; cys: none; toxicity: unknown",
+            "requested_guidance_scale": 4.0,
+            "used_guidance_scale": 4.0,
+            "seed": 0,
+            "protein": "MDKIRQLIRKWKTNWI",
+            "activity": "active",
+            "target": "unknown",
+            "length_bin": "medium",
+            "charge_bin": "high_positive",
+            "kr_bin": "medium",
+            "hydrophobicity_bin": "medium",
+            "cys_bin": "none",
+            "toxicity": "unknown",
+            "length": 16,
+            "net_charge": 4.0,
+            "kr_frac": 0.3125,
+            "hydrophobic_frac": 0.4375,
+            "cys_count": 0,
+            "length_bin_observed": "short",
+            "charge_bin_observed": "positive",
+            "kr_bin_observed": "high",
+            "hydrophobicity_bin_observed": "medium",
+            "cys_bin_observed": "none",
+            "length_match": false,
+            "charge_match": false,
+            "kr_match": false,
+            "hydrophobicity_match": true,
+            "cys_match": true,
+            "all_property_match": false,
+            "constraint_verdict": "admissible"
+          }
+        ],
+        "seed": 0,
+        "constraints": {
+          "length": [
+            12,
+            18
+          ],
+          "counts": {
+            "cysteine": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "seconds": 15.935
+    }
+  },
+  "agent": "not tested: requires a separate provider/tool-call acceptance test"
+}

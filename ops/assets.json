@@ -1,0 +1,121 @@
+{
+  "comment": "Large assets, hosted outside the repository. ops/fetch_assets.py downloads and verifies them.",
+  "groups": {
+    "models": {
+      "why": "The 10 regressors trained by this team. tests/ needs them; 11 tests fail without them.",
+      "url": "https://zenodo.org/api/records/23466687/files/ampilot-models.tar.gz/content",
+      "required_for_tests": true,
+      "files": [
+        {
+          "path": "backend/amp/data/trained_models/cytotoxicity_ic50_regressor.joblib",
+          "bytes": 574260,
+          "sha256": "629cb28cff88eaef76923f1303af762b66e8da4d76b471b679877bb576e6235e"
+        },
+        {
+          "path": "backend/amp/data/trained_models/hc50_regressor.joblib",
+          "bytes": 1849258,
+          "sha256": "23917680effe831efb53dd4d6defff9754fc9d9b7097e6c09cb62507d9fe8b03"
+        },
+        {
+          "path": "backend/amp/data/trained_models/hemolysis_percent_regressor.joblib",
+          "bytes": 7381234,
+          "sha256": "a530d029daccd895f0b6761139011b481522ea975c80df378c6cf5c82f0fb628"
+        },
+        {
+          "path": "backend/amp/data/trained_models/mic_escherichia_coli_regressor.joblib",
+          "bytes": 8593979,
+          "sha256": "3aaac78da7333f8a6a6036134df4d3992addc2c74e79d1aea86d22d171038645"
+        },
+        {
+          "path": "backend/amp/data/trained_models/mic_gram_negative_regressor.joblib",
+          "bytes": 9590168,
+          "sha256": "7722a0f72dba77c535b7fe791d002e2691dfb508a55a8fe9a424baaef0922f1e"
+        },
+        {
+          "path": "backend/amp/data/trained_models/mic_gram_positive_regressor.joblib",
+          "bytes": 9050024,
+          "sha256": "e226bad954c872dfe844dde54392bc09bcff70649277d5466d0272fb4efab878"
+        },
+        {
+          "path": "backend/amp/data/trained_models/mic_klebsiella_pneumoniae_regressor.joblib",
+          "bytes": 1081776,
+          "sha256": "36c0a214b07912dd11557d7357d916865fdc61919183f6e98d902bf477fb9023"
+        },
+        {
+          "path": "backend/amp/data/trained_models/mic_regressor.joblib",
+          "bytes": 10929066,
+          "sha256": "452fe6b7da4730f5fe7d688765de7cb07f3fa34f3a166beb18e49981ed6bf3af"
+        },
+        {
+          "path": "backend/amp/data/trained_models/mic_staphylococcus_aureus_regressor.joblib",
+          "bytes": 7538320,
+          "sha256": "5eb46e034f82a8665961b5940e1e31cd533086d660bcd26222729c172abdd8e1"
+        },
+        {
+          "path": "backend/amp/data/trained_models/mic_staphylococcus_epidermidis_regressor.joblib",
+          "bytes": 1540869,
+          "sha256": "ea683deff7a6d0242fc414b224b61a4759e4d381db148547ba581a61cd6ea2f5"
+        }
+      ]
+    },
+    "explorer": {
+      "why": "The standalone knowledge-base explorers the interface links to, and the source the AMP catalogue is built from. Without them that one link 404s and eighteen tests over reference peptides, organism models and known clinical failures skip: build the catalogue with `python tools/import_explorer_catalog.py frontend/public/explorer/AMPilot_Explorer.html data/amp_database/explorer/catalog.sqlite`.",
+      "url": "https://zenodo.org/api/records/23466687/files/ampilot-explorer.tar.gz/content",
+      "required_for_tests": true,
+      "files": [
+        {
+          "path": "frontend/public/explorer/AMP_Drug_Explorer.html",
+          "bytes": 582654,
+          "sha256": "4d1bf1f349af1249978d383207ce9a21a569a5dac0b87fc83f662bfd92ec6ec8"
+        },
+        {
+          "path": "frontend/public/explorer/AMP_Literature_Explorer.html",
+          "bytes": 19101931,
+          "sha256": "ea7350d09711eb2d81e32536f925674984a4eeac1c1e0aceec84dea0d1f4266c"
+        },
+        {
+          "path": "frontend/public/explorer/AMP_Trial_Explorer.html",
+          "bytes": 1944381,
+          "sha256": "7ca09d660f5e5547f2346d16c25c2600c4fa7159dfef52106ac1662d631c7cd2"
+        },
+        {
+          "path": "frontend/public/explorer/AMPilot_Explorer.html",
+          "bytes": 9061815,
+          "sha256": "e6e1b488bee784e45ea2b9abc855ca1ae7265bdc3c910b7b7700723a590b0214"
+        },
+        {
+          "path": "frontend/public/explorer/en/AMP_Drug_Explorer.html",
+          "bytes": 590037,
+          "sha256": "fee8c8c82e385b0c90d14a026aa54762093bd21544358c1ce53e7adcc5033cdb"
+        },
+        {
+          "path": "frontend/public/explorer/en/AMP_Literature_Explorer.html",
+          "bytes": 19101659,
+          "sha256": "9b2d0fbbf4ba8b018d70ea38a81a995789bc078d017dfa56bd780ae6dc76e4df"
+        },
+        {
+          "path": "frontend/public/explorer/en/AMP_Trial_Explorer.html",
+          "bytes": 1944355,
+          "sha256": "5116ba2d09486c7b27380c65d7b0187ec325c84b32f43f0fe91b6d1ba92c71b7"
+        },
+        {
+          "path": "frontend/public/explorer/en/AMPilot_Explorer.html",
+          "bytes": 9050922,
+          "sha256": "540cd0344145bde264c270071a1b9cd1428e31cf0421d10e36a2808eb655151d"
+        },
+        {
+          "path": "frontend/public/explorer/en/index.html",
+          "bytes": 25636,
+          "sha256": "e4ca1eba8d882622df77c3cb7bcdf8ff597a274754328a6a7d0ae42f04b056c2"
+        },
+        {
+          "path": "frontend/public/explorer/index.html",
+          "bytes": 25534,
+          "sha256": "1f98a7dda5b4834c8dae998044ea2df2a61f4b64f3446ccc2abaa158ce11948c"
+        }
+      ]
+    }
+  },
+  "doi": "10.5281/zenodo.23466687",
+  "record": "https://doi.org/10.5281/zenodo.23466687"
+}

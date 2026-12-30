@@ -1,0 +1,47 @@
+{
+  "model_name": "hemopi2_hc50_external",
+  "version": "HemoPI2.0-regression",
+  "task": "hemolysis HC50 regression (external program HemoPI2 2.0)",
+  "training_dataset": "hemopi2_published_cross_validation_set",
+  "train_size": 1540,
+  "valid_size": 0,
+  "test_size": 386,
+  "split_strategy": "external_program_published_split_not_reproduced_locally",
+  "external_program": {
+    "name": "HemoPI2.0",
+    "license": "GPL-3.0",
+    "invocation": "subprocess; no HemoPI2 code is imported into or linked with AMPilot",
+    "citation": "Rathore et al., Commun Biol 8, 176 (2025); doi:10.1038/s42003-025-07615-w",
+    "vendored_at": "models/hemopi2 (see NOTICE.md for the two local bug fixes)"
+  },
+  "metrics": {
+    "spearman": 0.4226,
+    "spearman_ci95": [0.306, 0.527],
+    "r2": -0.0253,
+    "mae": 89.4565,
+    "n": 213,
+    "median_fold_error": 2.18,
+    "within_3x": 0.653
+  },
+  "local_independent_check": {
+    "what": "The 213 peptides in AMPilot's own HC50 catalogue that appear in neither of HemoPI2's two published datasets, so the program had not seen any of them.",
+    "measured": "Rank correlation +0.423 (95% CI 0.31-0.53), above the 0.25 the screen requires to order candidates. Absolute accuracy is poor: R^2 -0.03, median error 2.2-fold, 65% within 3-fold.",
+    "comparison": "AMPilot's own HC50 baseline reaches +0.193 on its own held-out split. The two numbers come from different held-out sets. On the 34 peptides unseen by both models the ordering was +0.39 for HemoPI2 and +0.30 for the local baseline, consistent in direction but far too small a sample to decide between them.",
+    "conclusion": "Used as the HC50 model of record because it is the only hemolysis endpoint here that orders candidates better than chance on peptides it never saw. Read it as a ranking, not as a concentration."
+  },
+  "valid_sequence_length": [
+    5,
+    80
+  ],
+  "supports_modification": false,
+  "out_of_domain_warning": "Takes 5-80 canonical residues. Sequences outside that, or with any non-standard residue or modification, are reported as not evaluated rather than estimated.",
+  "calibration_status": "uncalibrated_external_program",
+  "evidence_grade": "E4",
+  "model_artifact": "models/hemopi2/hemopi2/Model/HemoPI2_reg.sav",
+  "limitations": [
+    "An ordering tool, not a calibrated concentration: R^2 on unseen peptides is about zero, so a predicted HC50 in uM should not be read as the number an assay would return.",
+    "Trained on pooled literature hemolysis values whose red-cell source, buffer and incubation differ between studies.",
+    "Not revalidated against AMPilot's own split strategy; it carries the external program's own published training split.",
+    "A prediction is decision support and never an experimental fact."
+  ]
+}

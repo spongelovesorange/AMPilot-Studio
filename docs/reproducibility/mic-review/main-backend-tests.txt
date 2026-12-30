@@ -1,0 +1,95 @@
+........................................................................ [  2%]
+........................................................................ [  5%]
+........................................................................ [  8%]
+........................................................................ [ 10%]
+........................................................................ [ 13%]
+........................................................................ [ 16%]
+........................................................................ [ 18%]
+........................................................................ [ 21%]
+........................................................................ [ 24%]
+........................................................................ [ 26%]
+........................................................................ [ 29%]
+........................................................................ [ 32%]
+........................................................................ [ 34%]
+........................................................................ [ 37%]
+........................................................................ [ 40%]
+........................................................................ [ 42%]
+........................................................................ [ 45%]
+........................................................................ [ 48%]
+........................................................................ [ 50%]
+........................................................................ [ 53%]
+........................................................................ [ 56%]
+........................................................................ [ 58%]
+........................................................................ [ 61%]
+........................................................................ [ 64%]
+........................................................................ [ 66%]
+........................................................................ [ 69%]
+........................................................................ [ 72%]
+..............................................F......................... [ 74%]
+........................................................................ [ 77%]
+........................................................................ [ 80%]
+.......................s................................................ [ 82%]
+........................................................................ [ 85%]
+........................................................................ [ 88%]
+........................................................................ [ 90%]
+........................................................................ [ 93%]
+........................................................................ [ 96%]
+........................................................................ [ 98%]
+...............................                                          [100%]
+=================================== FAILURES ===================================
+__________ test_a_terminus_cannot_yet_reach_the_charge_from_an_upload __________
+
+tmp_path = PosixPath('<temp>/pytest-of-researcher/pytest-2708/test_a_terminus_cannot_yet_rea0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x11c8e4f50>
+
+    def test_a_terminus_cannot_yet_reach_the_charge_from_an_upload(tmp_path, monkeypatch):
+        """The upstream gap, asserted so it cannot close silently.
+    
+        `sequence_rows` is a `(candidate_id, sequence)` contract shared by every caller, so a
+        `c_terminus` column on an uploaded row is dropped before a candidate dict exists. When this
+        test fails, the chemistry has become reachable -- which is good, and means this file owes an
+        end-to-end case asserting the summary row's charge and formal_charge follow it.
+        """
+        from unittest.mock import Mock
+    
+        from amp.analysis import ampselect_pipeline as ampselect_evaluator
+        from amp.datahub import search_service
+        from amp.tools import predictors
+        from runtime.studio_store import StudioStore
+        from studio.research import evaluate_candidates
+    
+        monkeypatch.setattr(predictors, "predict_candidate", lambda candidate, context: [])
+        monkeypatch.setattr(ampselect_evaluator, "_run_ampselect_pipeline",
+                            lambda *args: {"status": "ok", "rows": []})
+        monkeypatch.setattr(search_service, "get_amp_database_service",
+                            lambda: Mock(sequence_search=Mock(return_value={"matches": []})))
+    
+        rows = []
+        for name, extra in (("FREE", {}), ("AMIDE", {"c_terminus": "amidated"})):
+            store = StudioStore(tmp_path / f"{name}.sqlite")
+            thread = store.create_thread()["id"]
+            task, _ = store.submit(thread, "probe", "fixture", [])
+            store.start(task["id"])
+            store.add_attachment(thread, "f.csv", "unused",
+                                 {"rows": [{"candidate_id": name, "sequence": MELITTIN, **extra}],
+                                  "format": "csv"}, "file")
+            rows.append(evaluate_candidates(store, thread, task["id"], "file",
+                                            environment_ph=7.4)["summary"][0])
+    
+        free, amide = rows
+>       assert free["formal_charge"] == 5 and amide["formal_charge"] == 5, (
+            "a terminus now reaches the charge -- add the end-to-end case this file's docstring "
+            "describes, and the mutation it would catch")
+E       AssertionError: a terminus now reaches the charge -- add the end-to-end case this file's docstring describes, and the mutation it would catch
+E       assert (5 == 5 and 6 == 5)
+
+tests/science/test_both_charges_read_the_same_record.py:142: AssertionError
+=============================== warnings summary ===============================
+.venv/lib/python3.11/site-packages/starlette/testclient.py:45
+  <checkout>/.venv/lib/python3.11/site-packages/starlette/testclient.py:45: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/science/test_both_charges_read_the_same_record.py::test_a_terminus_cannot_yet_reach_the_charge_from_an_upload
+1 failed, 2693 passed, 1 skipped, 1 warning in 120.28s (0:02:00)

@@ -1,0 +1,163 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.playwright-cli/
+.qa/
+artifacts/
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Local environment/secrets
+.env
+# Per-worktree dev settings: the port each worktree's dev server listens on.
+ops/env.local.sh
+.env.*
+!.env.example
+
+# Distribution / packaging
+build/
+dist/
+node_modules
+frontend/studio-dist
+*.egg-info/
+
+# Database files
+*.sqlite
+# ...except the seeded worked example. It is the one database that is source, not
+# runtime: a new browser is opened on it, so it has to travel with a deploy.
+!backend/resources/seed_workspace/studio.sqlite
+*.sqlite3
+*.db
+
+# Local runtime data
+.amp_runtime/
+outputs/
+data/*.sqlite
+data/*.sqlite3
+data/*.db
+
+# Large model and binary files
+*.safetensors
+*.bin
+*.h5
+*.pth
+*.pt
+igem_parts_dump.xml
+
+# Specific directories to ignore
+chroma_db/
+esm2_t12_35M_UR50D/
+tc_srf_amp/
+models/*
+!models/.gitkeep
+packages/amp-select/outputs/
+packages/amp-select/results/
+packages/amp-select/benchmarks/manifests/results/
+aegis_amp_formulation_upgrade_bundle/
+patches/
+/skills/
+
+# OS files
+.DS_Store
+
+# --- Safety-net additions (local repo, 2026-09-24) ---
+# Bulk research corpus: 5.3 GB of source documents, rebuilt by tools/scripts/prepare_data.py
+data/research_corpus
+
+# Local caches and the separate generator environment
+.npm-cache/
+.pip-cache/
+.playwright-browsers/
+.venv-generator/
+
+# Private deployment handoff: contains account credentials
+Mac-mini-部署交接.txt
+
+# Private pre-launch environment backup (also matched by the .env rule)
+ops/cloudflare/pre-public-env/
+
+# The dev worktree's own runtime, so it can never touch the researchers' data
+# Every runtime root, not three named ones. .amp_runtime_ci -- the root .gitlab-ci.yml
+# itself declares -- was missing, so running the pipeline's own command locally left an
+# untracked tree that `git add -A` swept into a commit: thirteen cache and GenBank
+# files from a test run, on their way to both remotes.
+.amp_runtime*
+
+# --- Generated, not authored (2026-09-28) ---
+# The whole pilot brand kit is generated from one input, original-user-logo.png. It was
+# 35 MB of build output living in the source tree. The application loads only
+# ampilot-favicon.png and ampilot-mark-96.png, both of which stay.
+# The generator itself is not published with this repository, so this comment no longer
+# names it: pointing a reader at a script a clone does not contain is worse than silence.
+frontend/public/brand/pilot/*
+!frontend/public/brand/pilot/original-user-logo.png
+!frontend/public/brand/pilot/brand-guide.md
+
+# Working notes and the one-time transfer manifest: this repository's history, not its
+# source. Kept on disk, out of the public record.
+.rounds/
+.delivery-manifest.json
+
+# The live tunnel configuration carries this deployment's tunnel id and the path to
+# its credentials. ops/cloudflared-config.example.yml is the shape; the real one is not.
+ops/cloudflare/
+
+# Local dev-server definition: it holds this machine's worktree path.
+.claude/launch.json
+
+# --- Hosted outside the repository (2026-09-28) ---
+# iGEM's GitLab refuses a push whose pack exceeds 11 MiB, which is how it enforces
+# "this repository is for source code". These two groups are 69 MB of binaries and
+# embedded data. ops/fetch_assets.py downloads and checksums them; ops/assets.json
+# records where they live and what they should hash to.
+backend/amp/data/trained_models/
+frontend/public/explorer/
+
+# git filter-branch scratch space. `git add -A` right after a rewrite sweeps this in.
+.git-rewrite/
+
+# Scratch cache for tools/measure_organism_specialisation.py (the slow pooled clustering).
+.measure-cache/
+
+# ---------------------------------------------------------------------------------------
+# Kept on this machine and on the private mirror, deliberately out of the public repository.
+# The iGEM remote is public and judged: it should contain what a clone needs to run the
+# software, and nothing else. These files are still here on disk and still in git history.
+#
+#   docs/research/        assessment of OTHER iGEM teams, plus raw build logs. Material about
+#                         other teams does not belong in a public repo on iGEM's own hosting.
+#   docs/deployment.md    one machine's deployment record: tunnel name, LAN address, launchd
+#                         labels, account naming. No help to a cloner.
+#   ops/*_history*.sh     the history scrubbers; publishing them publishes the inventory of
+#                         what was scrubbed.
+#   the rest             documentation the README now carries, or generated/duplicate files.
+docs/research/
+docs/deployment.md
+docs/metric_provenance_table.md
+frontend/public/brand/pilot/brand-guide.md
+frontend/studio/design/DESIGN.md
+frontend/studio/design/preview.html
+ops/research-corpus.md
+ops/redact_history.sh
+ops/strip_history_for_publication.sh
+ops/length-distribution-source-verification.json
+packages/amp-select/benchmarks/datasets/system_level_real/all_eval.csv
+tests/trajectories/README.md
+tests/scenarios/README.md
+
+# Wiki authoring, deliberately not part of the software deliverable. The iGEM GitLab
+# repository is for the files needed to RUN AMPilot; page drafts, evidence exports and
+# handoff reports for the team wiki are written here and published to the wiki instead.
+wiki-drafts/
+model-wiki-handoff/
+engineering-wiki-handoff/
+
+# Scratch worktrees created by multi-agent verification runs; never part of the repository.
+.claude/worktrees/

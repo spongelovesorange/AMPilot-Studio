@@ -1,0 +1,453 @@
+{
+ "schema": "organism_model_decisions_v1",
+ "what": "Every target whose own MIC model was trained and measured against the pooled model on that target's own held-out split, with a paired bootstrap over that split. A target-specific model is served only where the interval excluded zero.",
+ "why_it_is_kept": "A target that was measured and turned down is a result, not an absence. Without it a run can only report which model answered, and a reader is left to assume nobody tried the one they asked for.",
+ "method": {
+  "statistic": "Spearman rank correlation on the target's own held-out split",
+  "comparison": "paired bootstrap of (target model - pooled model) over that split",
+  "rule": "Served when the 95% interval of the gain excludes zero AND at least 14 of the 16 splits are positive. The second clause is new on 2026-10-14 and it is the lesson of the re-measurement: a bootstrap over 16 split-level deltas estimates the uncertainty of the MEAN gain and is narrowed by averaging, so on a small endpoint it can exclude zero while a single fresh split would as often as not go the other way. Antifungal (13/16) and P. aeruginosa (12/16) are exactly that case -- their mean intervals exclude zero and they are not served.",
+  "data": "curated AMP Explorer catalogue, per-reading organism and Gram fields",
+  "splits": "16 cluster-disjoint partitions that vary (80% identity transitive components, cluster keys shuffled per seed), plus the repository's own frozen partition reported beside each gain. The September protocol used _cluster_split, which takes no seed and returns one partition every call, so its intervals were forest noise and its point estimates a single draw.",
+  "interval": "95% percentile bootstrap over the 16 per-split paired deltas, 5000 draws",
+  "leakage": "Every target's sequences are also pooled rows. One similarity clustering is built over all 9,335 pooled sequences and shared by both arms; for each target and split the pooled arm drops EVERY pooled row whose cluster is held out, not only the identical sequences. Leaving it unpruned is worth +0.17 to +0.35 Spearman and reverses the sign of all nine gains -- which is how we know the September table, with 8 of 9 positive, was not measured that way.",
+  "script": "tools/measure_organism_specialisation.py (--write regenerates this file)",
+  "exception": "S. epidermidis is served although it meets neither clause (10/16, interval [-0.0023, +0.0616]). It was already answering, and an independent replication of the same question measured it at +0.0620 [+0.0376, +0.0879] while placing K. pneumoniae below zero instead. Withdrawing a serving model on evidence that two implementations disagree about is the worse error; its interval is published here so the advantage is not overstated."
+ },
+ "provenance": {
+  "measured_at": "2026-09-28",
+  "measured_in_commit": "160cf23",
+  "has_a_generator_script": true,
+  "why_that_matters": "tools/measure_organism_specialisation.py regenerates every measurement in this file. Before 2026-10-14 it was written by hand and nothing updated it when the regressors were retrained, so it went on describing models that no longer existed.",
+  "regressors_retrained_since": [
+   {
+    "commit": "9ac0339",
+    "date": "2026-09-30",
+    "what": "descriptors corrected and all regressors retrained on them"
+   },
+   {
+    "commit": "4123b5c",
+    "date": "2026-10-13",
+    "what": "hydrophobic moment switched to Eisenberg's method, which is a model input, so the regressors were retrained again"
+   },
+   {
+    "commit": "pending",
+    "date": "2026-10-14",
+    "what": "per-endpoint recipe: log10 targets for the concentration endpoints, the 20 amino-acid fractions on the MIC endpoints, max_features='sqrt' where its interval excluded zero, and the 5000-row training cap lifted to 50000"
+   }
+  ],
+  "measured_drift_in_the_served_models": {
+   "mic_gram_negative_random_forest_baseline": {
+    "rank_correlation_when_measured": 0.3905,
+    "rank_correlation_now": 0.5108,
+    "moved": 0.1203
+   },
+   "mic_klebsiella_pneumoniae_random_forest_baseline": {
+    "rank_correlation_when_measured": 0.5149,
+    "rank_correlation_now": 0.4977,
+    "moved": -0.0172
+   },
+   "mic_staphylococcus_epidermidis_random_forest_baseline": {
+    "rank_correlation_when_measured": 0.4787,
+    "rank_correlation_now": 0.5233,
+    "moved": 0.0446
+   },
+   "mic_escherichia_coli_random_forest_baseline": {
+    "rank_correlation_when_measured": 0.4165,
+    "rank_correlation_now": 0.5069,
+    "moved": 0.0904
+   }
+  },
+  "what_is_therefore_unresolved": "The gap has widened, not closed. Every served model's rank correlation has moved again, and all four now move in the same direction -- upward -- because the recipe retrain improved all of them. The paired-bootstrap gains in `decisions` were measured on models whose rank correlations were 0.39 to 0.51; they are now 0.46 to 0.52, and the pooled model they were each compared against moved too. Whether a target still beats pooled by an interval excluding zero has to be re-measured, and that re-measurement needs the leakage rule settled first.",
+  "why_it_was_not_simply_recomputed": "The stored method does not record how the pooled model's training set was kept clear of each target's held-out split. Re-running the paired bootstrap requires settling that, and a re-measurement under a different leakage rule would not be comparable to the numbers here. Choosing it unrecorded is how the stale figure got here in the first place.",
+  "what_to_do": "Settle the leakage rule, write the generator next to the training run so the file is rewritten whenever the models are, and record the rule in `method`. Until then every served card's pooled_comparison carries `measured_on_an_earlier_model_of_this_target` with both rank correlations.",
+  "re_measured_at": "2026-10-14",
+  "what_changed_on_re_measurement": "Two targets gained a model (S. aureus, Gram-positive), two reversed direction (P. aeruginosa from negative to positive, A. baumannii from positive to negative), and one served target no longer qualifies but is kept (S. epidermidis). Re-running the September construction on the frozen partition reproduces its figures closely, so the partition and not the method explains the change."
+ },
+ "decisions": [
+  {
+   "target": "gram_negative",
+   "kind": "class",
+   "label": [
+    "革兰氏阴性菌",
+    "Gram-negative bacteria"
+   ],
+   "match_terms": [
+    "gram-negative",
+    "gram negative",
+    "革兰氏阴性",
+    "革兰阴性"
+   ],
+   "served": true,
+   "model_name": "mic_gram_negative_random_forest_baseline",
+   "measurement": {
+    "rows": 8208,
+    "held_out_readings": 1643,
+    "rank_correlation": 0.5289,
+    "pooled_rank_correlation": 0.4918,
+    "measured_gain_in_rank_correlation": 0.0371,
+    "gain_ci95": [
+     0.0282,
+     0.046
+    ],
+    "splits_positive": "16/16",
+    "gain_on_the_frozen_partition": 0.0092,
+    "per_split_sd": 0.0191,
+    "previous_gain_2026_09_28": 0.0672,
+    "previous_gain_ci95_2026_09_28": [
+     0.0383,
+     0.0961
+    ]
+   }
+  },
+  {
+   "target": "gram_positive",
+   "kind": "class",
+   "label": [
+    "革兰氏阳性菌",
+    "Gram-positive bacteria"
+   ],
+   "match_terms": [
+    "gram-positive",
+    "gram positive",
+    "革兰氏阳性",
+    "革兰阳性"
+   ],
+   "served": true,
+   "model_name": "mic_gram_positive_random_forest_baseline",
+   "measurement": {
+    "rows": 7712,
+    "held_out_readings": 1542,
+    "rank_correlation": 0.4566,
+    "pooled_rank_correlation": 0.4021,
+    "measured_gain_in_rank_correlation": 0.0545,
+    "gain_ci95": [
+     0.0432,
+     0.0649
+    ],
+    "splits_positive": "16/16",
+    "gain_on_the_frozen_partition": 0.0568,
+    "per_split_sd": 0.0227,
+    "previous_gain_2026_09_28": 0.0187,
+    "previous_gain_ci95_2026_09_28": [
+     -0.0141,
+     0.0482
+    ]
+   },
+   "note": "Newly served on 2026-10-14. Withheld in September on +0.0187 [-0.0141, +0.0482]; rerun on today's models that same frozen partition gives +0.0568, significant in 16 of 16 forest seeds, so it qualifies under the original protocol too and the September figure was a draw."
+  },
+  {
+   "target": "fungus",
+   "kind": "class",
+   "label": [
+    "真菌",
+    "Fungi"
+   ],
+   "match_terms": [
+    "fungus",
+    "fungi",
+    "fungal",
+    "candida",
+    "aspergillus",
+    "真菌",
+    "念珠菌",
+    "白色念珠菌"
+   ],
+   "served": false,
+   "model_name": null,
+   "measurement": {
+    "rows": 2497,
+    "held_out_readings": 500,
+    "rank_correlation": 0.3455,
+    "pooled_rank_correlation": 0.309,
+    "measured_gain_in_rank_correlation": 0.0365,
+    "gain_ci95": [
+     0.0175,
+     0.0548
+    ],
+    "splits_positive": "13/16",
+    "gain_on_the_frozen_partition": 0.0231,
+    "per_split_sd": 0.0395,
+    "previous_gain_2026_09_28": 0.0044,
+    "previous_gain_ci95_2026_09_28": [
+     -0.0889,
+     0.0958
+    ]
+   },
+   "note": "Measured and not served. The varying-split mean excludes zero but only 13 of 16 splits are positive and the frozen partition gives +0.0231. One criterion, not both."
+  },
+  {
+   "target": "klebsiella pneumoniae",
+   "kind": "organism",
+   "label": [
+    "肺炎克雷伯菌",
+    "Klebsiella pneumoniae"
+   ],
+   "match_terms": [
+    "klebsiella pneumoniae",
+    "k. pneumoniae",
+    "k.pneumoniae",
+    "klebsiella",
+    "肺炎克雷伯菌",
+    "克雷伯菌",
+    "crkp"
+   ],
+   "served": true,
+   "model_name": "mic_klebsiella_pneumoniae_random_forest_baseline",
+   "measurement": {
+    "rows": 904,
+    "held_out_readings": 180,
+    "rank_correlation": 0.5371,
+    "pooled_rank_correlation": 0.4785,
+    "measured_gain_in_rank_correlation": 0.0586,
+    "gain_ci95": [
+     0.0226,
+     0.0927
+    ],
+    "catalogue_readings": 3434,
+    "catalogue_readings_with_strain": 2579,
+    "splits_positive": "14/16",
+    "gain_on_the_frozen_partition": 0.1368,
+    "per_split_sd": 0.0757,
+    "previous_gain_2026_09_28": 0.1245,
+    "previous_gain_ci95_2026_09_28": [
+     0.0092,
+     0.2466
+    ]
+   }
+  },
+  {
+   "target": "staphylococcus epidermidis",
+   "kind": "organism",
+   "label": [
+    "表皮葡萄球菌",
+    "Staphylococcus epidermidis"
+   ],
+   "match_terms": [
+    "staphylococcus epidermidis",
+    "s. epidermidis",
+    "s.epidermidis",
+    "表皮葡萄球菌"
+   ],
+   "served": false,
+   "model_name": "mic_staphylococcus_epidermidis_random_forest_baseline",
+   "measurement": {
+    "rows": 1304,
+    "held_out_readings": 263,
+    "rank_correlation": 0.4758,
+    "pooled_rank_correlation": 0.4468,
+    "measured_gain_in_rank_correlation": 0.029,
+    "gain_ci95": [
+     -0.0023,
+     0.0616
+    ],
+    "catalogue_readings": 2756,
+    "catalogue_readings_with_strain": 2024,
+    "splits_positive": "10/16",
+    "gain_on_the_frozen_partition": 0.0411,
+    "per_split_sd": 0.0684,
+    "previous_gain_2026_09_28": 0.1105,
+    "previous_gain_ci95_2026_09_28": [
+     0.0062,
+     0.2385
+    ]
+   },
+   "note": "Default serving exception removed in the 2026-10-20 deployment-policy correction. Historical measurements and the checkpoint remain available for research.",
+   "previous_release_exception": "Served without a qualifying interval, deliberately. Re-measured it is +0.0290 [-0.0023, +0.0616] and no longer excludes zero, but an independent replication of the same question measured +0.0620 [+0.0376, +0.0879] and placed K. pneumoniae below zero instead. On contested evidence, withdrawing a model that is already answering is the worse error. Its advantage over the pooled model is not established, and the interval here says so.",
+   "deployment_status": "research_only",
+   "why_not_served": "The 95% gain interval crosses zero and only 10/16 splits favor the target-specific model; the shared release rule is not met."
+  },
+  {
+   "target": "escherichia coli",
+   "kind": "organism",
+   "label": [
+    "大肠杆菌",
+    "Escherichia coli"
+   ],
+   "match_terms": [
+    "escherichia coli",
+    "e. coli",
+    "e.coli",
+    "ecoli",
+    "大肠杆菌",
+    "大肠埃希菌"
+   ],
+   "served": true,
+   "model_name": "mic_escherichia_coli_random_forest_baseline",
+   "measurement": {
+    "rows": 7342,
+    "held_out_readings": 1470,
+    "rank_correlation": 0.5168,
+    "pooled_rank_correlation": 0.4737,
+    "measured_gain_in_rank_correlation": 0.0431,
+    "gain_ci95": [
+     0.0301,
+     0.0574
+    ],
+    "catalogue_readings": 21933,
+    "catalogue_readings_with_strain": 13460,
+    "splits_positive": "16/16",
+    "gain_on_the_frozen_partition": 0.0534,
+    "per_split_sd": 0.0281,
+    "previous_gain_2026_09_28": 0.085,
+    "previous_gain_ci95_2026_09_28": [
+     0.0546,
+     0.1138
+    ]
+   }
+  },
+  {
+   "target": "acinetobacter baumannii",
+   "kind": "organism",
+   "label": [
+    "鲍曼不动杆菌",
+    "Acinetobacter baumannii"
+   ],
+   "match_terms": [
+    "acinetobacter baumannii",
+    "a. baumannii",
+    "a.baumannii",
+    "鲍曼不动杆菌",
+    "不动杆菌",
+    "crab"
+   ],
+   "served": false,
+   "model_name": null,
+   "measurement": {
+    "rows": 484,
+    "held_out_readings": 97,
+    "rank_correlation": 0.4472,
+    "pooled_rank_correlation": 0.5106,
+    "measured_gain_in_rank_correlation": -0.0634,
+    "gain_ci95": [
+     -0.1043,
+     -0.0238
+    ],
+    "catalogue_readings": 3059,
+    "catalogue_readings_with_strain": 2280,
+    "splits_positive": "5/16",
+    "gain_on_the_frozen_partition": -0.0475,
+    "per_split_sd": 0.0869,
+    "previous_gain_2026_09_28": 0.0849,
+    "previous_gain_ci95_2026_09_28": [
+     -0.0805,
+     0.2535
+    ]
+   },
+   "note": "Measured and not served, and the direction recorded in September is now reversed. This file had +0.0849 and named it the strongest candidate for revisiting; it is in fact the only one of the nine whose specialist is WORSE than the pooled model. An independent replication agrees on the direction and could not confirm significance (interval [-0.1128, +0.0212], per-split sd 0.141), and a leave-one-cluster analysis shows one 19-row cluster can flip the sign. 484 rows with 96-111 held out is too few to decide either way."
+  },
+  {
+   "target": "staphylococcus aureus",
+   "kind": "organism",
+   "label": [
+    "金黄色葡萄球菌",
+    "Staphylococcus aureus"
+   ],
+   "match_terms": [
+    "staphylococcus aureus",
+    "s. aureus",
+    "s.aureus",
+    "mrsa",
+    "金黄色葡萄球菌",
+    "金葡菌",
+    "耐甲氧西林金黄色葡萄球菌"
+   ],
+   "served": true,
+   "model_name": "mic_staphylococcus_aureus_random_forest_baseline",
+   "measurement": {
+    "rows": 6418,
+    "held_out_readings": 1284,
+    "rank_correlation": 0.4568,
+    "pooled_rank_correlation": 0.3801,
+    "measured_gain_in_rank_correlation": 0.0766,
+    "gain_ci95": [
+     0.0604,
+     0.0924
+    ],
+    "catalogue_readings": 20887,
+    "catalogue_readings_with_strain": 13140,
+    "splits_positive": "16/16",
+    "gain_on_the_frozen_partition": 0.0522,
+    "per_split_sd": 0.0345,
+    "previous_gain_2026_09_28": 0.0438,
+    "previous_gain_ci95_2026_09_28": [
+     -0.0014,
+     0.0814
+    ]
+   },
+   "note": "Newly served on 2026-10-14. Withheld in September on +0.0438 [-0.0014, +0.0814] -- an interval that crossed zero by 0.0014, computed inside the one partition _cluster_split returns. Over 16 varying splits it is the largest gain of the nine and positive in all of them, and the frozen partition rerun on today's models also qualifies it. 6,418 rows."
+  },
+  {
+   "target": "pseudomonas aeruginosa",
+   "kind": "organism",
+   "label": [
+    "铜绿假单胞菌",
+    "Pseudomonas aeruginosa"
+   ],
+   "match_terms": [
+    "pseudomonas aeruginosa",
+    "p. aeruginosa",
+    "p.aeruginosa",
+    "paeruginosa",
+    "铜绿假单胞菌",
+    "绿脓杆菌",
+    "pa14",
+    "pao1"
+   ],
+   "served": false,
+   "model_name": null,
+   "measurement": {
+    "rows": 3375,
+    "held_out_readings": 675,
+    "rank_correlation": 0.5062,
+    "pooled_rank_correlation": 0.4801,
+    "measured_gain_in_rank_correlation": 0.026,
+    "gain_ci95": [
+     0.0091,
+     0.0444
+    ],
+    "catalogue_readings": 10982,
+    "catalogue_readings_with_strain": 8284,
+    "splits_positive": "12/16",
+    "gain_on_the_frozen_partition": -0.0017,
+    "per_split_sd": 0.0372,
+    "previous_gain_2026_09_28": -0.0207,
+    "previous_gain_ci95_2026_09_28": [
+     -0.0883,
+     0.0463
+    ]
+   },
+   "note": "Measured and not served. The varying-split mean now excludes zero, REVERSING the -0.0207 recorded in September, but only 12 of 16 splits are positive and the frozen partition gives -0.0017. It passes one criterion and fails the other, so it is recorded rather than shipped."
+  }
+ ],
+ "strain_coverage": {
+  "what": "How much of the catalogue's MIC evidence records which strain it was measured against. No model here takes strain or resistance phenotype as an input, so a request that names a resistant isolate is answered by readings pooled across susceptible and resistant strains alike. These counts are what a phenotype-aware model would have to start from.",
+  "readings": 101823,
+  "with_strain": 65808,
+  "per_organism": {
+   "pseudomonas aeruginosa": {
+    "readings": 10982,
+    "with_strain": 8284
+   },
+   "escherichia coli": {
+    "readings": 21933,
+    "with_strain": 13460
+   },
+   "staphylococcus aureus": {
+    "readings": 20887,
+    "with_strain": 13140
+   },
+   "staphylococcus epidermidis": {
+    "readings": 2756,
+    "with_strain": 2024
+   },
+   "klebsiella pneumoniae": {
+    "readings": 3434,
+    "with_strain": 2579
+   },
+   "acinetobacter baumannii": {
+    "readings": 3059,
+    "with_strain": 2280
+   }
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "seed": 20260423,
+  "reference_size": 500,
+  "all_eval_size": 620,
+  "val_size": 124,
+  "test_size": 496,
+  "archetype_counts": {
+    "safe_but_weaker": 180,
+    "risky_high_activity": 120,
+    "garbage": 100,
+    "exact_known": 60,
+    "balanced_good": 52,
+    "novel_weird": 50,
+    "near_known": 34,
+    "cluster_crowding": 24
+  },
+  "split_counts": {
+    "test": 496,
+    "val": 124
+  },
+  "source_split": {
+    "reference": "APD + DBAASP",
+    "evaluation": "DRAMP"
+  }
+}

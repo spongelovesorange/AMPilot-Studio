@@ -1,0 +1,108 @@
+tier measured   region development   base B_per_reading_censored_dropped
+  per-fold refit: the evaluated study's components are excluded from the base model, the basis and the prior
+  reference fit on the whole region, for the prior scales only: 31023 training rows, predictive sd 2.355
+  r = 1: study offset sd 1.393, slope sd 0.050, within-study sigma 1.918 (repeat noise 1.058), from 43 studies, 0 slope fits
+      contrast rank over the region's peptides: 0
+  r = 2: study offset sd 1.393, slope sd 1.904, within-study sigma 1.918 (repeat noise 1.058), from 43 studies, 17 slope fits
+      contrast rank over the region's peptides: 1
+  r = 3: study offset sd 1.393, slope sd 1.956, within-study sigma 1.918 (repeat noise 1.058), from 43 studies, 17 slope fits
+      contrast rank over the region's peptides: 2
+  threshold 8 uM = 3.00 log2
+  held-out studies 30   supports [1, 5]   seeds [1, 2, 3]
+  [1/30] PMID:17961502      query  26 on Staphylococcus aureus        pool  70      16s
+  [2/30] PMID:18554256      query  14 on Staphylococcus aureus|ATCC 2 pool  47      22s
+  [3/30] PMID:14596922      query  12 on Staphylococcus aureus        pool  24      28s
+  [4/30] PMID:18568863      query   9 on Staphylococcus aureus        pool 177      34s
+  [5/30] PMID:20736034      query  12 on Staphylococcus typhi         pool 220      39s
+  [6/30] PMID:19544481      query  11 on Staphylococcus aureus|ATCC 6 pool  90      45s
+  [7/30] PMID:18942691      query   9 on Staphylococcus aureus        pool  29      51s
+  [8/30] PMID:21168911      query  10 on Candida albicans|ATCC 10231  pool  19      57s
+  [9/30] PMID:21319749      query  10 on Yersinia pseudotuberculosis  pool 200      64s
+  [10/30] PMID:23344198      query  10 on Staphylococcus epidermidis|A pool  99      70s
+  [11/30] PMID:10606532      query   9 on Escherichia coli|D21         pool  27      75s
+  [12/30] PMID:30842436      query   9 on Staphylococcus pseudintermed pool  18      81s
+  [13/30] PMID:32698035      query   9 on Staphylococcus epidermidis|K pool 117      88s
+  [14/30] PMID:10387056      query  13 on Escherichia coli             pool  83      93s
+  [15/30] PMID:17328560      query   8 on Staphylococcus epidermidis|K pool  73     100s
+  [16/30] PMID:17980935      query   6 on Erwinia amylovora|PMV 6076   pool  32     105s
+  [17/30] PMID:21110126      query   8 on Staphylococcus epidermidis|A pool  62     111s
+  [18/30] PMID:22965637      query  11 on Staphylococcus aureus|ATCC 2 pool  82     118s
+  [19/30] PMID:23570790      query   7 on Staphylococcus aureus|ATCC 2 pool  17     125s
+  [20/30] PMID:16621155      query   9 on Staphylococcus aureus        pool  61     130s
+  [21/30] PMID:17272268      query  20 on Staphylococcus aureus        pool  50     136s
+  [22/30] PMID:18098173      query   7 on Pseudomonas aeruginosa|WR5   pool  67     142s
+  [23/30] PMID:10195441      query  12 on Staphylococcus aureus        pool  12     148s
+  [24/30] PMID:12110678      query  10 on Staphylococcus simulans      pool  68     154s
+  [25/30] PMID:12297012      query  13 on Salmonella typhimurium       pool  41     161s
+  [26/30] PMID:15298176      query   5 on Staphylococcus aureus|IFO 12 pool  59     167s
+  [27/30] PMID:15885852      query   9 on Staphylococcus aureus|NCTC 8 pool  48     174s
+  [28/30] PMID:16889633      query   6 on Staphylococcus epidermidis|K pool  30     180s
+  [29/30] PMID:18852279      query   6 on Staphylococcus epidermidis   pool  30     187s
+  [30/30] PMID:22426384      query  12 on Staphylococcus aureus        pool  43     193s
+
+  fold isolation: 30 folds, 17 distinct training sets, component overlap with the scored study 0 in every one
+  wrote docs/reproducibility/methodology-audit/h2-folds.json
+
+  truth identification: 4 of 30 studies carry a query pair the record does not pin down; widest interval 1.000 log2. The ranking loss takes the upper end of those intervals and is also reported as the interval the record bounds; a threshold candidate whose interval straddles the threshold is excluded from the error rates rather than labelled from the upper end.
+
+=== means over held-out studies (30 studies) ===
+  ranking loss bounds: the interval the record bounds is at most 1.000 log2 wide on any (study, variant, support) cell, mean 0.0556; 0 query candidates were excluded from the threshold rates for carrying no label the data supports
+  variant         k    log_score     mae_log2  probability        brier   error_rate  undetermine  ranking_los
+  none            1      -2.2012       1.8582       0.4244       0.2026       0.3232       0.9448       0.9140
+  plug_in_offset  1      -2.2412       1.7564       0.3738       0.2120       0.3220       0.5858       0.9140
+  plug_in_offset  5      -2.1010       1.5056       0.3683       0.1835       0.2844       0.7016       0.9140
+  bayes_r1        1      -2.1136       1.6856       0.3948       0.1877       0.2929       0.8505       0.9140
+  bayes_r1        5      -2.0624       1.5547       0.3687       0.1801       0.2770       0.7515       0.9140
+  bayes_r2        1      -2.1328       1.6638       0.4016       0.1936       0.3137       0.8580       1.1249
+  bayes_r2        5      -2.0566       1.5164       0.3693       0.1844       0.2799       0.7051       1.0130
+  bayes_r3        1      -2.1639       1.6835       0.4024       0.1963       0.3097       0.8411       1.2527
+  bayes_r3        5      -2.0587       1.4912       0.3653       0.1803       0.2652       0.7073       0.9954
+
+=== paired contrasts over studies, bootstrap 95% CI ===
+
+  log_score
+    k=1 bayes_r1     - plug-in offset     +0.1276  95% CI [+0.0338, +0.2269]  YES  22/30   by component [+0.0211, +0.2007] YES
+    k=1 bayes_r2     - plug-in offset     +0.1084  95% CI [+0.0208, +0.1987]  YES  20/30   by component [+0.0160, +0.1859] YES
+    k=1 bayes_r3     - plug-in offset     +0.0773  95% CI [-0.0034, +0.1604]  no   18/30   by component [-0.0009, +0.1581] no
+    k=5 bayes_r1     - plug-in offset     +0.0386  95% CI [+0.0042, +0.0696]  YES  23/30   by component [+0.0131, +0.0605] YES
+    k=5 bayes_r2     - plug-in offset     +0.0444  95% CI [+0.0109, +0.0784]  YES  23/30   by component [+0.0152, +0.0638] YES
+    k=5 bayes_r3     - plug-in offset     +0.0423  95% CI [+0.0088, +0.0764]  YES  21/30   by component [+0.0186, +0.0578] YES
+
+  probability_error
+    k=1 bayes_r1     - plug-in offset     +0.0210  95% CI [-0.0102, +0.0506]  no   17/30   by component [-0.0106, +0.0399] no
+    k=1 bayes_r2     - plug-in offset     +0.0278  95% CI [+0.0017, +0.0538]  YES  18/30   by component [-0.0049, +0.0448] no
+    k=1 bayes_r3     - plug-in offset     +0.0286  95% CI [+0.0036, +0.0550]  YES  17/30   by component [-0.0059, +0.0431] no
+    k=5 bayes_r1     - plug-in offset     +0.0004  95% CI [-0.0116, +0.0115]  no   17/30   by component [-0.0086, +0.0070] no
+    k=5 bayes_r2     - plug-in offset     +0.0010  95% CI [-0.0128, +0.0150]  no   14/30   by component [-0.0139, +0.0075] no
+    k=5 bayes_r3     - plug-in offset     -0.0030  95% CI [-0.0169, +0.0114]  no   11/30   by component [-0.0176, +0.0035] no
+
+  undetermined_share
+    k=1 bayes_r1     - plug-in offset     +0.2647  95% CI [+0.1683, +0.3579]  YES  24/30   by component [+0.1315, +0.3211] YES
+    k=1 bayes_r2     - plug-in offset     +0.2722  95% CI [+0.1910, +0.3468]  YES  25/30   by component [+0.1551, +0.3270] YES
+    k=1 bayes_r3     - plug-in offset     +0.2553  95% CI [+0.1653, +0.3452]  YES  25/30   by component [+0.1026, +0.3161] YES
+    k=5 bayes_r1     - plug-in offset     +0.0499  95% CI [-0.0093, +0.1101]  no   12/30   by component [-0.0527, +0.1047] no
+    k=5 bayes_r2     - plug-in offset     +0.0035  95% CI [-0.0602, +0.0648]  no   10/30   by component [-0.1083, +0.0610] no
+    k=5 bayes_r3     - plug-in offset     +0.0057  95% CI [-0.0415, +0.0521]  no   10/30   by component [-0.0832, +0.0452] no
+
+  mae_log2
+    k=1 bayes_r1     - plug-in offset     -0.0708  95% CI [-0.2740, +0.1384]  no   11/30   by component [-0.2332, +0.1901] no
+    k=1 bayes_r2     - plug-in offset     -0.0927  95% CI [-0.2780, +0.0899]  no   10/30   by component [-0.2386, +0.1413] no
+    k=1 bayes_r3     - plug-in offset     -0.0729  95% CI [-0.2363, +0.0955]  no   10/30   by component [-0.2145, +0.1047] no
+    k=5 bayes_r1     - plug-in offset     +0.0492  95% CI [-0.0237, +0.1269]  no   15/30   by component [-0.0045, +0.1467] no
+    k=5 bayes_r2     - plug-in offset     +0.0108  95% CI [-0.0735, +0.0956]  no   15/30   by component [-0.0508, +0.0984] no
+    k=5 bayes_r3     - plug-in offset     -0.0143  95% CI [-0.0913, +0.0642]  no   13/30   by component [-0.0821, +0.0668] no
+
+  ranking_loss_log2
+    k=1 bayes_r1     - plug-in offset     +0.0000  95% CI [+0.0000, +0.0000]  no   0/30   by component [+0.0000, +0.0000] no
+    k=1 bayes_r2     - plug-in offset     +0.2109  95% CI [+0.0491, +0.4095]  YES  8/30   by component [-0.0413, +0.3614] no
+    k=1 bayes_r3     - plug-in offset     +0.3386  95% CI [+0.1578, +0.5442]  YES  13/30   by component [+0.0654, +0.5468] YES
+    k=5 bayes_r1     - plug-in offset     +0.0000  95% CI [+0.0000, +0.0000]  no   0/30   by component [+0.0000, +0.0000] no
+    k=5 bayes_r2     - plug-in offset     +0.0990  95% CI [-0.0555, +0.2832]  no   5/30   by component [-0.0170, +0.3442] no
+    k=5 bayes_r3     - plug-in offset     +0.0813  95% CI [-0.0887, +0.2805]  no   6/30   by component [-0.0127, +0.3443] no
+
+=== the Gaussian approximation, after censored readings arrived ===
+  variance ratio (closed form / integrated): mean 1.0082, min 0.5323, max 1.9958, over 168 adapted studies (12 with a zero integrated variance, which is a contrast the basis cannot express)
+  1.0 means the two agree. The closed-form measurement value is computed from the
+  Gaussian posterior, so this is what that rests on.
+
+194s

@@ -1,0 +1,71 @@
+{
+  "schema": "ampilot-deployment-acceptance-v1",
+  "date_utc": "2026-10-20",
+  "source_base": "678905667097f72876029623a93bae2022794049",
+  "scope": "Fresh application venv and frontend dependencies from locked requirements on the reference Mac; not a fresh machine. Generator Python environment and neural weights reused after hash checks. New source tooling identified by file hashes.",
+  "passed": [
+    "fresh application pip install",
+    "fresh npm ci and frontend build",
+    "isolated HTTP and frontend response",
+    "workspace SQLite read/write",
+    "20 freshly downloaded app asset hashes",
+    "catalog rebuild: 25585 peptides, 101823 MIC records",
+    "10 fitted endpoint predictor execution checks",
+    "ESM-2 local neural output, no proxy",
+    "TC-SRF adapter: actual constrained sequence, seed 0",
+    "native backup/restore: account login, attachment, hashes and SQLite integrity",
+    "11 deployment/archive regression tests",
+    "Two real-provider synthetic Agent turns; inspect_models tool completed and follow-up preserved context"
+  ],
+  "not_tested": [
+    "Docker image build and Compose startup: Docker engine unavailable",
+    "Docker volume backup/restore rehearsal",
+    "generator venv recreated from scratch and all neural assets freshly downloaded",
+    "independent clean machine acceptance",
+    "Full Agent research workflow, neural generation via Agent, and optional ESM-2 dossier path"
+  ],
+  "failures_and_corrections": [
+    {
+      "stage": "initial venv",
+      "cause": "Homebrew Expat library unavailable without explicit DYLD_LIBRARY_PATH",
+      "correction": "use /opt/homebrew/opt/expat/lib; fresh installation completed"
+    },
+    {
+      "stage": "HTTP bind",
+      "cause": "execution sandbox refused loopback bind",
+      "correction": "authorized local port test outside sandbox; passed"
+    },
+    {
+      "stage": "TC-SRF first attempt",
+      "cause": "installed generator writes TensorBoard logs into a non-writable source directory",
+      "correction": "copied generator code into isolated writable directory; reused verified weights and interpreter; passed"
+    },
+    {
+      "stage": "backup validation",
+      "cause": "SQLite read-only integrity check modified WAL shared-memory metadata",
+      "correction": "check copies, never original; recovery and WAL regression passed"
+    },
+    {
+      "stage": "predictor smoke v1",
+      "cause": "smoke inventory mistakenly included external Macrel program as a joblib predictor",
+      "correction": "use exact ten asset paths from published manifest; all ten passed"
+    },
+    {
+      "stage": "Agent registry inspection",
+      "cause": "selection-policy JSON was misclassified as a malformed model card",
+      "correction": "schema-aware policy validation; malformed policy remains an error; two-turn Agent retest passed"
+    }
+  ],
+  "source_sha256": {
+    "Dockerfile": "ccc3ff1cbbfed9b87498efb31fef39211175a0798c784179c058be6dcf29d664",
+    ".dockerignore": "71081e3a10028cbfcf7d971c0b4eb1ae3be434079c8f31c05604c9f313850a9a",
+    "tools/deployment_smoke.py": "83a52a8ad583a14519d7ebb3f1d729bca8d786e5647326c4e20e2ad1d532c526",
+    "tools/runtime_archive.py": "c1234ae123d6e1ded40fa6dca85b62ff44359204c03f709cab64d16244c309ae",
+    "ops/docker_runtime.sh": "e66b1aa9724fc78fb9c50be48e52cfe1bec1ea5cd8aaca996c868c7ffba8d81d",
+    "ops/fetch_tcsrf_assets.py": "861f6f33b3c3a482c9d0e3909eabb52d020f89efa3b56feeca3901a7e4067ae7",
+    "ops/tcsrf-assets.lock.json": "e85bed990815f835e02a9975c39ae57c64a48ed68918d3771919d2534954deb5",
+    "ops/full-ai.env.example": "63560778bbd101c11de4f900dd964534ecd8d311280dc7ebb779f40bdc9c3863",
+    "ops/neural-app.lock": "3cf31b382da005d47c89a699e48a665dba0b0abb8179972fb0169dfaf40e460e",
+    "backend/amp/tools/model_cards.py": "8fcac23bafa453eca5352a2834b87f20c834c2bc4c64582d89a761d675b70868"
+  }
+}

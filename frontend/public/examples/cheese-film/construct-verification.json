@@ -1,0 +1,18 @@
+{
+  "plasmid_bp": 5745,
+  "dna_sha256": "0b9c7754a56f239a4eff851994b8493c39e6bfc9a19eedf7386c6748e717d750",
+  "file_sha256": "b6d94563beedd5387af3df66a360cc8de14b1816ba9cbef15d8f88c250a710fc",
+  "insert_1based": [
+    5443,
+    5526
+  ],
+  "insert_translation": "LLFKLVTKKIERLEKWTFNKWARGNPI",
+  "fusion_anchor_1based": 5083,
+  "fusion_translation_from_His6": "HHHHHHGSSMASMSDSEVNQEAKPEVKPEVKPETHINLKVSDGSSEIFFKIKKTTPLRRLMEAFAKRQGKEMDSLRFLYDGIRIQADQTPEDLDMEDNDIIEAHREQIGGIEENLYFQSNLLFKLVTKKIERLEKWTFNKWARGNPI*",
+  "mature_product": "SNLLFKLVTKKIERLEKWTFNKWARGNPI",
+  "mature_length_aa": 29,
+  "internal_exact_TEV_motif_present": false,
+  "average_neutral_mass_Da": 3531.157500000001,
+  "monoisotopic_neutral_mass_Da": 3529.0085450000006,
+  "status": "computed from saved GenBank; no experimental expression or cleavage validation"
+}

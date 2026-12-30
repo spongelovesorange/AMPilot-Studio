@@ -1,0 +1,31 @@
+{
+  "schema": "ampilot-deployment-smoke-v1",
+  "python": "3.11.16",
+  "platform": "macOS-26.0-arm64-arm-64bit",
+  "checks": {
+    "esm2": {
+      "status": "passed",
+      "result": {
+        "records": [
+          {
+            "sequence": "MLKKLLKLAKLL",
+            "source": "esm2",
+            "generation_rationale": "ESM2 local masked-LM proposal route",
+            "modifications": [
+              "none"
+            ],
+            "constraint_tags": [
+              "esm2_fallback",
+              "local_model"
+            ],
+            "model_status": "local_esm2_enabled",
+            "status": "generated",
+            "risk_flags": []
+          }
+        ]
+      },
+      "seconds": 4.801
+    }
+  },
+  "agent": "not tested: requires a separate provider/tool-call acceptance test"
+}

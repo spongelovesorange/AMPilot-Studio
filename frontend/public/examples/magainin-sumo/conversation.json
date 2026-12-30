@@ -1,0 +1,1349 @@
+{
+  "schema": "ampilot.public-conversation.v1",
+  "title": "Magainin 2 · SUMO plan",
+  "subtitle": "Fusion-tag comparison and a reference plasmid map",
+  "completion_label": "Completed reference-based production planning",
+  "date": "13 November 2026",
+  "status": "completed",
+  "turns": [
+    {
+      "id": "turn-1",
+      "title": "Compare recombinant strategies",
+      "created": "2026-11-13T22:42:22.499304+00:00",
+      "messages": [
+        {
+          "id": "msg_222afea49eea40869170",
+          "seq": 184,
+          "task_id": "task_ff9c19fa90c2482fbf40",
+          "role": "user",
+          "text": "Help me plan recombinant production of magainin 2 in E. coli for a materials research study. Compare suitable fusion-tag strategies, help me choose one, and save an English illustrated report with a plasmid map, the main evidence and unresolved decisions.",
+          "created": "2026-11-13T22:42:22.499304+00:00"
+        },
+        {
+          "id": "msg_3c491b3622124ab69def",
+          "seq": 188,
+          "task_id": "task_ff9c19fa90c2482fbf40",
+          "role": "assistant",
+          "text": "Saved the English [Magainin 2 recombinant-production planning report](document:artifact_b9b39e7ab2bd4318b44b), including the fusion comparison, main evidence, proposed analytical comparisons and unresolved decisions. It embeds the [original 1S reference plasmid map](/#sequence/thread_56406607fa974073a6b8/file_e936103109924f5da765). This is reference DNA, not a magainin-containing construct.\n\nMy provisional recommendation is **His6–SUMO** if you want to investigate a soluble-fusion workflow. Its supporting primary evidence here comes from melittin, so it does not establish magainin 2 yield or solubility. [SUMO study](source:s_362ef6bdb72f)\n\n**PagP inclusion-body fusion** has direct Magainin II production and recovered-peptide activity evidence, but involves staged cleavage and downstream recovery. Thioredoxin remains a secondary option: the retrieved magainin-analogue study concerned antibody production, not verified recovery of the requested mature peptide. [PagP study](source:s_678cfb021860) · [Thioredoxin study](source:s_5e53a66400d2)\n\nThe report remains a discussion draft. Exact peptide termini and the release boundary must be resolved before designing the AMP-containing DNA.\n\n**What this step does not settle:** the generator can only be conditioned on length and sequence-level properties. Not applicable to this published-peptide production comparison. No batch size makes these satisfied; they are filtered afterwards or answered by experiment.",
+          "created": "2026-11-13T22:47:52.319294+00:00"
+        }
+      ],
+      "questions": [
+        {
+          "id": "question_626c74d81dc7415aa0e4",
+          "title": "Which starting strategy should the production plan adopt?",
+          "status": "answered",
+          "response": "Start with His6–SUMO production planning\n\nUse the full-length published magainin 2 reference, with a free C-terminal acid and no extra residues.",
+          "created": "2026-11-13T22:47:49.047709+00:00",
+          "why": "This determines the proposed fusion architecture and release/recovery route; it does not by itself adopt a specific plasmid or validate expression.",
+          "recommendation": "I would start with His6–SUMO as a soluble-fusion investigation, with PagP as the direct-evidence alternative. There is no matched comparison establishing that SUMO gives more recovered magainin 2.",
+          "options": [
+            {
+              "label": "Start with His6–SUMO production planning",
+              "description": "Investigate soluble-fusion production with a verified release boundary. Evidence here is an analogy from another AMP; magainin 2 recovery remains untested."
+            },
+            {
+              "label": "Start with PagP inclusion-body production planning",
+              "description": "Use direct Magainin II production precedent, accepting inclusion-body processing and staged peptide recovery."
+            },
+            {
+              "label": "Keep the fusion choice open",
+              "description": "Keep the saved comparison undecided until product chemistry and practical laboratory constraints are clarified."
+            }
+          ],
+          "brief": {
+            "batch_size": 1,
+            "deliverables": [
+              "illustrated_report",
+              "interactive_map"
+            ],
+            "generator_constraints": "No peptide generation is requested or planned.",
+            "length_range": [
+              23,
+              23
+            ],
+            "post_generation_checks": "Not applicable to this published-peptide production comparison."
+          }
+        }
+      ],
+      "activity": [
+        {
+          "id": "event-6572",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:42:34.689754+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-6573",
+          "kind": "tool.failed",
+          "created": "2026-11-13T22:42:34.745360+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-6585",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:42:40.137008+00:00",
+          "name": "search_evidence",
+          "summary": ""
+        },
+        {
+          "id": "event-6586",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:42:40.141313+00:00",
+          "name": "inspect_production_options",
+          "summary": ""
+        },
+        {
+          "id": "event-6587",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:42:40.143576+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-6588",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:42:40.150745+00:00",
+          "name": "search_evidence",
+          "summary": ""
+        },
+        {
+          "id": "event-6590",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:42:40.276680+00:00",
+          "name": "search_evidence",
+          "summary": "Found 3 relevant sources · magainin 2"
+        },
+        {
+          "id": "event-6591",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:42:40.390477+00:00",
+          "name": "inspect_production_options",
+          "summary": "Read complete. Reviewing the research context."
+        },
+        {
+          "id": "event-6593",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:42:41.433402+00:00",
+          "name": "search_papers_online",
+          "summary": "Europe PMC · 5 papers retrieved · magainin 2 recombinant expression fusion SUMO thioredoxin"
+        },
+        {
+          "id": "event-6595",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:42:44.145618+00:00",
+          "name": "search_evidence",
+          "summary": "Corpus · semantic + keyword · 4 documents · magainin recombinant fusion expression purification"
+        },
+        {
+          "id": "event-6607",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:42:58.801612+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-6609",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:42:58.839247+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-6614",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:04.088251+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-6615",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:04.095247+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-6616",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:04.100453+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6620",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:04.151518+00:00",
+          "name": "search_papers_online",
+          "summary": "PubMed · 5 papers retrieved · magainin recombinant expression fusion"
+        },
+        {
+          "id": "event-6621",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:04.157133+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · The future of recombinant host defense peptides."
+        },
+        {
+          "id": "event-6622",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:04.159692+00:00",
+          "name": "read_source",
+          "summary": "Read source · High-Level Expression and Purification of Melittin in Escherichia…"
+        },
+        {
+          "id": "event-6623",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:04.160778+00:00",
+          "name": "import_sequence_reference",
+          "summary": ""
+        },
+        {
+          "id": "event-6625",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:04.184934+00:00",
+          "name": "import_sequence_reference",
+          "summary": "Original reference loaded · map ready"
+        },
+        {
+          "id": "event-6637",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:09.903280+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-6638",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:09.913920+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6639",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:09.923521+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-6641",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:09.970119+00:00",
+          "name": "read_source",
+          "summary": "Read source · Recombinant expression and purification of the antimicrobial peptide…"
+        },
+        {
+          "id": "event-6642",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:09.987911+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · Refinement of the Fusion Tag PagP for Effective Formation of…"
+        },
+        {
+          "id": "event-6644",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:10.185563+00:00",
+          "name": "search_papers_online",
+          "summary": "PubMed · 1 papers retrieved · magainin thioredoxin expression"
+        },
+        {
+          "id": "event-6656",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:15.401521+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6657",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:15.407190+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-6658",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:15.411466+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6659",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:15.421391+00:00",
+          "name": "read_amp_record",
+          "summary": ""
+        },
+        {
+          "id": "event-6663",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:15.498997+00:00",
+          "name": "read_source",
+          "summary": "Read source · Expressing an antibacterial protein in bacteria for raising antibodies."
+        },
+        {
+          "id": "event-6664",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:15.519960+00:00",
+          "name": "read_amp_record",
+          "summary": "Read complete. Reviewing the research context."
+        },
+        {
+          "id": "event-6665",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:15.521096+00:00",
+          "name": "read_source",
+          "summary": "Read source · High-Level Expression and Purification of Melittin in Escherichia…"
+        },
+        {
+          "id": "event-6666",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:15.521338+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · The future of recombinant host defense peptides."
+        },
+        {
+          "id": "event-6677",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:22.231141+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-6678",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:22.240336+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6679",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:22.257534+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6681",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:22.322756+00:00",
+          "name": "read_source",
+          "summary": "Read source · Recombinant expression and purification of the antimicrobial peptide…"
+        },
+        {
+          "id": "event-6682",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:22.326383+00:00",
+          "name": "read_source",
+          "summary": "Read source · High-Level Expression and Purification of Melittin in Escherichia…"
+        },
+        {
+          "id": "event-6683",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:22.327151+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · Refinement of the Fusion Tag PagP for Effective Formation of…"
+        },
+        {
+          "id": "event-6688",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:27.343092+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6689",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:27.348460+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-6690",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:27.352252+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6692",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:27.425350+00:00",
+          "name": "read_source",
+          "summary": "Read source · Refinement of the Fusion Tag PagP for Effective Formation of…"
+        },
+        {
+          "id": "event-6693",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:27.434275+00:00",
+          "name": "read_source",
+          "summary": "Read source · Expressing an antibacterial protein in bacteria for raising antibodies."
+        },
+        {
+          "id": "event-6694",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:27.438456+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · The future of recombinant host defense peptides."
+        },
+        {
+          "id": "event-6702",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:32.606769+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6703",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:32.615409+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6704",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:32.620280+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6706",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:32.749542+00:00",
+          "name": "read_source",
+          "summary": "Read source · Expressing an antibacterial protein in bacteria for raising antibodies."
+        },
+        {
+          "id": "event-6707",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:32.777904+00:00",
+          "name": "read_source",
+          "summary": "Read source · Recombinant expression and purification of the antimicrobial peptide…"
+        },
+        {
+          "id": "event-6709",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:32.787766+00:00",
+          "name": "read_source",
+          "summary": "Read source · High-Level Expression and Purification of Melittin in Escherichia…"
+        },
+        {
+          "id": "event-6717",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:37.532170+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6718",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:37.575934+00:00",
+          "name": "read_source",
+          "summary": "Read source · Refinement of the Fusion Tag PagP for Effective Formation of…"
+        },
+        {
+          "id": "event-6736",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:50.652031+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6737",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:50.654092+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6738",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:50.659406+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6740",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:50.732908+00:00",
+          "name": "read_source",
+          "summary": "Read source · The future of recombinant host defense peptides."
+        },
+        {
+          "id": "event-6741",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:50.734195+00:00",
+          "name": "read_source",
+          "summary": "Read source · High-Level Expression and Purification of Melittin in Escherichia…"
+        },
+        {
+          "id": "event-6742",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:50.738640+00:00",
+          "name": "read_source",
+          "summary": "Read source · Recombinant expression and purification of the antimicrobial peptide…"
+        },
+        {
+          "id": "event-6753",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:57.463770+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6754",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:57.474494+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6755",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:43:57.477494+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6756",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:57.577954+00:00",
+          "name": "read_source",
+          "summary": "Read source · Expressing an antibacterial protein in bacteria for raising antibodies."
+        },
+        {
+          "id": "event-6757",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:57.584568+00:00",
+          "name": "read_source",
+          "summary": "Read source · Refinement of the Fusion Tag PagP for Effective Formation of…"
+        },
+        {
+          "id": "event-6758",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:43:57.589365+00:00",
+          "name": "read_source",
+          "summary": "Read source · High-Level Expression and Purification of Melittin in Escherichia…"
+        },
+        {
+          "id": "event-6763",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:44:06.646892+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-6764",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:44:06.654012+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6766",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:44:06.718792+00:00",
+          "name": "read_source",
+          "summary": "Read source · Recombinant expression and purification of the antimicrobial peptide…"
+        },
+        {
+          "id": "event-6767",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:44:06.722272+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · Refinement of the Fusion Tag PagP for Effective Formation of…"
+        },
+        {
+          "id": "event-6799",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:46:13.142220+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6800",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:46:13.147112+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-6801",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:46:13.151451+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6803",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:46:13.273750+00:00",
+          "name": "read_source",
+          "summary": "Read source · Expressing an antibacterial protein in bacteria for raising antibodies."
+        },
+        {
+          "id": "event-6804",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:46:13.274544+00:00",
+          "name": "read_source",
+          "summary": "Read source · High-Level Expression and Purification of Melittin in Escherichia…"
+        },
+        {
+          "id": "event-6805",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:46:13.279833+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · The future of recombinant host defense peptides."
+        },
+        {
+          "id": "event-6810",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:46:19.118542+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-6811",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:46:19.120621+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6812",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:46:19.125080+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6814",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:46:19.210565+00:00",
+          "name": "read_source",
+          "summary": "Read source · Recombinant expression and purification of the antimicrobial peptide…"
+        },
+        {
+          "id": "event-6815",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:46:19.211238+00:00",
+          "name": "read_source",
+          "summary": "Read source · High-Level Expression and Purification of Melittin in Escherichia…"
+        },
+        {
+          "id": "event-6816",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:46:19.217676+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · Refinement of the Fusion Tag PagP for Effective Formation of…"
+        },
+        {
+          "id": "event-6828",
+          "kind": "agent.commentary",
+          "created": "2026-11-13T22:47:12.757411+00:00",
+          "text": "His6–SUMO is a reasonable first strategy to investigate, while PagP inclusion-body production has more direct magainin II evidence. That is a tradeoff between a proposed soluble-fusion route and a demonstrated, but more involved, recovery route—not evidence that SUMO will yield more peptide.\n\nThe imported plasmid map is the original MacroLab 1S reference. It contains no magainin 2 insert; I will label it that way in the report and keep the proposed fusion architecture separate from verified DNA annotations."
+        },
+        {
+          "id": "event-6829",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:47:12.758469+00:00",
+          "name": "assemble_research_report",
+          "summary": ""
+        },
+        {
+          "id": "event-6837",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:47:18.559756+00:00",
+          "name": "assemble_research_report",
+          "summary": "Illustrated research document saved"
+        },
+        {
+          "id": "event-6847",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:47:33.081206+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-6849",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:47:33.157870+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-6868",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:47:36.860933+00:00",
+          "name": "open_sequence_map",
+          "summary": ""
+        },
+        {
+          "id": "event-6870",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:47:36.897055+00:00",
+          "name": "open_sequence_map",
+          "summary": "Interactive sequence map ready"
+        },
+        {
+          "id": "event-6882",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:47:48.942341+00:00",
+          "name": "ask_researcher",
+          "summary": ""
+        },
+        {
+          "id": "event-6884",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:47:49.066766+00:00",
+          "name": "ask_researcher",
+          "summary": "Waiting for your choice. Your research is saved."
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "document",
+          "title": "Magainin 2 in E. coli: fusion strategies and recombinant-production planning",
+          "document_id": "artifact_b9b39e7ab2bd4318b44b",
+          "saved_version": 1,
+          "current_version": 4
+        }
+      ],
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "turn-2",
+      "title": "Choose His6–SUMO",
+      "created": "2026-11-13T22:48:16.108532+00:00",
+      "messages": [
+        {
+          "id": "msg_b1de58aec3884f038009",
+          "seq": 191,
+          "task_id": "task_0be461c4de214270b889",
+          "role": "user",
+          "text": "Start with His6–SUMO production planning\n\nUse the full-length published magainin 2 reference, with a free C-terminal acid and no extra residues.",
+          "created": "2026-11-13T22:48:16.108532+00:00"
+        },
+        {
+          "id": "msg_48ca90c647de4a3099aa",
+          "seq": 194,
+          "task_id": "task_0be461c4de214270b889",
+          "role": "assistant",
+          "text": "Updated the [illustrated production-planning report](document:artifact_b9b39e7ab2bd4318b44b) to adopt **His6–SUMO** and your specified product: full-length magainin 2, a free C-terminal acid, and no extra residues at either end. The fusion comparison and original 1S reference map are preserved; that map is not an AMP-containing construct.\n\nThe key design check is now whether the actual fusion boundary releases the exact parent without a scar. The original isolation abstract confirms 23-residue magainins, but readable full text was unavailable, so exact parent sequence and terminal characterization remain verification tasks—not a reason to substitute an analogue. [Original isolation report](source:s_22e77fe1152e)\n\n**What this step does not settle:** the generator can only be conditioned on length and sequence-level properties. Not applicable to this published-peptide production plan. No batch size makes these satisfied; they are filtered afterwards or answered by experiment.",
+          "created": "2026-11-13T22:50:43.328791+00:00"
+        }
+      ],
+      "questions": [
+        {
+          "id": "question_4946aac9097e42b0b1b8",
+          "title": "What access do you have to peptide HPLC and mass spectrometry, locally or through an external service?",
+          "status": "answered",
+          "response": "HPLC and mass spectrometry are accessible\n\nKeep the plasmid map reference-only for this planning report and leave insert construction as a later task. Finish the illustrated report with those limits clear.",
+          "created": "2026-11-13T22:50:39.053739+00:00",
+          "why": "This changes how peptide purity, identity and quantitative recovery can be assessed.",
+          "recommendation": "No access level is assumed; your available facilities determine the practical comparison.",
+          "options": [
+            {
+              "label": "HPLC and mass spectrometry are accessible",
+              "description": "Plan recovery, purity and identity checks around these facilities; terminal verification may require additional methods."
+            },
+            {
+              "label": "Only one is accessible",
+              "description": "Identify the missing measurement and whether an external service can supply it."
+            },
+            {
+              "label": "Neither is accessible, or access is uncertain",
+              "description": "Keep molecular verification as an explicit dependency rather than assume it can be measured."
+            }
+          ],
+          "brief": {
+            "batch_size": 1,
+            "deliverables": [
+              "illustrated_report",
+              "interactive_map"
+            ],
+            "generator_constraints": "No generation requested or planned.",
+            "length_range": [
+              23,
+              23
+            ],
+            "post_generation_checks": "Not applicable to this published-peptide production plan."
+          }
+        }
+      ],
+      "activity": [
+        {
+          "id": "event-6917",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:48:20.970203+00:00",
+          "name": "read_document",
+          "summary": ""
+        },
+        {
+          "id": "event-6918",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:48:20.977624+00:00",
+          "name": "search_evidence",
+          "summary": ""
+        },
+        {
+          "id": "event-6919",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:48:20.984802+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-6921",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:48:21.068862+00:00",
+          "name": "read_source",
+          "summary": "Read source · High-Level Expression and Purification of Melittin in Escherichia…"
+        },
+        {
+          "id": "event-6922",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:48:21.071243+00:00",
+          "name": "read_document",
+          "summary": "Read complete. Reviewing the research context."
+        },
+        {
+          "id": "event-6924",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:48:21.423400+00:00",
+          "name": "search_evidence",
+          "summary": "Found 0 relevant sources · magainin 2 full length free acid"
+        },
+        {
+          "id": "event-6959",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:48:40.147380+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-6961",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:48:40.229971+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-6966",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:48:44.809243+00:00",
+          "name": "search_evidence",
+          "summary": ""
+        },
+        {
+          "id": "event-6967",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:48:44.815795+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-6969",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:48:45.319780+00:00",
+          "name": "search_evidence",
+          "summary": "Found 4 relevant sources · Magainin 2"
+        },
+        {
+          "id": "event-6971",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:48:45.449597+00:00",
+          "name": "search_papers_online",
+          "summary": "Europe PMC · 1 papers retrieved · magainins Xenopus laevis Zasloff 1987"
+        },
+        {
+          "id": "event-6976",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:48:50.528393+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-6978",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:48:51.773142+00:00",
+          "name": "search_papers_online",
+          "summary": "PubMed · 2 papers retrieved · Zasloff magainins class antimicrobial peptides isolated Xenopus skin"
+        },
+        {
+          "id": "event-6983",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:48:56.478862+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-6990",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:49:07.212365+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Full-text passages unavailable · existing source retained"
+        },
+        {
+          "id": "event-7006",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:49:45.654760+00:00",
+          "name": "assemble_research_report",
+          "summary": ""
+        },
+        {
+          "id": "event-7022",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:49:49.937805+00:00",
+          "name": "assemble_research_report",
+          "summary": "Illustrated research document saved"
+        },
+        {
+          "id": "event-7049",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:50:14.554868+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7050",
+          "kind": "tool.failed",
+          "created": "2026-11-13T22:50:14.606111+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7055",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:50:29.693148+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7057",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:50:29.752431+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-7063",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:50:38.980475+00:00",
+          "name": "ask_researcher",
+          "summary": ""
+        },
+        {
+          "id": "event-7065",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:50:39.077487+00:00",
+          "name": "ask_researcher",
+          "summary": "Waiting for your choice. Your research is saved."
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "document",
+          "title": "Magainin 2 in E. coli: fusion strategies and recombinant-production planning",
+          "document_id": "artifact_b9b39e7ab2bd4318b44b",
+          "saved_version": 2,
+          "current_version": 4
+        }
+      ],
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "turn-3",
+      "title": "Set the analytical scope",
+      "created": "2026-11-13T22:50:49.589966+00:00",
+      "messages": [
+        {
+          "id": "msg_87e717947d38417ca048",
+          "seq": 195,
+          "task_id": "task_5ee17fca7cdc48788afa",
+          "role": "user",
+          "text": "HPLC and mass spectrometry are accessible\n\nKeep the plasmid map reference-only for this planning report and leave insert construction as a later task. Finish the illustrated report with those limits clear.",
+          "created": "2026-11-13T22:50:49.589966+00:00"
+        },
+        {
+          "id": "msg_1396cf37dbe245ae88d3",
+          "seq": 200,
+          "task_id": "task_5ee17fca7cdc48788afa",
+          "role": "assistant",
+          "text": "Finished and saved the [illustrated Magainin 2 production-planning report](document:artifact_b9b39e7ab2bd4318b44b).\n\nThe report now:\n- Records **HPLC and mass spectrometry access**, with proposed purity, identity and quantitative-recovery checks.\n- Retains His6–SUMO as your chosen starting strategy, alongside the fusion-tag comparison and supporting evidence.\n- Preserves the embedded 1S plasmid map as **reference DNA only**, not a magainin-containing construct.\n- Explicitly leaves insert construction and release-junction verification for later.\n\nThe planning report is complete, but it is not build-ready. Exact parent identity and terminal characterization, the eventual scarless-release boundary, analytical methods, and application-specific quantity and purity targets remain unresolved.\n\nThis is a proposal for pre-experiment review, not an experimentally validated design. A reference map does not establish AMP insertion.\n\nOne item in this draft is still open: Required amount, purity and material use remain unspecified. It stays marked undecided in the document until you settle it.",
+          "created": "2026-11-13T22:53:55.187367+00:00"
+        }
+      ],
+      "questions": [],
+      "activity": [
+        {
+          "id": "event-7079",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:50:52.931826+00:00",
+          "name": "read_document",
+          "summary": ""
+        },
+        {
+          "id": "event-7081",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:50:52.978345+00:00",
+          "name": "read_document",
+          "summary": "Read complete. Reviewing the research context."
+        },
+        {
+          "id": "event-7094",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:51:08.947930+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7096",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:51:09.022848+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-7108",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:52:08.239560+00:00",
+          "name": "assemble_research_report",
+          "summary": ""
+        },
+        {
+          "id": "event-7112",
+          "kind": "agent.commentary",
+          "created": "2026-11-13T22:52:17.575558+00:00",
+          "text": "Correcting the flagged report passages while preserving the saved analyses."
+        },
+        {
+          "id": "event-7121",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:52:21.969485+00:00",
+          "name": "assemble_research_report",
+          "summary": "Illustrated research document saved"
+        },
+        {
+          "id": "event-7126",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:52:36.572038+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7128",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:52:36.643192+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-7138",
+          "kind": "agent.commentary",
+          "created": "2026-11-13T22:52:42.365350+00:00",
+          "text": "Adding the work behind that direction before finishing."
+        },
+        {
+          "id": "event-7139",
+          "kind": "agent.commentary",
+          "created": "2026-11-13T22:52:42.390909+00:00",
+          "text": "Checking the remaining research work and decisions before wrapping up."
+        },
+        {
+          "id": "event-7145",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:52:45.897819+00:00",
+          "name": "read_document",
+          "summary": ""
+        },
+        {
+          "id": "event-7147",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:52:45.955721+00:00",
+          "name": "read_document",
+          "summary": "Read complete. Reviewing the research context."
+        },
+        {
+          "id": "event-7166",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:53:26.029183+00:00",
+          "name": "assemble_research_report",
+          "summary": ""
+        },
+        {
+          "id": "event-7181",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:53:30.806078+00:00",
+          "name": "assemble_research_report",
+          "summary": "Illustrated research document saved"
+        },
+        {
+          "id": "event-7193",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:53:55.082872+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7195",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:53:55.159133+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "document",
+          "title": "Magainin 2 in E. coli: fusion strategies and recombinant-production planning",
+          "document_id": "artifact_b9b39e7ab2bd4318b44b",
+          "saved_version": 4,
+          "current_version": 4
+        },
+        {
+          "kind": "figure",
+          "title": "Reference 1S backbone · no designed insert",
+          "href": "/public/examples/magainin-sumo/reference-map.html",
+          "figure": {
+            "src": "/public/examples/magainin-sumo/reference-map.svg",
+            "alt": "Saved reference 1S backbone, without a designed magainin 2 insert",
+            "caption": "Reference map · production planning only"
+          }
+        }
+      ],
+      "model": "gpt-6.1-sol"
+    }
+  ],
+  "documents": {
+    "artifact_b9b39e7ab2bd4318b44b": {
+      "id": "artifact_b9b39e7ab2bd4318b44b",
+      "title": "Magainin 2 in E. coli: fusion strategies and recombinant-production planning",
+      "content": "# Magainin 2 in E. coli: fusion strategies and recombinant-production planning\n\n*Research design draft · proposed work, not experimental validation. Editable with the researcher.*\n\n## Objective and adopted constraints\n\nPlan recombinant production in E. coli for materials research using the researcher-chosen His6–SUMO starting strategy. The specified product is full-length published magainin 2, a free C-terminal acid, and no extra residues at either end. These are requirements, not evidence of successful production.\n\nHPLC and mass spectrometry access is confirmed. The plasmid map remains reference-only; insert construction is explicitly deferred. Required amount, purity, material and coupling/release requirements remain unspecified. They do not block delivery of this planning report but must be resolved before the corresponding experiments. No peptide generation, predictive screening or candidate ranking was requested or performed.\n\n## Chosen strategy and fusion-tag comparison\n\n| Strategy | Relevant evidence | Status and tradeoff |\n|---|---|---|\n| His6–SUMO | Melittin study distinguishes fusion production from recovered mature peptide. | Chosen starting direction; another AMP does not establish magainin 2 solubility or recovery. |\n| Thioredoxin | Magainin-analogue expression for antibody production in the inspected abstract. | Secondary lead; exact-parent release and recovery not verified. |\n| PagP inclusion-body fusion | Direct Magainin II recovery and functional testing in focused full-text passages. | Retained alternative, involving inclusion-body processing and staged recovery. |\n\nNo matched same-molecule comparison establishes a yield advantage. [SUMO–melittin](source:s_362ef6bdb72f) · [Thioredoxin analogue study](source:s_5e53a66400d2) · [PagP study](source:s_678cfb021860).\n\nProposed protein roles: His6 affinity tag → SUMO → verified native-release boundary → full-length magainin 2. This is a protein-processing concept, not assembled DNA. The no-extra-residue requirement excludes accepting an unverified cleavage or cloning scar; a native-release concept is not evidence that the existing 1S junction satisfies it.\n\n## Main evidence and counterweights\n\nThe inspected SUMO–melittin excerpt reports about 249 mg fusion protein per litre and about 25 mg recovered melittin per litre, with mature-peptide HPLC purity above 97%, mass confirmation and biological testing. Fusion and recovered-peptide quantities are distinct; neither predicts magainin 2 recovery. [SUMO–melittin production](source:s_362ef6bdb72f).\n\nFocused PagP passages report recovered Magainin II and inhibition-zone activity. Shortened PagP variants did not efficiently drive Magainin II into inclusion bodies; reducing tag size was not universally advantageous. Denaturant handling also complicates enzymatic cleavage. These limitations do not establish that SUMO is superior in a matched comparison. [PagP refinement study](source:s_678cfb021860).\n\nThe MAG2–LK–CBM3 abstract describes an introduced formic-acid cleavage site. Exact product chemistry and recovery details were not verified in the inspected text; this is a lead, not a demonstrated substitute meeting the specified molecular form. [MAG2–CBM3 study](source:s_1d9fcf2d1582).\n\n## Molecular identity and verification status\n\nThe target is the full-length parent, not Magainin 2 (9–21), magG3C, a substitution analogue or an amidated derivative. The original 1987 abstract describes two related 23-residue magainins but does not resolve exact magainin 2 residue order and terminal chemistry in the inspected text. Earlier focused full-text retrieval did not supply readable text. Free acid and no extra residues are researcher requirements, not newly verified original-paper chemistry. [Original isolation report, abstract](source:s_22e77fe1152e).\n\nThe earlier catalog search retrieved truncations and analogues rather than a verified exact-parent record. Their measurements are not transferred to this molecule. The saved truncation record lists C-terminal amidation, still requiring primary-source verification. [Truncation catalog lead](source:s_eeccb0a7585f).\n\nVerify exact parent identity and terminal characterization before later insert design. No substitute molecule is authorized. A fusion band, apparent complete cleavage or intact-mass match alone does not establish the complete mature-product specification. No candidate descriptors or model predictions were calculated for this published reference.\n\n## Reference plasmid map and construction boundary\n\nThe preserved interactive map is the original 5,661-bp MacroLab 1S reference, also catalogued as Addgene 29659. Author description: E. coli T7/ColE1 LICv1 His6–SUMO–TEV vector. It is reference DNA only, not an AMP-containing construct, and has not been adopted as the project backbone.\n\nThe actual file annotates His6, LIC adapter features, origins, lac-related features and the kanamycin-resistance-labelled region. Its feature labelled T7 is a primer-binding annotation, not a separately annotated promoter. SUMO and TEV occur in the author description but lack separate feature annotations; their coordinates are not verified here. No magainin insert or native-release product is established by the map.\n\nThe original interactive map is embedded below. Insert design, assembly, junction verification and creation of AMP-containing DNA are deferred to a later task. Choosing His6–SUMO does not adopt this particular cloning junction.\n\n## Analytical access and production readouts\n\nHPLC and mass spectrometry access is confirmed. Plan chromatographic purity and identity/mass analyses around these facilities, while establishing calibration, detection, recovery and method suitability before use. Peak-area purity is not recovered peptide amount, and intact mass alone does not establish residue order or both terminal identities. Define with the facility which additional evidence tests the free-acid and no-extra-residue requirements.\n\nSeparate fusion accumulation, soluble-fusion amount, cleavage conversion, recovered mature-peptide amount and identity-confirmed functional product. Include analytical blanks, process backgrounds and matrix-spiked recovery comparisons to distinguish apparent loss from detection or recovery effects. Do not invent a mass QC target before exact parent identity and molecular form are verified.\n\n## Proposed discriminating comparisons\n\nThese are proposed comparisons, not a finalized protocol. Independent expression/preparation runs are experimental units; repeated analytical readings or wells from one preparation are technical repeats. The independent-run count remains unset. Compare fusion distribution, release and recovered mature product separately, with host/vector and process blanks, fusion-partner background, uncleaved fusion and tag/protease carryover comparisons.\n\nIn the later materials phase, compare the same molecular form before and after processing with material-only, vehicle, interference, recovery and carryover controls. If antimicrobial testing is adopted, specify organism, method, medium, inoculum, reading time and endpoint, with growth, sterility and suitable reference controls. Surface-associated counts must distinguish reduced attachment from killing; an inactive rinse alone cannot do this.\n\nNo expression conditions, assay schedule or formulation is finalized. The structured comparisons below state the questions and interpretation, not validated methods.\n\n## What would change the production direction\n\nReconsider SUMO if the route cannot supply the exact scarless parent, release is incomplete, soluble fusion is poor, or recovered product misses agreed quantity/purity targets. PagP remains a direct Magainin II precedent but must independently meet the required molecular form. Reconsider thioredoxin if exact-parent release and recovery evidence becomes available.\n\nThe decisive outcome is recovered identity-confirmed peptide of the required form, with agreed purity and materials-function performance—not expression intensity or a cross-paper yield ranking. Downstream material chemistry does not silently authorize changing the molecule.\n\n## Resolved scope and remaining decisions\n\nResolved: His6–SUMO starting direction; full-length parent rather than a truncation/analogue; free C-terminal acid; no extra residues; HPLC and MS access; reference-only map; deferred insert construction.\n\nStill open: traceable exact parent identity, future release boundary, final backbone/host, assembled AMP-containing DNA, required amount and purity, analytical method validation, material identity and attachment/release goal. Endotoxin and host-derived impurities need application-specific criteria, particularly for later cell work.\n\nThe illustrated planning report is complete as a discussion draft, not an experimentally validated production design or approved protocol. It makes no prediction of magainin 2 yield, solubility, potency or safety. Generation, model evaluation, formulation development and insert construction were not performed. The existing fusion comparison, evidence and original reference illustration are preserved. Saving this report does not record the researcher's review.\n\n## Research handoff · review status\n\nThis is a proposed review packet, not an experimentally validated design or approved protocol.\n\n| Check | Record status | Responsible role |\n| --- | --- | --- |\n| molecular\\_form | recorded | researcher |\n| production\\_route | recorded | researcher |\n| experiment\\_brief | recorded | researcher |\n\nNot evaluated this round, because nothing was handed off: candidate scope, candidate identity, predictive evidence, candidate DNA, formulation.\n\n**Purpose：** Completed illustrated planning report for His6–SUMO production of magainin 2 in E. coli for materials research. Proposed work only; reference map retained, insert construction deferred. Not build-ready or an executable protocol.\n\n**Proposed molecular form：** Researcher-specified full-length published magainin 2 parent, 23 residues, free C-terminal carboxylic acid, no extra residues at either end. Exact parent identity and terminal characterization require traceable verification; no analogue, truncation or amidated derivative is substituted.\n\n**Proposed formulation/comparison：** Not selected; material identity and attachment/release requirements remain open. Formulation development is outside this report.\n\n### Proposed comparison 1 · Can His6–SUMO yield recoverable magainin 2 of the required molecular form?\n\n- Comparison：Across independent expression/preparation runs, distinguish fusion accumulation, soluble versus insoluble fusion, cleavage conversion and recovered mature-peptide amount. Repeat analytical readings are technical repeats, not independent preparations.\n- Controls：Host/vector background; Fusion-partner background; Uncleaved fusion; Process blank; Tag/protease carryover; Analytical blanks and matrix-spiked recovery controls\n- Readout：Fusion distribution, cleavage conversion, calibrated mature-peptide recovery, chromatographic purity, mass and sequence/terminal identity. HPLC and MS access is confirmed; method suitability remains to be established.\n- Decision criteria and interpretation：Judge the route by identity-confirmed recovered parent peptide, not fusion abundance or apparent complete cleavage. Proceed only after product identity and agreed recovery/purity criteria are met.\n- Conditions to confirm：Traceable parent identity and terminal chemistry; Future scarless-release boundary; HPLC calibration and recovery method; MS and terminal-characterization methods; Required amount and purity; Independent-preparation count\n- Basis (check transferability): [Source 1](source:s_362ef6bdb72f), [Source 2](source:s_678cfb021860)\n\n### Proposed comparison 2 · Does material processing preserve peptide identity and the intended function?\n\n- Comparison：In a later materials phase, compare identity-matched recombinant peptide with an independently characterized same-form reference before and after intended material processing.\n- Controls：Material only; Vehicle/process blank; Tag/protease carryover; Recovery and assay-interference controls; Growth, sterility and appropriate reference controls if antibacterial testing is adopted\n- Readout：Peptide recovery and identity alongside a separately specified materials/function measurement.\n- Decision criteria and interpretation：Separate recovery, chemical integrity and accessible activity. Fewer attached cells alone does not establish killing. This comparison is deferred until material and endpoint are specified.\n- Conditions to confirm：Material and coupling/release chemistry; Organism and endpoint; Exposure conditions and assay method; Independent preparations and technical repeats\n\n- Exact parent molecular identity and terminal characterization remain to be verified. · software · Obtain traceable original molecular-characterization evidence before later insert design.\n\n- Insert construction is deferred; no assembled AMP-containing DNA or verified release junction exists. · software · In a later authorized task, verify the complete fusion/peptide boundary and mature product. Retain 1S as reference only.\n\n- HPLC and MS are accessible, but quantitative recovery and sequence/terminal methods remain undefined. · wetlab · Establish calibration, recovery, identity and terminal-characterization methods with the analytical facility before execution.\n\n- Required amount, purity and material use remain unspecified. · researcher · Set application-specific acceptance criteria before scale or materials experiments are finalized.\n\n\n---\n\n## Appendix · saved records\n\nEverything below is generated from saved results rather than written for this report: candidate tables, per-candidate evidence, the decision record, sources, sequence maps and provenance. The argument ends here.\n\n\n### Researcher decision record\n\nNo choices have been recorded through the decision controls. Explicit choices made in conversation should be stated above; unresolved choices remain open.\n\n\n### Open questions\n\n- Exact parent molecular identity needs traceable verification.\n- Future release boundary must satisfy the no-extra-residue requirement.\n- HPLC/MS calibration, recovery and terminal-characterization methods remain to be defined.\n\n### Source notes\n\n- [Recombinant expression and purification of the antimicrobial peptide magainin-2.](source:s_1d9fcf2d1582) · abstract. Full text, experimental conditions, and original data have not been verified.\n- [Magainins, a class of antimicrobial peptides from Xenopus skin: isolation, characterization of two active forms, and partial cDNA sequence of a precursor.](source:s_22e77fe1152e) · abstract. Full text, experimental conditions, and original data have not been verified.\n    - Scope · This source names no specific organism. It may still hold, but what it supports is not a number on any particular organism.\n- [High-Level Expression and Purification of Melittin in Escherichia coli Using SUMO Fusion Partner](source:s_362ef6bdb72f) · excerpt. Imported source excerpt; publication type, methods and results must be checked in context. Similarity is not independent validation.\n- [Expressing an antibacterial protein in bacteria for raising antibodies.](source:s_5e53a66400d2) · abstract. Full text, experimental conditions, and original data have not been verified.\n    - Scope · This source names no specific organism. It may still hold, but what it supports is not a number on any particular organism.\n- [Refinement of the Fusion Tag PagP for Effective Formation of Inclusion Bodies in Escherichia coli.](source:s_678cfb021860) · full text excerpts. Only the returned passages were reviewed. Numeric conditions describe the published study, not a validated recipe for this project. Figures and supplements were not read. Raw sequence strings stay hidden; molecular identity still requires exact record and chemistry verification.\n- [Magainin 2 (9–21)](source:s_eeccb0a7585f) · metadata. Dataset-reported measurements; retain assay context, censoring, chemistry and source hierarchy. Summary minima and HC50/MIC ratios are not a cross-assay efficacy or safety ranking. A name may refer to multiple analogues; verify this exact record and chemical form against primary literature before choosing a reference. Missing modification metadata does not establish unmodified or free-terminus chemistry.\n    - Scope · This source names no specific organism. It may still hold, but what it supports is not a number on any particular organism.\n\n\n### Sequence map\n\n\n[Open interactive sequence map · 1S](/#sequence/thread_56406607fa974073a6b8/file_e936103109924f5da765)\n\n5661 bp · circular. Reference backbone; candidate insertion is not established by this record. Computational sequence checks do not establish biological function.\n\n\n### Analysis provenance\n\n",
+      "version": 4,
+      "html_url": "/public/examples/magainin-sumo/report.html"
+    }
+  },
+  "sources": {
+    "s_006e7b6ab316": {
+      "id": "s_006e7b6ab316",
+      "title": "Development and Bioactivity Assessment of a Recombinant Pseudomonas aeruginosa Azurin-BR2 Peptide Fusion Protein: A Novel Approach to Cancer Immunotherapy",
+      "url": "https://doi.org/10.23812/j.biol.regul.homeost.agents.20243807.448",
+      "doi": "10.23812/j.biol.regul.homeost.agents.20243807.448",
+      "year": "2024"
+    },
+    "s_0593f00b3256": {
+      "id": "s_0593f00b3256",
+      "title": "Unlocking the power of antimicrobial peptides: advances in production, optimization, and therapeutics.",
+      "url": "https://europepmc.org/article/MED/40365533",
+      "doi": "10.3389/fcimb.2025.1528583",
+      "year": "2025"
+    },
+    "s_17fe5ead784a": {
+      "id": "s_17fe5ead784a",
+      "title": "Microbial Production of Alternative Proteins for Food Applications: Advances, Industrial Challenges, and Regulatory Status.",
+      "url": "https://europepmc.org/article/MED/42569853",
+      "doi": "10.1111/1541-4337.70584",
+      "year": "2026"
+    },
+    "s_1d9fcf2d1582": {
+      "id": "s_1d9fcf2d1582",
+      "title": "Recombinant expression and purification of the antimicrobial peptide magainin-2.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23125137/",
+      "doi": "10.1002/btpr.1650",
+      "year": "2013"
+    },
+    "s_22e77fe1152e": {
+      "id": "s_22e77fe1152e",
+      "title": "Magainins, a class of antimicrobial peptides from Xenopus skin: isolation, characterization of two active forms, and partial cDNA sequence of a precursor.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3299384/",
+      "doi": "10.1073/pnas.84.15.5449",
+      "year": "1987"
+    },
+    "s_362ef6bdb72f": {
+      "id": "s_362ef6bdb72f",
+      "title": "High-Level Expression and Purification of Melittin in Escherichia coli Using SUMO Fusion Partner",
+      "url": "https://doi.org/10.1007/s10989-020-10060-4",
+      "doi": "10.1007/s10989-020-10060-4",
+      "year": "2021"
+    },
+    "s_3f12c2fedcd0": {
+      "id": "s_3f12c2fedcd0",
+      "title": "magG3C, Magainin 2 analogue",
+      "url": "",
+      "doi": "",
+      "year": ""
+    },
+    "s_40bfe5bc273a": {
+      "id": "s_40bfe5bc273a",
+      "title": "FV7 + Magainin 2 (9–21)",
+      "url": "",
+      "doi": "",
+      "year": ""
+    },
+    "s_4ab85a4d9a49": {
+      "id": "s_4ab85a4d9a49",
+      "title": "High-Level Expression and Purification of Melittin in Escherichia coli Using SUMO Fusion Partner",
+      "url": "https://doi.org/10.1007/s10989-020-10060-4",
+      "doi": "10.1007/s10989-020-10060-4",
+      "year": "2021"
+    },
+    "s_55474b7dba2a": {
+      "id": "s_55474b7dba2a",
+      "title": "Recombinant expression, purification and PEGylation of Paneth cell peptide (cryptdin-2) with value added attributes against Staphylococcus aureus",
+      "url": "https://doi.org/10.1038/s41598-020-69039-2",
+      "doi": "10.1038/s41598-020-69039-2",
+      "year": "2020"
+    },
+    "s_556aa1ab87bf": {
+      "id": "s_556aa1ab87bf",
+      "title": "Magainin 2 -AMD [S8A][G13A][G18A]",
+      "url": "",
+      "doi": "",
+      "year": ""
+    },
+    "s_564ca14f047a": {
+      "id": "s_564ca14f047a",
+      "title": "High-Level Expression and Purification of Melittin in Escherichia coli Using SUMO Fusion Partner",
+      "url": "https://doi.org/10.1007/s10989-020-10060-4",
+      "doi": "10.1007/s10989-020-10060-4",
+      "year": "2021"
+    },
+    "s_5a69e44998e0": {
+      "id": "s_5a69e44998e0",
+      "title": "A Novel Chitin-Based Purification System Using GAL1 Fusion Tags: Enhancing Recombinant Protein Production While Retaining Biological Activity.",
+      "url": "https://doi.org/10.1111/1751-7915.70157",
+      "doi": "10.1111/1751-7915.70157",
+      "year": "2025"
+    },
+    "s_5c318530429d": {
+      "id": "s_5c318530429d",
+      "title": "High-Level Expression and Purification of Melittin in Escherichia coli Using SUMO Fusion Partner",
+      "url": "https://doi.org/10.1007/s10989-020-10060-4",
+      "doi": "10.1007/s10989-020-10060-4",
+      "year": "2021"
+    },
+    "s_5e53a66400d2": {
+      "id": "s_5e53a66400d2",
+      "title": "Expressing an antibacterial protein in bacteria for raising antibodies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14680972/",
+      "doi": "10.1016/j.pep.2003.08.026",
+      "year": "2004"
+    },
+    "s_6277ba963c4c": {
+      "id": "s_6277ba963c4c",
+      "title": "Antimicrobial Peptides: Recent Insights on Biotechnological Interventions and Future Perspectives.",
+      "url": "https://europepmc.org/article/MED/30370841",
+      "doi": "10.2174/0929866525666181026160852",
+      "year": "2019"
+    },
+    "s_678cfb021860": {
+      "id": "s_678cfb021860",
+      "title": "Refinement of the Fusion Tag PagP for Effective Formation of Inclusion Bodies in Escherichia coli.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37222613/",
+      "doi": "10.1128/spectrum.03803-22",
+      "year": "2023"
+    },
+    "s_7e1ea5fb7faa": {
+      "id": "s_7e1ea5fb7faa",
+      "title": "High-level expression of acidic partner-mediated antimicrobial peptide from tandem genes in Escherichia coli.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18025552/",
+      "doi": "10.1007/BF02729062",
+      "year": "2007"
+    },
+    "s_83b730692c83": {
+      "id": "s_83b730692c83",
+      "title": "Development and Bioactivity Assessment of a Recombinant Pseudomonas aeruginosa Azurin-BR2 Peptide Fusion Protein: A Novel Approach to Cancer Immunotherapy",
+      "url": "https://doi.org/10.23812/j.biol.regul.homeost.agents.20243807.448",
+      "doi": "10.23812/j.biol.regul.homeost.agents.20243807.448",
+      "year": "2024"
+    },
+    "s_85bf0281a191": {
+      "id": "s_85bf0281a191",
+      "title": "The future of recombinant host defense peptides.",
+      "url": "https://europepmc.org/article/MED/36544150",
+      "doi": "10.1186/s12934-022-01991-2",
+      "year": "2022"
+    },
+    "s_9c04c072ade9": {
+      "id": "s_9c04c072ade9",
+      "title": "Recombinant expression, purification and PEGylation of Paneth cell peptide (cryptdin-2) with value added attributes against Staphylococcus aureus",
+      "url": "https://doi.org/10.1038/s41598-020-69039-2",
+      "doi": "10.1038/s41598-020-69039-2",
+      "year": "2020"
+    },
+    "s_a533ebccc8a2": {
+      "id": "s_a533ebccc8a2",
+      "title": "Expression of the cationic antimicrobial peptide lactoferricin fused with the anionic peptide in Escherichia coli.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16421719/",
+      "doi": "10.1007/s00253-005-0266-5",
+      "year": "2006"
+    },
+    "s_c31957ee30d0": {
+      "id": "s_c31957ee30d0",
+      "title": "Development of Antimicrobial Peptides from Amphibians.",
+      "url": "https://europepmc.org/article/MED/33158031",
+      "doi": "10.3390/antibiotics9110772",
+      "year": "2020"
+    },
+    "s_c40924ca162c": {
+      "id": "s_c40924ca162c",
+      "title": "High-level expression of active recombinant ubiquitin carboxyl-terminal hydrolase of Drosophila melanogaster in Pichia pastoris.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18817875/",
+      "doi": "10.1016/j.pep.2008.08.010",
+      "year": "2009"
+    },
+    "s_d689d121047a": {
+      "id": "s_d689d121047a",
+      "title": "A novel endopeptidase from Xenopus that recognizes alpha-helical secondary structure.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1868549/",
+      "doi": "10.1016/0092-8674(81)90017-9",
+      "year": "1991"
+    },
+    "s_dc0b5afbeda6": {
+      "id": "s_dc0b5afbeda6",
+      "title": "Expression and purification of epinecidin-1 variant (Ac-Var-1) by acid cleavage.",
+      "url": "https://europepmc.org/article/MED/38277014",
+      "doi": "10.1007/s00253-024-13017-5",
+      "year": "2024"
+    },
+    "s_eeccb0a7585f": {
+      "id": "s_eeccb0a7585f",
+      "title": "Magainin 2 (9–21)",
+      "url": "https://github.com/reymond-group/MLpeptide",
+      "doi": "",
+      "year": ""
+    },
+    "s_ef6b7b1eae4f": {
+      "id": "s_ef6b7b1eae4f",
+      "title": "A Novel Chitin-Based Purification System Using GAL1 Fusion Tags: Enhancing Recombinant Protein Production While Retaining Biological Activity.",
+      "url": "https://doi.org/10.1111/1751-7915.70157",
+      "doi": "10.1111/1751-7915.70157",
+      "year": "2025"
+    }
+  },
+  "candidates": [],
+  "evaluation": [],
+  "files": {
+    "file_e936103109924f5da765": "/public/examples/magainin-sumo/reference-backbone.gb"
+  },
+  "sequences": {
+    "file_e936103109924f5da765": "/public/examples/magainin-sumo/reference-map.html"
+  },
+  "materials": [
+    {
+      "title": "Reference plasmid map",
+      "href": "/public/examples/magainin-sumo/reference-map.html"
+    },
+    {
+      "title": "Final report",
+      "href": "/public/examples/magainin-sumo/report.html"
+    }
+  ],
+  "materials_url": "/public/examples/magainin-sumo/design-materials.zip",
+  "notice": "Original user messages, agent replies and choices from a completed AMPilot test conversation. Tool activity is retained, including self-corrections. Documents open at their latest saved version; earlier messages remain unchanged. Figures come from the saved report. This is computational research and planning, not laboratory validation."
+}

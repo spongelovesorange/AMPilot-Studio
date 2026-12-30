@@ -1,0 +1,59 @@
+{
+  "model_name": "cytotoxicity_ic50_random_forest_baseline",
+  "version": "v2.0-local-baseline",
+  "task": "mammalian cytotoxicity IC50 regression baseline",
+  "training_dataset": "repository_local_APD_DRAMP_DBAASP_curated_metadata",
+  "train_size": 273,
+  "valid_size": 91,
+  "test_size": 93,
+  "split_strategy": "similarity_cluster_components_train_calibration_test_v2",
+  "validation_provenance": {
+    "label_parser": "endpoint_bound_v2",
+    "sequence_split": "similarity_components_v2",
+    "similarity_metric": "normalized_levenshtein",
+    "similarity_threshold": 0.8,
+    "calibration_disjoint_from_test": true
+  },
+  "metrics": {
+    "mae": 24.199,
+    "rmse": 31.9481,
+    "r2": -0.138,
+    "spearman": 0.3917,
+    "target_space": "log10",
+    "r2_in_fitted_space": 0.0399,
+    "median_fold_error_x": 2.5176
+  },
+  "training_recipe": {
+    "target_space": "log10",
+    "extra_features": "none",
+    "max_features": "sklearn_default",
+    "feature_count": 14,
+    "why": "Each setting was measured on this split over 10 seeds; see docs/evaluation.md. log10 for concentrations and not for the bounded percentage; amino-acid composition only where it improved R-squared, rank correlation and fold error together; max_features='sqrt' only where its interval excluded zero."
+  },
+  "valid_sequence_length": [
+    5,
+    80
+  ],
+  "supports_modification": false,
+  "out_of_domain_warning": "Flags sequences outside local metadata distribution or with unsupported modifications.",
+  "calibration_status": "split_conformal_residual_calibrated_v1",
+  "calibration": {
+    "method": "independent_split_conformal_residual_quantiles_v2",
+    "holdout_size": 91,
+    "absolute_error_quantiles": {
+      "q50": 9.5725,
+      "q80": 37.3193,
+      "q90": 57.7802,
+      "q95": 77.6724
+    },
+    "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+    "partition": "independent_calibration"
+  },
+  "evidence_grade": "E4",
+  "model_artifact": "backend/amp/data/trained_models/cytotoxicity_ic50_regressor.joblib",
+  "limitations": [
+    "Baseline model trained from local metadata labels only.",
+    "Assay conditions are heterogeneous and not interchangeable.",
+    "Predictions are decision support and not experimental facts."
+  ]
+}

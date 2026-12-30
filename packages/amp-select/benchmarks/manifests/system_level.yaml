@@ -1,0 +1,44 @@
+name: system_level
+task_type: triage
+dataset_csv: benchmarks/datasets/system_level/test.csv
+reference_csv: examples/reference_amp_library.csv
+
+pipeline:
+  config_path: configs/default_scoring.yaml
+
+evaluation:
+  positive_label_column: label_main
+  high_risk_label_column: is_high_risk
+  topk: [12, 24]
+  tier_positive: ["Tier 1", "Tier 2"]
+  metrics:
+    - tier_enrichment
+    - topk_hit_rate
+    - topk_high_risk_fraction
+    - topk_cluster_count
+    - topk_mean_nearest_identity
+    - topk_novelty_outlier_rate
+  random_repeats: 100
+
+baselines:
+  - activity_only
+  - activity_safety_weighted
+  - random_after_hard_filter
+  - nearest_neighbor_first
+
+ablations:
+  - name: no_safety
+    overrides:
+      scoring_weights.safety_score: 0.0
+  - name: no_novelty
+    overrides:
+      scoring_weights.novelty_score: 0.0
+  - name: no_clustering
+    overrides:
+      selection.enable_cluster_diversity: false
+  - name: keep_exact_known_match
+    overrides:
+      reference_handling.drop_exact_reference_match: false
+
+report:
+  output_dir: results/validation/system_level

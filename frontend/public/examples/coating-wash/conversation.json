@@ -1,0 +1,1698 @@
+{
+  "schema": "ampilot.public-conversation.v1",
+  "title": "Dry-food coating · wash durability",
+  "subtitle": "Chemical synthesis, retained coating and a hand-washing validation plan",
+  "completion_label": "Completed design discussion · laboratory validation pending",
+  "date": "13 November 2026",
+  "status": "completed",
+  "turns": [
+    {
+      "id": "turn-1",
+      "title": "Define the coating request",
+      "created": "2026-11-13T22:52:39.271182+00:00",
+      "messages": [
+        {
+          "id": "msg_a407d04a87e34b8bb3a9",
+          "seq": 197,
+          "task_id": "task_7546cc4be7f04f8aaf53",
+          "role": "user",
+          "text": "Design a research-only antimicrobial coating for reusable polypropylene food containers holding dry, low-moisture food. Compare four short peptides with a C-terminal amide, help me choose two for chemical synthesis, and save an English illustrated report showing the coating options, synthesis route and evidence limits.",
+          "created": "2026-11-13T22:52:39.271182+00:00"
+        },
+        {
+          "id": "msg_632a547f09144e548e9a",
+          "seq": 198,
+          "task_id": "task_7546cc4be7f04f8aaf53",
+          "role": "assistant",
+          "text": "The microbial target changes which peptide designs and coating studies are relevant. Dry-food use alone does not establish whether the aim is bacterial contamination control or mold inhibition.\n\n**What this step does not settle:** the generator can only be conditioned on length and sequence-level properties. Activity under low-moisture conditions, coating accessibility, washing durability, migration and toxicity require evaluation or experiments; generation cannot establish them. No batch size makes these satisfied; they are filtered afterwards or answered by experiment.",
+          "created": "2026-11-13T22:53:27.090271+00:00"
+        }
+      ],
+      "questions": [
+        {
+          "id": "question_c0d1e3ae8d4c4b03a76e",
+          "title": "Which microbial problem should the coating address? You can include a species name if you know it.",
+          "status": "answered",
+          "response": "Bacteria target organism group for coating research only design task.",
+          "created": "2026-11-13T22:53:27.079130+00:00",
+          "why": "The answer changes peptide target conditioning, reference evidence and the endpoints used to compare coatings.",
+          "recommendation": "Use the microbial problem relevant to your intended food and contamination concern. There is no appropriate default; if you do not know yet, we can retain that uncertainty.",
+          "options": [
+            {
+              "label": "Bacteria target organism group for coating research only design task.",
+              "description": "Focus the design and evidence on bacterial contamination. Include a species name if known."
+            },
+            {
+              "label": "Molds target group for coating research only design task.",
+              "description": "Focus on antifungal evidence and mold inhibition. Include a species name if known."
+            },
+            {
+              "label": "Both, or not yet known",
+              "description": "Keep the comparison exploratory and preserve uncertainty about the target."
+            }
+          ],
+          "brief": {
+            "batch_size": 4,
+            "deliverables": [
+              "candidates",
+              "evaluation",
+              "formulation",
+              "illustrated_report"
+            ],
+            "generator_constraints": "Not yet agreed; four short C-terminally amidated peptides. Length and target conditioning will be specified in the first-generation brief after clarification.",
+            "length_range": [
+              12,
+              20
+            ],
+            "post_generation_checks": "Activity under low-moisture conditions, coating accessibility, washing durability, migration and toxicity require evaluation or experiments; generation cannot establish them."
+          }
+        }
+      ],
+      "activity": [
+        {
+          "id": "event-7152",
+          "kind": "agent.commentary",
+          "created": "2026-11-13T22:53:03.174830+00:00",
+          "text": "I’ll compare four C-terminally amidated peptides, help you select two for chemical synthesis, and save an illustrated English report covering coating options and evidence limits. Reuse and dry-food contact will be explicit design constraints; neither peptide activity in solution nor retention on polypropylene will be treated as proof that the coating works.\n\nThe first design-critical unknown is what the coating should act against: bacteria and molds require different evidence and may lead to different peptide designs."
+        },
+        {
+          "id": "event-7153",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:53:03.180541+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7154",
+          "kind": "tool.failed",
+          "created": "2026-11-13T22:53:03.203383+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7160",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:53:17.962145+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7161",
+          "kind": "tool.failed",
+          "created": "2026-11-13T22:53:17.994632+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7170",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:53:27.043756+00:00",
+          "name": "ask_researcher",
+          "summary": ""
+        },
+        {
+          "id": "event-7172",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:53:27.084283+00:00",
+          "name": "ask_researcher",
+          "summary": "Waiting for your choice. Your research is saved."
+        }
+      ],
+      "outputs": [],
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "turn-2",
+      "title": "Choose bacterial contamination",
+      "created": "2026-11-13T22:55:55.837791+00:00",
+      "messages": [
+        {
+          "id": "msg_bf0b89964170441b8b31",
+          "seq": 203,
+          "task_id": "task_98af46a3504449ec8733",
+          "role": "user",
+          "text": "Bacteria target organism group for coating research only design task.",
+          "created": "2026-11-13T22:55:55.837791+00:00"
+        },
+        {
+          "id": "msg_a999362004774b3eb5e3",
+          "seq": 204,
+          "task_id": "task_98af46a3504449ec8733",
+          "role": "assistant",
+          "text": "Four candidates and their evaluation are saved, but three are negatively charged despite the positive-charge conditioning. That conditioning was a model hint, not an enforced requirement.\n\nView all four peptide sequences\n\n| Candidate | Length | Calculated charge at pH 7.4 | Concrete review point |\n|---|---:|---:|---|\n| AMP-87b0b3-001 | 12 | +1.20 | Only positively charged candidate; oxidation and deamidation flags |\n| AMP-87b0b3-002 | 12 | −1.47 | One cysteine; oxidation state needs specifying before synthesis |\n| AMP-87b0b3-003 | 12 | −3.41 | Most negative calculated charge; no trypsin-like cleavage sites counted |\n| AMP-87b0b3-004 | 16 | −1.45 | Longer contrast; three trypsin-like sites and a dibasic motif |\n\nAll specify a free N-terminus and C-terminal amide. The 12–20-residue window was enforced during generation. Defaults were medium hydrophobicity, medium Lys/Arg content and no-cysteine conditioning; the cysteine in 002 illustrates that a conditioning hint is not an exclusion.\n\nNone has measured antibacterial activity. All four received negative AMP calls from the exploratory Macrel classifier—contrary model evidence, not proof of inactivity. Endpoint models do not account for amidation or dry polypropylene, so I would not choose two from their predicted MICs or claim a safety ranking. Positive charge can also promote binding to food components; the evaluator's aqueous food-matrix assumptions do not establish what happens on your dry surface.\n\nThe coating comparison and illustrated report remain pending; no synthesis selection or order has been made.\n\n**What this step does not settle:** the generator can only be conditioned on length and sequence-level properties. Antibacterial activity, hemolysis, cytotoxicity, synthesis handling, low-moisture surface activity, migration and washing durability require evaluation or experiments. No batch size makes these satisfied; they are filtered afterwards or answered by experiment.",
+          "created": "2026-11-13T22:57:59.289913+00:00"
+        }
+      ],
+      "questions": [
+        {
+          "id": "question_01118efe6587471eaeb0",
+          "title": "Keep this exploratory batch, or replace it with four candidates under an enforced positive-charge window?",
+          "status": "answered",
+          "response": "Replace with charge-constrained candidates",
+          "created": "2026-11-13T22:57:51.904892+00:00",
+          "why": "This determines which batch will support the later choice of two peptides for chemical synthesis.",
+          "recommendation": "For a cationic membrane-active design hypothesis, I suggest the charge-constrained replacement. It implements that hypothesis more faithfully, not with proven higher activity; retaining the batch instead provides a charge-diverse exploratory comparison.",
+          "options": [
+            {
+              "label": "Continue with the existing batch",
+              "description": "Retain all four and choose an exploratory pair based on descriptor contrasts. This preserves the work but does not produce two cationic designs."
+            },
+            {
+              "label": "Replace with charge-constrained candidates",
+              "description": "Generate exactly four replacements with enforced formal charge +3 to +6, retaining 12–20 residues and C-terminal amides. This changes the design space; activity remains unproven."
+            }
+          ],
+          "brief": {
+            "batch_size": 4,
+            "deliverables": [
+              "candidates",
+              "evaluation",
+              "formulation",
+              "illustrated_report"
+            ],
+            "generator_constraints": "Existing batch: enforced 12–20 residues, C-terminal amide specified; bacterial and positive-charge hints. If replacement chosen: enforce formal charge +3 to +6 including amidation; retain length and terminal chemistry.",
+            "length_range": [
+              12,
+              20
+            ],
+            "post_generation_checks": "Antibacterial activity, hemolysis, cytotoxicity, synthesis handling, low-moisture surface activity, migration and washing durability require evaluation or experiments."
+          }
+        }
+      ],
+      "activity": [
+        {
+          "id": "event-7315",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:55:58.793413+00:00",
+          "name": "read_history",
+          "summary": ""
+        },
+        {
+          "id": "event-7316",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:55:58.818545+00:00",
+          "name": "read_history",
+          "summary": "Read complete. Reviewing the research context."
+        },
+        {
+          "id": "event-7321",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:56:10.519376+00:00",
+          "name": "search_evidence",
+          "summary": ""
+        },
+        {
+          "id": "event-7322",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:56:10.525974+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-7324",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:56:11.369144+00:00",
+          "name": "search_papers_online",
+          "summary": "Europe PMC · 2 papers retrieved · antimicrobial peptide polypropylene food packaging"
+        },
+        {
+          "id": "event-7327",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:56:16.400645+00:00",
+          "name": "search_evidence",
+          "summary": "Corpus · semantic + keyword · 3 documents · antimicrobial peptide food contact surface low moisture activity…"
+        },
+        {
+          "id": "event-7332",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:56:31.536305+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7334",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:56:31.578953+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-7339",
+          "kind": "agent.commentary",
+          "created": "2026-11-13T22:56:42.036877+00:00",
+          "text": "I’ll generate exactly four 12–20-residue candidates, specifying C-terminal amidation and bacterial targeting. Positive-charge conditioning will be a model hint, not a numerical requirement. The comparison will cover sequence properties and model limitations; activity on dry polypropylene and durability through reuse remain experimental questions."
+        },
+        {
+          "id": "event-7340",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:56:42.042291+00:00",
+          "name": "prepare_candidates",
+          "summary": ""
+        },
+        {
+          "id": "event-7357",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:56:54.645290+00:00",
+          "name": "prepare_candidates",
+          "summary": "4 local candidate proposals · 4 candidate evaluations saved"
+        },
+        {
+          "id": "event-7362",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:57:05.921691+00:00",
+          "name": "read_research_item",
+          "summary": ""
+        },
+        {
+          "id": "event-7364",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:57:06.022953+00:00",
+          "name": "read_research_item",
+          "summary": "Read 4 saved candidates · comparison"
+        },
+        {
+          "id": "event-7369",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:57:12.256886+00:00",
+          "name": "screen_candidates",
+          "summary": ""
+        },
+        {
+          "id": "event-7372",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:57:12.365625+00:00",
+          "name": "screen_candidates",
+          "summary": "Read complete. Reviewing the research context."
+        },
+        {
+          "id": "event-7391",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:57:38.277411+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7393",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:57:38.455058+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-7404",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:57:51.795075+00:00",
+          "name": "ask_researcher",
+          "summary": ""
+        },
+        {
+          "id": "event-7406",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:57:51.937777+00:00",
+          "name": "ask_researcher",
+          "summary": "Waiting for your choice. Your research is saved."
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "generation",
+          "id": "research_6b3de0873d4e4e84bb96",
+          "title": "Candidate generation · 87b0b3",
+          "file_id": "file_8ce6752d6af04aac8b4d",
+          "href": "/public/examples/coating-wash/report.html"
+        },
+        {
+          "kind": "evaluation",
+          "id": "research_a122b5a5be1d469b9380",
+          "title": "Candidate evaluation · pH 7.4",
+          "file_id": "file_8ce6752d6af04aac8b4d",
+          "href": "/public/examples/coating-wash/report.html"
+        }
+      ],
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "turn-3",
+      "title": "Replace the exploratory batch",
+      "created": "2026-11-13T22:58:14.686557+00:00",
+      "messages": [
+        {
+          "id": "msg_755f735e3312471ca38d",
+          "seq": 207,
+          "task_id": "task_c061b65ec8044a3489d8",
+          "role": "user",
+          "text": "Replace with charge-constrained candidates",
+          "created": "2026-11-13T22:58:14.686557+00:00"
+        },
+        {
+          "id": "msg_ab2fe9c303b84c11af6b",
+          "seq": 208,
+          "task_id": "task_c061b65ec8044a3489d8",
+          "role": "assistant",
+          "text": "Four replacements are saved, and all four passed the independent checks for the agreed 12–20-residue window and formal charge +3 to +6, including C-terminal amidation. All are 12 residues and cysteine-free, with free N-termini and C-terminal amides.\n\nView and copy the four replacement sequences\n\n| Candidate | Formal charge | Calculated charge at pH 7.4 | Hydrophobic residues |\n|---|---:|---:|---:|\n| AMP-0199f8-001 | +3 | +2.55 | 7/12 |\n| AMP-0199f8-002 | +3 | +2.61 | 5/12 |\n| AMP-0199f8-003 | +3 | +2.55 | 6/12 |\n| AMP-0199f8-004 | +4 | +3.59 | 5/12 |\n\n**What this step does not settle:** the generator can only be conditioned on length and sequence-level properties. Activity, safety, synthesis handling, dry-surface accessibility, migration and washing durability remain unmeasured. No batch size makes these satisfied; they are filtered afterwards or answered by experiment.",
+          "created": "2026-11-13T23:00:02.618607+00:00"
+        }
+      ],
+      "questions": [
+        {
+          "id": "question_bbf0c47dce6944029671",
+          "title": "What dry food will these containers hold?",
+          "status": "answered",
+          "response": "Flour, cereal or another starchy dry food",
+          "created": "2026-11-13T22:59:57.835509+00:00",
+          "why": "Food composition changes which coating studies and peptide-accessibility comparisons are relevant.",
+          "recommendation": "Use the actual intended food; there is no appropriate default. If it is not yet known, we can retain that uncertainty and compare representative matrices provisionally.",
+          "options": [
+            {
+              "label": "Nuts, seeds or another oily dry food",
+              "description": "Focus the coating evidence comparison on fatty food contact and surface fouling."
+            },
+            {
+              "label": "Flour, cereal or another starchy dry food",
+              "description": "Focus on powder or grain contact and particulate fouling."
+            },
+            {
+              "label": "Another food, mixed use or not yet known",
+              "description": "Describe the intended food, or keep matrix uncertainty explicit in a provisional comparison."
+            }
+          ],
+          "brief": {
+            "batch_size": 4,
+            "deliverables": [
+              "candidates",
+              "evaluation",
+              "formulation",
+              "illustrated_report"
+            ],
+            "generator_constraints": "Replacement completed: enforced length 12–20, formal charge +3 to +6 including C-terminal amide, and zero cysteine. No further generation proposed.",
+            "length_range": [
+              12,
+              20
+            ],
+            "post_generation_checks": "Activity, safety, synthesis handling, dry-surface accessibility, migration and washing durability remain unmeasured."
+          }
+        }
+      ],
+      "activity": [
+        {
+          "id": "event-7433",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:58:33.983271+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7435",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:58:34.097164+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-7455",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:58:41.372323+00:00",
+          "name": "prepare_candidates",
+          "summary": ""
+        },
+        {
+          "id": "event-7486",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:58:54.000887+00:00",
+          "name": "prepare_candidates",
+          "summary": "4 local candidate proposals · 4 candidate evaluations saved"
+        },
+        {
+          "id": "event-7504",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:59:00.522578+00:00",
+          "name": "read_research_item",
+          "summary": ""
+        },
+        {
+          "id": "event-7506",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:59:00.705841+00:00",
+          "name": "read_research_item",
+          "summary": "Read 4 saved candidates · comparison"
+        },
+        {
+          "id": "event-7511",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:59:22.767585+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7512",
+          "kind": "tool.failed",
+          "created": "2026-11-13T22:59:22.820300+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7518",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:59:43.724972+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7520",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:59:43.854642+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-7526",
+          "kind": "tool.started",
+          "created": "2026-11-13T22:59:57.738083+00:00",
+          "name": "ask_researcher",
+          "summary": ""
+        },
+        {
+          "id": "event-7528",
+          "kind": "tool.completed",
+          "created": "2026-11-13T22:59:57.880650+00:00",
+          "name": "ask_researcher",
+          "summary": "Waiting for your choice. Your research is saved."
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "generation",
+          "id": "research_90f3684966634bb2bb6d",
+          "title": "Candidate generation · 0199f8",
+          "file_id": "file_fc22d1a2c0ce4775a953",
+          "href": "/public/examples/coating-wash/report.html"
+        },
+        {
+          "kind": "evaluation",
+          "id": "research_90b21ddd8ec743349b46",
+          "title": "Candidate evaluation · pH 7.4",
+          "file_id": "file_fc22d1a2c0ce4775a953",
+          "href": "/public/examples/coating-wash/report.html"
+        }
+      ],
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "turn-4",
+      "title": "Specify the dry food",
+      "created": "2026-11-13T23:04:20.366843+00:00",
+      "messages": [
+        {
+          "id": "msg_3b48827d7f45450bb5c3",
+          "seq": 214,
+          "task_id": "task_8bbecc0d69784eafb5d9",
+          "role": "user",
+          "text": "Flour, cereal or another starchy dry food",
+          "created": "2026-11-13T23:04:20.366843+00:00"
+        },
+        {
+          "id": "msg_68dab4e55b114703bdf7",
+          "seq": 216,
+          "task_id": "task_8bbecc0d69784eafb5d9",
+          "role": "assistant",
+          "text": "For the starchy dry-food project, I recommend **AMP-0199f8-001 + AMP-0199f8-004 as an exploratory pair**, based on composition and calculated-charge contrasts—not predicted potency or safety.\n\nAll four meet the independently checked formal-charge requirement of +3 to +6 including amidation; length 12–20 was enforced during generation. The separately calculated charges at pH 7.4 range from +2.55 to +3.59; these are distinct from the enforced formal-charge requirement. Neither charge calculation establishes activity or safety.\n\n| Candidate | Hydrophobic residues | Calculated charge, pH 7.4 | Concrete comparison point |\n|---|---:|---:|---|\n| AMP-0199f8-001 | 7/12 | +2.55 | Four-residue hydrophobic stretch; oxidation and deamidation review flags |\n| AMP-0199f8-002 | 5/12 | +2.61 | Three oxidation-sensitive positions; aggregation heuristic 0.342 versus 0.200–0.258 for the others, not measured handling |\n| AMP-0199f8-003 | 6/12 | +2.55 | Alpha-helical hydrophobic-moment proxy 0.581 versus 0.314 for 001; assumes an alpha helix, not a measured fold; Met oxidation and Asp review flags |\n| AMP-0199f8-004 | 5/12 | +3.59 | Higher-charge contrast; three trypsin-like sites and oxidation/deamidation flags—not a dry-food stability measurement |\n\nAll are 12 residues, cysteine-free, with free N-termini and C-terminal amides. All have nonzero calculated A280 extinction coefficients, although concentration measurement in a coating still requires matrix-background and recovery checks. Database matches for 002 and 004 remain uninspected leads, not support for candidate activity; 001 and 003 have no saved neighbors in this search.\n\nThe whole batch's predicted MIC spread is 10.6 µM, below the model's held-out mean absolute error of 20.7 µM (R² 0.048; rank correlation 0.463), so it cannot justify this pair. Safety models disagree, and all four have negative exploratory Macrel AMP calls. These are reasons to measure activity and safety, not to call any candidate inactive or safe. Measured free-peptide activity, analytical recovery or dry-surface performance could change the pair recommendation.\n\nView and copy all four peptide sequences\n\n001 + 004 spans charge and hydrophobic composition; because several features change, it cannot isolate which feature causes a result. The coating comparison and illustrated report remain pending; no synthesis order has been made.\n\n**What this step does not settle:** the generator can only be conditioned on length and sequence-level properties. Activity, safety, handling, low-moisture coating performance, migration and washing durability remain unmeasured. No batch size makes these satisfied; they are filtered afterwards or answered by experiment.",
+          "created": "2026-11-13T23:06:09.124514+00:00"
+        }
+      ],
+      "questions": [
+        {
+          "id": "question_9cfb5187155d4e709311",
+          "title": "Which exploratory pair should be carried forward for chemical synthesis planning?",
+          "status": "answered",
+          "response": "001 + 004: broader descriptor contrast",
+          "created": "2026-11-13T23:05:46.980024+00:00",
+          "why": "Sets the two peptides used in the synthesis rationale without placing an order or adopting a coating route.",
+          "recommendation": "Start with 001 + 004 to compare a broad composition/charge contrast. This does not imply either is more active or safer; 001 + 003 instead keeps calculated charge similar.",
+          "options": [
+            {
+              "label": "001 + 004: broader descriptor contrast",
+              "description": "Compare 7/12 versus 5/12 hydrophobic residues and calculated charge +2.55 versus +3.59. Broad descriptor contrast, not a potency ranking or a single-property test."
+            },
+            {
+              "label": "001 + 003: similar-charge contrast",
+              "description": "Both have calculated charge +2.55; compare different hydrophobic composition and alpha-helical hydrophobic-moment proxies. Other sequence differences prevent causal isolation."
+            },
+            {
+              "label": "Keep the synthesis pair open",
+              "description": "Do not adopt a synthesis pair yet. Retain all four for the later coating comparison and clearly label selection as open in the report."
+            }
+          ],
+          "brief": {
+            "batch_size": 4,
+            "deliverables": [
+              "candidates",
+              "evaluation",
+              "formulation",
+              "illustrated_report"
+            ],
+            "generator_constraints": "Four replacements already saved; enforced length 12–20, formal charge +3 to +6 including amidation, zero cysteine. No new generation.",
+            "length_range": [
+              12,
+              20
+            ],
+            "post_generation_checks": "Activity, safety, handling, low-moisture coating performance, migration and washing durability remain unmeasured."
+          }
+        }
+      ],
+      "activity": [
+        {
+          "id": "event-7687",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:04:37.344137+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7689",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:04:37.469362+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-7702",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:04:46.438846+00:00",
+          "name": "screen_candidates",
+          "summary": ""
+        },
+        {
+          "id": "event-7705",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:04:46.571618+00:00",
+          "name": "screen_candidates",
+          "summary": "Read complete. Reviewing the research context."
+        },
+        {
+          "id": "event-7727",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:04:53.051391+00:00",
+          "name": "screen_candidates",
+          "summary": ""
+        },
+        {
+          "id": "event-7730",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:04:53.222457+00:00",
+          "name": "screen_candidates",
+          "summary": "Read complete. Reviewing the research context."
+        },
+        {
+          "id": "event-7747",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:04:59.895610+00:00",
+          "name": "screen_candidates",
+          "summary": ""
+        },
+        {
+          "id": "event-7750",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:05:00.024738+00:00",
+          "name": "screen_candidates",
+          "summary": "Read complete. Reviewing the research context."
+        },
+        {
+          "id": "event-7765",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:05:26.677830+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7767",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:05:26.819877+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-7772",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:05:46.761155+00:00",
+          "name": "ask_researcher",
+          "summary": ""
+        },
+        {
+          "id": "event-7774",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:05:47.028685+00:00",
+          "name": "ask_researcher",
+          "summary": "Waiting for your choice. Your research is saved."
+        }
+      ],
+      "outputs": [],
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "turn-5",
+      "title": "Choose the comparison pair",
+      "created": "2026-11-13T23:06:45.643369+00:00",
+      "messages": [
+        {
+          "id": "msg_405c206e4be1407f9693",
+          "seq": 217,
+          "task_id": "task_5e9d545c1c6e496fad47",
+          "role": "user",
+          "text": "001 + 004: broader descriptor contrast",
+          "created": "2026-11-13T23:06:45.643369+00:00"
+        },
+        {
+          "id": "msg_5c80e46e620f4a57b272",
+          "seq": 218,
+          "task_id": "task_5e9d545c1c6e496fad47",
+          "role": "assistant",
+          "text": "**AMP-0199f8-001 + AMP-0199f8-004** are now the adopted exploratory pair for synthesis planning. View and copy the pair’s sequences.\n\nThe synthesis planning form specifies solid-phase chemical synthesis with free N-termini and C-terminal amides; this route needs no plasmid. Proposed quote specifications are ≥95% analytical HPLC purity, matched acetate salts, measured net peptide content, quantified residual TFA, and HPLC/LC-MS documentation.\n\n**What this step does not settle:** the generator can only be conditioned on length and sequence-level properties. Activity, safety, migration, washing durability and low-moisture coating performance remain unmeasured. No batch size makes these satisfied; they are filtered afterwards or answered by experiment.",
+          "created": "2026-11-13T23:08:06.140500+00:00"
+        }
+      ],
+      "questions": [
+        {
+          "id": "question_7642543bf03d42fabc0a",
+          "title": "What peptide transfer into the food is acceptable to investigate in this research prototype?",
+          "status": "answered",
+          "response": "Peptide should remain on the container",
+          "created": "2026-11-13T23:08:01.534721+00:00",
+          "why": "Determines which coating concepts fit the intended prototype.",
+          "recommendation": "There is no appropriate default for this project constraint. If undecided, I will retain both concepts in a provisional comparison.",
+          "options": [
+            {
+              "label": "Peptide should remain on the container",
+              "description": "Focus on surface-retained concepts and measure unintended migration; retention is not established yet."
+            },
+            {
+              "label": "Some transfer may be investigated",
+              "description": "Include releasing coatings as research options; transfer and food-contact safety still need assessment."
+            },
+            {
+              "label": "Not yet decided",
+              "description": "Compare retained and releasing concepts without adopting either route."
+            }
+          ],
+          "brief": {
+            "batch_size": 4,
+            "deliverables": [
+              "candidates",
+              "evaluation",
+              "formulation",
+              "illustrated_report"
+            ],
+            "generator_constraints": "No new generation; four existing evaluated candidates, with 001 + 004 adopted for exploratory synthesis planning.",
+            "length_range": [
+              12,
+              20
+            ],
+            "post_generation_checks": "Activity, safety, migration, washing durability and low-moisture coating performance remain unmeasured."
+          }
+        }
+      ],
+      "activity": [
+        {
+          "id": "event-7792",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:07:01.634664+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7794",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:07:01.738322+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-7799",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:07:07.663651+00:00",
+          "name": "synthesis_order_form",
+          "summary": ""
+        },
+        {
+          "id": "event-7802",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:07:07.886040+00:00",
+          "name": "synthesis_order_form",
+          "summary": "Read complete. Reviewing the research context."
+        },
+        {
+          "id": "event-7812",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:07:28.424542+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7813",
+          "kind": "tool.failed",
+          "created": "2026-11-13T23:07:28.491422+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7818",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:07:46.602357+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7821",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:07:46.702609+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-7830",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:08:01.459517+00:00",
+          "name": "ask_researcher",
+          "summary": ""
+        },
+        {
+          "id": "event-7832",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:08:01.562934+00:00",
+          "name": "ask_researcher",
+          "summary": "Waiting for your choice. Your research is saved."
+        }
+      ],
+      "outputs": [],
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "turn-6",
+      "title": "Keep the peptide on the surface",
+      "created": "2026-11-13T23:08:52.634607+00:00",
+      "messages": [
+        {
+          "id": "msg_22a756a9b6d1458687e8",
+          "seq": 219,
+          "task_id": "task_1913806d43cf44c19c76",
+          "role": "user",
+          "text": "Peptide should remain on the container",
+          "created": "2026-11-13T23:08:52.634607+00:00"
+        },
+        {
+          "id": "msg_1df193c87d614cc4be9e",
+          "seq": 221,
+          "task_id": "task_1913806d43cf44c19c76",
+          "role": "assistant",
+          "text": "Your retention requirement shifts the comparison toward tethered coatings rather than deliberate peptide release. The formulation comparison is saved; I would investigate covalent tethering first because it directly addresses retention—not because it has demonstrated better activity or wash durability.\n\n| Proposed concept | Evidence and main limitation |\n|---|---|\n| Activated polypropylene with covalently tethered peptide | Covalent tethering is a proposed retention strategy, not evidence of zero migration. Peptide retention, unintended migration, dry-food surface activity and washing durability remain unmeasured for this coating concept.\n\n**What this step does not settle:** the generator can only be conditioned on length and sequence-level properties. Activity, safety, migration, coating adhesion and washing durability remain unmeasured. No batch size makes these satisfied; they are filtered afterwards or answered by experiment.",
+          "created": "2026-11-13T23:11:51.159198+00:00"
+        }
+      ],
+      "questions": [
+        {
+          "id": "question_9d3deb1386a64f85a394",
+          "title": "How will these reusable containers normally be washed?",
+          "status": "answered",
+          "response": "Hand washing",
+          "created": "2026-11-13T23:11:37.370607+00:00",
+          "why": "Sets the exposure against which coating adhesion, peptide retention and activity must be assessed.",
+          "recommendation": "Use the intended cleaning method; neither is an appropriate default. If undecided, both can remain proposed comparisons in the report.",
+          "options": [
+            {
+              "label": "Hand washing",
+              "description": "Assess detergent exposure and manual abrasion; temperature and number of cycles remain to specify."
+            },
+            {
+              "label": "Dishwasher cleaning",
+              "description": "Assess heated detergent cycles and mechanical exposure; the dishwasher program remains to specify."
+            },
+            {
+              "label": "Not yet decided",
+              "description": "Keep both as provisional comparisons without claiming durability under either."
+            }
+          ],
+          "brief": {
+            "batch_size": 4,
+            "deliverables": [
+              "formulation",
+              "illustrated_report",
+              "candidates"
+            ],
+            "generator_constraints": "No new generation; retain four evaluated candidates and adopted exploratory pair 001 + 004.",
+            "length_range": [
+              12,
+              20
+            ],
+            "post_generation_checks": "Activity, safety, migration, coating adhesion and washing durability remain unmeasured."
+          }
+        }
+      ],
+      "activity": [
+        {
+          "id": "event-7850",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:09:09.046575+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7852",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:09:09.141646+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-7857",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:09:17.604696+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-7858",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:09:17.611719+00:00",
+          "name": "search_evidence",
+          "summary": ""
+        },
+        {
+          "id": "event-7859",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:09:17.624558+00:00",
+          "name": "search_evidence",
+          "summary": ""
+        },
+        {
+          "id": "event-7861",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:09:18.440637+00:00",
+          "name": "search_evidence",
+          "summary": "Found 4 relevant sources · antimicrobial peptide immobilization polymer surface retained"
+        },
+        {
+          "id": "event-7863",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:09:18.917142+00:00",
+          "name": "search_papers_online",
+          "summary": "Europe PMC · 1 papers retrieved · antimicrobial peptide immobilization polypropylene surface covalent"
+        },
+        {
+          "id": "event-7870",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:09:26.101030+00:00",
+          "name": "search_evidence",
+          "summary": "Corpus · semantic + keyword · 4 documents · immobilized antimicrobial peptide spacer orientation activity surface"
+        },
+        {
+          "id": "event-7875",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:09:41.809910+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-7876",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:09:41.812548+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-7877",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:09:41.814499+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-7878",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:09:41.829077+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-7880",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:09:42.042245+00:00",
+          "name": "read_source",
+          "summary": "Read source · Modified polymeric biomaterials with antimicrobial and…"
+        },
+        {
+          "id": "event-7881",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:09:42.050423+00:00",
+          "name": "read_source",
+          "summary": "Read source · KR-12 coating of polyetheretherketone (PEEK) surface via…"
+        },
+        {
+          "id": "event-7882",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:09:42.054152+00:00",
+          "name": "read_source",
+          "summary": "Read source · AMP-Chitosan Coating with Bactericidal Activity in the Presence of…"
+        },
+        {
+          "id": "event-7884",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:09:43.132111+00:00",
+          "name": "search_papers_online",
+          "summary": "Europe PMC · 1 papers retrieved · immobilized antimicrobial peptide reduced activity spacer"
+        },
+        {
+          "id": "event-7891",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:10:12.198258+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-7892",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:10:12.202529+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-7894",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:10:14.071190+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · Modified polymeric biomaterials with antimicrobial and…"
+        },
+        {
+          "id": "event-7899",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:10:30.289701+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Full-text passages unavailable · existing source retained"
+        },
+        {
+          "id": "event-7904",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:10:37.594395+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-7905",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:10:37.597922+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-7906",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:10:37.605062+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-7908",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:10:37.811253+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial coatings prepared from Dhvar-5-click-grafted chitosan…"
+        },
+        {
+          "id": "event-7909",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:10:37.832552+00:00",
+          "name": "read_source",
+          "summary": "Read source · Immobilization reduces the activity of surface-bound cationic…"
+        },
+        {
+          "id": "event-7910",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:10:37.835211+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · Modified polymeric biomaterials with antimicrobial and…"
+        },
+        {
+          "id": "event-7915",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:10:51.858999+00:00",
+          "name": "review_formulation",
+          "summary": ""
+        },
+        {
+          "id": "event-7920",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:10:55.898427+00:00",
+          "name": "review_formulation",
+          "summary": "15 publications · 21 indexed records · 2 candidate reviews"
+        },
+        {
+          "id": "event-7936",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:11:17.893140+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7938",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:11:18.078268+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-7952",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:11:37.283710+00:00",
+          "name": "ask_researcher",
+          "summary": ""
+        },
+        {
+          "id": "event-7954",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:11:37.412138+00:00",
+          "name": "ask_researcher",
+          "summary": "Waiting for your choice. Your research is saved."
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "formulation",
+          "id": "research_91034888154540569c15",
+          "title": "Formulation review · Research-only reusable polypropylene containers holding…",
+          "file_id": null,
+          "href": "/public/examples/coating-wash/report.html"
+        }
+      ],
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "turn-7",
+      "title": "Save the hand-washing handoff",
+      "created": "2026-11-13T23:18:51.811395+00:00",
+      "messages": [
+        {
+          "id": "msg_72e00aa18c0847a28986",
+          "seq": 222,
+          "task_id": "task_f3579d2c54ac466f8a23",
+          "role": "user",
+          "text": "Hand washing",
+          "created": "2026-11-13T23:18:51.811395+00:00"
+        },
+        {
+          "id": "msg_e9366e1be80d403a89f7",
+          "seq": 223,
+          "task_id": "task_f3579d2c54ac466f8a23",
+          "role": "assistant",
+          "text": "Hand washing is now included in the saved [illustrated research report](document:artifact_b60480772f4c4dbcb986).\n\nThe report contains:\n- The four-peptide comparison and your adopted exploratory pair, **AMP-0199f8-001 + AMP-0199f8-004**.\n- Three coating concepts: activated PP with covalent tethering, polydopamine-assisted attachment, and a peptide-grafted polymer interlayer.\n- The chemical-synthesis route, molecular-form/QC considerations and illustrated synthesis handoff—no plasmid is needed.\n- A proposed comparison of retention, activity, migration and starch fouling before and after defined hand washing.\n\nCovalent tethering remains the first concept worth investigating for your retention requirement, not a demonstrated durable solution. Attachment chemistry is still unresolved: coupling through the N-terminus or adding a linker changes the free peptide being synthesized.\n\nOne qualification to the document: its automatically appended assay/dose guidance is generic, not an adopted protocol for dry-food containers. The appended “Papiliocin, Cecropin” catalog match also does **not** verify the cecropin A molecule studied on PP mesh and should not be used as its benchmark.\n\nThis is a discussion draft, not an execution-ready coating design. Target strain, analytical access, coupling chemistry, washing conditions and migration acceptance criteria remain to be specified; activity and food-contact safety remain unmeasured.",
+          "created": "2026-11-13T23:21:21.447572+00:00"
+        }
+      ],
+      "questions": [],
+      "activity": [
+        {
+          "id": "event-7972",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:19:08.740586+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-7974",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:19:08.896054+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-7979",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:19:16.035533+00:00",
+          "name": "read_research_item",
+          "summary": ""
+        },
+        {
+          "id": "event-7980",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:19:16.122899+00:00",
+          "name": "read_research_item",
+          "summary": "Read Formulation review · Research-only reusable polypropylene containers…"
+        },
+        {
+          "id": "event-7987",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:20:33.325863+00:00",
+          "name": "assemble_research_report",
+          "summary": ""
+        },
+        {
+          "id": "event-7998",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:20:40.850983+00:00",
+          "name": "assemble_research_report",
+          "summary": "Illustrated research document saved"
+        },
+        {
+          "id": "event-8003",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:20:47.277234+00:00",
+          "name": "read_document",
+          "summary": ""
+        },
+        {
+          "id": "event-8005",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:20:47.472797+00:00",
+          "name": "read_document",
+          "summary": "Read complete. Reviewing the research context."
+        },
+        {
+          "id": "event-8010",
+          "kind": "tool.started",
+          "created": "2026-11-13T23:21:06.860571+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-8012",
+          "kind": "tool.completed",
+          "created": "2026-11-13T23:21:07.020159+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "document",
+          "title": "Research discussion report: surface-retained peptide coatings for hand-washed polypropylene dry-food containers",
+          "document_id": "artifact_b60480772f4c4dbcb986",
+          "saved_version": 1,
+          "current_version": 1
+        },
+        {
+          "kind": "figure",
+          "id": "research_852d2d7e4ac34f3ea7a2",
+          "title": "Chemical synthesis handoff",
+          "href": "/public/examples/coating-wash/report.html",
+          "figure": {
+            "src": "/public/examples/coating-wash/figures/research_852d2d7e4ac34f3ea7a2.svg",
+            "alt": "Proposed chemical synthesis handoff: define the molecule, agree synthesis, verify identity and release for research.",
+            "caption": "Chemical synthesis handoff · computational design"
+          }
+        },
+        {
+          "kind": "figure",
+          "id": "research_79973489294548e3923e",
+          "title": "Candidate design space",
+          "href": "/public/examples/coating-wash/report.html",
+          "figure": {
+            "src": "/public/examples/coating-wash/figures/research_79973489294548e3923e.svg",
+            "alt": "Candidate length and charge with explicit review choices; computational descriptors only",
+            "caption": "Candidate design space · computational design"
+          }
+        }
+      ],
+      "model": "gpt-6.1-sol"
+    }
+  ],
+  "documents": {
+    "artifact_b60480772f4c4dbcb986": {
+      "id": "artifact_b60480772f4c4dbcb986",
+      "title": "Research discussion report: surface-retained peptide coatings for hand-washed polypropylene dry-food containers",
+      "content": "# Research discussion report: surface-retained peptide coatings for hand-washed polypropylene dry-food containers\n\n*Research design draft · proposed work, not experimental validation. Editable with the researcher.*\n\n## Objective and constraints\n\nDevelop a research-only, surface-retained antibacterial coating for reusable polypropylene containers holding flour, cereal or another starchy low-moisture food. The researcher selected bacterial targeting, pair AMP-0199f8-001 + AMP-0199f8-004 for exploratory chemical-synthesis planning, retention on the container, and hand washing. Species/strain, actual food and storage exposure, acceptable migration, equipment and washing parameters remain unset.\n\n| Constraint | Status and consequence |\n|---|---|\n| Four short C-terminally amidated peptides | Four replacements evaluated; all 12 residues, cysteine-free, free N-termini |\n| Length 12–20; formal charge +3 to +6 including amidation | Independently checked generation requirements; not biological activity gates |\n| Two peptides for synthesis planning | 001 + 004 adopted; no order placed |\n| Peptide remains on container | Intended requirement; zero migration not demonstrated |\n| Reuse by hand washing | Detergent, heat, abrasion and cycle count unset |\n| Research-only | No food-contact clearance, consumer-use or efficacy claim |\n\nThis report completes the requested discussion deliverable, not an executable validated coating design.\n\n## Design rationale\n\nThe positive-charge window implements a cationic design hypothesis. Neither the window nor C-terminal amidation establishes antibacterial activity. The 12–20-residue window leaves more sequence space than an ultrashort design, but all returned candidates lie at its lower bound. The pair provides a broad composition/charge comparison, not a controlled causal test of charge alone.\n\nRetention favors investigating tethered concepts rather than deliberate-release formulations. Tethering changes molecular presentation and may change activity. The inspected 2009 primary abstract reports lower activity for resin-bound KLAL/MK5E than soluble forms and decreasing activity with shorter spacers; it does not establish a universal optimal spacer or a PP-container recipe. [Immobilization study](source:s_91f6e1076a99).\n\n## Generation and screening\n\nThe original exploratory batch is retained as superseded history: three of four had negative calculated charge despite positive-charge conditioning. The researcher requested four replacements. The replacement generation enforced length 12–20, formal charge +3 to +6 with amidation included, and zero cysteine. Four of four passed the independent sequence-level checks, with formal charges +3, +3, +3 and +4. These are not a measured activity or safety screen.\n\nCalculated charge at pH 7.4 is a different quantity from formal charge. No biological pass threshold has been established. No generation or reevaluation was performed to prepare this report.\n\n## Candidate characterisation and evidence hierarchy\n\n| Candidate | Length | Formal charge | Calculated charge, pH 7.4 | Hydrophobic residues | GRAVY | Alpha-helix moment proxy |\n|---|---:|---:|---:|---:|---:|---:|\n| AMP-0199f8-001 | 12 | +3 | +2.55 | 7/12 | 0.042 | 0.314 |\n| AMP-0199f8-002 | 12 | +3 | +2.61 | 5/12 | −1.525 | 0.420 |\n| AMP-0199f8-003 | 12 | +3 | +2.55 | 6/12 | −0.717 | 0.581 |\n| AMP-0199f8-004 | 12 | +4 | +3.59 | 5/12 | −1.417 | 0.329 |\n\nCounts are exact; charges and hydropathy are calculations. The moment assumes an alpha helix, not a measured structure. Hydrophobic fraction alone is not amphipathicity. All lack cysteine/disulfide constraints. Handling heuristics include aggregation descriptors 0.258, 0.342, 0.225 and 0.200 respectively, not measured solubility or synthesis yield. All have nonzero calculated A280 extinction coefficients, but coating backgrounds and recovery preclude assuming A280 directly measures intact surface peptide.\n\n001 and 004 have oxidation/deamidation review flags; 002 has oxidation flags; 003 has oxidation/Asp flags. Trypsin-like site counts are sequence heuristics and do not establish the relevant degradation process in dry flour or during washing. Database neighbor counts are 0, 3, 0 and 3; the neighbors were not inspected here and supply no transferable activity claim. No hit does not establish global novelty.\n\nAll four have negative exploratory Macrel AMP calls. This is contrary model evidence, not measured inactivity. Predicted MICs span only 10.6 µM against held-out MAE 20.7 µM (R² 0.048; rank correlation 0.463); they did not determine selection. Safety outputs disagree and do not certify food-contact safety. Full endpoint outputs and paired ratios remain in the linked evaluation, not a safety ranking. Models do not encode amidation or dry-surface conditions.\n\n## Selection and grounds\n\n001 + 004 is the researcher's recorded exploratory choice. 001 has 7/12 hydrophobic residues and a four-residue hydrophobic run; 004 has 5/12 and higher calculated charge. Because residue identity and several descriptors change together, different outcomes cannot be attributed solely to charge or hydrophobicity.\n\n002 and 003 are deferred within the two-peptide comparison, not proven inferior. 002 offers a different aromatic/handling contrast; 003 offers a similar-charge contrast with 001 and a different calculated helical-moment proxy. Measured activity, analytical recovery or surface performance could reopen either. View all four verified sequences.\n\n## Production route and molecular identity\n\nThe planning route is solid-phase chemical synthesis for the two short C-terminal amides; no plasmid is needed. The previously returned synthesis form proposed ≥95% analytical HPLC purity, matched acetate salts, quantified residual TFA, measured net peptide content and HPLC/LC-MS documentation. These are proposed procurement/QC specifications, not an order or delivered product.\n\nConceptual synthesis handoff: verified local sequence → amidated peptide synthesis → purification and counterion/content documentation → identity/QC → free-peptide baseline → separately chosen attachment chemistry. Gross powder mass is not net peptide mass. Identity, purity, net peptide content and counterion/residual solvent records must accompany concentration assignment.\n\nFor 001, corrected neutral average mass is 1396.63444 Da and monoisotopic mass 1395.766306 Da; for 004, 1691.98012 Da and 1690.932083 Da. These assume free N-termini/C-terminal amides and exclude counterions/adducts. Do not use historical model mass features as QC targets. Neutral monoisotopic mass is not an LC-MS m/z without charge/adduct specification. Legacy predictions were not revalidated by the mass display correction.\n\nThe free-peptide form is not yet the immobilized product: N-terminal coupling removes its free-N state; C-terminal amides are not free carboxyl handles; both candidates lack cysteine. Added cysteine, handles or linkers require explicit agreement and new identity/QC accounting.\n\n## Coating concepts, tradeoffs and contrary evidence\n\n| Proposed concept | Relevant evidence | Fit, difference and next discriminating evidence |\n|---|---|---|\n| Activated PP with covalent peptide tethering | Cecropin A modified surgical PP mesh in a primary study | Direct substrate-family lead, but mesh/medical aqueous exposure differs from molded food-container PP. Measure retained intact peptide, eluate and intact-surface activity after washing. |\n| Polydopamine-assisted attachment | KR-12 immobilized on PEEK implants with PDA | Attachment-platform analogy only; PEEK, KR-12 and implant use differ. Test PP adhesion, peptide accessibility and migration before giving it priority. |\n| Peptide-grafted polymer interlayer | Dhvar-5-grafted chitosan coating precedent | Polymer-tethering analogy; different peptide, chemistry and carrier. Confirm layer retention and use carrier-only controls to separate contributions. |\n\nConceptual architectures, not recipes: **PP → activation → tether/spacer → peptide**; **PP → PDA interlayer → peptide**; **PP → anchored polymer interlayer → grafted peptide**. No linker, coupling site or loading is selected. Investigate the first concept initially for alignment with retention, not superior efficacy or durability. There was no matched comparison of these three routes in the bounded search.\n\nThe cecropin A study reported approximately 30% release from its surgical PP mesh after 30 days and approximately 11% from its ePTFE prosthesis; incubation details are not supplied in the inspected release passage. These values concern those formulations, not expected kinetics for this project. The same paper also studied puromycin, an aminonucleoside rather than an AMP; its outcomes must not be assigned to cecropin A. This is concrete limiting evidence against equating covalent attachment with zero migration. [Polymeric biomaterials study](source:s_b477247110a7).\n\nThe PDA/PEEK evidence is a narrow primary-report excerpt, not verified preparation methods or food-contact compatibility. [KR-12/PDA on PEEK](source:s_58b4fdc7fd5d). The Dhvar-5/chitosan evidence is likewise an excerpt and does not establish hand-washing or dry-food performance. [Dhvar-5-grafted chitosan](source:s_26bf1ab46e07). An inspected chitosan/MSI-78(4–20) passage uses cysteine-modified derivatives and a crosslinker, so it cannot be copied onto these cysteine-free peptides without changing molecular form. [AMP–chitosan study](source:s_ca1c17f0264b).\n\n## Proposed experiment plan and interpretation rules\n\nThis is a proposed comparison framework, not a finalized protocol or calendar. Work is ordered by interpretable outputs rather than assumed durations: product identity/content → free-peptide baseline → attachment feasibility → hand-washing/fouling comparison → migration and mechanism review. Target strain and analytical capability must be resolved before execution.\n\nThe experimental unit for the surface pilot is an independently prepared coating batch, with coupons nested within it. Repeated wells or microscope fields from one coupon are technical repeats, not independent preparations. A provisional pilot could span three independent coating preparations and separate assay runs; this is a planning suggestion, not a power calculation. Randomize coupon allocation and retain preparation/run identifiers.\n\nFree-peptide comparison: use a documented broth microdilution method. Medium, inoculum, plate material, incubation/reading time and concentration range are explicitly unset until the target is known; no numeric MIC protocol is finalized here. Include growth/vehicle, sterility, an appropriate positive assay control, optical blanks and transfer-recovery checks. A scrambled sequence is not required for these quantitative controls and none has been generated.\n\nSurface comparison after a route is chosen: untreated PP, identical activation/interlayer without peptide, 001 coating and 004 coating, before and after a specified hand-washing exposure. Add clean-versus-starchy-contact comparisons while recording moisture/contact conditions. Measure adhesion, retained intact peptide, accessible exposure where possible, attached population/viability and chemistry plus activity of eluates. Nominal loading, retained amount, released amount and biologically available exposure are distinct.\n\nFewer attached CFU may mean reduced attachment rather than killing. To distinguish them, normalize a viability/killing readout to the attached population and check recovery and antimicrobial carryover. An inactive rinse alone does not prove contact killing. Lower activity with unchanged recoverable peptide can reflect accessibility, modification, fouling or assay effects; it does not by itself justify thinning a coating. Lower activity and lower recovery likewise require identity, release and assay checks before assigning degradation.\n\nStop interpretation when blanks, recovery or carryover controls fail. Advance feasibility only when chemical retention and activity can both be interpreted relative to matched surface controls; numerical criteria must be prespecified rather than invented from these predictions. HPLC/LC-MS, surface analysis and population-normalized viability are dependencies to confirm, not assumed equipment.\n\n## What would change the recommendation\n\nReopen the pair if actual free-peptide activity, content/recovery or surface feasibility does not support the intended comparison. Reprioritize a coating if it retains intact, accessible peptide and activity across the defined wash/fouling comparison while competing concepts fail under matched conditions. Conversely, measurable migration or persistent inactive surface presentation would weaken its fit even if the nominal loading is high.\n\nRetention without activity is not success; antibacterial activity driven by released peptide does not meet a surface-retention objective without explicit reassessment. Food-contact safety and migration acceptance require their own review and cannot be inferred from hemolysis predictions or medical-material precedents.\n\n## Limitations and unresolved items\n\nNo candidate has measured activity, toxicity, dry-food performance or washing durability here. The report preserves the adopted pair but does not finalize a coating chemistry, authorize synthesis spending, or certify food use. Bacterial target, actual food/moisture exposure, hand-washing parameters, analytical access, attachment identity and migration criteria remain open.\n\nOnly the relevant inspected passages support the coating discussion: one primary full-text excerpt set, a primary abstract and narrow primary/imported excerpts. Search hits, carrier counts and multiple records from one paper are not independent supporting experiments. No systematic review or global absence claim is made.\n\nThe saved formulation analysis includes automated aqueous-food/matrix heuristics. Its assumed protein, salt and protease environments and candidate rankings are not applicable measurements of this starchy dry-food setting and are explicitly not used in this report's recommendation. Any appended automated labels must be read under this exclusion.\n\n## Research handoff · review status\n\nThis is a proposed review packet, not an experimentally validated design or approved protocol.\n\n| Check | Record status | Responsible role |\n| --- | --- | --- |\n| candidate\\_scope | recorded | researcher |\n| candidate\\_identity | recorded | software |\n| predictive\\_evidence | open | software |\n| molecular\\_form | recorded | researcher |\n| production\\_route | recorded | researcher |\n| formulation | recorded | researcher |\n| experiment\\_brief | recorded | researcher |\n\n**Purpose：** Research-only discussion handoff for hand-washed reusable polypropylene containers holding starchy dry food; not a finalized wetlab protocol or food-contact product.\n\n**Candidates：** AMP-0199f8-001, AMP-0199f8-004\n\n**Proposed molecular form：** Selected free-peptide planning forms: cysteine-free 12-residue peptides, free N-terminus and C-terminal amide. Immobilized forms remain undefined. N-terminal attachment consumes the free N-terminus; adding a handle/linker changes the molecule and requires a new explicit choice. C-terminal amide is not a free carboxyl coupling handle.\n\n**Proposed formulation/comparison：** Three unadopted concepts: activated PP with covalent tethering; polydopamine-assisted attachment; peptide-grafted polymer interlayer. Investigate covalent tethering first for fit to retention, not demonstrated superiority. No preparation recipe or surface loading selected.\n\n### Proposed comparison 1 · Do the synthesized amidated free peptides have measurable activity under an interpretable baseline assay?\n\n- Comparison：Proposed free-peptide baseline for 001 and 004 using the same confirmed bacterial strain and assay conditions.\n- Controls：Growth and matched vehicle controls; Sterility control; An appropriate assay positive control, identity to be selected with the strain; Peptide-only optical-interference blanks; Peptide recovery through the assay transfer steps\n- Readout：Growth inhibition endpoint with actual medium, inoculum, time and concentration units recorded; independent identity/content and recovery checks.\n- Decision criteria and interpretation：Establish whether the actual products show measurable activity before interpreting surface results. No activity without confirmed identity and recovery is not a sequence-specific failure.\n- Conditions to confirm：Bacterial species and strain; Broth microdilution method and compatible medium; Inoculum, incubation and reading time; Concentration range, plate material and endpoint rule; Independent assay runs and available analytical access\n\n### Proposed comparison 2 · Does a surface-retained coating retain peptide and interpretable activity after hand washing and starch fouling?\n\n- Comparison：After a coating route and coupling chemistry are chosen, compare untreated PP, treated/interlayer-only PP, 001 coating and 004 coating before versus after defined hand-washing exposure; compare clean and starchy-food-fouled surfaces.\n- Controls：Untreated polypropylene; Identical surface activation/interlayer without peptide; Wash-exposed controls without peptide; Matched recovery controls; Carryover/neutralization controls for microbiological recovery; Matrix and optical blanks; Paired eluate chemistry and activity measurements\n- Readout：Coating integrity/adhesion; retained intact peptide per surface area; accessible peptide where measurable; attached population and viability; peptide quantity, identity and activity in wash/contact eluates.\n- Decision criteria and interpretation：Retained peptide, accessible exposure and activity must be interpreted separately. Lower recovered attached CFU can reflect reduced attachment. A killing claim requires viability normalized to attached population and matched recovery/carryover controls. Loss of activity alone does not establish degradation, poor retention or an excessive coating barrier.\n- Conditions to confirm：Coating route, linker and coupling site; Detergent, temperature, manual abrasion and wash-cycle count; Surface area, measured loading and peptide accessibility; Dry-food identity, water activity/humidity and contact duration; Microbial strain and laboratory containment; Prespecified feasibility and migration acceptance criteria\n- Basis (check transferability): [Source 1](source:s_b477247110a7), [Source 2](source:s_91f6e1076a99)\n\n- Bacterial species, strain and assay capability are unresolved. · researcher · Researcher and wetlab define target and feasible readouts before execution.\n\n- No coating route, coupling site or linker adopted. · researcher · Discuss chemistry and molecular-form consequences before commissioning immobilization derivatives.\n\n- Hand-washing exposure and acceptable migration remain quantitatively undefined. · researcher · Specify intended detergent, temperature, abrasion, cycle count and assessment criteria before durability testing.\n\n- Analytical access for peptide identity, content, retained amount and eluates is unconfirmed. · wetlab · Confirm in-house access or external analytical service; do not equate optical signal with intact peptide.\n\n- Activity, food-contact safety and repeat-use durability remain unmeasured. · wetlab · Treat all results here as a discussion packet, not authorization for food use or an experimental success claim.\n\n\n## Testing conditions · where routine susceptibility testing differs\n\n9 places where routine susceptibility testing gives a cationic peptide the wrong answer. Each row says what the routine method does, what to do instead, and how far off the number is if nothing changes.\n\nThese conditions are right for a cationic peptide and they are not CLSI or EUCAST. A number read this way cannot be compared with a clinical breakpoint, or with most published MICs, which are measured in cation-adjusted Mueller-Hinton at 100% inhibition. If you will need that comparison -- for a reviewer, a collaborator, or a clinical microbiologist -- run a second plate under CLSI conditions alongside this one and report both, rather than converting between them afterwards.\n\n| Item | Applies to | Routine | For a peptide | Cost of leaving it |\n| --- | --- | --- | --- | --- |\n| Disk diffusion | determining an MIC or MBC | Zone of inhibition on agar | Do not use it. Use broth microdilution. | Cationic peptide binds the anionic components of agar and is neutralised, so disk diffusion significantly under-estimates activity or masks it completely. |\n| Growth medium | determining an MIC or MBC | Mueller-Hinton broth (MHB) | RPMI-1640, or MHB passed through an anion exchange column | MHB carries 17.5 g/L casein acid hydrolysate whose anionic amino acids precipitate cationic peptides. MICs measured in standard MHB have come out 3 to >20-fold higher than in the same broth after anion exchange. |\n| Endpoint | determining an MIC or MBC | MIC at 100% growth inhibition | MIC50 — the concentration giving ≥50% reduction in growth | The Hancock method uses MIC50 as the appropriate endpoint for peptides; demanding complete inhibition reads an active peptide as inactive. |\n| Bicarbonate | determining an MIC or MBC | Not added | Supplement the broth with 25 mM (2.1 g/L) | Human blood carries 24.90 ± 1.79 mM bicarbonate, and adding it enhanced the membrane-permeabilising activity of AMPs including LL-37 and α-defensin. Testing without it understates what happens physiologically. |\n| Strains tested | any claim that a peptide works against a species | One laboratory type strain, often unnamed in the write-up | Name the strain with its collection number, and test several strains of the species plus clinical isolates before the number is called an MIC against that species. Run a reference peptide on the same plate. | A number from one type strain is a number about that strain. Clinical isolates of the same species differ in surface charge, LPS modification and efflux, which is where cationic peptides lose activity, so a single-strain MIC can be the most flattering one in the species and there is no way to tell from the plate. |\n| Inoculum density | any assay read out on live bacteria | A fixed 5 × 10⁵ CFU/mL, treated as a detail | Hold it constant, report it with every number, and read it at more than one density when comparing candidates | The concentration needed to inhibit growth varies by more than 100-fold across initial cell density. The effect was significant for densities ABOVE the standard inoculum of 5 × 10⁵ cells/mL, while below it the active concentrations stayed essentially constant in the micromolar range -- so the thing to avoid is drifting above standard, not reducing below it. Two labs reporting different numbers for the same peptide may only be reporting different inocula. |\n| Labware and diluent | any work that touches the peptide | Polystyrene plates, plain buffer as diluent | Polypropylene or Sigmacote-treated glass; dilute in 0.01% acetic acid with 0.2% bovine serum albumin; avoid cellulose acetate filters, whose negatively charged membrane absorbs peptide. Polysorbate-80 can enhance activity synergistically, so if it is used it has to be tested per peptide rather than assumed inert. | At typical assay concentrations 90% or more of a cationic peptide can be lost to the walls of glass or polypropylene containers. The plate then holds less peptide than the label says and the MIC comes out high for a handling reason, not a biological one. The most cationic candidate here carries a net charge of about 3.6, so this row is doing more work for this batch than for a neutral peptide. |\n| Salt | any activity measurement in matrix-like conditions | One salt concentration, whatever the medium happens to contain | A panel: 0, 75 and 150 mM NaCl | Concentrations above 50 mM significantly reduce the efficacy of many cationic peptides, and salt sensitivity is peptide-specific within a family. A single point cannot tell a salt-tolerant candidate from a salt-sensitive one. Food matrix (biopreservation) sits at about 100 mM, so include that point as well as the panel. |\n| pH | any activity measurement in matrix-like conditions | pH 7.2–7.4 | The pH of the site the peptide is for | AMP activity is strongly pH-dependent: LL-37 killed 81% of C. albicans at pH 4.5 against 40% at pH 7.2. Sites differ widely -- skin 4.0-5.9, chronic wounds 7.15-8.9, phagosomes 5.0, infected urine up to 9.0 -- so a single physiological pH answers for none of them. |\n\nThese conditions come from the AMP susceptibility-testing standardization literature, not from results in this research.\n\n\n## Chemical synthesis handoff · proposed\n\n![Chemical synthesis handoff](figure:research_852d2d7e4ac34f3ea7a2)\n\n\n\n## Production route and order form\n\n**Chemical synthesis** · This is the route chosen in this research.\n\n9 fields on a synthesis order form, filled in for a first antibacterial screen. Two of them -- net peptide content and the certificate of analysis -- are usually not asked about and decide whether the MIC means anything.\n\n\n### What molecule is this\n\nDecided before anything else: every charge, mass and pI reported for these candidates assumes the answer, and so does the resin the vendor starts on.\n\n| Form field | What to enter | Why | Cost of the default |\n| --- | --- | --- | --- |\n| N-terminal / C-terminal modification | AMP-0199f8-001: N free_n_terminus, C c_terminal_amide; AMP-0199f8-004: N free_n_terminus, C c_terminal_amide | Mass, charge and pI must describe the recorded molecular form. Amidation changes the mass and terminal charge; sequence-only activity models do not establish its effects. | Capping is not a finishing touch: amidation raises net charge, and both amidation and acetylation change activity and protease resistance in a sequence-dependent direction. A change requires a matching molecular-form evaluation before ordering. |\n\n### What goes on the order\n\nThe first row is the one a vendor will not raise unprompted; the rest are the fields their form actually asks for.\n\n| Form field | What to enter | Why | Cost of the default |\n| --- | --- | --- | --- |\n| Notes to the vendor, for these sequences | Racemisation: this batch contains Cys or His, which racemise during activation. Ask for no pre-activation, a chiral-purity statement on the certificate, and < 1.0 % D-isomer as the bar / Cleavage: Met, Trp or Cys are present, so the cleavage cocktail needs scavengers -- Reagent K (82.5 % TFA / 5 % phenol / 5 % water / 5 % thioanisole / 2.5 % ethanedithiol) is the published composition for this residue set | These are readable from the sequence before the order is placed, and a vendor will not raise them unprompted -- the certificate of analysis arrives weeks later and a researcher cannot tell an aspartimide by-product from a low yield. the one-letter sequences of this batch | An unflagged difficult motif comes back as a low yield, a re-synthesis charge, or a peptide that passes a purity specification while carrying a by-product the certificate does not rule out -- the RING-OPENED aspartimide products are ISOBARIC with the target, so for those the mass spectrum matches too. The aspartimide itself and the piperidides do shift the mass, which is why the value of this very row says to ask for the LC-MS trace by name. And it is not only a yield loss: Cebrian, Domingo & Reig, Synthesis of peptide sequences related to thrombospondin: factors affecting aspartimide by-product formation, J Pept Res 62:238-244 (2003), DOI 10.1046/j.1399-3011.2003.00093.x, report that for their Asp-Gly thrombospondin fragments \"the aspartimide containing sequence resulted to be more active than the linear one\" -- so the contamination is not only a yield loss: an assay can return a real result that belongs to a different molecule |\n| Purity | ≥ 95 % by analytical RP-HPLC | The standard grade for quantitative biological work; below it the remaining fraction is unidentified and can be active or toxic on its own. | A crude or desalted peptide can give an MIC that belongs to a deletion sequence or a synthesis by-product rather than to the sequence you designed. |\n| Salt form / counter-ion | Acetate salt, with TFA removed and the residual TFA QUANTIFIED on the certificate of analysis -- and the same salt form for every candidate in the comparison | Peptides come off preparative HPLC as trifluoroacetate salts, and residual TFA has been reported to affect antimicrobial susceptibility and cytotoxicity readings. Acetate is the routine counter-ion for biological assays. Holding it constant matters just as much: counter-ion effects on activity are peptide-specific and do not follow a consistent pattern, so two candidates in different salt forms are not comparable to each other. | A TFA salt can depress bacterial growth on its own, which reads as peptide activity. Mixed salt forms across a batch make a ranking that is partly a ranking of counter-ions. Note as well that acetate itself has been reported to contribute to hemolysis, so the salt form belongs in the methods section either way. On price: LifeTein's FAQ states that salt conversion incurs 20-30 % higher costs due to peptide loss during purification and additional reagents, in its own words -- a vendor price list, not a general fact. And the other side of it, in the vendors' own words: for most assays the peptide is diluted far enough that residual TFA causes no problem and removal is rarely necessary. Antimicrobial susceptibility is one of the reported exceptions, which is why it is specified here -- not a charge to add to every order. |\n| Net peptide content | Request the measured net peptide content (amino-acid analysis) on the certificate of analysis -- do not accept gross weight alone | Actual peptide = gross weight x net peptide content x HPLC purity. The rest is counter-ions and bound water. For a multiply charged cationic peptide delivered as a TFA salt the non-peptide fraction is measured at 25-40 % (Sikora et al. 2018, five AMPs), and TFA alone was measured at 33.3 +/- 0.8 % of the salt by HPLC-ELSD (Erckes et al. 2025) -- that paper also found synthetic peptides carry MORE TFA than their charge stoichiometry predicts, so arithmetic from the charge is an upper bound on the peptide fraction. GenScript's own service page states a wider range for TFA, 10-45 %, which is vendor documentation rather than a measurement; the 45 % end has no independent corroboration this audit could find. | Weighing by gross mass overstates every concentration on the plate, so the MIC comes out lower than it is -- by up to about two-fold -- and nothing on the plate shows it. This is the most common way a first MIC is quietly wrong. |\n| Quantity | About 6.7 mg gross per candidate -- 13.4 mg for 2 candidates | Sized from the plate rather than from habit, and grossed up by the two factors the form does not ask about. The wells themselves only consume about 0.23 mg -- that figure is correct and it is NOT what to order, because you cannot accurately weigh a fraction of a milligram and you cannot pipette a stock you did not make. What has to be weighed and dissolved is what sets the order. Antibacterial MIC against 1 organism at 128 ug/mL (3.84 mg), each as a 10x stock of 1 mL x 3 replicate sets, divided by a net peptide content of 0.6 and a purity of 0.95. This figure does NOT cover: any organism beyond the 1 it is sized for -- each further one adds about 6.8 mg per candidate; a haemolysis arm (its plates run to a higher top concentration, about 200 ug/mL, which would add about 10.6 mg per candidate); a mammalian cytotoxicity arm -- no quantity is offered for it because this repository has no measured top concentration to size it from, so take that number from your own protocol and add it. | Ordering the smallest listed quantity is the usual economy and the usual reason a repeat or a hemolysis control cannot be run without reordering, which costs far more than the extra milligrams. |\n| QC documents | Certificate of analysis with the mass-spectrometry result and the analytical HPLC trace | Mass spectrometry confirms it is the sequence you ordered; the HPLC trace shows what the stated purity is purity of. | Without them an unexpected result cannot be separated into 'the peptide is inactive' and 'this is not the peptide I designed', and that question cannot be answered later from a vial of powder. |\n| Lead time, and whether this is a difficult synthesis | Ask for the quoted lead time per candidate and whether any is flagged as a difficult synthesis before the order goes in, not after | Routine synthesis of a short peptide is quoted at about 2-3 weeks; a difficult sequence or a high purification grade can run to about 6 weeks. On-resin aggregation is what makes a chain difficult to assemble, and it tracks COMPOSITION rather than order -- shuffling a sequence leaves it essentially unchanged -- with the beta-branched aliphatics (Ile, Val) and Ser/Thr promoting it while Phe, Tyr and Arg are among the residues that reduce it most. So the cationic, amphipathic character that makes an antimicrobial peptide work is not itself the synthetic liability; for an AMP the sequence-readable liabilities are aspartimide at Asp-X and racemisation at Cys and His, both listed separately on this form. | A batch ordered on the assumption of three weeks, with one candidate quietly taking six, arrives split: the comparison is then run in two halves on different days, which is the one thing a within-batch comparison cannot absorb. Ask for the flag up front and either wait for the whole set or drop that candidate deliberately. |\n\n### The day it arrives, before the first plate\n\nWhat happens on the plate is a separate decision with its own card -- the assay conditions -- and is not restated here.\n\n| Form field | What to enter | Why | Cost of the default |\n| --- | --- | --- | --- |\n| Format and storage | Lyophilised powder, shipped at ambient, stored at -20 °C desiccated; weigh and dissolve once, then freeze single-use aliquots | A cationic peptide adsorbs to surfaces and is lost over repeated freeze-thaw, and every loss reads as reduced activity. | A stock thawed for every plate drifts downward in concentration across the experiment, so later plates give higher MICs than earlier ones for no biological reason. |\n\nThe quantity is sized from the top assay concentration assuming a net peptide content of 0.6 and a purity of 0.95. Once the certificate arrives, three numbers follow from the measured value, not one: the quantity, the volume the vial is dissolved in, and the top well.\n\n**Acceptance checklist · GANITAKFVYWK**\n\n| Ask for | Bar | This candidate | Vendor's answer |\n| --- | --- | --- | --- |\n| Analytical HPLC purity, with the trace | >= 95 % |  | [    ] |\n| Chiral purity, and no pre-activation during coupling | < 1.0 % D-isomer |  | [    ] |\n| MEASURED net peptide content by quantitative amino-acid analysis | a measured number, not a nominal one | theory says at most 89 % as the acetate; the stock volume above assumes that times 95 % purity | [    ] |\n| Residual counter-ion QUANTIFIED on the certificate | a number, by 19F NMR or HPLC-ELSD |  | [    ] |\n| Mass-spectrometry result, with the LC-MS trace | matches the expected mass | expected average mass 1396.63 Da | [    ] |\n\nThe basis for each bar, and what taking the vendor's default costs, is on the chemical-synthesis design card in the interface.\n\n**Acceptance checklist · LTNLWRKRWPHW**\n\n| Ask for | Bar | This candidate | Vendor's answer |\n| --- | --- | --- | --- |\n| Analytical HPLC purity, with the trace | >= 95 % |  | [    ] |\n| Chiral purity, and no pre-activation during coupling | < 1.0 % D-isomer |  | [    ] |\n| MEASURED net peptide content by quantitative amino-acid analysis | a measured number, not a nominal one | theory says at most 85 % as the acetate; the stock volume above assumes that times 95 % purity | [    ] |\n| Residual counter-ion QUANTIFIED on the certificate | a number, by 19F NMR or HPLC-ELSD |  | [    ] |\n| Mass-spectrometry result, with the LC-MS trace | matches the expected mass | expected average mass 1691.98 Da | [    ] |\n\nThe basis for each bar, and what taking the vendor's default costs, is on the chemical-synthesis design card in the interface.\n\n\n---\n\n## Appendix · saved records\n\nEverything below is generated from saved results rather than written for this report: candidate tables, per-candidate evidence, the decision record, sources, sequence maps and provenance. The argument ends here.\n\n\n### Candidate review choices\n\nChoices below are explicit report entries. Entries without a linked researcher decision remain proposals; missing entries are not inferred from conversation history.\n\n| Candidate | Review choice | Reason |\n| --- | --- | --- |\n| AMP-0199f8-001 | Selected · decision linked | Adopted exploratory pair member: 12 residues, 7/12 hydrophobic residues and calculated charge +2.55 at pH 7.4. Broad composition/charge contrast with 004, not a potency or safety ranking. Measured inactivity, poor recovery or unacceptable migration would reopen inclusion. |\n| AMP-0199f8-002 | Deferred · proposed | Deferred within the two-peptide budget, not rejected for measured safety or efficacy. Has 5/12 hydrophobic residues, calculated charge +2.61 and aggregation heuristic 0.342. Measured activity/handling or a revised comparison objective could restore it. |\n| AMP-0199f8-003 | Deferred · proposed | Deferred because researcher chose 001 + 004 rather than the similar-charge 001 + 003 contrast. Alpha-helical hydrophobic-moment proxy 0.581 assumes a helix and does not establish a fold. Measured performance or a request to compare similar-charge peptides could restore it. |\n| AMP-0199f8-004 | Selected · decision linked | Adopted exploratory pair member: 12 residues, 5/12 hydrophobic residues and calculated charge +3.59 at pH 7.4. Three trypsin-like sites are heuristic, not dry-food stability evidence. Measured inactivity, poor recovery or unacceptable migration would reopen inclusion. |\n\n\n### Focused candidate evidence · saved results\n\n| Candidate | Predictive model results | Risk signals / evidence gaps |\n| --- | --- | --- |\n| AMP-0199f8-001 | predicted MIC uM · mic_random_forest_baseline: 16.751 (exploratory baseline, validation incomplete); HC50 (µM) · hc50_random_forest_baseline: 151.410 (exploratory baseline, validation incomplete); IC50 (µM) · cytotoxicity_ic50_random_forest_baseline: 104.675 (exploratory baseline, validation incomplete); predicted percent hemolysis by concentration · hemolysis_percent_random_forest_baseline: at_25_uM: 12.500, at_50_uM: 12.500, at_100_uM: 16.300 (exploratory baseline, validation incomplete); HC50 (µM) · hemopi2_hc50_external: 142.572 (exploratory baseline, validation incomplete); AMP probability (Macrel) · macrel_amp_classifier_external: amp_probability: 0.297, is_amp: no, amp_family: CLP, hemolytic_probability: 0.762, hemolysis_note: Macrel's own hemolysis call, a classification score and not an HC50. It is a second published opinion beside HemoPI2's concentration; neither converts into the other. (exploratory baseline, validation incomplete) | Salt robustness remains an evidence gap.; Model disagreement is high for at least one safety-related task.; Measured hemolysis or cytotoxicity evidence is not attached to this candidate.; Salt-condition activity is not validated by this evaluation.; Formulation compatibility remains a context review, not performance evidence.; Resolve model disagreement with measured safety evidence before shortlist confidence is raised.; Oxidation-sensitive residue review (positions 11): Met, Trp, or Cys present.; Deamidation review (positions 3): Asn or Gln present. |\n| AMP-0199f8-002 | predicted MIC uM · mic_random_forest_baseline: 7.142 (exploratory baseline, validation incomplete); HC50 (µM) · hc50_random_forest_baseline: 214.136 (exploratory baseline, validation incomplete); IC50 (µM) · cytotoxicity_ic50_random_forest_baseline: 17.322 (exploratory baseline, validation incomplete); predicted percent hemolysis by concentration · hemolysis_percent_random_forest_baseline: at_25_uM: 37.500, at_50_uM: 37.500, at_100_uM: 37.500 (exploratory baseline, validation incomplete); HC50 (µM) · hemopi2_hc50_external: 151.652 (exploratory baseline, validation incomplete); AMP probability (Macrel) · macrel_amp_classifier_external: amp_probability: 0.446, is_amp: no, amp_family: CLP, hemolytic_probability: 0.327, hemolysis_note: Macrel's own hemolysis call, a classification score and not an HC50. It is a second published opinion beside HemoPI2's concentration; neither converts into the other. (exploratory baseline, validation incomplete) | Salt robustness remains an evidence gap.; Measured hemolysis or cytotoxicity evidence is not attached to this candidate.; Salt-condition activity is not validated by this evaluation.; Formulation compatibility remains a context review, not performance evidence.; Oxidation-sensitive residue review (positions 6, 7, 9): Met, Trp, or Cys present. |\n| AMP-0199f8-003 | predicted MIC uM · mic_random_forest_baseline: 17.384 (exploratory baseline, validation incomplete); HC50 (µM) · hc50_random_forest_baseline: 117.007 (exploratory baseline, validation incomplete); IC50 (µM) · cytotoxicity_ic50_random_forest_baseline: 59.919 (exploratory baseline, validation incomplete); predicted percent hemolysis by concentration · hemolysis_percent_random_forest_baseline: at_25_uM: 13.540, at_50_uM: 13.540, at_100_uM: 14.350 (exploratory baseline, validation incomplete); HC50 (µM) · hemopi2_hc50_external: 158.708 (exploratory baseline, validation incomplete); AMP probability (Macrel) · macrel_amp_classifier_external: amp_probability: 0.475, is_amp: no, amp_family: CLP, hemolytic_probability: 0.347, hemolysis_note: Macrel's own hemolysis call, a classification score and not an HC50. It is a second published opinion beside HemoPI2's concentration; neither converts into the other. (exploratory baseline, validation incomplete) | Salt robustness remains an evidence gap.; Measured hemolysis or cytotoxicity evidence is not attached to this candidate.; Salt-condition activity is not validated by this evaluation.; Formulation compatibility remains a context review, not performance evidence.; Oxidation-sensitive residue review (positions 4): Met, Trp, or Cys present.; Asp isomerization review (positions 3): Asp residues present. |\n| AMP-0199f8-004 | predicted MIC uM · mic_random_forest_baseline: 6.830 (exploratory baseline, validation incomplete); HC50 (µM) · hc50_random_forest_baseline: 241.236 (exploratory baseline, validation incomplete); IC50 (µM) · cytotoxicity_ic50_random_forest_baseline: 60.503 (exploratory baseline, validation incomplete); predicted percent hemolysis by concentration · hemolysis_percent_random_forest_baseline: at_25_uM: 27.940, at_50_uM: 27.940, at_100_uM: 27.940 (exploratory baseline, validation incomplete); HC50 (µM) · hemopi2_hc50_external: 212.062 (exploratory baseline, validation incomplete); AMP probability (Macrel) · macrel_amp_classifier_external: amp_probability: 0.475, is_amp: no, amp_family: CLP, hemolytic_probability: 0.861, hemolysis_note: Macrel's own hemolysis call, a classification score and not an HC50. It is a second published opinion beside HemoPI2's concentration; neither converts into the other. (exploratory baseline, validation incomplete) | Salt robustness remains an evidence gap.; Model disagreement is high for at least one safety-related task.; Measured hemolysis or cytotoxicity evidence is not attached to this candidate.; Salt-condition activity is not validated by this evaluation.; Formulation compatibility remains a context review, not performance evidence.; Resolve model disagreement with measured safety evidence before shortlist confidence is raised.; Oxidation-sensitive residue review (positions 5, 9, 12): Met, Trp, or Cys present.; Deamidation review (positions 3): Asn or Gln present. |\n\nThese are stored computational results and heuristics, not measurements or a validated ranking. The original generated sequences remain available in the attached candidate CSV; model-context redaction does not make the sequences missing.\n\n\n### Candidate properties · calculated\n\n![Candidate design space](figure:research_79973489294548e3923e)\n\n| Candidate | Length (aa) | Charge | pH | Average mass (Da) | Local nearest identity (%) |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| AMP-0199f8-001 | 12 | 2.55 | 7.4 | 1396.63 | Not available |\n| AMP-0199f8-002 | 12 | 2.61 | 7.4 | 1620.90 | 58.3 |\n| AMP-0199f8-003 | 12 | 2.55 | 7.4 | 1555.84 | Not available |\n| AMP-0199f8-004 | 12 | 3.59 | 7.4 | 1691.98 | 50.0 |\n\nAll values above are calculated descriptors, not measurements. Mass and charge use each candidate's recorded molecular form; unspecified termini default to free termini. Sequence-only models do not establish the activity of a modified molecule. Full methods and limitations are in the saved candidate dossiers.\n\n\n### Multi-axis comparison\n\n| Candidate | Length (aa) | Net charge | Alpha moment | GRAVY | Aliphatic index | K/R sites (trypsin-like) | Elastase sites (neutrophil) | e280 | Neighbour measured MIC (uM) | Neighbour measured HC50 (uM) | Predicted MIC (uM) | Lysis % at 50 uM | HC50/MIC | IC50/MIC |\n| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n| AMP-0199f8-001 | 12 | 2.55 | 0.31 | 0.04 | 73.3 | 1 | 5 | 6990 | Not available | Not available | 16.75 | 12.5 | 9.04 | 6.25 |\n| AMP-0199f8-002 | 12 | 2.61 | 0.42 | -1.52 | 40.8 | 2 | 1 | 16500 | 0.80 | Not available | 7.14 | 37.5 | 29.98 | 2.42 |\n| AMP-0199f8-003 | 12 | 2.55 | 0.58 | -0.72 | 56.6 | 2 | 3 | 2980 | Not available | Not available | 17.38 | 13.5 | 6.73 | 3.45 |\n| AMP-0199f8-004 | 12 | 3.59 | 0.33 | -1.42 | 65.0 | 3 | 0 | 16500 | 2.12 | 18.05 | 6.83 | 27.9 | 35.32 | 8.86 |\n\nColumns run from measured readings and exact counts through calculated values and heuristics to model predictions; a measured reading supersedes any computed value for the same endpoint. Predicted MIC depends on medium, inoculum, plate material and reading rule and is not comparable between laboratories, so it is one axis here rather than the ranking. An e280 of 0 means no Trp/Tyr/Cys, so A280 cannot quantify the peptide; weigh it out or use amino-acid analysis instead.\n\n\n### Predicted selectivity margin\n\n| Candidate | Predicted MIC (µM) | Predicted HC50 (µM) | HC50 / MIC |\n| --- | ---: | ---: | ---: |\n| AMP-0199f8-004 | 6.83 | 241.24 | 35.32 |\n| AMP-0199f8-002 | 7.14 | 214.14 | 29.98 |\n| AMP-0199f8-001 | 16.75 | 151.41 | 9.04 |\n| AMP-0199f8-003 | 17.38 | 117.01 | 6.73 |\n\nHighest ratio in this batch: 35.32. Ratios at or above 1: 4 of 4.\n\nA ratio below 1 means these models expect red-cell lysis at a lower concentration than growth inhibition. Both values are exploratory predictions, not measurements.\nThe MIC column comes from mic_random_forest_baseline. The hemolysis side comes from hc50_random_forest_baseline, whose held-out rank correlation is 0.433: it orders candidates better than chance, but its absolute concentrations are not what an assay would return (median error about 2-fold). Use it to order and compare candidates; do not quote a µM figure from it as a measured HC50.\n\n\n### Reference peptide · published measurements\n\n**MK5E** · GIGKFIHAVKKWGKTFIGEIAKS\n\n| Axis | Reference | This batch | What the two numbers are |\n| --- | ---: | ---: | --- |\n| Length (aa) | 23 | 12 | both calculated from sequence; directly comparable |\n| Cysteines | 0 | 0 | both counted from sequence |\n| Net charge (pH 7.4) | 3.58 | 2.55–3.59 | both calculated from sequence; directly comparable |\n| GRAVY | 0.052 | -1.525 to 0.042 | both calculated from sequence; directly comparable |\n| Lowest MIC (µM) | 6.300 (Bacillus subtilis) · 2 records / 2 organisms | 6.83–17.38 | measured on the left, model-predicted on the right; not the same scale |\n| HC50 (µM) | Not available | 117.01–241.24 | measured on the left, model-predicted on the right; not the same scale |\n| Selectivity (HC50/MIC) | Not available | 6.73–35.32 | measured on the left, model-predicted on the right; not the same scale |\n\nMeasured MIC by organism (partial): Bacillus subtilis 6.300 µM; Escherichia coli 6.300 µM. The table's lowest MIC is the minimum across every organism tested, which is not necessarily the one for your pathogen.\n\nReported molecular form includes: N-Terminus: ACT, C-Terminus: PEG2-AMD; C-term: AMD; C-ter: Amidation; C-ter: Amidation, N-ter: Acetylation. Measurements may belong to the modified molecule, while the calculated values above assume the plain sequence.\n\nMeasured values are dataset-reported and pooled across laboratories: assay medium, inoculum, red-cell source and reading rules differ between the underlying studies. A measured value and a predicted value are not on the same scale -- read the reference as the anchor the predictions should be judged against, not as another row of output.\n\nCatalog record: explorer:87f9c8c41b5ca74f:AMPILOT-04163\n**Papiliocin, Cecropin** · RWKIFKKIEKVGRNVRDGIIKAGPAVAVVGQAATVVK\n\n| Axis | Reference | This batch | What the two numbers are |\n| --- | ---: | ---: | --- |\n| Length (aa) | 37 | 12 | both calculated from sequence; directly comparable |\n| Cysteines | 0 | 0 | both counted from sequence |\n| Net charge (pH 7.4) | 6.54 | 2.55–3.59 | both calculated from sequence; directly comparable |\n| GRAVY | 0.095 | -1.525 to 0.042 | both calculated from sequence; directly comparable |\n| Lowest MIC (µM) | 0.500 (Salmonella typhimurium) · 17 records / 7 organisms | 6.83–17.38 | measured on the left, model-predicted on the right; not the same scale |\n| HC50 (µM) | Not available | 117.01–241.24 | measured on the left, model-predicted on the right; not the same scale |\n| Selectivity (HC50/MIC) | Not available | 6.73–35.32 | measured on the left, model-predicted on the right; not the same scale |\n\nMeasured MIC by organism (partial): Escherichia coli 0.250 µM; Salmonella typhimurium 0.500 µM; Acinetobacter baumannii 1.000 µM; Pseudomonas aeruginosa 1.000 µM. The table's lowest MIC is the minimum across every organism tested, which is not necessarily the one for your pathogen.\n\nReported molecular form includes: C-Terminus: AMD; C-Terminal; C-term: AMD. Measurements may belong to the modified molecule, while the calculated values above assume the plain sequence.\n\nMeasured values are dataset-reported and pooled across laboratories: assay medium, inoculum, red-cell source and reading rules differ between the underlying studies. A measured value and a predicted value are not on the same scale -- read the reference as the anchor the predictions should be judged against, not as another row of output.\n\nCatalog record: explorer:87f9c8c41b5ca74f:AMPILOT-13126\n\n\n### Dose feasibility and in-vivo liabilities · computed\n\nArithmetic and sequence counts, not a prediction of outcome. The first answers whether the concentration the MIC implies can be reached in a product at all; the second lists which of this class's documented in-vivo failure modes the sequence already carries.\n\n| Candidate | MIC (µg/mL) | That MIC is | Loading for 10x MIC | Liabilities already carried |\n| --- | ---: | --- | ---: | --- |\n| AMP-0199f8-001 | 23.39 | predicted | 0.0234 % | fast renal clearance (1396.6 Da), serum protease sites (1), wound protease sites (5), narrow selectivity window (9.04 ×) |\n| AMP-0199f8-002 | 11.58 | predicted | 0.0116 % | fast renal clearance (1620.9 Da), serum protease sites (2), wound protease sites (1) |\n| AMP-0199f8-003 | 27.05 | predicted | 0.0270 % | fast renal clearance (1555.8 Da), serum protease sites (2), wound protease sites (3), narrow selectivity window (6.73 ×) |\n| AMP-0199f8-004 | 11.55 | predicted | 0.0116 % | fast renal clearance (1692.0 Da), serum protease sites (3), protein binding (2.7) |\n\nAnchor: the only topical antimicrobial peptide to reach phase 3, pexiganan cream, was loaded at 0.8 % against a measured MIC of 16 µg/mL for Staphylococcus aureus -- about 500x the MIC in the product -- and still did not separate from its own vehicle. **Reaching the concentration is necessary and nowhere near sufficient**: matrix protein binding, adsorption, proteolysis and diffusion all take from it, and the exposure review estimates those separately.\nThe liabilities are this class's documented in-vivo failure modes -- renal clearance, serum and wound proteases, albumin binding, the selectivity window -- counted from the sequence: **questions to answer before animal work, not a verdict**. Pharmacokinetics, half-life, tolerated dose and in-vivo efficacy are not computed anywhere here.\n\n\n### Researcher decision record\n\nResearcher records at the time this draft was saved. Explicit choices record design intent, not experimental validation. Legacy question answers retain their original wording and are identified separately; they do not by themselves establish adoption. Long answers are excerpted; the complete originals remain in research history.\n\n\n#### Replace with charge-constrained candidates\n\n> Replace with charge-constrained candidates\n\nRecord: decision_54f6e8fadc6d42a3a023 · saved 2026-11-13T22:58:14.686269+00:00\n\nOriginal researcher message: msg_755f735e3312471ca38d\n\n#### 001 \\+ 004: broader descriptor contrast\n\n> 001 \\+ 004: broader descriptor contrast\n\nRecord: decision_10030f4a35884e86a836 · saved 2026-11-13T23:06:45.642968+00:00\n\nOriginal researcher message: msg_405c206e4be1407f9693\n\n\n### Open questions\n\n- Selected peptides lack measured free or immobilized activity.\n- Dry-food activity, migration and repeated hand-washing performance are unmeasured.\n- Coupling site and linker-dependent molecular-form changes remain unchosen.\n\n### Source notes\n\n- [Antimicrobial coatings prepared from Dhvar-5-click-grafted chitosan powders.](source:s_26bf1ab46e07) · excerpt. Metadata/abstract-derived evidence only; no executable preparation guidance, operating parameter, or compatibility guarantee.\n    - Scope · This source names no specific organism. It may still hold, but what it supports is not a number on any particular organism.\n- [KR-12 coating of polyetheretherketone (PEEK) surface via polydopamine improves osteointegration and antibacterial activity in vivo.](source:s_58b4fdc7fd5d) · excerpt. Metadata/abstract-derived evidence only; no executable preparation guidance, operating parameter, or compatibility guarantee.\n    - Scope · This source names no specific organism. It may still hold, but what it supports is not a number on any particular organism.\n- [Immobilization reduces the activity of surface-bound cationic antimicrobial peptides with no influence upon the activity spectrum.](source:s_91f6e1076a99) · abstract. Full text, experimental conditions, and original data have not been verified.\n- [Modified polymeric biomaterials with antimicrobial and immunomodulating properties.](source:s_b477247110a7) · full text excerpts. Only the returned passages were reviewed. Numeric conditions describe the published study, not a validated recipe for this project. Figures and supplements were not read. Raw sequence strings stay hidden; molecular identity still requires exact record and chemistry verification.\n- [AMP-Chitosan Coating with Bactericidal Activity in the Presence of Human Plasma Proteins](source:s_ca1c17f0264b) · excerpt. Imported source excerpt; publication type, methods and results must be checked in context. Similarity is not independent validation.\n    - Scope · This source names no specific organism. It may still hold, but what it supports is not a number on any particular organism.\n\n\n### Analysis provenance\n\n- Candidate evaluation · pH 7.4 · version 1 · research_90b21ddd8ec743349b46\n- Formulation review · Research-only reusable polypropylene containers holding… · version 1 · research_91034888154540569c15",
+      "version": 1,
+      "html_url": "/public/examples/coating-wash/report.html"
+    }
+  },
+  "sources": {
+    "s_03af87088aa1": {
+      "id": "s_03af87088aa1",
+      "title": "Lactoferrin and Its Enzymatic Hydrolysates as Natural Antimicrobial and Antioxidant Agents for Food Preservation.",
+      "url": "https://europepmc.org/article/MED/41897774",
+      "doi": "10.3390/foods15061052",
+      "year": "2026"
+    },
+    "s_07818e14ccb0": {
+      "id": "s_07818e14ccb0",
+      "title": "The Potential of Surface-Immobilized Antimicrobial Peptides for the Enhancement of Orthopaedic Medical Devices: A Review",
+      "url": "https://doi.org/10.3390/antibiotics12020211",
+      "doi": "10.3390/antibiotics12020211",
+      "year": "2023"
+    },
+    "s_0890b99416b7": {
+      "id": "s_0890b99416b7",
+      "title": "Silver-Histidine-Immobilized Laponite Nanoclays as Antibacterial Agents in Food Coatings for Controlling Bacterial Contamination on Green Grapes.",
+      "url": "https://europepmc.org/article/MED/42077883",
+      "doi": "10.1021/acsomega.6c00622",
+      "year": "2026"
+    },
+    "s_0b748154d14d": {
+      "id": "s_0b748154d14d",
+      "title": "Membrane perturbation, altered morphology and killing of Staphylococcus epidermidis upon contact with a cytocompatible peptide-based antibacterial surface",
+      "url": "https://doi.org/10.1016/j.colsurfb.2021.111745",
+      "doi": "10.1016/j.colsurfb.2021.111745",
+      "year": "2021"
+    },
+    "s_1d674d50550e": {
+      "id": "s_1d674d50550e",
+      "title": "Ovotransferrin in Foods: Digestive Stability, Cross-Matrix Interactions, and Targeted Applications.",
+      "url": "https://europepmc.org/article/MED/42195878",
+      "doi": "10.3390/foods15101673",
+      "year": "2026"
+    },
+    "s_21b06643b5e1": {
+      "id": "s_21b06643b5e1",
+      "title": "Antiviral Peptides in Antimicrobial Surface Coatings—From Current Techniques to Potential Applications",
+      "url": "https://doi.org/10.3390/v15030640",
+      "doi": "10.3390/v15030640",
+      "year": "2023"
+    },
+    "s_26bf1ab46e07": {
+      "id": "s_26bf1ab46e07",
+      "title": "Antimicrobial coatings prepared from Dhvar-5-click-grafted chitosan powders.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30528610/",
+      "doi": "10.1016/j.actbio.2018.12.001",
+      "year": "2019"
+    },
+    "s_2f161e59ba49": {
+      "id": "s_2f161e59ba49",
+      "title": "The Potential of Surface-Immobilized Antimicrobial Peptides for the Enhancement of Orthopaedic Medical Devices: A Review",
+      "url": "https://doi.org/10.3390/antibiotics12020211",
+      "doi": "10.3390/antibiotics12020211",
+      "year": "2023"
+    },
+    "s_3a9193178681": {
+      "id": "s_3a9193178681",
+      "title": "Effect of novel active packaging containing antimicrobial peptide on the shelf-life of fish burgers (<i>Coryphaena hippurus</i>) during refrigerated storage.",
+      "url": "https://europepmc.org/article/MED/36120529",
+      "doi": "10.4081/ijfs.2022.10466",
+      "year": "2022"
+    },
+    "s_3ab4155ec9f1": {
+      "id": "s_3ab4155ec9f1",
+      "title": "Bioactive Peptides from Andean Crops: Lactic Acid Bacteria Fermentation, Complementary Proteolysis, and Biological Activities.",
+      "url": "https://europepmc.org/article/MED/42650589",
+      "doi": "10.3390/foods15162895",
+      "year": "2026"
+    },
+    "s_3bf2d2cf06b3": {
+      "id": "s_3bf2d2cf06b3",
+      "title": "Cold plasma treatment to prepare active polylactic acid/ethyl cellulose film using wheat germ peptides and chitosan.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36395951/",
+      "doi": "10.1016/j.ijbiomac.2022.11.112",
+      "year": "2022"
+    },
+    "s_4676136010cd": {
+      "id": "s_4676136010cd",
+      "title": "Membrane perturbation, altered morphology and killing of Staphylococcus epidermidis upon contact with a cytocompatible peptide-based antibacterial surface",
+      "url": "https://doi.org/10.1016/j.colsurfb.2021.111745",
+      "doi": "10.1016/j.colsurfb.2021.111745",
+      "year": "2021"
+    },
+    "s_504f1609f868": {
+      "id": "s_504f1609f868",
+      "title": "Ovotransferrin in Foods: Digestive Stability, Cross-Matrix Interactions, and Targeted Applications.",
+      "url": "https://europepmc.org/article/MED/42195878",
+      "doi": "10.3390/foods15101673",
+      "year": "2026"
+    },
+    "s_58b4fdc7fd5d": {
+      "id": "s_58b4fdc7fd5d",
+      "title": "KR-12 coating of polyetheretherketone (PEEK) surface via polydopamine improves osteointegration and antibacterial activity in vivo.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33103697/",
+      "doi": "10.1039/d0tb01899f",
+      "year": "2020"
+    },
+    "s_5be0b7b1d0af": {
+      "id": "s_5be0b7b1d0af",
+      "title": "Ovotransferrin in Foods: Digestive Stability, Cross-Matrix Interactions, and Targeted Applications.",
+      "url": "https://europepmc.org/article/MED/42195878",
+      "doi": "10.3390/foods15101673",
+      "year": "2026"
+    },
+    "s_5f36409e3274": {
+      "id": "s_5f36409e3274",
+      "title": "Silver-Histidine-Immobilized Laponite Nanoclays as Antibacterial Agents in Food Coatings for Controlling Bacterial Contamination on Green Grapes.",
+      "url": "https://europepmc.org/article/MED/42077883",
+      "doi": "10.1021/acsomega.6c00622",
+      "year": "2026"
+    },
+    "s_67ab8bdd35f7": {
+      "id": "s_67ab8bdd35f7",
+      "title": "AMP-Chitosan Coating with Bactericidal Activity in the Presence of Human Plasma Proteins",
+      "url": "https://doi.org/10.3390/molecules25133046",
+      "doi": "10.3390/molecules25133046",
+      "year": "2020"
+    },
+    "s_68cfa8d06eca": {
+      "id": "s_68cfa8d06eca",
+      "title": "Competition between rBPI23, a recombinant fragment of bactericidal/permeability-increasing protein, and lipopolysaccharide (LPS)-binding protein for binding to LPS and gram-negative bacteria.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8132325/",
+      "doi": "10.1128/iai.62.4.1185-1191.1994",
+      "year": "1994"
+    },
+    "s_6af398de858b": {
+      "id": "s_6af398de858b",
+      "title": "Microencapsulation of Nisin in Polyelectric complexes of alginate-chitosan for extended antimicrobial activity",
+      "url": "https://europepmc.org/article/PPR/PPR1299165",
+      "doi": "10.64898/2026.08.14.744846",
+      "year": "2026"
+    },
+    "s_7a9418002563": {
+      "id": "s_7a9418002563",
+      "title": "Microencapsulation of Nisin in Polyelectric complexes of alginate-chitosan for extended antimicrobial activity",
+      "url": "https://europepmc.org/article/PPR/PPR1301248",
+      "doi": "10.21203/rs.3.rs-10641342/v1",
+      "year": "2026"
+    },
+    "s_7d13e3abfd98": {
+      "id": "s_7d13e3abfd98",
+      "title": "Effectiveness and stability of plastic films coated with nisin for inhibition of Listeria monocytogenes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17536692/",
+      "doi": "10.4315/0362-028x-70.5.1267",
+      "year": "2007"
+    },
+    "s_9116d3afd929": {
+      "id": "s_9116d3afd929",
+      "title": "Peptide derivatives of three distinct lipopolysaccharide binding proteins inhibit lipopolysaccharide-induced tumor necrosis factor-alpha secretion in vitro.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7638748/",
+      "doi": "10.1016/s0039-6060(05)80340-x",
+      "year": "1995"
+    },
+    "s_91f6e1076a99": {
+      "id": "s_91f6e1076a99",
+      "title": "Immobilization reduces the activity of surface-bound cationic antimicrobial peptides with no influence upon the activity spectrum.",
+      "url": "https://europepmc.org/article/MED/19104020",
+      "doi": "10.1128/aac.01254-08",
+      "year": "2009"
+    },
+    "s_9bd6fec1556c": {
+      "id": "s_9bd6fec1556c",
+      "title": "An Active Peptide-Based Packaging System to Improve the Freshness and Safety of Fish Products: A Case Study.",
+      "url": "https://europepmc.org/article/MED/35159493",
+      "doi": "10.3390/foods11030338",
+      "year": "2022"
+    },
+    "s_9f514527e68a": {
+      "id": "s_9f514527e68a",
+      "title": "Antiviral Peptides in Antimicrobial Surface Coatings—From Current Techniques to Potential Applications",
+      "url": "https://doi.org/10.3390/v15030640",
+      "doi": "10.3390/v15030640",
+      "year": "2023"
+    },
+    "s_a6d16b73f2c9": {
+      "id": "s_a6d16b73f2c9",
+      "title": "Ovotransferrin in Foods: Digestive Stability, Cross-Matrix Interactions, and Targeted Applications.",
+      "url": "https://europepmc.org/article/MED/42195878",
+      "doi": "10.3390/foods15101673",
+      "year": "2026"
+    },
+    "s_b0cf53f51516": {
+      "id": "s_b0cf53f51516",
+      "title": "Ovotransferrin in Foods: Digestive Stability, Cross-Matrix Interactions, and Targeted Applications.",
+      "url": "https://europepmc.org/article/MED/42195878",
+      "doi": "10.3390/foods15101673",
+      "year": "2026"
+    },
+    "s_b37439b647e9": {
+      "id": "s_b37439b647e9",
+      "title": "Molecular and Functional Characterization of Black Soldier Fly Derived Peptide Against Food-Relevant Bacteria",
+      "url": "https://doi.org/10.3390/foods15173107",
+      "doi": "10.3390/foods15173107",
+      "year": "2026"
+    },
+    "s_b477247110a7": {
+      "id": "s_b477247110a7",
+      "title": "Modified polymeric biomaterials with antimicrobial and immunomodulating properties.",
+      "url": "https://europepmc.org/article/MED/38580807",
+      "doi": "10.1038/s41598-024-58730-3",
+      "year": "2024"
+    },
+    "s_b7b74cf35558": {
+      "id": "s_b7b74cf35558",
+      "title": "A chitosan-lasso peptides nanoparticle for enhanced antibacterial activity and fresh-keeping efficacy in eggs and chilled chicken.",
+      "url": "https://europepmc.org/article/MED/42282865",
+      "doi": "10.1016/j.crfs.2026.101448",
+      "year": "2026"
+    },
+    "s_ca1c17f0264b": {
+      "id": "s_ca1c17f0264b",
+      "title": "AMP-Chitosan Coating with Bactericidal Activity in the Presence of Human Plasma Proteins",
+      "url": "https://doi.org/10.3390/molecules25133046",
+      "doi": "10.3390/molecules25133046",
+      "year": "2020"
+    },
+    "s_cb5da6fdc8d1": {
+      "id": "s_cb5da6fdc8d1",
+      "title": "AMP-Chitosan Coating with Bactericidal Activity in the Presence of Human Plasma Proteins",
+      "url": "https://doi.org/10.3390/molecules25133046",
+      "doi": "10.3390/molecules25133046",
+      "year": "2020"
+    },
+    "s_d26ebece13eb": {
+      "id": "s_d26ebece13eb",
+      "title": "Ovotransferrin in Foods: Digestive Stability, Cross-Matrix Interactions, and Targeted Applications.",
+      "url": "https://europepmc.org/article/MED/42195878",
+      "doi": "10.3390/foods15101673",
+      "year": "2026"
+    },
+    "s_d4b5ff6ebc26": {
+      "id": "s_d4b5ff6ebc26",
+      "title": "A chitosan-lasso peptides nanoparticle for enhanced antibacterial activity and fresh-keeping efficacy in eggs and chilled chicken.",
+      "url": "https://europepmc.org/article/MED/42282865",
+      "doi": "10.1016/j.crfs.2026.101448",
+      "year": "2026"
+    },
+    "s_d591f9215838": {
+      "id": "s_d591f9215838",
+      "title": "Properties and potential food applications of lauric arginate as a cationic antimicrobial",
+      "url": "https://doi.org/10.1016/j.ijfoodmicro.2019.108417",
+      "doi": "10.1016/j.ijfoodmicro.2019.108417",
+      "year": "2020"
+    },
+    "s_dcef82aa833d": {
+      "id": "s_dcef82aa833d",
+      "title": "Functional Peptides: Comparing Synthetic and Sequence-Engineered Antibiofilm Pharmaceutics.",
+      "url": "https://europepmc.org/article/MED/42076093",
+      "doi": "10.3390/pharmaceutics18040441",
+      "year": "2026"
+    },
+    "s_e957d3f5f6e1": {
+      "id": "s_e957d3f5f6e1",
+      "title": "Bio-based antimicrobial compositions and sensing technologies to improve food safety",
+      "url": "https://doi.org/10.1016/j.copbio.2022.102871",
+      "doi": "10.1016/j.copbio.2022.102871",
+      "year": "2023"
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "AMP-87b0b3-001",
+      "sequence": "TQNKNTLYPIWA"
+    },
+    {
+      "candidate_id": "AMP-87b0b3-002",
+      "sequence": "WREWLDLKDDNC"
+    },
+    {
+      "candidate_id": "AMP-87b0b3-003",
+      "sequence": "LSDYVEDHLNDV"
+    },
+    {
+      "candidate_id": "AMP-87b0b3-004",
+      "sequence": "DLLKKKVNDEIYDSDY"
+    },
+    {
+      "candidate_id": "AMP-0199f8-001",
+      "sequence": "GANITAKFVYWK"
+    },
+    {
+      "candidate_id": "AMP-0199f8-002",
+      "sequence": "ALEPPWWPWKRR"
+    },
+    {
+      "candidate_id": "AMP-0199f8-003",
+      "sequence": "VGDMIFKHYYRK"
+    },
+    {
+      "candidate_id": "AMP-0199f8-004",
+      "sequence": "LTNLWRKRWPHW"
+    }
+  ],
+  "evaluation": [
+    {
+      "candidate_id": "AMP-0199f8-001",
+      "length": 12,
+      "formal_charge": 3,
+      "charge": 2.5498,
+      "hydrophobic_fraction": 0.5833,
+      "mass_da": 1396.63444,
+      "hydrophobic_moment_alpha_proxy": 0.3144
+    },
+    {
+      "candidate_id": "AMP-0199f8-002",
+      "length": 12,
+      "formal_charge": 3,
+      "charge": 2.6062,
+      "hydrophobic_fraction": 0.4167,
+      "mass_da": 1620.89892,
+      "hydrophobic_moment_alpha_proxy": 0.4202
+    },
+    {
+      "candidate_id": "AMP-0199f8-003",
+      "length": 12,
+      "formal_charge": 3,
+      "charge": 2.55,
+      "hydrophobic_fraction": 0.5,
+      "mass_da": 1555.8439,
+      "hydrophobic_moment_alpha_proxy": 0.5812
+    },
+    {
+      "candidate_id": "AMP-0199f8-004",
+      "length": 12,
+      "formal_charge": 4,
+      "charge": 3.5914,
+      "hydrophobic_fraction": 0.4167,
+      "mass_da": 1691.98012,
+      "hydrophobic_moment_alpha_proxy": 0.3287
+    }
+  ],
+  "files": {
+    "file_8ce6752d6af04aac8b4d": "/public/examples/coating-wash/candidates-87b0b3.csv",
+    "file_fc22d1a2c0ce4775a953": "/public/examples/coating-wash/candidates-0199f8.csv"
+  },
+  "sequences": {},
+  "materials": [
+    {
+      "title": "Final report",
+      "href": "/public/examples/coating-wash/report.html"
+    }
+  ],
+  "materials_url": "/public/examples/coating-wash/design-materials.zip",
+  "notice": "Original user messages, agent replies and choices from a completed AMPilot test conversation. Tool activity is retained, including self-corrections. Documents open at their latest saved version; earlier messages remain unchanged. Figures come from the saved report. This is computational research and planning, not laboratory validation.",
+  "candidate_sets": {
+    "file_8ce6752d6af04aac8b4d": [
+      {
+        "candidate_id": "AMP-87b0b3-001",
+        "sequence": "TQNKNTLYPIWA"
+      },
+      {
+        "candidate_id": "AMP-87b0b3-002",
+        "sequence": "WREWLDLKDDNC"
+      },
+      {
+        "candidate_id": "AMP-87b0b3-003",
+        "sequence": "LSDYVEDHLNDV"
+      },
+      {
+        "candidate_id": "AMP-87b0b3-004",
+        "sequence": "DLLKKKVNDEIYDSDY"
+      }
+    ],
+    "file_fc22d1a2c0ce4775a953": [
+      {
+        "candidate_id": "AMP-0199f8-001",
+        "sequence": "GANITAKFVYWK"
+      },
+      {
+        "candidate_id": "AMP-0199f8-002",
+        "sequence": "ALEPPWWPWKRR"
+      },
+      {
+        "candidate_id": "AMP-0199f8-003",
+        "sequence": "VGDMIFKHYYRK"
+      },
+      {
+        "candidate_id": "AMP-0199f8-004",
+        "sequence": "LTNLWRKRWPHW"
+      }
+    ]
+  },
+  "evaluations": {
+    "research_a122b5a5be1d469b9380": [
+      {
+        "candidate_id": "AMP-87b0b3-001",
+        "length": 12,
+        "formal_charge": 2,
+        "charge": 1.2032,
+        "hydrophobic_fraction": 0.4167,
+        "mass_da": 1447.63658,
+        "hydrophobic_moment_alpha_proxy": 0.2303
+      },
+      {
+        "candidate_id": "AMP-87b0b3-002",
+        "length": 12,
+        "formal_charge": -1,
+        "charge": -1.4673,
+        "hydrophobic_fraction": 0.4167,
+        "mass_da": 1591.74528,
+        "hydrophobic_moment_alpha_proxy": 0.3806
+      },
+      {
+        "candidate_id": "AMP-87b0b3-003",
+        "length": 12,
+        "formal_charge": -3,
+        "charge": -3.4061,
+        "hydrophobic_fraction": 0.4167,
+        "mass_da": 1417.47658,
+        "hydrophobic_moment_alpha_proxy": 0.5011
+      },
+      {
+        "candidate_id": "AMP-87b0b3-004",
+        "length": 16,
+        "formal_charge": -1,
+        "charge": -1.4523,
+        "hydrophobic_fraction": 0.375,
+        "mass_da": 1957.14138,
+        "hydrophobic_moment_alpha_proxy": 0.4452
+      }
+    ],
+    "research_90b21ddd8ec743349b46": [
+      {
+        "candidate_id": "AMP-0199f8-001",
+        "length": 12,
+        "formal_charge": 3,
+        "charge": 2.5498,
+        "hydrophobic_fraction": 0.5833,
+        "mass_da": 1396.63444,
+        "hydrophobic_moment_alpha_proxy": 0.3144
+      },
+      {
+        "candidate_id": "AMP-0199f8-002",
+        "length": 12,
+        "formal_charge": 3,
+        "charge": 2.6062,
+        "hydrophobic_fraction": 0.4167,
+        "mass_da": 1620.89892,
+        "hydrophobic_moment_alpha_proxy": 0.4202
+      },
+      {
+        "candidate_id": "AMP-0199f8-003",
+        "length": 12,
+        "formal_charge": 3,
+        "charge": 2.55,
+        "hydrophobic_fraction": 0.5,
+        "mass_da": 1555.8439,
+        "hydrophobic_moment_alpha_proxy": 0.5812
+      },
+      {
+        "candidate_id": "AMP-0199f8-004",
+        "length": 12,
+        "formal_charge": 4,
+        "charge": 3.5914,
+        "hydrophobic_fraction": 0.4167,
+        "mass_da": 1691.98012,
+        "hydrophobic_moment_alpha_proxy": 0.3287
+      }
+    ]
+  },
+  "figures": {
+    "research_852d2d7e4ac34f3ea7a2": {
+      "src": "/public/examples/coating-wash/figures/research_852d2d7e4ac34f3ea7a2.svg",
+      "alt": "Proposed chemical synthesis handoff: define the molecule, agree synthesis, verify identity and release for research.",
+      "caption": "Chemical synthesis handoff · computational design"
+    },
+    "research_79973489294548e3923e": {
+      "src": "/public/examples/coating-wash/figures/research_79973489294548e3923e.svg",
+      "alt": "Candidate length and charge with explicit review choices; computational descriptors only",
+      "caption": "Candidate design space · computational design"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "model_name": "hemolysis_percent_random_forest_baseline",
+  "version": "v2.0-local-baseline",
+  "task": "hemolysis percent at a stated concentration",
+  "training_dataset": "repository_local_APD_DRAMP_DBAASP_curated_metadata",
+  "train_size": 3766,
+  "valid_size": 1256,
+  "test_size": 1264,
+  "split_strategy": "similarity_cluster_components_train_calibration_test_v2",
+  "validation_provenance": {
+    "label_parser": "endpoint_bound_v2",
+    "sequence_split": "similarity_components_v2",
+    "similarity_metric": "normalized_levenshtein",
+    "similarity_threshold": 0.8,
+    "calibration_disjoint_from_test": true
+  },
+  "metrics": {
+    "mae": 22.2556,
+    "rmse": 27.4893,
+    "r2": 0.1514,
+    "spearman": 0.402,
+    "target_space": "linear",
+    "r2_in_fitted_space": 0.1514,
+    "median_fold_error_x": null
+  },
+  "training_recipe": {
+    "target_space": "linear",
+    "extra_features": "none",
+    "max_features": "sqrt",
+    "feature_count": 16,
+    "why": "Each setting was measured on this split over 10 seeds; see docs/evaluation.md. log10 for concentrations and not for the bounded percentage; amino-acid composition only where it improved R-squared, rank correlation and fold error together; max_features='sqrt' only where its interval excluded zero."
+  },
+  "valid_sequence_length": [
+    5,
+    80
+  ],
+  "supports_modification": false,
+  "out_of_domain_warning": "Flags sequences outside local metadata distribution or with unsupported modifications.",
+  "calibration_status": "split_conformal_residual_calibrated_v1",
+  "calibration": {
+    "method": "independent_split_conformal_residual_quantiles_v2",
+    "holdout_size": 1256,
+    "absolute_error_quantiles": {
+      "q50": 18.4644,
+      "q80": 30.2841,
+      "q90": 44.473,
+      "q95": 65.5776
+    },
+    "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+    "partition": "independent_calibration"
+  },
+  "endpoint_isolation": {
+    "vocabulary": "amp.measure.endpoints.ENDPOINT_PHRASES",
+    "rows_by_readout": {
+      "direct_percent": 6202,
+      "interpolated_half": 84
+    },
+    "excluded_rows_by_endpoint": {
+      "细胞死亡": 211
+    },
+    "excluded_peptides": 180,
+    "what": "The catalogue files every mammalian-cell reading in one bucket and keeps the endpoint only in the reading's label. Rows measuring another endpoint are excluded by name and counted here; before 2026-10-15 they were trained and scored as haemolysis."
+  },
+  "evidence_grade": "E4",
+  "model_artifact": "backend/amp/data/trained_models/hemolysis_percent_regressor.joblib",
+  "limitations": [
+    "Baseline model trained from local metadata labels only.",
+    "Assay conditions are heterogeneous and not interchangeable.",
+    "Predictions are decision support and not experimental facts."
+  ]
+}

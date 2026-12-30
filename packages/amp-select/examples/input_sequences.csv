@@ -1,0 +1,14 @@
+seq_id,sequence,generator_name,generation_round,parent,target_task
+amp_001,KWKLFKKIGAVLKVL,gen_a,1,,broad-spectrum
+amp_002,FLPLIGRVLSGIL,gen_a,1,,anti-MRSA
+amp_003,RRWVRRVRRWVRRV,gen_b,2,template_7,anti-biofilm
+amp_004,GIGKFLHSAKKFGKAFVGEIMNS,gen_b,2,template_2,broad-spectrum
+amp_005,KKKKKKKKKKKK,gen_c,3,,gram-negative
+amp_006,LLLLLFFFFFVVVV,gen_c,3,,anti-MRSA
+amp_007,ACDEFGHIKLMNPQRSTVWY,gen_a,1,,broad-spectrum
+amp_008,GGGGGGGGGG,gen_b,2,,broad-spectrum
+amp_009,KWKLFKKIGAVLKVL,gen_a,2,amp_001,broad-spectrum
+amp_010,BADXZ,gen_x,1,,broad-spectrum
+amp_011,RRFRKILKYLKSL,gen_d,1,,gram-negative
+amp_012,KLWKKLLKKLLKAAAK,gen_d,1,,anti-biofilm
+

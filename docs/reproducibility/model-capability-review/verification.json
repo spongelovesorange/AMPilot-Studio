@@ -1,0 +1,16 @@
+{
+  "measurement_api_tests": {
+    "passed": 12,
+    "log": "context-tests.log"
+  },
+  "frontend_tests": {
+    "passed": 154
+  },
+  "typecheck": "passed",
+  "lint": {
+    "always_a_bug": 0,
+    "parse_errors": 0
+  },
+  "benchmark_math": "linear p95 of range(20) is 18.05; singleton quantile is its value",
+  "scope": "No retraining or biological validation."
+}

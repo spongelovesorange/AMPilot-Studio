@@ -1,0 +1,77 @@
+{
+  "model_name": "mic_staphylococcus_epidermidis_random_forest_baseline",
+  "version": "v2.0-local-baseline",
+  "task": "MIC regression baseline, measured against Staphylococcus epidermidis",
+  "training_dataset": "repository_local_APD_DRAMP_DBAASP_curated_metadata",
+  "organism": "staphylococcus epidermidis",
+  "match_terms": [
+    "staphylococcus epidermidis",
+    "s. epidermidis",
+    "s.epidermidis",
+    "表皮葡萄球菌"
+  ],
+  "pooled_comparison": {
+    "measured_gain_in_rank_correlation": 0.029,
+    "gain_ci95": [
+      -0.0023,
+      0.0616
+    ],
+    "what": "Rank correlation of this model minus the pooled MIC model's, both scored on this organism's own held-out split, with a paired bootstrap over that split. Only organisms whose interval excluded zero are served."
+  },
+  "train_size": 783,
+  "valid_size": 261,
+  "test_size": 260,
+  "split_strategy": "similarity_cluster_components_train_calibration_test_v2",
+  "validation_provenance": {
+    "label_parser": "endpoint_bound_v2",
+    "sequence_split": "similarity_components_v2",
+    "similarity_metric": "normalized_levenshtein",
+    "similarity_threshold": 0.8,
+    "calibration_disjoint_from_test": true
+  },
+  "metrics": {
+    "mae": 17.3864,
+    "rmse": 37.3662,
+    "r2": 0.0368,
+    "spearman": 0.5233,
+    "target_space": "log10",
+    "r2_in_fitted_space": 0.2539,
+    "median_fold_error_x": 2.584
+  },
+  "training_recipe": {
+    "target_space": "log10",
+    "extra_features": "aac",
+    "max_features": "sqrt",
+    "feature_count": 34,
+    "why": "Each setting was measured on this split over 10 seeds; see docs/evaluation.md. log10 for concentrations and not for the bounded percentage; amino-acid composition only where it improved R-squared, rank correlation and fold error together; max_features='sqrt' only where its interval excluded zero."
+  },
+  "valid_sequence_length": [
+    5,
+    80
+  ],
+  "supports_modification": false,
+  "out_of_domain_warning": "Flags sequences outside local metadata distribution or with unsupported modifications.",
+  "calibration_status": "split_conformal_residual_calibrated_v1",
+  "calibration": {
+    "method": "independent_split_conformal_residual_quantiles_v2",
+    "holdout_size": 261,
+    "absolute_error_quantiles": {
+      "q50": 5.5934,
+      "q80": 26.7018,
+      "q90": 58.8418,
+      "q95": 110.7955
+    },
+    "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+    "partition": "independent_calibration"
+  },
+  "evidence_grade": "E4",
+  "model_artifact": "backend/amp/data/trained_models/mic_staphylococcus_epidermidis_regressor.joblib",
+  "limitations": [
+    "Baseline model trained from local metadata labels only.",
+    "Assay conditions are heterogeneous and not interchangeable.",
+    "Predictions are decision support and not experimental facts.",
+    "Trained only on measurements against Staphylococcus epidermidis; it says nothing about any other species, and it is used only when the request names that organism."
+  ],
+  "deployment_status": "research_only",
+  "deployment_note": "Excluded from automatic target-specific serving: gain CI crosses zero; 10/16 positive splits does not meet the 14/16 stability rule."
+}

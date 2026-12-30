@@ -1,0 +1,39 @@
+{
+  "schema": "agent-deployment-acceptance-v1",
+  "scope": "Two synthetic turns in an isolated workspace; configured external provider. No existing research copied.",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "passed": true,
+  "meaning": "Two completed real-provider turns, successful inspect_models tool event and a follow-up in the same synthetic thread. Assistant prose is not an independent scientific validation. No peptide generation or literature retrieval was requested.",
+  "turns": [
+    {
+      "request": "Deployment acceptance test only, no research project. Call inspect_models once and briefly state what model capabilities are listed. Do not generate peptides, search the web, or create a research plan.",
+      "status": "completed",
+      "assistant_messages": [
+        "`inspect_models` shows a registry of AMP-related predictors and their validation status. The listed capability coverage is:\n\n- **Activity / MIC**: yes, including general and species-specific MIC baselines, plus AMP/measurement proxies.\n- **Hemolysis / HC50**: yes, with an external HemoPI2 HC50 model, local HC50 baselines, and a hemolysis-percent model.\n- **Cytotoxicity**: yes, with an IC50 baseline and a proxy.\n- **Stability / half-life**: yes, with a proxy.\n\nThe important limit is that **none of these are production-ready**. The registry policy says the minimum for production readiness is a non-proxy artifact with train \u2265 200, test \u2265 50, cluster split, calibration, and **R\u00b2 \u2265 0.2**. In this registry, the non-proxy MIC, hemolysis, and cytotoxicity baselines are all below that threshold or otherwise blocked, and the proxy models are explicitly not trained for deployment."
+      ]
+    },
+    {
+      "request": "Continue the deployment acceptance test. Refer to the model inspection from the previous turn and state one limitation of that inspection. Do not generate sequences, browse, or start research.",
+      "status": "completed",
+      "assistant_messages": [
+        "One limitation of that inspection is that it is **registry-level metadata, not a batch-specific validation**: it tells you what model families exist and how they are labeled, but it does not prove how any one model will perform on a new peptide set or under your exact deployment conditions."
+      ]
+    }
+  ],
+  "tool_events": [
+    {
+      "kind": "tool.started",
+      "data": {
+        "name": "inspect_models",
+        "arguments": {}
+      }
+    },
+    {
+      "kind": "tool.completed",
+      "data": {
+        "name": "inspect_models",
+        "summary": "Read complete. Reviewing the research context."
+      }
+    }
+  ]
+}

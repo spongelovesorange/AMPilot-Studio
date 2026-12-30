@@ -1,0 +1,386 @@
+# What has to be true before a change is allowed to stand.
+#
+# Two jobs, because the project is two things: a Python research backend and a Vue
+# interface. Each one installs from a pinned manifest and runs the same commands a
+# person runs locally -- if the pipeline and the README disagree, the README is wrong.
+#
+# No large binaries are in this repository, because iGEM's GitLab caps a push at 11 MiB
+# to keep it that way. The neural checkpoints (TC-SRF-AMP, the encoders) are published
+# separately and fetched at deploy time; the eight trained regressors are fetched here by
+# ops/fetch_assets.py. Everything still runs without any of them -- what needs a model
+# skips, naming the command that would get it. So a green pipeline means "the logic is
+# sound", not "the neural models were exercised"; those are evaluated in the held-out
+# study in docs/evaluation.md, not on every push.
+
+stages:
+  - test
+  - build
+
+# No `tags:`. A tagged job only runs on a runner carrying that tag, and iGEM's runners
+# do not carry one -- every job here sat in pending until it timed out with "no matching
+# runners available" and no output log at all. Nine pipelines, not one of them ever ran.
+# Every other 2026 software repository with a green pipeline on this instance declares no
+# tags, including our own TC-SRF-AMP; untagged jobs are what these runners pick up.
+default:
+  interruptible: true
+  # iGEM's runners are shared and their speed varies by a factor of five. Measured on two
+  # pipelines eight minutes apart, on the same commit range and with the pip cache restored
+  # in both:
+  #
+  #                              passed (cd506cb)   timed out (f2e0732)
+  #   pip install --upgrade pip        4.3s                21.0s   (since removed)
+  #   pip install -r requirements      35.1s              202.0s
+  #   pip install pytest                2.2s               13.4s
+  #   ops/fetch_assets.py               7.7s               26.6s
+  #   git fetch (get_sources)           3.6s                7.7s
+  #   pytest                          155.3s          terminated at 24%
+  #
+  # Setup alone took 282s of a 600s budget on the slow one, against 50s on the fast one, and
+  # the suite needs 155s even at full speed. Nothing in the repository can make `pip install`
+  # five times faster, so the job has to be allowed to take longer. A job-level timeout may
+  # exceed the project default; a runner's own maximum still caps it, in which case this is a
+  # no-op and the suite has to be split or run under xdist instead.
+  timeout: 30m
+
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+  npm_config_cache: "$CI_PROJECT_DIR/.cache/npm"
+  # The runtime keeps its state -- sessions, threads, uploaded material -- under a root it
+  # is told about. Point it somewhere disposable so a test run cannot touch real data.
+  AEGIS_RUNTIME_ROOT: ".amp_runtime_ci"
+
+# The backend suite, split in two because it does not fit in one job on a slow runner.
+#
+# Measured on two failures and one success: setup costs 50s on a fast runner and 243s on a
+# slow one -- `pip install -r requirements.txt` alone was 35s against 200s -- and the suite
+# needs 282s to 430s on top of that. The runner caps a job at 10 minutes and ignores the
+# `timeout: 30m` below, so 243 + 430 does not fit however the step is bounded. tests/agent is
+# 1183 of the 2246 tests and everything else is 1063, so one job each leaves both with about
+# two minutes of margin on the slow runner and finishes in half the time on the fast one.
+#
+# Both jobs pay the setup cost. That is the trade: duplicated installs against a pipeline that
+# reports a real result instead of a timeout.
+#
+# Judge the balance by the suite's own runtime, not by these jobs' durations. Locally
+# tests/agent is 1183 tests in 28.9s and the rest is 1063 in 36.2s -- balanced by time, lopsided
+# by count. The counts are refreshed when they drift; the timings are from the split's own
+# measurement and are not re-run on every change. The first green run after the split reported backend-rest 533s and backend-agent
+# 171s, which looks like a bad split and is not one: they landed on runners of different
+# speeds, and setup alone ranges from 50s to 243s. On a slow runner the binding cost is the
+# 200s `pip install`, which no division of the tests improves.
+.backend-base:
+  stage: test
+  image: python:3.11
+  cache:
+    - key:
+        files:
+          - requirements.txt
+      paths:
+        - .cache/pip
+    # The archives are 85 MB and each job downloaded its own copy. That was free while the
+    # published archive was a generation behind and every fetch was refused in seconds. The
+    # moment it was re-published and the download actually happened it took 177s of a 600s
+    # budget, and backend-agent was killed at 57% of its tests. Keyed on the manifest, so a
+    # re-upload that moves a URL or a checksum fetches again and nothing else does.
+    #
+    # The built catalogue is deliberately NOT cached. It is a WAL-mode SQLite -- repository.py
+    # sets journal_mode=WAL -- so pages that are committed but not yet checkpointed live in a
+    # catalog.sqlite-wal sidecar beside it. Archiving the main file alone restored a database
+    # missing those pages, and every test that opened it died on "AMP catalog checksum
+    # mismatch". It rebuilds from the cached HTML in about seven seconds, which is the whole
+    # saving that caching it was worth.
+    - key:
+        prefix: assets-v2
+        files:
+          - ops/assets.json
+      paths:
+        - backend/amp/data/trained_models
+        - frontend/public/explorer
+  before_script:
+    # No `pip install --upgrade pip`. It cost 9.9s of a 600s budget in every backend job
+    # and bought nothing: requirements.txt is fully pinned and every package in it resolves
+    # to a wheel on the image's own pip 24.0, which is what the install log shows happening.
+    #
+    # --no-compile, because this install has been the binding cost of the whole pipeline:
+    # 93s on one run, 202s on another and 253s on job 1833004, every time from a cache that
+    # restored in seconds, so nothing is being downloaded. What is left is unpacking ~70
+    # wheels and byte-compiling every .py in them -- scipy, scikit-learn, pandas, matplotlib
+    # and onnxruntime between them carry tens of thousands of modules, and a test run imports
+    # a fraction. Skipping it here pays the compile only for what is actually imported, into
+    # a writable __pycache__.
+    #
+    # How much that is, measured on this project's own virtualenv: site-packages is 572 MB
+    # and 169 MB of it -- 30% -- is __pycache__. So the install is writing a third of its
+    # bytes as bytecode for modules the run will mostly never import.
+    #
+    # And then measured on the pipeline, which is the only place it could be. Pipeline
+    # 757451, the three backend jobs of one run, all on warm instances:
+    #
+    #   pip install -r requirements.txt    35.1s / 93s / 202s / 253s  (four earlier runs)
+    #   with --no-compile                  23.3s, 24.1s, 24.5s       (this run, three jobs)
+    #   tests/science                      88.26s -> 94.37s
+    #
+    # So on a FAST runner it is close to a wash: 11s off the install, 6s back on the tests,
+    # part of that 6s being two tests added in the same window that spawn subprocesses and
+    # now pay their imports uncompiled. The reason to keep it is the other column -- the
+    # install has been 253s on a slow runner and compilation is the bulk of what a warm-cache
+    # install does, which is the case that was killing the job. A slow runner has not been
+    # sampled with the flag on yet; when one is, the numbers go here.
+    #
+    # Not --no-deps, though it would skip the resolver: requirements.txt pins 24 direct
+    # packages and the install log shows ~70 arriving, so it is a manifest and not a lock,
+    # and --no-deps would install a third of the tree and fail at the first import.
+    - pip install --no-compile -r requirements.txt
+    - pip install --no-compile pytest==8.4.2
+    # The trained regressors are 40 MB and live outside this repository, because a
+    # push carrying them exceeds the 11 MiB pack limit. They are on Zenodo at
+    # 10.5281/zenodo.23029749, and every file is checked against the SHA-256 in
+    # ops/assets.json. If the fetch cannot happen, 25 tests skip rather than fail, so
+    # the pipeline still reports on the logic either way.
+    # `timeout` as well as the script's own socket deadline: urlopen's timeout bounds each
+    # read, not the whole transfer, and a slow-but-steady 40 MB download can still outlast the
+    # job. One run spent 329s here of a 600s budget and was killed with pytest 23 seconds in.
+    # Whatever happens, this step now costs at most three minutes and the tests that need a
+    # model skip with their reason.
+    # --check first, so a warm cache makes this a no-op and only a miss downloads. Both jobs
+    # take both groups: tests/agent needs the regressors for eleven target-coverage tests AND
+    # the explorer catalogue for twelve more, including the one that recognises a pasted
+    # sequence as a published peptide. Scoping this job to models alone did not fail -- those
+    # twelve skipped, which is how it went unnoticed until a bad cache made them fail instead.
+    - python ops/fetch_assets.py --check $ASSET_GROUPS ||
+      timeout 180 python ops/fetch_assets.py $ASSET_GROUPS ||
+      echo "assets unreachable; those tests will skip"
+    # The AMP catalogue is 88 MiB of SQLite and is published nowhere -- but it does not
+    # have to be. It is built from AMPilot_Explorer.html, which IS published, by a script
+    # in this repository, and the build is byte-for-byte reproducible: the manifest in
+    # data/amp_database/explorer pins the catalogue's own sha256 and the loader refuses a
+    # file that does not match it. So the pipeline rebuilds it and the check proves the
+    # rebuild is the same catalogue, which is a stronger claim than downloading one.
+    # Eighteen tests over reference peptides, organism models and known clinical failures
+    # read it; without this they skip.
+    # --check, not `test -f`. A cache restored a catalogue that existed and did not match
+    # its manifest, the rebuild was skipped because the file was there, and every test that
+    # opened it died on the checksum. The digest is not portable between machines, so this
+    # compares the file against the manifest sitting beside it, which a rebuild rewrites.
+    - python tools/import_explorer_catalog.py --check data/amp_database/explorer/catalog.sqlite ||
+      python tools/import_explorer_catalog.py
+        frontend/public/explorer/AMPilot_Explorer.html
+        data/amp_database/explorer/catalog.sqlite ||
+      echo "explorer asset unreachable; the catalogue tests will skip"
+
+# The cheapest job in the pipeline, and the one that fails fastest: pyflakes needs none of
+# the project's dependencies, because it never imports the code it reads. It runs on a bare
+# image in seconds while the two backend jobs are still installing.
+#
+# It is here because nothing had ever checked this repository for undefined names, and four
+# had accumulated -- one that crashed every model call as soon as the documented tracing flag
+# was set, one that raised UnboundLocalError on exactly the retry branch written to handle it,
+# one that stopped a model card's named generator script from starting at all, and a duplicate
+# dictionary key that silently discarded a method string beside a scientific value. The full
+# suite passed through all four, every time, because a test that calls a function directly
+# never reaches the line that calls it wrong.
+#
+# ops/lint.py enforces only the findings that are always defects. Unused imports and the rest
+# are printed and do not fail, so this stays a gate a push can clear.
+lint:
+  stage: test
+  image: python:3.11
+  cache:
+    key: lint-pyflakes
+    paths:
+      - .cache/pip
+  before_script:
+    - pip install pyflakes==4.0.3
+  script:
+    - python ops/lint.py
+
+# -p no:randomly matches the documented local command; it is a no-op when the plugin is
+# absent, which keeps one invocation true in both places.
+# -rs lists every skip with its reason. A green pipeline that does not say what it declined
+# to run is the same problem as a red one that says nothing: this suite skips whatever the
+# runner could not obtain, and that list is the honest part of the result.
+# Job 1876778 reached only 84% before the runner's hard 10-minute limit.
+# Partition all Agent test modules across three jobs; new modules are included
+# automatically and every module runs exactly once. No tests are dropped.
+backend-agent:
+  extends: .backend-base
+  parallel: 3
+  variables:
+    ASSET_GROUPS: models explorer
+  script:
+    - python tools/ci_agent_tests.py "$CI_NODE_INDEX" "$CI_NODE_TOTAL"
+  artifacts:
+    when: always
+    reports:
+      junit: backend-agent-*-tests.xml
+    expire_in: 1 week
+
+# The science suite, split out on 2026-10-15 when backend-rest was killed at 10m. It had
+# been reported at 533s of the 600s cap on the first green run after the two-way split, so
+# there was 67s of headroom; the observation-table, split-manifest and study-model tests
+# added about a third to the local runtime and took it past. The runner ignores the
+# `timeout:` in this file, so a bigger budget is not available to ask for.
+#
+# tests/science is the natural third because it is the half that touches the catalogue: it
+# builds the observation table, computes similarity families over 9,474 peptides and fits
+# baselines, none of which the rest of the suite does.
+#
+# It was then killed at the cap anyway. Rather than guess, here is the whole 603s from that
+# job's own log (job 1831323), because three of the four biggest items are not ours:
+#
+#   127s  prepare_executor: the autoscaler boots an EC2 instance (45s) and pulls
+#         python:3.11 (66s, pull policy `always`). Before our first line runs.
+#     3s  get_sources, with git depth 20
+#     7s  restore_cache: BOTH caches, from S3. The pip cache is not the problem.
+#    10s  pip install --upgrade pip        <- removed below; it bought nothing
+#    93s  pip install -r requirements.txt  (warm wheel cache, no compilation)
+#     6s  pip install pytest
+#     1s  fetch_assets --check: 10 ok, 5 ok, cache hit
+#    13s  the catalogue rebuild
+#   327s  pytest                           <- the only large item we control
+#    19s  archive_cache, artifacts, teardown
+#
+# So the setup is 260s of which ~100s is ours, and the tests were the other 327s. Two
+# changes took the tests to about 240s at the same runner speed: the similarity pair loop
+# moved into RapidFuzz (9.3s to 0.4s on the full catalogue, same 3,965 families) and the
+# module that fits a baseline now fits it on a third of the peptides, which is all its
+# identities need. With the pip upgrade gone that is roughly 500s on the slowest run yet
+# measured, against a 600s cap.
+#
+# It was not enough, and the next failure said why. Job 1833004, also killed at the cap:
+#
+#    85s  prepare_executor
+#    22s  prepare_script, get_sources, restore_cache
+#   253s  pip install -r requirements.txt        <- the binding cost, from a warm cache
+#    18s  pip install pytest
+#    30s  fetch_assets --check and the catalogue rebuild
+#   192s  pytest, terminated part-way
+#
+# 410s of setup left 190s for a suite that needs 190s to 330s depending on the runner. The
+# test cut had held -- 88s on a fast runner against 324s before it -- and the install took
+# the budget instead, which is what `--no-compile` above is aimed at.
+#
+# Two levers are left after that, and NEITHER has been measured, because nothing here can
+# measure them: there is no container runtime on the development machine and `python -m venv`
+# cannot reach ensurepip in its sandbox. Written down with that caveat rather than applied:
+#
+#   * `image: python:3.11-slim` (~130 MB against ~1 GB) would cut most of the image pull,
+#     which has cost 66s and 85s on the two slow runs. Every requirement installs from a
+#     manylinux wheel -- no "Building wheel for" line appears anywhere in the log -- but
+#     onnxruntime wants libgomp1, which the slim image may not carry, and finding that out
+#     costs a red pipeline.
+#   * a cached virtualenv instead of a cached pip download, which would remove the install
+#     rather than speed it. Measured on this project's own virtualenv, site-packages is
+#     572 MB -- and only 403 MB of that if it is built with --no-compile -- where the caches
+#     in use now move in 7-13s, so the archive could easily cost more than the install it
+#     replaces. Worth trying only after --no-compile has been given a slow runner to fail on.
+#
+# Then there is always a fourth test job. Every one of them pays the whole setup, which is
+# the reason the split is three and not six.
+#
+# Where it stands after --no-compile, from job 1833473 (green, 482s of 600s):
+#
+#    56s  prepare_executor
+#     7s  get_sources + restore_cache
+#    67s  BOTH pip installs, fetch_assets and the catalogue rebuild  <- was 290s
+#   321s  pytest, 743 passed                                        <- now the whole job
+#    24s  archive_cache, artifacts, teardown
+#
+# So the install is fixed and the tests are the binding cost again. 321s against 33.4s
+# locally is a 9.6x runner, which is mid-range: a 14x runner would put this job at about
+# 600s, so the 118s of margin here is thinner than it looks and this job has already been
+# killed at the cap twice.
+#
+# The next move is NOT a smaller suite. It is to rebalance -- but "which job has headroom" is
+# not a question one pipeline can answer, and the first version of this paragraph tried:
+#
+#   pipeline 757771   backend-rest 142s   backend-science 482s
+#   pipeline 757792   backend-rest 392s   backend-science 154s
+#
+# Same two jobs, same commit range, minutes apart, and they swapped places. Each lands on its
+# own instance and the instances differ by about 3x, so on any given run either job can be the
+# tight one and neither has dependable headroom. What survives both draws: the two suites are
+# comparable in cost (backend-rest 425 tests, backend-science 743, 165s and 321s on the 10x
+# runners), so moving the heaviest science modules into backend-rest would even them out at no
+# extra setup -- and `backend-rest` is deliberately defined by exclusion, so that a new tests/
+# subdirectory lands there instead of being silently skipped. Naming modules explicitly gives
+# that up. Doing it properly means splitting tests/science into two directories by cost, which
+# is a deliberate change and not an end-of-session one.
+backend-science:
+  extends: .backend-base
+  variables:
+    ASSET_GROUPS: models explorer
+  script:
+    - python -m pytest tests/science -q -rs -p no:randomly --junitxml=backend-science-tests.xml
+  artifacts:
+    when: always
+    reports:
+      junit: backend-science-tests.xml
+    expire_in: 1 week
+
+# Everything the other jobs do not run. Named by exclusion on purpose: a new tests/
+# subdirectory lands here automatically rather than being silently skipped by every job,
+# which is what an explicit include list would have done.
+backend-rest:
+  extends: .backend-base
+  variables:
+    ASSET_GROUPS: models explorer
+  script:
+    # The measurement endpoint's 11 tests were skipping in every CI run for want of an 18 MB
+    # joblib that is gitignored and not in the published archive. They do not need the
+    # archive: the bundle is fitted from the catalogue this job has already rebuilt, and that
+    # takes 8.1s. --bundle-only leaves the committed card alone, because the card records
+    # artifact_bytes and fitted_at and the joblib is not byte-reproducible (two builds of the
+    # same data differed by 23 bytes), so rebuilding it would otherwise dirty a tracked file
+    # and make the card describe its own rebuild. Here and not in .backend-base: only
+    # tests/api needs it, and backend-science has no budget to spare.
+    - python tools/scripts/train_measurement_model.py --bundle-only ||
+      echo "the measurement bundle could not be built; its endpoint tests will skip"
+    - python -m pytest tests packages/amp-select/tests --ignore=tests/agent
+      --ignore=tests/science
+      -q -rs -p no:randomly --junitxml=backend-rest-tests.xml
+  artifacts:
+    when: always
+    reports:
+      junit: backend-rest-tests.xml
+    expire_in: 1 week
+
+# The interface: unit tests, then the type checker, which is the one that catches a
+# renamed prop before it reaches a researcher.
+frontend:
+  stage: test
+  image: node:22
+  cache:
+    key:
+      files:
+        - package-lock.json
+    paths:
+      - .cache/npm
+  before_script:
+    - npm ci
+  script:
+    - npm test
+    - npm run typecheck
+
+# The build is a separate stage because a bundle that does not compile is a different
+# failure from a test that does not pass, and the pipeline should say which one happened.
+bundle:
+  stage: build
+  image: node:22
+  needs:
+    - frontend
+  cache:
+    key:
+      files:
+        - package-lock.json
+    paths:
+      - .cache/npm
+    policy: pull
+  before_script:
+    - npm ci
+  script:
+    - npm run build
+  artifacts:
+    paths:
+      - frontend/studio-dist
+    expire_in: 1 week

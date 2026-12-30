@@ -1,0 +1,32 @@
+
+> ampilot-workspace@0.2.0 build
+> vite build --config frontend/studio/vite.config.ts && node tools/third-party-notices.mjs
+
+vite v8.3.0 building client environment for production...
+transforming...
+✓ 611 modules transformed.
+rendering chunks...
+computing gzip size...
+frontend/studio-dist/index.html                                     0.60 kB │ gzip:   0.38 kB
+frontend/studio-dist/assets/ResearchPanel-COC2TVs5.css              2.71 kB │ gzip:   0.78 kB
+frontend/studio-dist/assets/DocumentReview-Dkgdm2yG.css             4.30 kB │ gzip:   1.24 kB
+frontend/studio-dist/assets/SequenceExplorer-CDv78GGc.css          11.94 kB │ gzip:   2.62 kB
+frontend/studio-dist/assets/App-CqzWaC9p.css                       61.77 kB │ gzip:  11.32 kB
+frontend/studio-dist/assets/index-X09tF53o.css                    107.59 kB │ gzip:  20.40 kB
+frontend/studio-dist/assets/DecisionEditor-CNI7G_s2.js             11.07 kB │ gzip:   4.84 kB │ map:    34.92 kB
+frontend/studio-dist/assets/DocumentReview-B9PKfRJl.js             15.17 kB │ gzip:   5.95 kB │ map:    47.23 kB
+frontend/studio-dist/assets/index-D46127Ru.js                      33.16 kB │ gzip:  14.05 kB │ map:   128.43 kB
+frontend/studio-dist/assets/SequenceExplorer-BTVaUIaX.js           45.80 kB │ gzip:  16.99 kB │ map:    81.07 kB
+frontend/studio-dist/assets/runtime-core.esm-bundler-BSMD46Mw.js   63.74 kB │ gzip:  25.12 kB │ map:   470.14 kB
+frontend/studio-dist/assets/ResearchPanel-Dy1EMFaS.js              64.12 kB │ gzip:  22.58 kB │ map:   199.16 kB
+frontend/studio-dist/assets/SequenceCanvas-C36CZ6J0.js            369.64 kB │ gzip: 113.53 kB │ map: 1,117.01 kB
+frontend/studio-dist/assets/App-QsAdmAHb.js                       375.71 kB │ gzip: 141.02 kB │ map:   972.44 kB
+frontend/studio-dist/assets/DocumentEditor-LvoD9bv3.js            605.20 kB │ gzip: 207.11 kB │ map: 2,176.55 kB
+
+✓ built in 969ms
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+Third-party notices bundled with the interface.

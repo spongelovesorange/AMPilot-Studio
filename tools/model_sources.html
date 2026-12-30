@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<title>AMPilot · 本机 API 管理</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f5f1;--paper:#fffefa;--ink:#262528;--muted:#65606a;--line:#dedbd8;--accent:#694681;--tint:#f1ecf6;--warn:#854618;--ok:#277052;--good:#e5f3eb;--bad:#af3443}
+@media(prefers-color-scheme:dark){:root{--bg:#191819;--paper:#222122;--ink:#f5f1eb;--muted:#b9b3b7;--line:#443f44;--accent:#d5b7ee;--tint:#3e3049;--warn:#fac487;--ok:#a5dfba;--good:#223a2e;--bad:#fe989a}}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:980px;margin:auto;padding:32px 28px 74px}header,.row,.slot,.action{display:flex;align-items:center;gap:12px;justify-content:space-between}
+header{margin-bottom:23px;padding-bottom:15px;border-bottom:1px solid var(--line)}header b{font-size:20px;letter-spacing:-.6px}
+h1{font-size:28px;letter-spacing:-.6px}h2{font-size:18px}h1,h2,p{margin:0}p,small,.hint{color:var(--muted)}small,.hint{font-size:13px}code{font:13px/1.6 ui-monospace,monospace;overflow-wrap:anywhere;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 14px}.stack{display:flex;flex-direction:column;gap:16px;min-width:0}
+section{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:19px 21px;min-width:0}
+#original{flex:1}.badge{display:inline-flex;align-items:center;background:var(--tint);color:var(--accent);padding:3px 10px;border-radius:20px;font-size:13px;font-weight:550;white-space:nowrap}
+.good{color:var(--ok);background:var(--good)}.badge.good:before{content:"";display:block;width:6px;height:6px;background:currentColor;border-radius:50%;margin-right:6px}
+.slot{margin-top:8px;min-height:36px;gap:9px}.slot>span:first-child{font:12px ui-monospace,monospace;color:var(--muted)}
+.slot span:nth-child(2){flex:1;overflow-wrap:anywhere}.saved{font-size:13px;color:var(--ok)}.warn{color:var(--warn)}
+input,select,button{font:inherit;color:inherit;border-radius:9px;border:1px solid var(--line);background:var(--paper);padding:8px 11px;min-width:0;max-width:100%}
+input[type=password]{flex:1;font-size:14px;padding:6px 11px;height:36px}input::placeholder{color:var(--muted);opacity:.85}
+button{font-size:14px;font-weight:550;cursor:pointer;white-space:nowrap;color:var(--accent)}
+button:hover:not(:disabled){background:var(--tint)}button.primary{color:var(--paper);background:var(--accent);border-color:transparent;padding:10px 24px}
+button.primary:hover:not(:disabled){background:var(--accent);filter:brightness(1.12)}button:disabled{opacity:.5;cursor:default}
+button.link{padding:3px;border:none;font-size:13px}button.remove{color:var(--bad)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#status{position:sticky;top:5px;z-index:2;border-radius:10px;font-size:14px;white-space:pre-line;overflow-wrap:anywhere}
+#status:not(:empty){background:var(--tint);padding:10px 15px;margin:12px 0;border:1px solid var(--line)}#status.error{color:var(--bad)}
+#manage{margin-top:24px}.model{padding:11px 0;border-top:1px solid var(--line);font-size:14px}.model>span{min-width:0;overflow-wrap:anywhere}.model small{display:block}
+#list{max-height:360px;overflow:auto;margin-top:10px}#list:empty{display:none}#filter{margin-top:14px;width:100%}
+#tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}#tabs button[aria-pressed=true]{background:var(--tint);border-color:var(--accent)}
+#risk{font-size:14px;display:flex;align-items:flex-start;gap:6px;margin-bottom:12px;color:var(--warn)}input[type=checkbox]{accent-color:var(--accent);margin-top:4px;flex:none}
+[hidden]{display:none!important}.spaced{margin-top:12px}.summary{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0}
+#instructions{font-size:14px}.action{flex-wrap:wrap}#manage .action>.hint{flex:1;min-width:165px}
+@media(max-width:700px){main{padding:18px 14px 50px}header{margin-bottom:15px}.grid{grid-template-columns:1fr;margin-top:14px}h1{font-size:24px}section{padding:16px}.action button.primary{width:100%}.slot input[type=password]{font-size:16px}.row{gap:8px}.slot{gap:7px}}
+</style>
+<main>
+<header><b>AMPilot</b><span class="badge good">仅本机可用</span></header>
+<h1>添加 API 密钥</h1>
+<p id="instructions">每行一把。可以把一组密钥一次粘贴到第一个空格，也可以逐个填写。</p>
+<div id="status" role="status" aria-live="polite">正在打开本机设置…</div>
+<div class="grid">
+<section id="source_a"></section>
+<div class="stack"><section id="source_b"></section><section id="original"></section></div>
+</div>
+<div class="action"><span class="hint" id="counts">密钥只保存在这台 Mac 上。</span><button disabled id="save" class="primary">保存到本机</button></div>
+<section id="manage" hidden>
+<h2>选择要启用的模型</h2>
+<p class="hint">先读取来源提供的模型，再逐个验证。启用后刷新 AMPilot，所有访客就能选择。</p>
+<div id="tabs"></div>
+<label id="risk" hidden><input type="checkbox" id="http"><span id="riskText"></span></label>
+<div class="action"><button id="catalog">读取模型列表</button><span class="hint" id="info"></span></div>
+<input type="search" id="filter" aria-label="搜索模型" placeholder="按模型名筛选" hidden autocomplete="off">
+<div id="list"></div>
+</section>
+<p class="hint spaced">仅保存不会联网。密钥文件限当前 Mac 用户读取。管理页闲置 45 分钟后关闭，再次使用请双击桌面快捷方式。</p>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const names={source_a:'来源 A',source_b:'来源 B',original:'现有来源'};
+const token=location.hash.slice(1)||sessionStorage.getItem('console');
+if(location.hash){sessionStorage.setItem('console',token);history.replaceState(null,'','/')}
+let sources={},revision=0,active='source_a',busy=false;
+function el(tag,text,cls){
+  const e=document.createElement(tag); e.textContent=text; if(cls)e.className=cls; return e;
+}
+function button(text,handler,cls){
+  const b=el('button',text,cls); b.onclick=handler; return b;
+}
+function notice(text,error=false){
+  $('status').textContent=text;
+  $('status').className=error?'error':'';
+}
+function pending(name){return Array.from($(name).querySelectorAll('input[type=password]'))}
+function count(){
+  let total=0;
+  for(const n of ['source_a','source_b']){
+    const s=sources[n],added=pending(n).filter(x=>x.value.trim()).length;
+    total+=added;
+    $(n).querySelector('.badge').textContent=(s.slots.length+added)+' / '+s.limit;
+  }
+  $('save').disabled=busy||!total;
+  $('counts').textContent=total?'待保存 '+total+' 把密钥 · 保存后不再显示原文':'密钥只保存在这台 Mac 上，保存后不再显示原文。';
+  return total;
+}
+function paste(ev,name,input){
+  ev.preventDefault();
+  const values=ev.clipboardData.getData('text/plain').split(/\r\n?|\n/).map(s=>s.trim()).filter(Boolean);
+  const all=pending(name),empty=all.slice(all.indexOf(input)).filter(i=>!i.value||i===input);
+  if(values.length>empty.length||values.some(v=>v.length>512)){
+    notice('内容超出剩余空格或密钥过长，未粘贴。请核对来源和行数。',true);return;
+  }
+  values.forEach((v,i)=>empty[i].value=v);count();notice('');
+}
+
+function draw(){
+  for(const n of Object.keys(names)){
+    const card=$(n),s=sources[n];
+    card.replaceChildren();card.hidden=!s;
+    if(!s)continue;
+    const top=el('div','','row');
+    top.append(el('h2',names[n]),el('span',n==='original'?'已保留':'','badge'));
+    card.append(top,el('code',s.url));
+    if(n==='original'){
+      const summary=el('div','','summary');
+      for(const m of [...s.fixed,...s.enabled])summary.append(el('span',m,'badge'));
+      card.append(summary,el('p','沿用现有密钥和默认模型，无需重新填写。','hint'));continue;
+    }
+    for(let i=0;i<s.limit;i++){
+      const row=el('div','','slot'),slot=s.slots[i],label=n.slice(-1).toUpperCase()+(i+1);
+      row.append(el('span',label));
+      if(slot){
+        const ok=['待验证','已读取','工具调用通过'].includes(slot.status);
+        row.append(el('span','已保存 · '+slot.status+(slot.count?' · '+slot.count+' 个模型':''),ok?'saved':'warn hint'),
+          button('移除',()=>{if(!count()&&confirm('确定移除 '+label+'？只靠这把密钥提供的模型也将停用。'))run('remove',{name:n,slot:i});else if(count())notice('请先保存或清空正在输入的密钥。',true)},'link remove'));
+      }else{
+        const input=document.createElement('input');input.type='password';
+        input.autocomplete='new-password';input.spellcheck=false;input.setAttribute('aria-label',label+' 密钥');
+        input.placeholder=i===s.slots.length?'粘贴一把或多行密钥':'粘贴密钥';
+        input.onpaste=e=>paste(e,n,input);input.oninput=count;row.append(input);
+      }
+      card.append(row);
+    }
+  }
+  count();$('manage').hidden=false;tabs();
+}
+function tabs(){
+  $('tabs').replaceChildren();
+  for(const n of Object.keys(sources)){
+    const b=button(names[n],()=>{active=n;$('http').checked=false;$('filter').value='';tabs()});
+    b.setAttribute('aria-pressed',String(active===n));$('tabs').append(b);
+  }
+  const s=sources[active],plain=s.url.startsWith('http:');
+  $('risk').hidden=!plain;
+  $('riskText').textContent='我了解并允许向 '+s.url+' 发送明文 HTTP 请求。验证时会传输密钥，启用后使用该来源还会传输用户研究内容，途中可能被读取或篡改。';
+  $('catalog').disabled=!s.slots.length||(plain&&!$('http').checked);
+  $('info').textContent=!s.slots.length?'请先在上方保存本组密钥。':
+    (active==='original'&&s.slots[0].status!=='待验证'?s.slots[0].status+' · ':'')+
+    '每把密钥读取一次。验证模型会产生少量 API 费用，工具测试通过不代表完整任务已验证。';
+  $('filter').hidden=!s.models.length;models();
+}
+function models(){
+  $('list').replaceChildren();
+  const s=sources[active],query=$('filter').value.trim().toLowerCase();
+  const live=m=>s.enabled.includes(m.id)||s.fixed.includes(m.id);
+  for(const m of s.models.filter(m=>m.id.toLowerCase().includes(query)).sort((a,b)=>Number(live(b))-Number(live(a)))){
+    const row=el('div','','row model'),title=el('span',m.id);
+    title.append(el('small',m.count+' 把密钥可见'+(m.passed?' · '+m.passed+' 把已验证':'')));row.append(title);
+    if(s.fixed.includes(m.id))row.append(el('small','默认配置','saved'));
+    else{
+      const box=el('div','','row');
+      if(live(m))box.append(button('停用',()=>run('disable',{name:active,model:m.id}),'link remove'));
+      const b=button(live(m)?'重新验证':'验证并启用',()=>{
+        if(confirm('将对 '+names[active]+' 的 '+m.count+' 把密钥各发一次简单工具调用测试，可能产生费用。通过后立即向所有访客启用 '+m.id+'。继续吗？'))
+          run('enable',{name:active,model:m.id});
+      });
+      b.disabled=$('catalog').disabled;box.append(b);row.append(box);
+    }
+    $('list').append(row);
+  }
+  if(query&&!$('list').children.length)$('list').append(el('p','没有匹配的模型。','spaced'));
+}
+async function run(op,params={}){
+  if(busy)return;
+  if(!['state','save'].includes(op)&&count()){notice('请先保存或清空正在输入的密钥。',true);return}
+  busy=true;
+  const locked=Array.from(document.querySelectorAll('button:enabled,input:enabled'));
+  locked.forEach(b=>b.disabled=true);
+  notice(({catalog:'正在逐把读取模型列表…',enable:'正在验证流式工具调用，请稍候…',save:'正在保存到本机…'})[op]||'');
+  try{
+    const res=await fetch('/manage',{method:'POST',headers:{'Content-Type':'application/json','X-Console':token||''},
+      body:JSON.stringify({op,revision,approve_http:$('http').checked,...params}),cache:'no-store',redirect:'error'});
+    const data=await res.json();
+    if(!res.ok){notice(data.error||'操作未完成。',true);return}
+    sources=data.sources;revision=data.revision;
+    if(op==='save'){for(const i of document.querySelectorAll('input[type=password]'))i.value='';active=Object.keys(params.groups)[0];$('http').checked=false}
+    locked.forEach(b=>b.disabled=false);
+    draw();notice(data.message||'');
+    if(op==='save')$('manage').scrollIntoView({behavior:'smooth',block:'nearest'});
+  }catch{notice('无法连接本机管理页。请重新双击桌面快捷方式。',true)}
+  finally{busy=false;locked.forEach(b=>b.disabled=false);if(sources.source_a){count();tabs()}}
+}
+$('save').onclick=()=>{
+  const groups={};
+  for(const n of ['source_a','source_b']){
+    const lines=pending(n).map(i=>i.value.trim()).filter(Boolean);
+    if(lines.length)groups[n]=lines.join('\n');
+  }
+  run('save',{groups});
+};
+$('http').onchange=tabs;$('filter').oninput=models;
+$('catalog').onclick=()=>run('catalog',{name:active});
+window.addEventListener('pagehide',()=>{for(const i of document.querySelectorAll('input[type=password]'))i.value=''});
+run('state');
+</script>
+</html>

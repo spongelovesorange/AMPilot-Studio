@@ -1,0 +1,192 @@
+{
+ "what": "Per-split metrics from tools/measure_qmap_benchmark.py under QMAP's own protocol.",
+ "how": "PYTHONPATH=<qmap>:<deps> .venv/bin/python tools/measure_qmap_benchmark.py --data <splits> --json <this file>",
+ "inputs_pinned_in": "ops/qmap-benchmark.lock",
+ "protocol": {
+  "mask": "DBAASPDataset.get_train_mask(ours), blosum45, identity 0.6, gap_open 5, gap_extension 1",
+  "masked_against": "the FULL split, not the filtered evaluation subset",
+  "refit": "fit_baseline(PER_READING_DROPPED, allowed training).calibrate(allowed calibration)",
+  "evaluation_subset": "the benchmark's own filters: canonical_only, l_aa_only, terminal_modification(False, False), bond([None]), length_range(5, 80)",
+  "scored_by": "the benchmark's own compute_metrics(log=True), against Target.consensus",
+  "target_set": "16 targets with >= 20 in-domain readings in EVERY split (75.0% of in-domain readings)",
+  "size_control_seed": 20261015,
+  "size_control_draws": 3
+ },
+ "arms": {
+  "official": "masked and refitted -- the result",
+  "size_control_pearson": "same peptide count, drawn at random -- a control",
+  "leakage": "no mask at all -- NOT a result"
+ },
+ "splits": [
+  {
+   "split": 0,
+   "benchmark_samples": 3650,
+   "in_domain": 1282,
+   "our_peptides": 6158,
+   "excluded_by_mask": 1399,
+   "size_control_pearson": 0.640778585530835,
+   "official": {
+    "pearson": 0.4732179315265384,
+    "spearman": 0.4466240890616916,
+    "r2": 0.00701208075321453,
+    "rmse": 0.8113867508977703,
+    "mae": 0.6510282070923915,
+    "n": 2802,
+    "decomp_n": 2802,
+    "decomp_r2": 0.04740508815932676,
+    "decomp_r2_after_offset": 0.23066311208957557,
+    "decomp_r2_ceiling": 0.2329611383219439,
+    "decomp_offset_log10": 0.35722487847048284
+   },
+   "leakage": {
+    "pearson": 0.6592567716338527,
+    "spearman": 0.6310263875540179,
+    "r2": 0.2721842610936846,
+    "rmse": 0.6901943609151673,
+    "mae": 0.5394425641169667,
+    "n": 2802,
+    "decomp_n": 2802,
+    "decomp_r2": 0.31171375034703974,
+    "decomp_r2_after_offset": 0.446806741341504,
+    "decomp_r2_ceiling": 0.4526754190727221,
+    "decomp_offset_log10": 0.30670906081057914
+   }
+  },
+  {
+   "split": 1,
+   "benchmark_samples": 3607,
+   "in_domain": 1215,
+   "our_peptides": 6158,
+   "excluded_by_mask": 1523,
+   "size_control_pearson": 0.670011068183853,
+   "official": {
+    "pearson": 0.5135095287218097,
+    "spearman": 0.5179094310278274,
+    "r2": 0.005868926546911196,
+    "rmse": 0.7806206158478186,
+    "mae": 0.6472543509859424,
+    "n": 3172,
+    "decomp_n": 3172,
+    "decomp_r2": 0.07393096683588496,
+    "decomp_r2_after_offset": 0.2794071157807536,
+    "decomp_r2_ceiling": 0.2794874216703124,
+    "decomp_offset_log10": 0.36978615900779804
+   },
+   "leakage": {
+    "pearson": 0.7102572386418604,
+    "spearman": 0.7050457397018643,
+    "r2": 0.3006079525886083,
+    "rmse": 0.6487133373697292,
+    "mae": 0.4962333226091755,
+    "n": 3172,
+    "decomp_n": 3172,
+    "decomp_r2": 0.3567584002686919,
+    "decomp_r2_after_offset": 0.5086041117753468,
+    "decomp_r2_ceiling": 0.5092118808576817,
+    "decomp_offset_log10": 0.31788585850342294
+   }
+  },
+  {
+   "split": 2,
+   "benchmark_samples": 3606,
+   "in_domain": 1452,
+   "our_peptides": 6158,
+   "excluded_by_mask": 1766,
+   "size_control_pearson": 0.6457152672434917,
+   "official": {
+    "pearson": 0.488945597871104,
+    "spearman": 0.48718120815177346,
+    "r2": 0.08690200146456983,
+    "rmse": 0.7889351295781976,
+    "mae": 0.6406014431160332,
+    "n": 3432,
+    "decomp_n": 3432,
+    "decomp_r2": 0.1569519606432921,
+    "decomp_r2_after_offset": 0.2621159438024644,
+    "decomp_r2_ceiling": 0.2708137951284976,
+    "decomp_offset_log10": 0.2800142735448524
+   },
+   "leakage": {
+    "pearson": 0.6887770817496212,
+    "spearman": 0.6871360154899253,
+    "r2": 0.33467494051305097,
+    "rmse": 0.6676368680507462,
+    "mae": 0.5114320045274546,
+    "n": 3432,
+    "decomp_n": 3432,
+    "decomp_r2": 0.3892765016299553,
+    "decomp_r2_after_offset": 0.5007418556227059,
+    "decomp_r2_ceiling": 0.5052943098674181,
+    "decomp_offset_log10": 0.28828138912887735
+   }
+  },
+  {
+   "split": 3,
+   "benchmark_samples": 3653,
+   "in_domain": 1528,
+   "our_peptides": 6158,
+   "excluded_by_mask": 1510,
+   "size_control_pearson": 0.6601736936304358,
+   "official": {
+    "pearson": 0.4655606653895901,
+    "spearman": 0.4292566554547559,
+    "r2": 0.0013407274847909764,
+    "rmse": 0.8205304821249999,
+    "mae": 0.6640499741330541,
+    "n": 3710,
+    "decomp_n": 3710,
+    "decomp_r2": 0.06557778785253066,
+    "decomp_r2_after_offset": 0.21128281737251597,
+    "decomp_r2_ceiling": 0.21128718985819403,
+    "decomp_offset_log10": 0.32517974282086504
+   },
+   "leakage": {
+    "pearson": 0.6849586551035143,
+    "spearman": 0.643338959300058,
+    "r2": 0.29257381166940466,
+    "rmse": 0.6871061911606562,
+    "mae": 0.5352126298440343,
+    "n": 3710,
+    "decomp_n": 3710,
+    "decomp_r2": 0.3403434232789663,
+    "decomp_r2_after_offset": 0.46429043121802793,
+    "decomp_r2_ceiling": 0.46733861593550813,
+    "decomp_offset_log10": 0.2999191767722263
+   }
+  },
+  {
+   "split": 4,
+   "benchmark_samples": 3606,
+   "in_domain": 1427,
+   "our_peptides": 6158,
+   "excluded_by_mask": 1684,
+   "size_control_pearson": 0.6233194590341978,
+   "official": {
+    "pearson": 0.43863151467961153,
+    "spearman": 0.4530484941045986,
+    "r2": -0.011194055801647845,
+    "rmse": 0.7440213096512199,
+    "mae": 0.6107835909203251,
+    "n": 3545,
+    "decomp_n": 3545,
+    "decomp_r2": 0.051956944738594246,
+    "decomp_r2_after_offset": 0.2158156785670855,
+    "decomp_r2_ceiling": 0.21848110384443972,
+    "decomp_offset_log10": 0.31070416391134364
+   },
+   "leakage": {
+    "pearson": 0.6707554370241103,
+    "spearman": 0.666376001144894,
+    "r2": 0.30675653763459854,
+    "rmse": 0.6138284083654271,
+    "mae": 0.46742604893035195,
+    "n": 3545,
+    "decomp_n": 3545,
+    "decomp_r2": 0.3484753664190413,
+    "decomp_r2_after_offset": 0.46851789739264105,
+    "decomp_r2_ceiling": 0.47022323219713774,
+    "decomp_offset_log10": 0.2659376629854647
+   }
+  }
+ ]
+}

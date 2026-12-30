@@ -1,0 +1,25 @@
+{
+  "model_name": "macrel_amp_classifier_external",
+  "version": "macrel 1.6.1",
+  "task": "AMP probability (antimicrobial / not) and hemolysis classification",
+  "external_program": "Macrel",
+  "citation": "Santos-Júnior CD, Pan S, Zhao X-M, Coelho LP. Macrel: antimicrobial peptide screening in genomes and metagenomes. PeerJ 2020;8:e10555; doi:10.7717/peerj.10555",
+  "license": "MIT",
+  "invocation": "subprocess",
+  "training_dataset": "the authors' own curated AMP and non-AMP sets; see the publication. Not trained in this repository and not retrainable here.",
+  "split_strategy": "the authors' own; this deployment did not split it and reports no held-out figure of its own",
+  "metrics": {},
+  "local_independent_check": "Reference peptides, not a held-out evaluation: melittin 0.812, magainin-2 0.950, pexiganan 0.960, buforin II 0.743 are all called antimicrobial; the two non-amphipathic controls are not (poly-lysine 0.455, poly-alanine 0.485). Melittin's hemolysis probability is 0.990, which is the one call a reader can check against common knowledge. Four peptides and two controls is a sanity check and nothing more.",
+  "valid_sequence_length": [5, 100],
+  "supports_modification": false,
+  "out_of_domain_warning": "Non-standard residues are reported as missing rather than scored. Run with --keep-negatives or only predicted AMPs are returned and a batch comes back short.",
+  "calibration_status": "not_calibrated_here",
+  "evidence_grade": "E3",
+  "model_artifact": "installed Python package macrel==1.6.1",
+  "limitations": [
+    "A published classifier, not validated on this deployment's held-out data: no Spearman or R-squared of our own is reported for it, and none should be quoted as if there were.",
+    "AMP probability is a classification score, not an activity. It does not predict a MIC and must not be read as potency.",
+    "Its hemolysis call sits beside HemoPI2's as a second published opinion; where the two disagree, that disagreement is the finding.",
+    "Benchmarks for AMP classifiers are biased by how negative sets are drawn (Sidorczuk et al., 2022), so any accuracy quoted for this or any competitor has to be read with that."
+  ]
+}

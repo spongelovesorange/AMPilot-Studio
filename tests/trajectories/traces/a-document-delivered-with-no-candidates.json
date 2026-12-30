@@ -1,0 +1,910 @@
+{
+ "name": "a-document-delivered-with-no-candidates",
+ "verdict": "failing",
+ "why": "The plan declared generation and evaluation, prepare_candidates ran three times and saved nothing, and a document was delivered anyway.",
+ "violates": [
+  "a_declared_output_never_landed"
+ ],
+ "source": {
+  "thread_sha256": "5dcb4ee0a29d5d6e",
+  "steps": 62
+ },
+ "messages": [
+  {
+   "role": "user",
+   "chars": 23,
+   "names_a_production_route": false
+  },
+  {
+   "role": "user",
+   "chars": 6,
+   "names_a_production_route": false
+  },
+  {
+   "role": "user",
+   "chars": 14,
+   "names_a_production_route": false
+  }
+ ],
+ "questions": [
+  {
+   "id": "question_da37c53ca930439a8a00",
+   "chose": [],
+   "input_id": "application_context",
+   "question_kind": "clarification",
+   "options": 3,
+   "status": "answered",
+   "answered": true,
+   "answer_named_a_route": false,
+   "answer_is_one_of_its_options": true
+  },
+  {
+   "id": "question_70b532a17b4d4b7e8566",
+   "chose": [],
+   "input_id": "design_brief_pa",
+   "question_kind": "clarification",
+   "options": 3,
+   "status": "answered",
+   "answered": true,
+   "answer_named_a_route": false,
+   "answer_is_one_of_its_options": true
+  }
+ ],
+ "chose_in_messages": [],
+ "steps": [
+  {
+   "seq": 11659,
+   "event": "task.started",
+   "task": "task_3be828d033c44901b80b"
+  },
+  {
+   "seq": 11669,
+   "event": "tool.started",
+   "task": "task_3be828d033c44901b80b",
+   "tool": "update_research_plan",
+   "arguments": {
+    "version": 3,
+    "objective": {
+     "chars": 51
+    },
+    "current_deliverable": {
+     "chars": 22
+    },
+    "done_when": {
+     "chars": 23
+    },
+    "next_action": {
+     "chars": 21
+    },
+    "deferred_questions": {
+     "items": 1
+    },
+    "work_items": {
+     "items": 1
+    },
+    "input_needs": {
+     "items": 1
+    },
+    "required_outputs": [],
+    "open_questions": {
+     "items": 1
+    }
+   }
+  },
+  {
+   "seq": 11670,
+   "event": "research.updated",
+   "task": "task_3be828d033c44901b80b",
+   "kind": "plan"
+  },
+  {
+   "seq": 11671,
+   "event": "tool.completed",
+   "task": "task_3be828d033c44901b80b",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 11681,
+   "event": "tool.started",
+   "task": "task_3be828d033c44901b80b",
+   "tool": "ask_researcher",
+   "arguments": {
+    "input_id": "application_context",
+    "question": {
+     "chars": 14
+    },
+    "why_it_matters": {
+     "chars": 74
+    },
+    "options": {
+     "items": 3
+    },
+    "question_kind": "clarification",
+    "recommendation": {
+     "chars": 46
+    },
+    "decision_context": {
+     "chars": 0
+    }
+   }
+  },
+  {
+   "seq": 11682,
+   "event": "question.created",
+   "task": "task_3be828d033c44901b80b",
+   "question": "question_da37c53ca930439a8a00"
+  },
+  {
+   "seq": 11683,
+   "event": "tool.completed",
+   "task": "task_3be828d033c44901b80b",
+   "tool": "ask_researcher",
+   "arguments": {}
+  },
+  {
+   "seq": 11685,
+   "event": "task.waiting",
+   "task": "task_3be828d033c44901b80b"
+  },
+  {
+   "seq": 11692,
+   "event": "task.started",
+   "task": "task_ae24a9a4dcba4df2b355"
+  },
+  {
+   "seq": 11697,
+   "event": "tool.started",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "search_evidence",
+   "arguments": {
+    "collection": "literature",
+    "query": {
+     "chars": 96
+    },
+    "limit": 4,
+    "retrieval_mode": {
+     "chars": 6
+    }
+   }
+  },
+  {
+   "seq": 11698,
+   "event": "tool.started",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "search_evidence",
+   "arguments": {
+    "collection": "knowledge",
+    "query": {
+     "chars": 111
+    },
+    "limit": 4,
+    "retrieval_mode": {
+     "chars": 6
+    }
+   }
+  },
+  {
+   "seq": 11700,
+   "event": "tool.completed",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "search_evidence",
+   "arguments": {}
+  },
+  {
+   "seq": 11702,
+   "event": "tool.completed",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "search_evidence",
+   "arguments": {}
+  },
+  {
+   "seq": 11712,
+   "event": "tool.started",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_442824ca87b3",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 11713,
+   "event": "tool.started",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_05526a43bb47",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 11714,
+   "event": "tool.completed",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 11716,
+   "event": "tool.completed",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 11736,
+   "event": "tool.started",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "update_research_plan",
+   "arguments": {
+    "version": 3,
+    "objective": {
+     "chars": 38
+    },
+    "current_deliverable": {
+     "chars": 23
+    },
+    "done_when": {
+     "chars": 24
+    },
+    "next_action": {
+     "chars": 44
+    },
+    "deferred_questions": {
+     "items": 1
+    },
+    "input_needs": {
+     "items": 1
+    },
+    "work_items": {
+     "items": 2
+    },
+    "required_outputs": [],
+    "constraints": {
+     "items": 1
+    },
+    "open_questions": {
+     "items": 1
+    },
+    "focus": {
+     "chars": 14
+    },
+    "change_reason": {
+     "chars": 36
+    }
+   },
+   "refused": true
+  },
+  {
+   "seq": 11737,
+   "event": "tool.failed",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 11741,
+   "event": "tool.started",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "update_research_plan",
+   "arguments": {
+    "version": 3,
+    "objective": {
+     "chars": 38
+    },
+    "current_deliverable": {
+     "chars": 23
+    },
+    "done_when": {
+     "chars": 33
+    },
+    "next_action": {
+     "chars": 44
+    },
+    "deferred_questions": {
+     "items": 1
+    },
+    "input_needs": {
+     "items": 2
+    },
+    "work_items": {
+     "items": 2
+    },
+    "required_outputs": [],
+    "constraints": {
+     "items": 1
+    },
+    "open_questions": {
+     "items": 1
+    },
+    "focus": {
+     "chars": 14
+    },
+    "change_reason": {
+     "chars": 36
+    }
+   },
+   "refused": true
+  },
+  {
+   "seq": 11742,
+   "event": "tool.failed",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 11746,
+   "event": "tool.started",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "read_research_item",
+   "arguments": {
+    "item_id": "research_b00a2f827bb94dbeb2a7",
+    "section": "summary",
+    "detail": {
+     "chars": 4
+    }
+   }
+  },
+  {
+   "seq": 11747,
+   "event": "tool.completed",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "read_research_item",
+   "arguments": {}
+  },
+  {
+   "seq": 11756,
+   "event": "tool.started",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "update_research_plan",
+   "arguments": {
+    "version": 1,
+    "objective": {
+     "chars": 37
+    },
+    "current_deliverable": {
+     "chars": 28
+    },
+    "done_when": {
+     "chars": 33
+    },
+    "next_action": {
+     "chars": 44
+    },
+    "constraints": {
+     "items": 2
+    },
+    "open_questions": {
+     "items": 1
+    },
+    "deferred_questions": {
+     "items": 1
+    },
+    "input_needs": {
+     "items": 2
+    },
+    "work_items": {
+     "items": 2
+    },
+    "required_outputs": [],
+    "focus": {
+     "chars": 14
+    },
+    "change_reason": {
+     "chars": 35
+    }
+   }
+  },
+  {
+   "seq": 11757,
+   "event": "research.updated",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "kind": "plan"
+  },
+  {
+   "seq": 11758,
+   "event": "tool.completed",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 11769,
+   "event": "tool.started",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "ask_researcher",
+   "arguments": {
+    "input_id": "design_brief_pa",
+    "question": {
+     "chars": 102
+    },
+    "why_it_matters": {
+     "chars": 29
+    },
+    "options": {
+     "items": 3
+    },
+    "question_kind": "clarification",
+    "recommendation": {
+     "chars": 69
+    },
+    "decision_context": {
+     "chars": 0
+    }
+   }
+  },
+  {
+   "seq": 11770,
+   "event": "question.created",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "question": "question_70b532a17b4d4b7e8566"
+  },
+  {
+   "seq": 11771,
+   "event": "tool.completed",
+   "task": "task_ae24a9a4dcba4df2b355",
+   "tool": "ask_researcher",
+   "arguments": {}
+  },
+  {
+   "seq": 11773,
+   "event": "task.waiting",
+   "task": "task_ae24a9a4dcba4df2b355"
+  },
+  {
+   "seq": 11798,
+   "event": "task.started",
+   "task": "task_afb7232fc127448492a0"
+  },
+  {
+   "seq": 11803,
+   "event": "tool.started",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "update_research_plan",
+   "arguments": {
+    "version": 3,
+    "current_deliverable": {
+     "chars": 12
+    },
+    "done_when": {
+     "chars": 26
+    },
+    "next_action": {
+     "chars": 46
+    },
+    "focus": {
+     "chars": 9
+    },
+    "change_reason": {
+     "chars": 23
+    },
+    "required_outputs": [
+     "generation",
+     "evaluation"
+    ],
+    "work_items": {
+     "items": 3
+    }
+   },
+   "refused": true
+  },
+  {
+   "seq": 11804,
+   "event": "tool.failed",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 11814,
+   "event": "tool.started",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "update_research_plan",
+   "arguments": {
+    "version": 2,
+    "objective": {
+     "chars": 31
+    },
+    "constraints": {
+     "items": 2
+    },
+    "current_deliverable": {
+     "chars": 12
+    },
+    "done_when": {
+     "chars": 26
+    },
+    "next_action": {
+     "chars": 46
+    },
+    "focus": {
+     "chars": 9
+    },
+    "change_reason": {
+     "chars": 23
+    },
+    "required_outputs": [
+     "generation",
+     "evaluation"
+    ],
+    "input_needs": {
+     "items": 1
+    },
+    "work_items": {
+     "items": 3
+    },
+    "assumptions": {
+     "items": 2
+    },
+    "deferred_questions": {
+     "items": 1
+    },
+    "open_questions": {
+     "items": 1
+    }
+   }
+  },
+  {
+   "seq": 11815,
+   "event": "research.updated",
+   "task": "task_afb7232fc127448492a0",
+   "kind": "plan"
+  },
+  {
+   "seq": 11816,
+   "event": "tool.completed",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 11820,
+   "event": "tool.started",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "prepare_candidates",
+   "arguments": {
+    "count": 16,
+    "min_length": 12,
+    "max_length": 20,
+    "research_context": {
+     "chars": 286
+    },
+    "constraints": {
+     "keys": [
+      "charge_bin",
+      "cys_bin",
+      "hydrophobicity_bin",
+      "target_context"
+     ]
+    },
+    "environment": {
+     "keys": [
+      "matrix",
+      "salt_context"
+     ]
+    },
+    "batch_size": 16
+   },
+   "refused": true
+  },
+  {
+   "seq": 11821,
+   "event": "tool.failed",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "prepare_candidates",
+   "arguments": {}
+  },
+  {
+   "seq": 11826,
+   "event": "tool.started",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "prepare_candidates",
+   "arguments": {
+    "count": 16,
+    "min_length": 12,
+    "max_length": 20,
+    "research_context": {
+     "chars": 286
+    },
+    "constraints": {
+     "keys": [
+      "charge_bin",
+      "cys_bin",
+      "hydrophobicity_bin",
+      "target_context"
+     ]
+    },
+    "environment": {
+     "keys": [
+      "matrix",
+      "salt_context"
+     ]
+    }
+   },
+   "refused": true
+  },
+  {
+   "seq": 11827,
+   "event": "tool.failed",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "prepare_candidates",
+   "arguments": {}
+  },
+  {
+   "seq": 11837,
+   "event": "tool.started",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "ask_researcher",
+   "arguments": {
+    "question_kind": "clarification",
+    "input_id": "design_brief_pa",
+    "design_brief": {
+     "keys": [
+      "batch_size",
+      "deliverables",
+      "generator_constraints",
+      "length_range",
+      "post_generation_checks"
+     ]
+    },
+    "decision_context": {
+     "chars": 326
+    },
+    "question": {
+     "chars": 22
+    }
+   },
+   "refused": true
+  },
+  {
+   "seq": 11838,
+   "event": "tool.failed",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "ask_researcher",
+   "arguments": {}
+  },
+  {
+   "seq": 11842,
+   "event": "tool.started",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "prepare_candidates",
+   "arguments": {
+    "count": 16,
+    "min_length": 12,
+    "max_length": 20,
+    "research_context": {
+     "chars": 289
+    },
+    "constraints": {
+     "keys": [
+      "charge_bin",
+      "cys_bin",
+      "hydrophobicity_bin",
+      "target_context"
+     ]
+    },
+    "environment": {
+     "keys": [
+      "matrix",
+      "salt_context"
+     ]
+    }
+   },
+   "refused": true
+  },
+  {
+   "seq": 11843,
+   "event": "tool.failed",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "prepare_candidates",
+   "arguments": {}
+  },
+  {
+   "seq": 11850,
+   "event": "tool.started",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "ask_researcher",
+   "arguments": {
+    "question_kind": "clarification",
+    "design_brief": {
+     "keys": [
+      "batch_size",
+      "deliverables",
+      "generator_constraints",
+      "length_range",
+      "post_generation_checks"
+     ]
+    },
+    "decision_context": {
+     "chars": 86
+    },
+    "question": {
+     "chars": 18
+    }
+   },
+   "refused": true
+  },
+  {
+   "seq": 11851,
+   "event": "tool.failed",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "ask_researcher",
+   "arguments": {}
+  },
+  {
+   "seq": 11855,
+   "event": "tool.started",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "ask_researcher",
+   "arguments": {
+    "question_kind": "clarification",
+    "design_brief": {
+     "keys": [
+      "batch_size",
+      "deliverables",
+      "generator_constraints",
+      "length_range",
+      "post_generation_checks"
+     ]
+    },
+    "decision_context": {
+     "chars": 68
+    },
+    "question": {
+     "chars": 16
+    },
+    "why_it_matters": {
+     "chars": 33
+    }
+   },
+   "refused": true
+  },
+  {
+   "seq": 11856,
+   "event": "tool.failed",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "ask_researcher",
+   "arguments": {}
+  },
+  {
+   "seq": 11860,
+   "event": "tool.started",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "search_evidence",
+   "arguments": {
+    "collection": "knowledge",
+    "query": {
+     "chars": 95
+    },
+    "limit": 5,
+    "retrieval_mode": {
+     "chars": 6
+    },
+    "document_type": {
+     "chars": 5
+    }
+   }
+  },
+  {
+   "seq": 11861,
+   "event": "tool.started",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "search_evidence",
+   "arguments": {
+    "collection": "knowledge",
+    "query": {
+     "chars": 92
+    },
+    "limit": 5,
+    "retrieval_mode": {
+     "chars": 6
+    },
+    "document_type": {
+     "chars": 5
+    }
+   }
+  },
+  {
+   "seq": 11863,
+   "event": "tool.completed",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "search_evidence",
+   "arguments": {}
+  },
+  {
+   "seq": 11865,
+   "event": "tool.completed",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "search_evidence",
+   "arguments": {}
+  },
+  {
+   "seq": 11870,
+   "event": "tool.started",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_05526a43bb47",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 11871,
+   "event": "tool.started",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_0f3967d02c27",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 11872,
+   "event": "tool.started",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_f2380ab4220f",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 11875,
+   "event": "tool.completed",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 11877,
+   "event": "tool.completed",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 11878,
+   "event": "tool.completed",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 11895,
+   "event": "tool.started",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "create_document",
+   "arguments": {
+    "title": {
+     "chars": 21
+    },
+    "content": {
+     "chars": 926
+    }
+   }
+  },
+  {
+   "seq": 11910,
+   "event": "document.delivery",
+   "task": "task_afb7232fc127448492a0",
+   "delivery_kind": "",
+   "status": "pending"
+  },
+  {
+   "seq": 11913,
+   "event": "document.delivery",
+   "task": "task_afb7232fc127448492a0",
+   "delivery_kind": "document",
+   "status": "saved"
+  },
+  {
+   "seq": 11914,
+   "event": "tool.completed",
+   "task": "task_afb7232fc127448492a0",
+   "tool": "create_document",
+   "arguments": {}
+  }
+ ]
+}

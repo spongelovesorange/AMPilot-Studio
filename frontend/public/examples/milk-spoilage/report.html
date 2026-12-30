@@ -1,0 +1,894 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bench handoff: three exploratory peptides for chilled whole-milk spoilage control</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eeedf3;color:#292735;font:15px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}main{max-width:1040px;margin:40px auto;background:white;padding:60px 72px;box-shadow:0 12px 60px #29273512}header{display:flex;align-items:center;gap:12px;border-bottom:1px solid #e4dfed;padding-bottom:26px;color:#7160ca;font-size:22px;font-weight:650}header img{width:44px;height:44px}header small{margin-left:auto;font-size:11px;color:#777185;font-weight:400}h1{font-size:36px;line-height:1.22;letter-spacing:-1px;margin:34px 0 18px}h2{font-size:22px;line-height:1.4;margin:40px 0 15px;padding-top:22px;border-top:1px solid #e8e4ef;break-after:avoid}h3{font-size:17px;break-after:avoid}p{margin:12px 0;overflow-wrap:anywhere}li{overflow-wrap:anywhere}a{color:#6551b6;text-decoration:none;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:12px;line-height:1.65;margin:22px 0}th{background:#f4f1fa;text-align:left;color:#534675}td,th{padding:10px 12px;border-bottom:1px solid #e8e4ef;vertical-align:top}tr{break-inside:avoid}blockquote{margin:22px 0;border-left:3px solid #8f7ace;padding:6px 20px;background:#faf8ff}main>p>img{width:100%;height:auto;margin:16px 0}pre{white-space:pre-wrap;background:#f5f3f8;padding:20px;overflow-wrap:anywhere}footer{margin-top:40px;padding-top:16px;border-top:1px solid #e4dfed;font-size:11px;color:#797286}.export-note{text-align:center;padding:20px;color:#777;font-size:12px}@page{size:A4;margin:17mm}@media print{body{background:white;font-size:11px}main{margin:0;padding:0;box-shadow:none;max-width:none}h1{font-size:28px}h2{font-size:18px}table{font-size:9px}main>p>img{max-height:165mm;object-fit:contain;break-inside:avoid}.export-note{display:none}a{color:inherit}}@media(max-width:650px){main{padding:25px;margin:0}h1{font-size:29px}table{display:block;overflow:auto}header small{max-width:150px;text-align:right}}
+.report-contents{margin:28px 0;padding:20px 0;border-top:1px solid #e8e4ef;border-bottom:1px solid #e8e4ef;font-size:13px}.report-contents strong{font-size:12px;color:#655d74}.report-contents ol{columns:2;column-gap:35px;padding-left:20px;margin:12px 0 0}.report-contents li{break-inside:avoid;padding:3px 0}.report-contents li>a{display:inline-block}.report-contents ol ol{columns:1}h2[id]{scroll-margin-top:24px}@media(max-width:650px){.report-contents ol{columns:1}}@media print{.report-contents{break-inside:avoid;font-size:10px}}
+</style><div class="export-note">A self-contained research document · Use your browser’s Print → Save as PDF to share a PDF.</div><main><header><img alt="AMPilot astronaut" src="data:image/png;base64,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">AMPilot<small>RESEARCH DESIGN · VERSION 1</small></header><h1>Bench handoff: three exploratory peptides for chilled whole-milk spoilage control</h1>
+<p><em>Research design draft · proposed work, not experimental validation. Editable with the researcher.</em></p>
+<nav class="report-contents" aria-label="Document contents"><strong>In this report</strong><ol><li><a href="#report-section-1">1. Objective, constraints and status</a></li><li><a href="#report-section-2">2. Design rationale</a></li><li><a href="#report-section-3">3. Existing generation and constraint checks</a></li><li><a href="#report-section-4">4. Selected-candidate characterisation</a></li><li><a href="#report-section-5">5. Selection and grounds</a></li><li><a href="#report-section-6">6. Production and incoming-material handoff</a></li><li><a href="#report-section-7">7. Formulation evidence and deferred alternatives</a></li><li><a href="#report-section-8">8. Proposed assay plan and interpretation rules</a></li><li><a href="#report-section-9">9. What would change the conclusion, limitations and open items</a></li><li><a href="#report-section-10">Research handoff · review status</a><ol><li><a href="#report-section-11">Proposed comparison 1 · Can each peptide be identified and quantitatively recovered from the intended milk?</a></li><li><a href="#report-section-12">Proposed comparison 2 · Does direct addition suppress the target spoilage organism in pasteurised whole milk at 4 °C?</a></li><li><a href="#report-section-13">Proposed comparison 3 · If activity changes in milk, what explanations can the available measurements distinguish?</a></li></ol></li><li><a href="#report-section-14">Testing conditions · where routine susceptibility testing differs</a></li><li><a href="#report-section-15">Chemical synthesis handoff · proposed</a></li><li><a href="#report-section-16">Production route and order form</a><ol><li><a href="#report-section-17">What molecule is this</a></li><li><a href="#report-section-18">What goes on the order</a></li><li><a href="#report-section-19">The day it arrives, before the first plate</a></li></ol></li><li><a href="#report-section-20">Appendix · saved records</a><ol><li><a href="#report-section-21">Candidate review choices</a></li><li><a href="#report-section-22">Focused candidate evidence · saved results</a></li><li><a href="#report-section-23">Candidate properties · calculated</a></li><li><a href="#report-section-24">Multi-axis comparison</a></li><li><a href="#report-section-25">Predicted selectivity margin</a></li><li><a href="#report-section-26">Reference peptide · published measurements</a></li><li><a href="#report-section-27">Dose feasibility and in-vivo liabilities · computed</a></li><li><a href="#report-section-28">Researcher decision record</a></li><li><a href="#report-section-29">Open questions</a></li><li><a href="#report-section-30">Source notes</a></li><li><a href="#report-section-31">Analysis provenance</a></li></ol></li><li><a href="#report-section-32">Document review record</a></li></ol></nav><h2 id="report-section-1">1. Objective, constraints and status</h2>
+<p>Evaluate researcher-selected AMP-fab578-003, AMP-fab578-007 and AMP-fab578-012 for exploratory control of Pseudomonas fluorescens in pasteurised whole milk, with peptide added after pasteurisation and storage at 4 °C. Preserve the existing batch and evaluation: no regeneration or reevaluation. The approved sequence gates were 12–24 residues, formal K+R−D−E charge +3 to +7, no cysteine and free termini. Round one uses unmodified all-L peptides made by chemical synthesis and direct addition, explicitly chosen in msg_39d690b5cf774dc8b6a3. HPLC and LC-MS access was confirmed in msg_406d84b5568c48d2a7be. Strain accession, dose range, stock vehicle, volumes, endpoint times and quantitative success threshold remain unset. This document completes the requested planning packet, not experimental validation or authorisation for consumption.</p>
+<h2 id="report-section-2">2. Design rationale</h2>
+<p>The initial target is a bounded spoilage model, not all milk-spoilage organisms. The approved length and charge windows are exploratory choices; neither defines an active or safe peptide. Cysteine exclusion avoids an unresolved disulfide-folding variable. Direct addition keeps the first comparison focused on free-peptide performance before adding carrier effects. The chemical and microbiological measurements answer different questions: intact peptide can be recoverable without remaining biologically accessible or active. HPLC/LC-MS access makes those comparisons possible but does not itself validate extraction or quantification.</p>
+<h2 id="report-section-3">3. Existing generation and constraint checks</h2>
+<p>The existing local TC-SRF run returned exactly 16 candidates. Enforced requirements were the approved 12–24-residue length window, formal charge +3 to +7 and cysteine exclusion; the proposed molecular form had free termini. Coarse conditioning requested a Gram-negative target, positive charge and medium hydrophobicity; these hints are not activity constraints. Independent sequence checking found 16/16 admissible; actual lengths were 12–21 residues. The previously displayed generic 7/16 charge screen used pH-dependent charge rather than formal sequence charge and must not be interpreted as nine violations. No new screen or evaluation was run for this report. Whole-milk activity, low toxicity, stability, sensory effects and food-use suitability were never established by generation.</p>
+<h2 id="report-section-4">4. Selected-candidate characterisation</h2>
+<p>The table uses saved sequence-derived or calculated values, not biological measurements. Hydrophobic fraction counts AVILMFWYC. Hydrophobic moment assumes an alpha helix and is not a measured fold.</p>
+<table>
+<thead>
+<tr>
+<th>Candidate</th>
+<th>Length (aa)</th>
+<th>Formal charge</th>
+<th>Calculated charge, pH 7</th>
+<th>Hydrophobic fraction</th>
+<th>GRAVY</th>
+<th>Helical hydrophobic moment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AMP-fab578-003</td>
+<td>12</td>
+<td>+5</td>
+<td>+4.7551</td>
+<td>41.67%</td>
+<td>−0.1583</td>
+<td>0.8284</td>
+</tr>
+<tr>
+<td>AMP-fab578-007</td>
+<td>19</td>
+<td>+5</td>
+<td>+4.7552</td>
+<td>47.37%</td>
+<td>−0.1053</td>
+<td>0.4376</td>
+</tr>
+<tr>
+<td>AMP-fab578-012</td>
+<td>12</td>
+<td>+4</td>
+<td>+3.7561</td>
+<td>50.00%</td>
+<td>0.1500</td>
+<td>0.5528</td>
+</tr>
+</tbody>
+</table>
+<p>All three have calculated A280 extinction coefficient zero: A280 cannot quantify these stocks. Use documented measured peptide content and calibrated quantitative analysis; LC-MS identity alone is not a concentration measurement. Neutral average / monoisotopic masses, respectively, are 003: 1296.68778 / 1295.901677 Da; 007: 2034.53188 / 2033.308866 Da; 012: 1344.68752 / 1343.865291 Da. These exclude adducts and counterions and assume the stated free termini.</p>
+<p>Structure-associated fractions, aggregation and solubility descriptors are hypotheses, not measured structures or handling behaviour. Aggregation descriptors are 0.3417, 0.4474 and 0.3417 for 003, 007 and 012. Chemical review flags are none recorded for 003, deamidation plus Asp isomerisation for 007, and deamidation for 012; absence of a flag does not establish stability. Saved trypsin-like site counts are 5, 5 and 4; those generic counts do not establish persistence in chilled milk. Saved neighbours number 3, 2 and 3 with nearest identities 58.33%, 45% and 50%; their measurements are not transferred to these candidates.</p>
+<p>Endpoint outputs remain exploratory. Predicted haemolysis at 50/100 µM is 13.52/14.12% for 003, 20.38/20.38% for 007 and 20.58/20.58% for 012; these are model outputs, not measured percentages. The percent model's held-out Spearman correlation is 0.402, R² 0.1514, and MAE 22.26 percentage points, so absolute percentages cannot certify safety. The saved legacy HC50/MIC and IC50/MIC ratios are respectively 26.970/2.501, 5.008/1.210 and 10.413/1.137; they answer different assay questions and are not measured safety margins. They were not derived from the percent-haemolysis model. Gram-negative MIC, legacy HC50 and IC50 models have held-out Spearman correlations 0.5108, 0.4335 and 0.3917, but R² only 0.0579, 0.0982 and −0.138. No endpoint has passed the saved production-readiness gate; no milk- or 4 °C-specific efficacy/safety ranking is made.</p>
+<h2 id="report-section-5">5. Selection and grounds</h2>
+<p>The three candidates remain selected because the researcher explicitly chose them in msg_dd8d11f4234748cc9abd, not because a predicted endpoint identified a winner. The 19-residue 007 contrasts with two 12-residue molecules; 003 and 012 also differ in charge, composition and calculated hydrophobic organisation. Multiple properties vary simultaneously, so this panel cannot assign an outcome causally to charge, length or hydropathy alone. All other candidates remain outside this round's panel by scope, not rejected as inactive or unsafe. Identity failure, inadequate quantitative recovery, lack of reproducible milk activity or measured safety concerns would justify revising the panel. Verified sequences are available in the selected-candidate table.</p>
+<h2 id="report-section-6">6. Production and incoming-material handoff</h2>
+<p>Round one uses chemical synthesis, as explicitly chosen by the researcher. These cysteine-free 12–19-residue linear peptides do not require a recombinant fusion, cleavage step or plasmid; no DNA construct is included or implied. Supply the verified sequence file and explicitly request all-L chemistry, free N terminus and free C-terminal carboxyl group. Retain lot-specific chromatography and mass spectra, terminal-form documentation, counterion information, measured peptide content and water information. Chromatographic area purity is not the mass fraction of active peptide in a weighed powder. The earlier production form was planning, not a purchase; its 128 µg/mL ceiling, three replicate sets and theoretical content-based stock volumes were illustrative and are not adopted assay settings. Before ordering, resolve actual material demand and the vendor's content definition so purity is not double-counted in concentration correction. On receipt, reconcile vial label, certificate, intact identity and quantitative concentration before biological interpretation. All three lack an A280 concentration check.</p>
+<h2 id="report-section-7">7. Formulation evidence and deferred alternatives</h2>
+<p>Direct addition is the adopted baseline; liposomes and pectin/alginate gels are deferred. A primary-study abstract in UHT fluid milk reports that entrapping nisin did not improve inhibition of Listeria monocytogenes Scott A relative to free nisin at the study's 5 or 20 °C conditions. This argues against assuming encapsulation is beneficial, but it is not a test of these linear candidates, P. fluorescens, pasteurised whole milk or 4 °C storage. <a href="https://pubmed.ncbi.nlm.nih.gov/26783171/">Free versus liposome-entrapped nisin</a>. Full preparation methods were not verified. The linked formulation review preserves broader analogies; its generic exposure rankings and unrelated dressing guidance are not evidence of candidate milk performance. Reopen a carrier comparison only after measured activity and recovery identify a concrete question that a carrier comparison can resolve.</p>
+<h2 id="report-section-8">8. Proposed assay plan and interpretation rules</h2>
+<p>Proposed workflow: <strong>lot identity and content → milk analytical recovery checks → paired viable counts and intact-peptide measurements → blinded interpretation → candidate/carrier reconsideration</strong>. This is a planning sequence, not evidence that any step succeeded.</p>
+<p><strong>Experimental unit and repeats.</strong> Use independently prepared milk test units within independent runs; repeated plates, wells, injections or readings from one preparation are technical repeats, not additional biological n. A practical pilot proposal is three independent runs, with all three peptides and matched controls represented within each run. This is a new planning recommendation, not an adopted powered design. Record milk lot and composition, preparation day, peptide lot, container, measured stock concentration and temperature history. Treat run or milk lot as a block; report individual run results and uncertainty rather than pooled technical replicates alone.</p>
+<p><strong>Core preservation comparison.</strong> Compare each selected peptide with vehicle-matched and untreated milk at the researcher-specified 4 °C. Primary measurement is the viable-count trajectory, in log10 CFU/mL, using the lab's approved strain-specific enumeration SOP. Include background milk without added target, recovery controls and validated antimicrobial carryover controls so continued inhibition during enumeration does not masquerade as killing in milk. Peptide-only/matrix blanks are needed for any optical secondary readout; milk turbidity cannot stand in for viable counts. A laboratory-validated positive assay control must be identified before execution; no published peptide is nominated or assumed active here. A scrambled sequence is not required and has not been generated.</p>
+<p><strong>Analytical comparison.</strong> For each peptide establish matrix-matched calibration, blank-milk interference, pre-extraction versus post-extraction spike recovery, ion-suppression/enhancement checks, carryover and quantitative limits. Use HPLC for chromatographic behaviour and LC-MS for compatible intact identity and calibrated concentration. An intact-mass match alone cannot resolve all isomers or establish all-L stereochemistry. Validate sample handling and storage. Matched microbiology and chemistry samples must share exposure history. Call the result 'extractable intact peptide' unless fractionation and recovery establish an accessible fraction; do not label total recovery as free or active peptide.</p>
+<p><strong>Interpretation fixed before viewing results.</strong> Advance only when assay controls and analytical acceptance checks pass and a predeclared, practically relevant suppression relative to vehicle is reproducible across independent runs. The minimum effect, primary time point and uncertainty rule must be specified locally before unblinding. Without them, report estimates and uncertainty, not a pass/fail. Report values below the viable-count or analytical quantification limits as censored bounds, not zero. If controls fail, repeat or repair the method rather than rank candidates.</p>
+<p><strong>Schedule and readiness.</strong> First reconcile lots and content; then qualify extraction and analytical readouts; then run the paired milk pilot; finally review results against predeclared criteria. Calendar dates depend on synthesis lead time and method qualification. Concentrations, top dose, sample volume, vehicle, strain accession, starting population, storage sampling days and enumeration details remain explicit protocol fields for local sign-off. No MIC determination is specified in this packet: a future broth MIC arm requires its own recorded method, medium, inoculum and reading time and must not be called a milk shelf-life result.</p>
+<h2 id="report-section-9">9. What would change the conclusion, limitations and open items</h2>
+<p>A reduction in viable counts alongside valid carryover controls supports preservation feasibility, not necessarily a killing mechanism. Recoverable intact peptide with weak activity leaves binding, inaccessible exposure, antagonism and assay effects in play. Lower intact recovery alone cannot distinguish extraction failure, adsorption, fat partitioning or degradation; validated recovery, fractionation or fragment evidence is needed. These observations—not a generic charge or exposure score—would determine whether to investigate a carrier or redesign a molecule.</p>
+<p>This is the completed computational and literature-based bench-planning deliverable. It is not a signed execution protocol: the operational fields identified above remain unresolved. There are no measured candidate efficacy, safety or sensory results. Laboratory access is confirmed, but quantitative methods are not yet qualified. No human/animal testing, tasting, consumption, food addition for sale or regulatory suitability is authorised. No order has been placed. A separate safety and food-regulatory assessment is required before any food-use claim. The researcher retains the selected panel and can revise it after measured findings; the present report does not certify the peptides.</p>
+<h2 id="report-section-10">Research handoff · review status</h2>
+<p>This is a proposed review packet, not an experimentally validated design or approved protocol.</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Record status</th>
+<th>Responsible role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>candidate_scope</td>
+<td>recorded</td>
+<td>researcher</td>
+</tr>
+<tr>
+<td>candidate_identity</td>
+<td>recorded</td>
+<td>software</td>
+</tr>
+<tr>
+<td>predictive_evidence</td>
+<td>open</td>
+<td>software</td>
+</tr>
+<tr>
+<td>molecular_form</td>
+<td>recorded</td>
+<td>researcher</td>
+</tr>
+<tr>
+<td>production_route</td>
+<td>recorded</td>
+<td>researcher</td>
+</tr>
+<tr>
+<td>formulation</td>
+<td>recorded</td>
+<td>researcher</td>
+</tr>
+<tr>
+<td>experiment_brief</td>
+<td>recorded</td>
+<td>researcher</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Purpose：</strong> Research-use feasibility comparison for spoilage control in pasteurised whole milk at 4 °C; a reviewable bench-planning packet, not a signed executable SOP or food-use approval.</p>
+<p><strong>Candidates：</strong> AMP-fab578-003, AMP-fab578-007, AMP-fab578-012</p>
+<p><strong>Proposed molecular form：</strong> Researcher-chosen unmodified linear all-L peptides with free N and C termini, zero cysteine. Counterion, water content, measured peptide content and lot purity must be documented; free termini do not imply a counterion-free powder.</p>
+<p><strong>Proposed formulation/comparison：</strong> Researcher-chosen direct addition after pasteurisation into whole milk stored at 4 °C; no carrier in round one. Liposomes and gels remain deferred comparisons, not selected routes.</p>
+<h3 id="report-section-11">Proposed comparison 1 · Can each peptide be identified and quantitatively recovered from the intended milk?</h3>
+<ul>
+<li>Comparison：Each selected peptide lot versus its recorded product identity and quantitative reference; extracted milk spikes versus solvent standards and post-extraction spikes.</li>
+<li>Controls：Solvent blank; Blank-milk extract; Pre-extraction spike; Post-extraction spike; Analytical carryover blank; Independent calibration and check samples</li>
+<li>Readout：HPLC chromatographic profile; LC-MS intact molecular identity; calibrated intact-peptide concentration and extraction recovery.</li>
+<li>Decision criteria and interpretation：Identity and quantification must be defensible before activity comparisons. Low signal may reflect extraction loss or ion suppression, not degradation. Extractable intact amount is not automatically the biologically accessible fraction.</li>
+<li>Conditions to confirm：Validated extraction and chromatographic method; Calibration material and measured peptide content; Mass accuracy and identity acceptance criteria; Recovery, precision, matrix-effect and quantification-limit acceptance criteria</li>
+</ul>
+<h3 id="report-section-12">Proposed comparison 2 · Does direct addition suppress the target spoilage organism in pasteurised whole milk at 4 °C?</h3>
+<ul>
+<li>Comparison：Separate whole-milk preparations receiving 003, 007 or 012 versus matched vehicle and untreated controls at 4 °C, with matched analytical samples.</li>
+<li>Controls：Untreated milk with target organism; Vehicle-matched milk with target organism; Milk background without added target organism; Peptide-only matrix blanks for optical interference; Validated recovery and antimicrobial carryover controls; Laboratory-validated positive assay control, identity to be specified before execution</li>
+<li>Readout：Viable-count trajectory in log10 CFU/mL, paired with calibrated intact-peptide recovery and recorded milk pH/physical appearance.</li>
+<li>Decision criteria and interpretation：Compare viable-count trajectories in log10 CFU/mL with the contemporaneous vehicle control. Reproducible suppression with valid controls supports feasibility, not food-use safety. Invalid carryover or recovery makes the activity comparison uninterpretable.</li>
+<li>Conditions to confirm：P. fluorescens strain accession and local approved handling SOP; Peptide concentration range and vehicle; Sample volume and container; Starting population and enumeration method; Storage sampling schedule and primary endpoint; Minimum practically relevant effect and statistical analysis</li>
+</ul>
+<h3 id="report-section-13">Proposed comparison 3 · If activity changes in milk, what explanations can the available measurements distinguish?</h3>
+<ul>
+<li>
+<p>Comparison：Activity and intact-peptide measurements before and after matrix exposure, with analytical and biological recovery checks; use a matrix-free activity comparator only under separately specified conditions.</p>
+</li>
+<li>
+<p>Controls：Matrix-matched untreated control; Fresh peptide reference within the same assay; Extraction blank; Spike recovery; Residual antimicrobial carryover check; Vehicle and optical/background controls</p>
+</li>
+<li>
+<p>Readout：Paired biological activity and calibrated intact-peptide concentration, with exploratory fragment observations reported separately.</p>
+</li>
+<li>
+<p>Decision criteria and interpretation：Decreased activity with intact peptide recovered leaves binding, inaccessible exposure and assay effects unresolved. Decreased intact recovery is compatible with extraction loss, adsorption, partitioning or degradation; it does not identify one mechanism. Fragment evidence and validated mass balance can narrow explanations.</p>
+</li>
+<li>
+<p>Conditions to confirm：Exposure and sampling times; Matrix-free comparator conditions; Validated fractionation if accessible exposure is to be claimed; Criteria for reassessing carriers</p>
+</li>
+<li>
+<p>Strain accession, assay concentrations, stock vehicle, sample volumes and storage sampling schedule remain unset. · researcher · Approve these in a local protocol before work begins; do not use the earlier budgeting examples as adopted conditions.</p>
+</li>
+<li>
+<p>Milk extraction, calibration and matrix effects are not yet validated. · wetlab · Establish and document analytical acceptance criteria and recovery before interpreting loss of peptide.</p>
+</li>
+<li>
+<p>Minimum practically relevant preservation effect and primary endpoint are not specified. · researcher · Predeclare endpoint, effect threshold and analysis before unblinding the comparison.</p>
+</li>
+<li>
+<p>New peptide safety, sensory compatibility and food-use suitability remain unestablished. · researcher · Keep samples research-only and define a separate safety/regulatory programme before any consumption or food-use claim.</p>
+</li>
+</ul>
+<h2 id="report-section-14">Testing conditions · where routine susceptibility testing differs</h2>
+<p>9 places where routine susceptibility testing gives a cationic peptide the wrong answer. Each row says what the routine method does, what to do instead, and how far off the number is if nothing changes.</p>
+<p>These conditions are right for a cationic peptide and they are not CLSI or EUCAST. A number read this way cannot be compared with a clinical breakpoint, or with most published MICs, which are measured in cation-adjusted Mueller-Hinton at 100% inhibition. If you will need that comparison -- for a reviewer, a collaborator, or a clinical microbiologist -- run a second plate under CLSI conditions alongside this one and report both, rather than converting between them afterwards.</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Applies to</th>
+<th>Routine</th>
+<th>For a peptide</th>
+<th>Cost of leaving it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Disk diffusion</td>
+<td>determining an MIC or MBC</td>
+<td>Zone of inhibition on agar</td>
+<td>Do not use it. Use broth microdilution.</td>
+<td>Cationic peptide binds the anionic components of agar and is neutralised, so disk diffusion significantly under-estimates activity or masks it completely.</td>
+</tr>
+<tr>
+<td>Growth medium</td>
+<td>determining an MIC or MBC</td>
+<td>Mueller-Hinton broth (MHB)</td>
+<td>RPMI-1640, or MHB passed through an anion exchange column</td>
+<td>MHB carries 17.5 g/L casein acid hydrolysate whose anionic amino acids precipitate cationic peptides. MICs measured in standard MHB have come out 3 to &gt;20-fold higher than in the same broth after anion exchange.</td>
+</tr>
+<tr>
+<td>Endpoint</td>
+<td>determining an MIC or MBC</td>
+<td>MIC at 100% growth inhibition</td>
+<td>MIC50 — the concentration giving ≥50% reduction in growth</td>
+<td>The Hancock method uses MIC50 as the appropriate endpoint for peptides; demanding complete inhibition reads an active peptide as inactive.</td>
+</tr>
+<tr>
+<td>Bicarbonate</td>
+<td>determining an MIC or MBC</td>
+<td>Not added</td>
+<td>Supplement the broth with 25 mM (2.1 g/L)</td>
+<td>Human blood carries 24.90 ± 1.79 mM bicarbonate, and adding it enhanced the membrane-permeabilising activity of AMPs including LL-37 and α-defensin. Testing without it understates what happens physiologically.</td>
+</tr>
+<tr>
+<td>Strains tested</td>
+<td>any claim that a peptide works against a species</td>
+<td>One laboratory type strain, often unnamed in the write-up</td>
+<td>Name the strain with its collection number, and test several strains of the species plus clinical isolates before the number is called an MIC against that species. Run a reference peptide on the same plate.</td>
+<td>A number from one type strain is a number about that strain. Clinical isolates of the same species differ in surface charge, LPS modification and efflux, which is where cationic peptides lose activity, so a single-strain MIC can be the most flattering one in the species and there is no way to tell from the plate.</td>
+</tr>
+<tr>
+<td>Inoculum density</td>
+<td>any assay read out on live bacteria</td>
+<td>A fixed 5 × 10⁵ CFU/mL, treated as a detail</td>
+<td>Hold it constant, report it with every number, and read it at more than one density when comparing candidates</td>
+<td>The concentration needed to inhibit growth varies by more than 100-fold across initial cell density. The effect was significant for densities ABOVE the standard inoculum of 5 × 10⁵ cells/mL, while below it the active concentrations stayed essentially constant in the micromolar range -- so the thing to avoid is drifting above standard, not reducing below it. Two labs reporting different numbers for the same peptide may only be reporting different inocula.</td>
+</tr>
+<tr>
+<td>Labware and diluent</td>
+<td>any work that touches the peptide</td>
+<td>Polystyrene plates, plain buffer as diluent</td>
+<td>Polypropylene or Sigmacote-treated glass; dilute in 0.01% acetic acid with 0.2% bovine serum albumin; avoid cellulose acetate filters, whose negatively charged membrane absorbs peptide. Polysorbate-80 can enhance activity synergistically, so if it is used it has to be tested per peptide rather than assumed inert.</td>
+<td>At typical assay concentrations 90% or more of a cationic peptide can be lost to the walls of glass or polypropylene containers. The plate then holds less peptide than the label says and the MIC comes out high for a handling reason, not a biological one. The most cationic candidate here carries a net charge of about 6.8, so this row is doing more work for this batch than for a neutral peptide.</td>
+</tr>
+<tr>
+<td>Salt</td>
+<td>any activity measurement in matrix-like conditions</td>
+<td>One salt concentration, whatever the medium happens to contain</td>
+<td>A panel: 0, 75 and 150 mM NaCl</td>
+<td>Concentrations above 50 mM significantly reduce the efficacy of many cationic peptides, and salt sensitivity is peptide-specific within a family. A single point cannot tell a salt-tolerant candidate from a salt-sensitive one. Milk (mastitis, dairy) sits at about 63 mM, so include that point as well as the panel.</td>
+</tr>
+<tr>
+<td>pH</td>
+<td>any activity measurement in matrix-like conditions</td>
+<td>pH 7.2–7.4</td>
+<td>The pH of the site the peptide is for</td>
+<td>AMP activity is strongly pH-dependent: LL-37 killed 81% of C. albicans at pH 4.5 against 40% at pH 7.2. Sites differ widely -- skin 4.0-5.9, chronic wounds 7.15-8.9, phagosomes 5.0, infected urine up to 9.0 -- so a single physiological pH answers for none of them. Milk (mastitis, dairy) is at ~6.7; test there, not only at 7.4.</td>
+</tr>
+</tbody>
+</table>
+<p>These conditions come from the AMP susceptibility-testing standardization literature, not from results in this research.</p>
+<h2 id="report-section-15">Chemical synthesis handoff · proposed</h2>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NjAgNDg0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlByb3Bvc2VkIGNoZW1pY2FsIHN5bnRoZXNpcyBoYW5kb2ZmIHdvcmtmbG93Ij48cmVjdCB3aWR0aD0iOTYwIiBoZWlnaHQ9IjQ4NCIgcng9IjIwIiBmaWxsPSIjZmFmOWZkIi8+PHRleHQgeD0iMzYiIHk9IjQ0IiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjYiIGZpbGw9IiMyNDIzMzIiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+Q2hlbWljYWwgc3ludGhlc2lzIMK3IGhhbmRvZmY8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjcyIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM1NTU4NjYiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+UHJvcG9zZWQgd29ya2Zsb3cgwrcgbm8gc3ludGhlc2lzLCBzYWZldHkgb3IgcGVyZm9ybWFuY2UgZGVtb25zdHJhdGVkPC90ZXh0PjxyZWN0IHg9IjM2IiB5PSIxMDAiIHdpZHRoPSI0MjQiIGhlaWdodD0iMTE2IiByeD0iMTIiIGZpbGw9IiNlZWU5ZjUiLz48dGV4dCB4PSI1NiIgeT0iMTI3IiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM3MzU3OGEiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+MDE8L3RleHQ+PHRleHQgeD0iNTYiIHk9IjE1NSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMjQyMzMyIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkRlZmluZSB0aGUgbW9sZWN1bGU8L3RleHQ+PHRleHQgeD0iNTYiIHk9IjE3OSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmaWxsPSIjNTU1ODY2IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlNlcXVlbmNlLCB0ZXJtaW5pIGFuZCBtb2RpZmljYXRpb25zPC90ZXh0Pjx0ZXh0IHg9IjU2IiB5PSIxOTkiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzU1NTg2NiIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5LZWVwIGVhY2ggbW9sZWN1bGFyIGZvcm0gZXhwbGljaXQ8L3RleHQ+PHJlY3QgeD0iNTAwIiB5PSIxMDAiIHdpZHRoPSI0MjQiIGhlaWdodD0iMTE2IiByeD0iMTIiIGZpbGw9IiNlZWU5ZjUiLz48dGV4dCB4PSI1MjAiIHk9IjEyNyIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNzM1NzhhIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjAyPC90ZXh0Pjx0ZXh0IHg9IjUyMCIgeT0iMTU1IiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyNDIzMzIiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+QWdyZWUgdGhlIHN5bnRoZXNpczwvdGV4dD48dGV4dCB4PSI1MjAiIHk9IjE3OSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmaWxsPSIjNTU1ODY2IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlN1cHBsaWVyIHJvdXRlLCBhbW91bnQgYW5kIHNhbHQgZm9ybTwvdGV4dD48dGV4dCB4PSI1MjAiIHk9IjE5OSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNTU1ODY2IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkEgc3BlY2lmaWNhdGlvbiBpcyBub3QgYW4gZXhlY3V0ZWQgb3JkZXI8L3RleHQ+PHJlY3QgeD0iMzYiIHk9IjI0MCIgd2lkdGg9IjQyNCIgaGVpZ2h0PSIxMTYiIHJ4PSIxMiIgZmlsbD0iI2VlZTlmNSIvPjx0ZXh0IHg9IjU2IiB5PSIyNjciIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzczNTc4YSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij4wMzwvdGV4dD48dGV4dCB4PSI1NiIgeT0iMjk1IiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyNDIzMzIiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+UHVyaWZ5IGFuZCB2ZXJpZnk8L3RleHQ+PHRleHQgeD0iNTYiIHk9IjMxOSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmaWxsPSIjNTU1ODY2IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPklkZW50aXR5LCBwdXJpdHkgYW5kIG5ldCBwZXB0aWRlIGNvbnRlbnQ8L3RleHQ+PHRleHQgeD0iNTYiIHk9IjMzOSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNTU1ODY2IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlJldmlldyB0aGUgc3VwcGxpZXImI3gyNztzIGFuYWx5dGljYWwgZXZpZGVuY2U8L3RleHQ+PHJlY3QgeD0iNTAwIiB5PSIyNDAiIHdpZHRoPSI0MjQiIGhlaWdodD0iMTE2IiByeD0iMTIiIGZpbGw9IiNlZWU5ZjUiLz48dGV4dCB4PSI1MjAiIHk9IjI2NyIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNzM1NzhhIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPjA0PC90ZXh0Pjx0ZXh0IHg9IjUyMCIgeT0iMjk1IiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyNDIzMzIiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+UmVsZWFzZSBmb3IgcmVzZWFyY2g8L3RleHQ+PHRleHQgeD0iNTIwIiB5PSIzMTkiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzU1NTg2NiIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5Db25maXJtIGNvbmNlbnRyYXRpb24gYW5kIHN0b3JlZCBmb3JtPC90ZXh0Pjx0ZXh0IHg9IjUyMCIgeT0iMzM5IiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM1NTU4NjYiIGZvbnQtd2VpZ2h0PSI0MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+TWVhc3VyZSBhY3Rpdml0eSBpbiB0aGUgaW50ZW5kZWQgc2V0dGluZzwvdGV4dD48dGV4dCB4PSIzNiIgeT0iNDA2IiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM3MzU3OGEiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+U0VMRUNURUQgUEFSRU5UIFJFRkVSRU5DRVM8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjQzNCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjMjQyMzMyIiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkFNUC1mYWI1NzgtMDAzIMK3IEFNUC1mYWI1NzgtMDA3IMK3IEFNUC1mYWI1NzgtMDEyPC90ZXh0Pjx0ZXh0IHg9IjM2IiB5PSI0NjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzU1NTg2NiIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5Nb2RpZmllZCBvciB0ZXRoZXJlZCBmb3JtcyBuZWVkIHRoZWlyIG93biBpZGVudGl0aWVzIGFuZCB2ZXJpZmljYXRpb247IHRoaXMgaXMgbm90IGFuIGV4cGVyaW1lbnRhbCBwcm90b2NvbC48L3RleHQ+PC9zdmc+" alt="Chemical synthesis handoff"></p>
+<h2 id="report-section-16">Production route and order form</h2>
+<p><strong>Chemical synthesis</strong> · This is the route chosen in this research.</p>
+<p>10 fields on a synthesis order form, filled in for a first antibacterial screen. Two of them -- net peptide content and the certificate of analysis -- are usually not asked about and decide whether the MIC means anything.</p>
+<h3 id="report-section-17">What molecule is this</h3>
+<p>Decided before anything else: every charge, mass and pI reported for these candidates assumes the answer, and so does the resin the vendor starts on.</p>
+<table>
+<thead>
+<tr>
+<th>Form field</th>
+<th>What to enter</th>
+<th>Why</th>
+<th>Cost of the default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>N-terminal / C-terminal modification</td>
+<td>AMP-fab578-003: N free_n_terminus, C free_c_terminus; AMP-fab578-007: N free_n_terminus, C free_c_terminus; AMP-fab578-012: N free_n_terminus, C free_c_terminus</td>
+<td>Mass, charge and pI must describe the recorded molecular form. Amidation changes the mass and terminal charge; sequence-only activity models do not establish its effects.</td>
+<td>Capping is not a finishing touch: amidation raises net charge, and both amidation and acetylation change activity and protease resistance in a sequence-dependent direction. A change requires a matching molecular-form evaluation before ordering.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="report-section-18">What goes on the order</h3>
+<p>The first row is the one a vendor will not raise unprompted; the rest are the fields their form actually asks for.</p>
+<table>
+<thead>
+<tr>
+<th>Form field</th>
+<th>What to enter</th>
+<th>Why</th>
+<th>Cost of the default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Purity</td>
+<td>≥ 95 % by analytical RP-HPLC</td>
+<td>The standard grade for quantitative biological work; below it the remaining fraction is unidentified and can be active or toxic on its own.</td>
+<td>A crude or desalted peptide can give an MIC that belongs to a deletion sequence or a synthesis by-product rather than to the sequence you designed.</td>
+</tr>
+<tr>
+<td>Salt form / counter-ion</td>
+<td>Acetate salt, with TFA removed and the residual TFA QUANTIFIED on the certificate of analysis -- and the same salt form for every candidate in the comparison</td>
+<td>Peptides come off preparative HPLC as trifluoroacetate salts, and residual TFA has been reported to affect antimicrobial susceptibility and cytotoxicity readings. Acetate is the routine counter-ion for biological assays. Holding it constant matters just as much: counter-ion effects on activity are peptide-specific and do not follow a consistent pattern, so two candidates in different salt forms are not comparable to each other.</td>
+<td>A TFA salt can depress bacterial growth on its own, which reads as peptide activity. Mixed salt forms across a batch make a ranking that is partly a ranking of counter-ions. Note as well that acetate itself has been reported to contribute to hemolysis, so the salt form belongs in the methods section either way. On price: LifeTein's FAQ states that salt conversion incurs 20-30 % higher costs due to peptide loss during purification and additional reagents, in its own words -- a vendor price list, not a general fact. And the other side of it, in the vendors' own words: for most assays the peptide is diluted far enough that residual TFA causes no problem and removal is rarely necessary. Antimicrobial susceptibility is one of the reported exceptions, which is why it is specified here -- not a charge to add to every order.</td>
+</tr>
+<tr>
+<td>Net peptide content</td>
+<td>Request the measured net peptide content (amino-acid analysis) on the certificate of analysis -- do not accept gross weight alone</td>
+<td>Actual peptide = gross weight x net peptide content x HPLC purity. The rest is counter-ions and bound water. For a multiply charged cationic peptide delivered as a TFA salt the non-peptide fraction is measured at 25-40 % (Sikora et al. 2018, five AMPs), and TFA alone was measured at 33.3 +/- 0.8 % of the salt by HPLC-ELSD (Erckes et al. 2025) -- that paper also found synthetic peptides carry MORE TFA than their charge stoichiometry predicts, so arithmetic from the charge is an upper bound on the peptide fraction. GenScript's own service page states a wider range for TFA, 10-45 %, which is vendor documentation rather than a measurement; the 45 % end has no independent corroboration this audit could find.</td>
+<td>Weighing by gross mass overstates every concentration on the plate, so the MIC comes out lower than it is -- by up to about two-fold -- and nothing on the plate shows it. This is the most common way a first MIC is quietly wrong.</td>
+</tr>
+<tr>
+<td>Quantity</td>
+<td>About 6.7 mg gross per candidate -- 20.1 mg for 3 candidates</td>
+<td>Sized from the plate rather than from habit, and grossed up by the two factors the form does not ask about. The wells themselves only consume about 0.23 mg -- that figure is correct and it is NOT what to order, because you cannot accurately weigh a fraction of a milligram and you cannot pipette a stock you did not make. What has to be weighed and dissolved is what sets the order. Antibacterial MIC against 1 organism at 128 ug/mL (3.84 mg), each as a 10x stock of 1 mL x 3 replicate sets, divided by a net peptide content of 0.6 and a purity of 0.95. This figure does NOT cover: any organism beyond the 1 it is sized for -- each further one adds about 6.8 mg per candidate; a haemolysis arm (its plates run to a higher top concentration, about 200 ug/mL, which would add about 10.6 mg per candidate); a mammalian cytotoxicity arm -- no quantity is offered for it because this repository has no measured top concentration to size it from, so take that number from your own protocol and add it.</td>
+<td>Ordering the smallest listed quantity is the usual economy and the usual reason a repeat or a hemolysis control cannot be run without reordering, which costs far more than the extra milligrams.</td>
+</tr>
+<tr>
+<td>QC documents</td>
+<td>Certificate of analysis with the mass-spectrometry result and the analytical HPLC trace</td>
+<td>Mass spectrometry confirms it is the sequence you ordered; the HPLC trace shows what the stated purity is purity of.</td>
+<td>Without them an unexpected result cannot be separated into 'the peptide is inactive' and 'this is not the peptide I designed', and that question cannot be answered later from a vial of powder.</td>
+</tr>
+<tr>
+<td>Lead time, and whether this is a difficult synthesis</td>
+<td>Ask for the quoted lead time per candidate and whether any is flagged as a difficult synthesis before the order goes in, not after</td>
+<td>Routine synthesis of a short peptide is quoted at about 2-3 weeks; a difficult sequence or a high purification grade can run to about 6 weeks. On-resin aggregation is what makes a chain difficult to assemble, and it tracks COMPOSITION rather than order -- shuffling a sequence leaves it essentially unchanged -- with the beta-branched aliphatics (Ile, Val) and Ser/Thr promoting it while Phe, Tyr and Arg are among the residues that reduce it most. So the cationic, amphipathic character that makes an antimicrobial peptide work is not itself the synthetic liability; for an AMP the sequence-readable liabilities are aspartimide at Asp-X and racemisation at Cys and His, both listed separately on this form.</td>
+<td>A batch ordered on the assumption of three weeks, with one candidate quietly taking six, arrives split: the comparison is then run in two halves on different days, which is the one thing a within-batch comparison cannot absorb. Ask for the flag up front and either wait for the whole set or drop that candidate deliberately.</td>
+</tr>
+<tr>
+<td>Why gross weight is not a shared error across this batch</td>
+<td>Request a measured net peptide content for EACH candidate. Across this batch the theoretical peptide fraction spans 5.9 %, because every basic residue brings a counter-ion with it</td>
+<td>Counter-ion mass scales with charge, so the most cationic candidate has the least peptide per milligram. Weigh the batch by gross mass and that candidate is dosed lowest, so its MIC reads lowest -- and it wins the comparison partly on counter-ion mass. Antimicrobial-peptide design rewards net charge, so this bias points the same way as the prediction and will not look like an artefact. basic-site counts and molecular weights of this batch</td>
+<td>The candidate the model ranked first is the candidate most over-credited on the plate, so the wet-lab result appears to confirm the model for a reason that has nothing to do with the peptide.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="report-section-19">The day it arrives, before the first plate</h3>
+<p>What happens on the plate is a separate decision with its own card -- the assay conditions -- and is not restated here.</p>
+<table>
+<thead>
+<tr>
+<th>Form field</th>
+<th>What to enter</th>
+<th>Why</th>
+<th>Cost of the default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>How the concentration will be established</td>
+<td>3 of 3 of these sequences have no Trp and no Tyr, so A280 cannot be used on them at all. Ask for a measured net peptide content (quantitative amino-acid analysis) on the certificate, and state in the methods which basis the concentrations are on</td>
+<td>A280 needs an aromatic residue. Many antimicrobial peptides are Lys/Arg/Leu-rich with none, and a researcher who planned to verify the vial by absorbance finds that out after buying instrument time. Trp and Tyr counts per sequence</td>
+<td>Without a measured net peptide content and without A280, the only basis left is gross weight -- which is the error this form exists to prevent.</td>
+</tr>
+<tr>
+<td>Format and storage</td>
+<td>Lyophilised powder, shipped at ambient, stored at -20 °C desiccated; weigh and dissolve once, then freeze single-use aliquots</td>
+<td>A cationic peptide adsorbs to surfaces and is lost over repeated freeze-thaw, and every loss reads as reduced activity.</td>
+<td>A stock thawed for every plate drifts downward in concentration across the experiment, so later plates give higher MICs than earlier ones for no biological reason.</td>
+</tr>
+</tbody>
+</table>
+<p>The quantity is sized from the top assay concentration assuming a net peptide content of 0.6 and a purity of 0.95. Once the certificate arrives, three numbers follow from the measured value, not one: the quantity, the volume the vial is dissolved in, and the top well.</p>
+<p><strong>Acceptance checklist · LKKIIKAGKKLG</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ask for</th>
+<th>Bar</th>
+<th>This candidate</th>
+<th>Vendor's answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Analytical HPLC purity, with the trace</td>
+<td>&gt;= 95 %</td>
+<td></td>
+<td>[    ]</td>
+</tr>
+<tr>
+<td>Chiral purity, and no pre-activation during coupling</td>
+<td>&lt; 1.0 % D-isomer</td>
+<td></td>
+<td>[    ]</td>
+</tr>
+<tr>
+<td>MEASURED net peptide content by quantitative amino-acid analysis</td>
+<td>a measured number, not a nominal one</td>
+<td>theory says at most 78 % as the acetate; the stock volume above assumes that times 95 % purity</td>
+<td>[    ]</td>
+</tr>
+<tr>
+<td>Residual counter-ion QUANTIFIED on the certificate</td>
+<td>a number, by 19F NMR or HPLC-ELSD</td>
+<td></td>
+<td>[    ]</td>
+</tr>
+<tr>
+<td>Mass-spectrometry result, with the LC-MS trace</td>
+<td>matches the expected mass</td>
+<td>expected average mass 1296.69 Da</td>
+<td>[    ]</td>
+</tr>
+</tbody>
+</table>
+<p>The basis for each bar, and what taking the vendor's default costs, is on the chemical-synthesis design card in the interface.</p>
+<p><strong>Acceptance checklist · NIKALKDLGAIPVAKVKKK</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ask for</th>
+<th>Bar</th>
+<th>This candidate</th>
+<th>Vendor's answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Analytical HPLC purity, with the trace</td>
+<td>&gt;= 95 %</td>
+<td></td>
+<td>[    ]</td>
+</tr>
+<tr>
+<td>Chiral purity, and no pre-activation during coupling</td>
+<td>&lt; 1.0 % D-isomer</td>
+<td></td>
+<td>[    ]</td>
+</tr>
+<tr>
+<td>MEASURED net peptide content by quantitative amino-acid analysis</td>
+<td>a measured number, not a nominal one</td>
+<td>theory says at most 83 % as the acetate; the stock volume above assumes that times 95 % purity</td>
+<td>[    ]</td>
+</tr>
+<tr>
+<td>Residual counter-ion QUANTIFIED on the certificate</td>
+<td>a number, by 19F NMR or HPLC-ELSD</td>
+<td></td>
+<td>[    ]</td>
+</tr>
+<tr>
+<td>Mass-spectrometry result, with the LC-MS trace</td>
+<td>matches the expected mass</td>
+<td>expected average mass 2034.53 Da</td>
+<td>[    ]</td>
+</tr>
+</tbody>
+</table>
+<p>The basis for each bar, and what taking the vendor's default costs, is on the chemical-synthesis design card in the interface.</p>
+<p><strong>Acceptance checklist · LKGIFKNAVKKV</strong></p>
+<table>
+<thead>
+<tr>
+<th>Ask for</th>
+<th>Bar</th>
+<th>This candidate</th>
+<th>Vendor's answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Analytical HPLC purity, with the trace</td>
+<td>&gt;= 95 %</td>
+<td></td>
+<td>[    ]</td>
+</tr>
+<tr>
+<td>Chiral purity, and no pre-activation during coupling</td>
+<td>&lt; 1.0 % D-isomer</td>
+<td></td>
+<td>[    ]</td>
+</tr>
+<tr>
+<td>MEASURED net peptide content by quantitative amino-acid analysis</td>
+<td>a measured number, not a nominal one</td>
+<td>theory says at most 82 % as the acetate; the stock volume above assumes that times 95 % purity</td>
+<td>[    ]</td>
+</tr>
+<tr>
+<td>Residual counter-ion QUANTIFIED on the certificate</td>
+<td>a number, by 19F NMR or HPLC-ELSD</td>
+<td></td>
+<td>[    ]</td>
+</tr>
+<tr>
+<td>Mass-spectrometry result, with the LC-MS trace</td>
+<td>matches the expected mass</td>
+<td>expected average mass 1344.69 Da</td>
+<td>[    ]</td>
+</tr>
+</tbody>
+</table>
+<p>The basis for each bar, and what taking the vendor's default costs, is on the chemical-synthesis design card in the interface.</p>
+<hr>
+<h2 id="report-section-20">Appendix · saved records</h2>
+<p>Everything below is generated from saved results rather than written for this report: candidate tables, per-candidate evidence, the decision record, sources, sequence maps and provenance. The argument ends here.</p>
+<h3 id="report-section-21">Candidate review choices</h3>
+<p>Choices below are explicit report entries. Entries without a linked researcher decision remain proposals; missing entries are not inferred from conversation history.</p>
+<table>
+<thead>
+<tr>
+<th>Candidate</th>
+<th>Review choice</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AMP-fab578-003</td>
+<td>Selected · proposed</td>
+<td>Explicitly retained by the researcher in msg_dd8d11f4234748cc9abd. A 12-residue, formal-charge +5 composition contrast; not a model-ranked lead. Reconsider after verified identity, measured milk performance and safety evidence.</td>
+</tr>
+<tr>
+<td>AMP-fab578-007</td>
+<td>Selected · proposed</td>
+<td>Explicitly retained by the researcher in msg_dd8d11f4234748cc9abd. A 19-residue, formal-charge +5 comparison to the shorter selected molecules; multiple properties vary, so this cannot isolate a length effect. Reconsider after measured activity, recovery and safety.</td>
+</tr>
+<tr>
+<td>AMP-fab578-012</td>
+<td>Selected · proposed</td>
+<td>Explicitly retained by the researcher in msg_dd8d11f4234748cc9abd. A 12-residue, formal-charge +4 composition contrast. Inclusion is not evidence of lower toxicity or better milk performance; revise from measured results.</td>
+</tr>
+</tbody>
+</table>
+<p>The other 13 candidate(s) in this batch carry no review choice in this report: AMP-fab578-001, AMP-fab578-002, AMP-fab578-004, AMP-fab578-005, AMP-fab578-006, AMP-fab578-008, AMP-fab578-009, AMP-fab578-010, AMP-fab578-011, AMP-fab578-013, AMP-fab578-014, AMP-fab578-015, AMP-fab578-016. They were neither selected nor ruled out here.</p>
+<h3 id="report-section-22">Focused candidate evidence · saved results</h3>
+<table>
+<thead>
+<tr>
+<th>Candidate</th>
+<th>Predictive model results</th>
+<th>Risk signals / evidence gaps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AMP-fab578-003</td>
+<td>predicted MIC uM · mic_random_forest_baseline: 9.620 (exploratory baseline, validation incomplete); HC50 (µM) · hc50_random_forest_baseline: 282.549 (exploratory baseline, validation incomplete); IC50 (µM) · cytotoxicity_ic50_random_forest_baseline: 26.205 (exploratory baseline, validation incomplete); predicted percent hemolysis by concentration · hemolysis_percent_random_forest_baseline: at_25_uM: 13.520, at_50_uM: 13.520, at_100_uM: 14.120 (exploratory baseline, validation incomplete); predicted MIC uM · mic_gram_negative_random_forest_baseline: 10.477 (exploratory baseline, validation incomplete); HC50 (µM) · hemopi2_hc50_external: 281.050 (exploratory baseline, validation incomplete); AMP probability (Macrel) · macrel_amp_classifier_external: amp_probability: 0.901, is_amp: yes, amp_family: CLP, hemolytic_probability: 1.000, hemolysis_note: Macrel's own hemolysis call, a classification score and not an HC50. It is a second published opinion beside HemoPI2's concentration; neither converts into the other. (exploratory baseline, validation incomplete)</td>
+<td>Salt robustness remains an evidence gap.; Model disagreement is high for at least one safety-related task.; Measured hemolysis or cytotoxicity evidence is not attached to this candidate.; Salt-condition activity is not validated by this evaluation.; Formulation compatibility remains a context review, not performance evidence.; Resolve model disagreement with measured safety evidence before shortlist confidence is raised.</td>
+</tr>
+<tr>
+<td>AMP-fab578-007</td>
+<td>predicted MIC uM · mic_random_forest_baseline: 6.657 (exploratory baseline, validation incomplete); HC50 (µM) · hc50_random_forest_baseline: 70.285 (exploratory baseline, validation incomplete); IC50 (µM) · cytotoxicity_ic50_random_forest_baseline: 16.978 (exploratory baseline, validation incomplete); predicted percent hemolysis by concentration · hemolysis_percent_random_forest_baseline: at_25_uM: 20.380, at_50_uM: 20.380, at_100_uM: 20.380 (exploratory baseline, validation incomplete); predicted MIC uM · mic_gram_negative_random_forest_baseline: 14.035 (exploratory baseline, validation incomplete); HC50 (µM) · hemopi2_hc50_external: 161.380 (exploratory baseline, validation incomplete); AMP probability (Macrel) · macrel_amp_classifier_external: amp_probability: 0.406, is_amp: no, amp_family: CLP, hemolytic_probability: 0.683, hemolysis_note: Macrel's own hemolysis call, a classification score and not an HC50. It is a second published opinion beside HemoPI2's concentration; neither converts into the other. (exploratory baseline, validation incomplete)</td>
+<td>Salt robustness remains an evidence gap.; Model disagreement is high for at least one safety-related task.; Measured hemolysis or cytotoxicity evidence is not attached to this candidate.; Salt-condition activity is not validated by this evaluation.; Formulation compatibility remains a context review, not performance evidence.; Resolve model disagreement with measured safety evidence before shortlist confidence is raised.; Deamidation review (positions 1): Asn or Gln present.; Asp isomerization review (positions 7): Asp residues present.</td>
+</tr>
+<tr>
+<td>AMP-fab578-012</td>
+<td>predicted MIC uM · mic_random_forest_baseline: 14.403 (exploratory baseline, validation incomplete); HC50 (µM) · hc50_random_forest_baseline: 200.879 (exploratory baseline, validation incomplete); IC50 (µM) · cytotoxicity_ic50_random_forest_baseline: 21.937 (exploratory baseline, validation incomplete); predicted percent hemolysis by concentration · hemolysis_percent_random_forest_baseline: at_25_uM: 20.580, at_50_uM: 20.580, at_100_uM: 20.580 (exploratory baseline, validation incomplete); predicted MIC uM · mic_gram_negative_random_forest_baseline: 19.292 (exploratory baseline, validation incomplete); HC50 (µM) · hemopi2_hc50_external: 195.886 (exploratory baseline, validation incomplete); AMP probability (Macrel) · macrel_amp_classifier_external: amp_probability: 0.713, is_amp: yes, amp_family: CLP, hemolytic_probability: 0.960, hemolysis_note: Macrel's own hemolysis call, a classification score and not an HC50. It is a second published opinion beside HemoPI2's concentration; neither converts into the other. (exploratory baseline, validation incomplete)</td>
+<td>Salt robustness remains an evidence gap.; Model disagreement is high for at least one safety-related task.; Measured hemolysis or cytotoxicity evidence is not attached to this candidate.; Salt-condition activity is not validated by this evaluation.; Formulation compatibility remains a context review, not performance evidence.; Resolve model disagreement with measured safety evidence before shortlist confidence is raised.; Deamidation review (positions 7): Asn or Gln present.</td>
+</tr>
+</tbody>
+</table>
+<p>These are stored computational results and heuristics, not measurements or a validated ranking. The original generated sequences remain available in the attached candidate CSV; model-context redaction does not make the sequences missing.</p>
+<h3 id="report-section-23">Candidate properties · calculated</h3>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NjAgMzE0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkNhbGN1bGF0ZWQgY2FuZGlkYXRlIGNoYXJnZSBhbmQgbGVuZ3RoIGNvbXBhcmlzb24iPjxyZWN0IHdpZHRoPSI5NjAiIGhlaWdodD0iMzE0IiByeD0iMjAiIGZpbGw9IiNmYWY5ZmQiLz48dGV4dCB4PSIzNiIgeT0iNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZmlsbD0iIzI0MjMzMiIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5DYW5kaWRhdGUgcHJvcGVydHkgY29tcGFyaXNvbjwvdGV4dD48dGV4dCB4PSIzNiIgeT0iNjciIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzU1NTg2NiIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5DYWxjdWxhdGVkIGRlc2NyaXB0b3JzIMK3IG5vdCBhbnRpbWljcm9iaWFsIHBlcmZvcm1hbmNlPC90ZXh0Pjx0ZXh0IHg9IjM2IiB5PSIxMDMiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzU1NTg2NiIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5DYW5kaWRhdGU8L3RleHQ+PHRleHQgeD0iNDcwIiB5PSIxMDMiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzU1NTg2NiIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RXN0aW1hdGVkIG5ldCBjaGFyZ2U8L3RleHQ+PHRleHQgeD0iODYwIiB5PSIxMDMiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzU1NTg2NiIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UmVzaWR1ZXM8L3RleHQ+PHBhdGggZD0iTTI1NS4wMCAxMTcgVjI2MCIgc3Ryb2tlPSIjZThlM2YwIi8+PHRleHQgeD0iMjU1LjAiIHk9IjI3OCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1ODY2IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4tMS43PC90ZXh0PjxwYXRoIGQ9Ik0zNzUuMDAgMTE3IFYyNjAiIHN0cm9rZT0iI2U4ZTNmMCIvPjx0ZXh0IHg9IjM3NS4wIiB5PSIyNzgiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NTg2NiIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MC4xPC90ZXh0PjxwYXRoIGQ9Ik00OTUuMDAgMTE3IFYyNjAiIHN0cm9rZT0iI2U4ZTNmMCIvPjx0ZXh0IHg9IjQ5NS4wIiB5PSIyNzgiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NTg2NiIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MS45PC90ZXh0PjxwYXRoIGQ9Ik02MTUuMDAgMTE3IFYyNjAiIHN0cm9rZT0iI2U4ZTNmMCIvPjx0ZXh0IHg9IjYxNS4wIiB5PSIyNzgiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NTg2NiIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+My43PC90ZXh0PjxwYXRoIGQ9Ik03MzUuMDAgMTE3IFYyNjAiIHN0cm9rZT0iI2U4ZTNmMCIvPjx0ZXh0IHg9IjczNS4wIiB5PSIyNzgiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NTg2NiIgZm9udC13ZWlnaHQ9IjQwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NS40PC90ZXh0PjxwYXRoIGQ9Ik0zNjguNzEgMTE2IFYyNjAiIHN0cm9rZT0iI2FhYTBiZCIgc3Ryb2tlLWRhc2hhcnJheT0iMyA0Ii8+PHRleHQgeD0iMzYiIHk9IjE0MyIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmaWxsPSIjM2YzODRlIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkFNUC1mYWI1NzgtMDAzPC90ZXh0Pjx0ZXh0IHg9Ijg2MCIgeT0iMTQzIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMzZjM4NGUiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjEyPC90ZXh0Pjx0ZXh0IHg9IjM2IiB5PSIxNTgiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI5IiBmaWxsPSIjNTU1ODY2IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlNlbGVjdGVkIMK3IHByb3Bvc2VkPC90ZXh0PjxyZWN0IHg9IjM2OC43MSIgeT0iMTMxIiB3aWR0aD0iMzE5LjgzIiBoZWlnaHQ9IjE0IiByeD0iNSIgZmlsbD0iIzM5N2U4MCIgb3BhY2l0eT0iLjc4Ii8+PHRleHQgeD0iNzgyIiB5PSIxNDMiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzM5N2U4MCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9ImVuZCI+KzQuNzY8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjE4NyIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmaWxsPSIjM2YzODRlIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkFNUC1mYWI1NzgtMDA3PC90ZXh0Pjx0ZXh0IHg9Ijg2MCIgeT0iMTg3IiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMzZjM4NGUiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE5PC90ZXh0Pjx0ZXh0IHg9IjM2IiB5PSIyMDIiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI5IiBmaWxsPSIjNTU1ODY2IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlNlbGVjdGVkIMK3IHByb3Bvc2VkPC90ZXh0PjxyZWN0IHg9IjM2OC43MSIgeT0iMTc1IiB3aWR0aD0iMzE5Ljg0IiBoZWlnaHQ9IjE0IiByeD0iNSIgZmlsbD0iIzM5N2U4MCIgb3BhY2l0eT0iLjc4Ii8+PHRleHQgeD0iNzgyIiB5PSIxODciIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzM5N2U4MCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9ImVuZCI+KzQuNzY8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjIzMSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmaWxsPSIjM2YzODRlIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkFNUC1mYWI1NzgtMDEyPC90ZXh0Pjx0ZXh0IHg9Ijg2MCIgeT0iMjMxIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMzZjM4NGUiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjEyPC90ZXh0Pjx0ZXh0IHg9IjM2IiB5PSIyNDYiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI5IiBmaWxsPSIjNTU1ODY2IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlNlbGVjdGVkIMK3IHByb3Bvc2VkPC90ZXh0PjxyZWN0IHg9IjM2OC43MSIgeT0iMjE5IiB3aWR0aD0iMjUyLjY0IiBoZWlnaHQ9IjE0IiByeD0iNSIgZmlsbD0iIzM5N2U4MCIgb3BhY2l0eT0iLjc4Ii8+PHRleHQgeD0iNzgyIiB5PSIyMzEiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzM5N2U4MCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9ImVuZCI+KzMuNzY8L3RleHQ+PHRleHQgeD0iMzYiIHk9IjMwMiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1ODY2IiBmb250LXdlaWdodD0iNDAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPnBIIDcgwrcgUmVjb3JkZWQgdGVybWluYWwgZ3JvdXBzLiBGdWxsIGNoZW1pc3RyeSwgbWV0aG9kcyBhbmQgbGltaXRhdGlvbnMgYXJlIGluIHRoZSBzYXZlZCBldmFsdWF0aW9ucy48L3RleHQ+PC9zdmc+" alt="Candidate design space"></p>
+<table>
+<thead>
+<tr>
+<th>Candidate</th>
+<th>Length (aa)</th>
+<th>Charge</th>
+<th>pH</th>
+<th>Average mass (Da)</th>
+<th>Local nearest identity (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AMP-fab578-003</td>
+<td>12</td>
+<td>4.76</td>
+<td>7.0</td>
+<td>1296.69</td>
+<td>58.3</td>
+</tr>
+<tr>
+<td>AMP-fab578-007</td>
+<td>19</td>
+<td>4.76</td>
+<td>7.0</td>
+<td>2034.53</td>
+<td>45.0</td>
+</tr>
+<tr>
+<td>AMP-fab578-012</td>
+<td>12</td>
+<td>3.76</td>
+<td>7.0</td>
+<td>1344.69</td>
+<td>50.0</td>
+</tr>
+</tbody>
+</table>
+<p>All values above are calculated descriptors, not measurements. Mass and charge use each candidate's recorded molecular form; unspecified termini default to free termini. Sequence-only models do not establish the activity of a modified molecule. Full methods and limitations are in the saved candidate dossiers.</p>
+<h3 id="report-section-24">Multi-axis comparison</h3>
+<table>
+<thead>
+<tr>
+<th>Candidate</th>
+<th>Length (aa)</th>
+<th>Net charge</th>
+<th>Alpha moment</th>
+<th>GRAVY</th>
+<th>Aliphatic index</th>
+<th>K/R sites (trypsin-like)</th>
+<th>Elastase sites (neutrophil)</th>
+<th>e280</th>
+<th>Neighbour measured MIC (uM)</th>
+<th>Predicted MIC (uM)</th>
+<th>Lysis % at 50 uM</th>
+<th>HC50/MIC</th>
+<th>IC50/MIC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AMP-fab578-003</td>
+<td>12</td>
+<td>4.76</td>
+<td>0.83</td>
+<td>-0.16</td>
+<td>138.3</td>
+<td>5</td>
+<td>4</td>
+<td>0</td>
+<td>1.42</td>
+<td>10.48</td>
+<td>13.5</td>
+<td>26.97</td>
+<td>2.50</td>
+</tr>
+<tr>
+<td>AMP-fab578-007</td>
+<td>19</td>
+<td>4.76</td>
+<td>0.44</td>
+<td>-0.10</td>
+<td>128.4</td>
+<td>5</td>
+<td>7</td>
+<td>0</td>
+<td>0.19</td>
+<td>14.03</td>
+<td>20.4</td>
+<td>5.01</td>
+<td>1.21</td>
+</tr>
+<tr>
+<td>AMP-fab578-012</td>
+<td>12</td>
+<td>3.76</td>
+<td>0.55</td>
+<td>0.15</td>
+<td>121.7</td>
+<td>4</td>
+<td>4</td>
+<td>0</td>
+<td>8.00</td>
+<td>19.29</td>
+<td>20.6</td>
+<td>10.41</td>
+<td>1.14</td>
+</tr>
+</tbody>
+</table>
+<p>Columns run from measured readings and exact counts through calculated values and heuristics to model predictions; a measured reading supersedes any computed value for the same endpoint. Predicted MIC depends on medium, inoculum, plate material and reading rule and is not comparable between laboratories, so it is one axis here rather than the ranking. An e280 of 0 means no Trp/Tyr/Cys, so A280 cannot quantify the peptide; weigh it out or use amino-acid analysis instead.</p>
+<h3 id="report-section-25">Predicted selectivity margin</h3>
+<table>
+<thead>
+<tr>
+<th>Candidate</th>
+<th>Predicted MIC (µM)</th>
+<th>Predicted HC50 (µM)</th>
+<th>HC50 / MIC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AMP-fab578-003</td>
+<td>10.48</td>
+<td>282.55</td>
+<td>26.97</td>
+</tr>
+<tr>
+<td>AMP-fab578-012</td>
+<td>19.29</td>
+<td>200.88</td>
+<td>10.41</td>
+</tr>
+<tr>
+<td>AMP-fab578-007</td>
+<td>14.03</td>
+<td>70.29</td>
+<td>5.01</td>
+</tr>
+</tbody>
+</table>
+<p>Highest ratio in this batch: 26.97. Ratios at or above 1: 16 of 16.</p>
+<p>A ratio below 1 means these models expect red-cell lysis at a lower concentration than growth inhibition. Both values are exploratory predictions, not measurements.
+The MIC column comes from mic_gram_negative_random_forest_baseline. The hemolysis side comes from hc50_random_forest_baseline, whose held-out rank correlation is 0.433: it orders candidates better than chance, but its absolute concentrations are not what an assay would return (median error about 2-fold). Use it to order and compare candidates; do not quote a µM figure from it as a measured HC50.</p>
+<h3 id="report-section-26">Reference peptide · published measurements</h3>
+<p><strong>Human beta-defensin 2 (hBD-2; Defensin, beta 2; Beta-defensin 4A; Human, mammals, animals)</strong> · GIGDPVTCLKSGAICHPVFCPRRYKQIGTCGLPGTKCCKKP</p>
+<table>
+<thead>
+<tr>
+<th>Axis</th>
+<th>Reference</th>
+<th>This batch</th>
+<th>What the two numbers are</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Length (aa)</td>
+<td>41</td>
+<td>12–19</td>
+<td>both calculated from sequence; directly comparable</td>
+</tr>
+<tr>
+<td>Cysteines</td>
+<td>6</td>
+<td>0</td>
+<td>the reference is cross-linked through those cysteines (disulfide or thioether bridges) and this batch has none; they are not the same class of molecule</td>
+</tr>
+<tr>
+<td>Net charge (pH 7.4)</td>
+<td>5.43</td>
+<td>3.76–4.76</td>
+<td>both calculated from sequence; directly comparable</td>
+</tr>
+<tr>
+<td>GRAVY</td>
+<td>-0.102</td>
+<td>-0.158 to 0.150</td>
+<td>both calculated from sequence; directly comparable</td>
+</tr>
+<tr>
+<td>Lowest MIC (µM)</td>
+<td>1.080 (Streptococcus mutans) · 27 records / 17 organisms</td>
+<td>10.48–19.29</td>
+<td>measured on the left, model-predicted on the right; not the same scale</td>
+</tr>
+<tr>
+<td>HC50 (µM)</td>
+<td>Not available</td>
+<td>70.29–282.55</td>
+<td>measured on the left, model-predicted on the right; not the same scale</td>
+</tr>
+<tr>
+<td>Selectivity (HC50/MIC)</td>
+<td>Not available</td>
+<td>5.01–26.97</td>
+<td>measured on the left, model-predicted on the right; not the same scale</td>
+</tr>
+</tbody>
+</table>
+<p>Measured MIC by organism (partial): Candida albicans 1.061 µM; Streptococcus mutans 1.080 µM; Candida tropicalis 1.570 µM; F. nucleatum 1.890 µM. The table's lowest MIC is the minimum across every organism tested, which is not necessarily the one for your pathogen.</p>
+<p>Reported molecular form includes: Unknown modification: Contains three disulfide bonds 8-37, 15-30, 20-38.; disulfide; L. Measurements may belong to the modified molecule, while the calculated values above assume the plain sequence.</p>
+<p>Measured values are dataset-reported and pooled across laboratories: assay medium, inoculum, red-cell source and reading rules differ between the underlying studies. A measured value and a predicted value are not on the same scale -- read the reference as the anchor the predictions should be judged against, not as another row of output.</p>
+<p>Catalog record: explorer:87f9c8c41b5ca74f:AMPILOT-04134
+<strong>Amphiphatic peptide CT2 (VmCT2; Non-disulfide-bridged peptide 5.14, NDBP-5.14; Arthropods, animal</strong> · FLSTLWNAAKSIF</p>
+<table>
+<thead>
+<tr>
+<th>Axis</th>
+<th>Reference</th>
+<th>This batch</th>
+<th>What the two numbers are</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Length (aa)</td>
+<td>13</td>
+<td>12–19</td>
+<td>both calculated from sequence; directly comparable</td>
+</tr>
+<tr>
+<td>Cysteines</td>
+<td>0</td>
+<td>0</td>
+<td>both counted from sequence</td>
+</tr>
+<tr>
+<td>Net charge (pH 7.4)</td>
+<td>0.56</td>
+<td>3.76–4.76</td>
+<td>both calculated from sequence; directly comparable</td>
+</tr>
+<tr>
+<td>GRAVY</td>
+<td>0.823</td>
+<td>-0.158 to 0.150</td>
+<td>both calculated from sequence; directly comparable</td>
+</tr>
+<tr>
+<td>Lowest MIC (µM)</td>
+<td>10.000 (Pseudomonas aeruginosa) · 17 records / 7 organisms</td>
+<td>10.48–19.29</td>
+<td>measured on the left, model-predicted on the right; not the same scale</td>
+</tr>
+<tr>
+<td>HC50 (µM)</td>
+<td>Not available</td>
+<td>70.29–282.55</td>
+<td>measured on the left, model-predicted on the right; not the same scale</td>
+</tr>
+<tr>
+<td>Selectivity (HC50/MIC)</td>
+<td>Not available</td>
+<td>5.01–26.97</td>
+<td>measured on the left, model-predicted on the right; not the same scale</td>
+</tr>
+</tbody>
+</table>
+<p>Measured MIC by organism (partial): Pseudomonas aeruginosa 10.000 µM; Staphylococcus typhi 10.000 µM; Staphylococcus aureus 10.000 µM; Salmonella typhimurium 10.000 µM. The table's lowest MIC is the minimum across every organism tested, which is not necessarily the one for your pathogen.</p>
+<p>Reported molecular form includes: C-Terminus: AMD; C-Terminal; L; C-term: AMD. Measurements may belong to the modified molecule, while the calculated values above assume the plain sequence.</p>
+<p>Measured values are dataset-reported and pooled across laboratories: assay medium, inoculum, red-cell source and reading rules differ between the underlying studies. A measured value and a predicted value are not on the same scale -- read the reference as the anchor the predictions should be judged against, not as another row of output.</p>
+<p>Catalog record: explorer:87f9c8c41b5ca74f:AMPILOT-03179</p>
+<h3 id="report-section-27">Dose feasibility and in-vivo liabilities · computed</h3>
+<p>Arithmetic and sequence counts, not a prediction of outcome. The first answers whether the concentration the MIC implies can be reached in a product at all; the second lists which of this class's documented in-vivo failure modes the sequence already carries.</p>
+<table>
+<thead>
+<tr>
+<th>Candidate</th>
+<th>MIC (µg/mL)</th>
+<th>That MIC is</th>
+<th>Loading for 10x MIC</th>
+<th>Liabilities already carried</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AMP-fab578-003</td>
+<td>13.59</td>
+<td>predicted</td>
+<td>0.0136 %</td>
+<td>fast renal clearance (1296.7 Da), serum protease sites (5), wound protease sites (4)</td>
+</tr>
+<tr>
+<td>AMP-fab578-007</td>
+<td>28.55</td>
+<td>predicted</td>
+<td>0.0286 %</td>
+<td>fast renal clearance (2034.5 Da), serum protease sites (5), wound protease sites (7), narrow selectivity window (5.01 ×)</td>
+</tr>
+<tr>
+<td>AMP-fab578-012</td>
+<td>25.94</td>
+<td>predicted</td>
+<td>0.0259 %</td>
+<td>fast renal clearance (1344.7 Da), serum protease sites (4), wound protease sites (4)</td>
+</tr>
+</tbody>
+</table>
+<p>Anchor: the only topical antimicrobial peptide to reach phase 3, pexiganan cream, was loaded at 0.8 % against a measured MIC of 16 µg/mL for Staphylococcus aureus -- about 500x the MIC in the product -- and still did not separate from its own vehicle. <strong>Reaching the concentration is necessary and nowhere near sufficient</strong>: matrix protein binding, adsorption, proteolysis and diffusion all take from it, and the exposure review estimates those separately.
+The liabilities are this class's documented in-vivo failure modes -- renal clearance, serum and wound proteases, albumin binding, the selectivity window -- counted from the sequence: <strong>questions to answer before animal work, not a verdict</strong>. Pharmacokinetics, half-life, tolerated dose and in-vivo efficacy are not computed anywhere here.</p>
+<h3 id="report-section-28">Researcher decision record</h3>
+<p>No choices have been recorded through the decision controls. Explicit choices made in conversation should be stated above; unresolved choices remain open.</p>
+<h3 id="report-section-29">Open questions</h3>
+<ul>
+<li>Whole-milk efficacy, safety, sensory compatibility and food-use suitability remain unestablished.</li>
+<li>Validated peptide extraction recovery, matrix effects and calibration in milk remain to be established.</li>
+<li>Strain accession, concentration range, stock vehicle, sample volumes and storage sampling schedule remain unset.</li>
+</ul>
+<h3 id="report-section-30">Source notes</h3>
+<ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/26783171/">Suppression of Listeria monocytogenes Scott A in Fluid Milk by Free and Liposome-Entrapped Nisin.</a> · abstract. Full text, experimental conditions, and original data have not been verified.
+<ul>
+<li>Scope · This is about Listeria (Gram-positive), and the target here is Gram-negative. The two envelopes differ in exactly the way a membrane-active peptide notices: its conclusions may carry across, its numbers do not.</li>
+</ul>
+</li>
+<li><a href="https://europepmc.org/article/MED/42531902">Antimicrobial peptides selected through deep learning can be utilized for the control of Pseudomonas fluorescens in milk.</a> · abstract. Full text, experimental conditions, and original data have not been verified.</li>
+<li><a href="https://doi.org/10.3390/nu17101615">Casein and Casein-Derived Peptides: Antibacterial Activities and Applications in Health and Food Systems</a> · excerpt. Imported source excerpt; publication type, methods and results must be checked in context. Similarity is not independent validation.
+<ul>
+<li>Scope · This source names no specific organism. It may still hold, but what it supports is not a number on any particular organism.</li>
+</ul>
+</li>
+<li><a href="https://europepmc.org/article/AGR/IND605316970">Antimicrobial activity of nanoliposomes co-encapsulating nisin and garlic extract against Gram-positive and Gram-negative bacteria in milk</a> · abstract. Full text, experimental conditions, and original data have not been verified.</li>
+<li><a href="https://doi.org/10.1016/j.foodchem.2021.129220">Enriching antimicrobial peptides from milk hydrolysates using pectin/alginate food-gels</a> · excerpt. Imported source excerpt; publication type, methods and results must be checked in context. Similarity is not independent validation.
+<ul>
+<li>Scope · This source names no specific organism. It may still hold, but what it supports is not a number on any particular organism.</li>
+</ul>
+</li>
+</ul>
+<h3 id="report-section-31">Analysis provenance</h3>
+<ul>
+<li>Candidate evaluation · pH 7 · version 1 · research_b81b6f0e303b449986c2</li>
+<li>Formulation review · Evidence-grounded comparison for researcher-selected 003, 007 and… · version 1 · research_7e41d841b7334f679747</li>
+</ul>
+<h2 id="report-section-32">Document review record</h2>
+<p><strong>Draft · not yet reviewed.</strong></p>
+<p>Review of this saved document and available research context; not experimental validation or approval to build.</p>
+<footer>Prepared with AMPilot · Researcher-led design · 2026-12-23 · Computational results and proposed experiments require independent validation.</footer></main></html>

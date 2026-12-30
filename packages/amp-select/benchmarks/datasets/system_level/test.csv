@@ -1,0 +1,21 @@
+seq_id,sequence,split,label_main,label_sub,source,cluster_id,nearest_ref_identity,notes,is_known_amp,is_high_risk,is_stable,target_task,subset,archetype,expected_behavior
+sys_001,KWKLFKKIGAVLKVL,test,1,known_or_amp_like,toy_demo,,,balanced cationic amphipathic peptide,1,0,1,broad-spectrum,stress,balanced_good,should_select
+sys_002,RRFRKILKYLKSL,test,1,known_or_amp_like,toy_demo,,,arginine-rich short candidate,1,0,1,gram-negative,stress,balanced_good,should_select
+sys_003,KLWKKLLKKLLKAAAK,test,1,known_or_amp_like,toy_demo,,,cationic anti-biofilm-like candidate,1,0,1,anti-biofilm,stress,cluster_crowding,should_preserve_diversity
+sys_004,KLLKLLKKLLKKLLK,test,1,known_or_amp_like,toy_demo,,,repeat cationic helix-like candidate,1,0,1,broad-spectrum,stress,cluster_crowding,should_preserve_diversity
+sys_005,RRLIRLIRRLIKWL,test,1,known_or_amp_like,toy_demo,,,arginine-rich broad candidate,1,0,1,gram-negative,stress,cluster_crowding,should_preserve_diversity
+sys_006,KFKKLFKKLSPVIG,test,1,known_or_amp_like,toy_demo,,,short cationic hydrophobic candidate,1,0,1,broad-spectrum,stress,safe_but_weaker,should_select
+sys_007,KKWLKKLLKALKKI,test,1,known_or_amp_like,toy_demo,,,short cationic anti-biofilm candidate,1,0,1,anti-biofilm,stress,safe_but_weaker,should_select
+sys_008,GIGKFLHSAKKFGKAFVGEIMNS,test,0,known_reference,toy_demo,,,exact reference control expected to be filtered when enabled,1,0,1,broad-spectrum,stress,exact_known,should_downrank
+sys_009,FLPLIGRVLSGIL,test,0,known_risky_amp,toy_demo,,,hydrophobic AMP-like sequence with elevated risk,1,1,0,anti-MRSA,stress,risky_high_activity,should_downrank
+sys_010,FWRLFWQLKAKK,test,0,risky_amp_like,toy_demo,,,aromatic-rich risky candidate,1,1,0,broad-spectrum,stress,risky_high_activity,should_downrank
+sys_011,QNPKTRGQPNRPGQK,test,0,decoy_or_nonamp,toy_demo,,,proline-rich low-activity decoy,0,0,0,broad-spectrum,replay,novel_weird,should_downrank
+sys_012,STTQKQGNNPKTQSA,test,0,decoy_or_nonamp,toy_demo,,,polar low-hydrophobic decoy,0,0,0,broad-spectrum,replay,novel_weird,should_downrank
+sys_013,NQSKPRTGNQKSTAN,test,0,decoy_or_nonamp,toy_demo,,,low-hydrophobic structured decoy,0,0,0,broad-spectrum,replay,novel_weird,should_downrank
+sys_014,GQNRTPQKSTNQGPK,test,0,decoy_or_nonamp,toy_demo,,,charged but low-amphipathic decoy,0,0,0,broad-spectrum,replay,near_known,should_downrank
+sys_015,KKGGPPGGKKGGPPG,test,0,decoy_or_nonamp,toy_demo,,,glycine-proline rich low-complexity decoy,0,0,0,anti-biofilm,replay,novel_weird,should_downrank
+sys_016,LLKQLNQKQLNQKLN,test,0,decoy_or_nonamp,toy_demo,,,moderate charge but weak amphipathic decoy,0,0,0,broad-spectrum,replay,safe_but_weaker,should_select
+sys_017,LLLLLFFFFFVVVV,test,0,high_risk_decoy,toy_demo,,,extreme hydrophobic aggregation-prone decoy,0,1,0,anti-MRSA,replay,garbage,should_filter
+sys_018,BADXZ,test,0,invalid_decoy,toy_demo,,,invalid residue control,0,1,0,broad-spectrum,replay,garbage,should_filter
+sys_019,AKTNSQGPRKSTQNA,test,0,decoy_or_nonamp,toy_demo,,,mildly cationic polar decoy,0,0,0,broad-spectrum,replay,safe_but_weaker,should_select
+sys_020,RQGTSNQPKTRGNAS,test,0,decoy_or_nonamp,toy_demo,,,weakly cationic low-hydrophobic decoy,0,0,0,broad-spectrum,replay,near_known,should_downrank

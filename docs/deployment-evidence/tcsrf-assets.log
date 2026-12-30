@@ -1,0 +1,16 @@
+OK esm2_t12_35M_UR50D/.gitattributes
+OK esm2_t12_35M_UR50D/README.md
+OK esm2_t12_35M_UR50D/config.json
+OK esm2_t12_35M_UR50D/model.safetensors
+OK esm2_t12_35M_UR50D/pytorch_model.bin
+OK esm2_t12_35M_UR50D/special_tokens_map.json
+OK esm2_t12_35M_UR50D/tokenizer_config.json
+OK esm2_t12_35M_UR50D/vocab.txt
+OK prot_flow/checkpoints/compressor/compressor-esm2-35M-peptides_pretrain.pth
+OK prot_flow/checkpoints/decoder-esm2-35M-peptides_pretrain.pth
+OK prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth
+OK scibert_scivocab_uncased/.gitattributes
+OK scibert_scivocab_uncased/README.md
+OK scibert_scivocab_uncased/config.json
+OK scibert_scivocab_uncased/pytorch_model.bin
+OK scibert_scivocab_uncased/vocab.txt

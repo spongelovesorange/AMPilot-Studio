@@ -1,0 +1,111 @@
+{
+  "model_name": "mic_gram_positive_random_forest_baseline",
+  "version": "v2.0-local-baseline",
+  "task": "MIC regression baseline, measured against Gram-positive bacteria",
+  "training_dataset": "repository_local_APD_DRAMP_DBAASP_curated_metadata",
+  "organism_class": "gram_positive",
+  "match_terms": [
+    "gram-positive",
+    "gram positive",
+    "革兰氏阳性",
+    "革兰阳性",
+    "g+",
+    "staphylococcus",
+    "金黄色葡萄球菌",
+    "金葡菌",
+    "mrsa",
+    "表皮葡萄球菌",
+    "streptococcus",
+    "链球菌",
+    "肺炎链球菌",
+    "enterococcus",
+    "肠球菌",
+    "vre",
+    "bacillus",
+    "芽孢杆菌",
+    "枯草芽孢杆菌",
+    "listeria",
+    "李斯特菌",
+    "clostridium",
+    "clostridioides",
+    "梭菌",
+    "艰难梭菌",
+    "corynebacterium",
+    "棒状杆菌",
+    "cutibacterium",
+    "propionibacterium",
+    "丙酸杆菌",
+    "micrococcus",
+    "微球菌",
+    "lactobacillus",
+    "乳杆菌",
+    "乳酸菌",
+    "lactococcus",
+    "乳球菌",
+    "mycobacterium",
+    "分枝杆菌",
+    "结核"
+  ],
+  "pooled_comparison": {
+    "measured_gain_in_rank_correlation": 0.0545,
+    "gain_ci95": [
+      0.0432,
+      0.0649
+    ],
+    "what": "Rank correlation of this model minus the pooled MIC model's, both scored on this class's own held-out split, with a paired bootstrap over it. Only classes whose interval excluded zero are served."
+  },
+  "train_size": 4628,
+  "valid_size": 1542,
+  "test_size": 1542,
+  "split_strategy": "similarity_cluster_components_train_calibration_test_v2",
+  "validation_provenance": {
+    "label_parser": "endpoint_bound_v2",
+    "sequence_split": "similarity_components_v2",
+    "similarity_metric": "normalized_levenshtein",
+    "similarity_threshold": 0.8,
+    "calibration_disjoint_from_test": true
+  },
+  "metrics": {
+    "mae": 24.3233,
+    "rmse": 54.8172,
+    "r2": 0.032,
+    "spearman": 0.4819,
+    "target_space": "log10",
+    "r2_in_fitted_space": 0.2121,
+    "median_fold_error_x": 3.3083
+  },
+  "training_recipe": {
+    "target_space": "log10",
+    "extra_features": "aac",
+    "max_features": "sqrt",
+    "feature_count": 34,
+    "why": "Each setting was measured on this split over 10 seeds; see docs/evaluation.md. log10 for concentrations and not for the bounded percentage; amino-acid composition only where it improved R-squared, rank correlation and fold error together; max_features='sqrt' only where its interval excluded zero."
+  },
+  "valid_sequence_length": [
+    5,
+    80
+  ],
+  "supports_modification": false,
+  "out_of_domain_warning": "Flags sequences outside local metadata distribution or with unsupported modifications.",
+  "calibration_status": "split_conformal_residual_calibrated_v1",
+  "calibration": {
+    "method": "independent_split_conformal_residual_quantiles_v2",
+    "holdout_size": 1542,
+    "absolute_error_quantiles": {
+      "q50": 7.5532,
+      "q80": 46.9225,
+      "q90": 88.5776,
+      "q95": 119.1921
+    },
+    "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+    "partition": "independent_calibration"
+  },
+  "evidence_grade": "E4",
+  "model_artifact": "backend/amp/data/trained_models/mic_gram_positive_regressor.joblib",
+  "limitations": [
+    "Baseline model trained from local metadata labels only.",
+    "Assay conditions are heterogeneous and not interchangeable.",
+    "Predictions are decision support and not experimental facts.",
+    "Trained only on readings against Gram-positive bacteria; it is used only when the request names an organism of that class, and says nothing about the others."
+  ]
+}

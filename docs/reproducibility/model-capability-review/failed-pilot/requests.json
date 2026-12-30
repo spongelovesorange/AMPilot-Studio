@@ -1,0 +1,16 @@
+[
+  {
+    "batch": 1,
+    "index": -1,
+    "warmup": true,
+    "seed": 0,
+    "wall_s": 2.038771166931838,
+    "exit_code": 1,
+    "returned": 0,
+    "load_modes": [],
+    "valid": false,
+    "max_rss_bytes": 306642944,
+    "sampled_combined_peak_rss_bytes": 486604800,
+    "output_sha256": null
+  }
+]

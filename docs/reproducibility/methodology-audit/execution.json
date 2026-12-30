@@ -1,0 +1,34 @@
+{
+  "python": "3.11.16",
+  "platform": "Darwin",
+  "machine": "arm64",
+  "tests": "905 passed, 6 skipped; five legacy Markdown Wiki-draft checks unavailable in this checkout; HTML Wiki validated separately",
+  "wiki_tests": "23 passed; production structure audit passed",
+  "run_threads": {
+    "AMPILOT_MEASURE_FOREST_JOBS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "scope": "No production weight replacement; no fresh blind confirmation",
+  "source_base": "41ce6d5ea1e5080a36cf3780c70e3929b2719e01",
+  "packages": {
+    "numpy": "2.0.2",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.4.2",
+    "pytest": "8.4.2"
+  },
+  "targeted_claim_scan": {
+    "files": 39,
+    "matched_lines": 14,
+    "classification": "13 corrected/withdrawn-history occurrences; one unrelated ordinal in docs/evaluation.md",
+    "scope": "README, top-level docs, typed registry, service, study card and template, four Wiki pages and model partials; not all external materials"
+  },
+  "replays": {
+    "h2": 900,
+    "h3": 810
+  },
+  "bootstrap_draws": {
+    "h2": 4000,
+    "h3": 3000
+  }
+}

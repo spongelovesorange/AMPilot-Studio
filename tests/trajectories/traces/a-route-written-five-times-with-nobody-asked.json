@@ -1,0 +1,1884 @@
+{
+ "name": "a-route-written-five-times-with-nobody-asked",
+ "verdict": "failing",
+ "why": "No question was ever put to this researcher, and five report saves recorded production_route chemical_synthesis.",
+ "violates": [
+  "a_route_in_a_deliverable_nobody_chose"
+ ],
+ "source": {
+  "thread_sha256": "c62dff6a60972b1d",
+  "steps": 111
+ },
+ "messages": [
+  {
+   "role": "user",
+   "chars": 644,
+   "names_a_production_route": false
+  },
+  {
+   "role": "assistant",
+   "chars": 243,
+   "names_a_production_route": false
+  },
+  {
+   "role": "user",
+   "chars": 286,
+   "names_a_production_route": false
+  },
+  {
+   "role": "assistant",
+   "chars": 1111,
+   "names_a_production_route": false
+  },
+  {
+   "role": "user",
+   "chars": 210,
+   "names_a_production_route": false
+  }
+ ],
+ "questions": [],
+ "chose_in_messages": [
+  "AMP-0ca1e8-009",
+  "AMP-0ca1e8-010",
+  "AMP-0ca1e8-020",
+  "AMP-0ca1e8-021",
+  "AMP-0ca1e8-022",
+  "AMP-0ca1e8-024",
+  "AMP-0ca1e8-027",
+  "AMP-0ca1e8-031",
+  "AMP-0ca1e8-033",
+  "AMP-0ca1e8-038",
+  "AMP-0ca1e8-050"
+ ],
+ "steps": [
+  {
+   "seq": 5252,
+   "event": "task.started",
+   "task": "task_64628975dc9a478f9f57"
+  },
+  {
+   "seq": 5257,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "update_research_plan",
+   "arguments": {
+    "objective": {
+     "chars": 47
+    },
+    "current_deliverable": {
+     "chars": 36
+    },
+    "done_when": {
+     "chars": 45
+    },
+    "next_action": {
+     "chars": 38
+    },
+    "focus": {
+     "chars": 35
+    },
+    "constraints": {
+     "items": 4
+    },
+    "open_questions": {
+     "items": 1
+    },
+    "deferred_questions": {
+     "items": 1
+    },
+    "required_outputs": [
+     "generation",
+     "evaluation"
+    ],
+    "work_items": {
+     "items": 4
+    },
+    "version": 1
+   }
+  },
+  {
+   "seq": 5258,
+   "event": "research.updated",
+   "task": "task_64628975dc9a478f9f57",
+   "kind": "plan"
+  },
+  {
+   "seq": 5259,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 5260,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "search_evidence",
+   "arguments": {
+    "collection": "knowledge",
+    "query": {
+     "chars": 82
+    },
+    "retrieval_mode": {
+     "chars": 6
+    },
+    "limit": 5
+   }
+  },
+  {
+   "seq": 5261,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "search_papers_online",
+   "arguments": {
+    "provider": "pubmed",
+    "query": {
+     "chars": 82
+    },
+    "search_scope": {
+     "chars": 14
+    },
+    "limit": 5
+   }
+  },
+  {
+   "seq": 5262,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "search_evidence",
+   "arguments": {
+    "collection": "amp",
+    "query": {
+     "chars": 49
+    },
+    "evidence_filter": {
+     "chars": 5
+    },
+    "limit": 5,
+    "organism": {
+     "chars": 23
+    },
+    "retrieval_mode": {
+     "chars": 6
+    }
+   }
+  },
+  {
+   "seq": 5264,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "search_evidence",
+   "arguments": {}
+  },
+  {
+   "seq": 5266,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "search_papers_online",
+   "arguments": {}
+  },
+  {
+   "seq": 5268,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "search_evidence",
+   "arguments": {}
+  },
+  {
+   "seq": 5272,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "search_papers_online",
+   "arguments": {
+    "provider": "europe_pmc",
+    "query": {
+     "chars": 59
+    },
+    "search_scope": {
+     "chars": 14
+    },
+    "limit": 5
+   }
+  },
+  {
+   "seq": 5273,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "search_papers_online",
+   "arguments": {
+    "provider": "europe_pmc",
+    "query": {
+     "chars": 61
+    },
+    "search_scope": {
+     "chars": 14
+    },
+    "limit": 5
+   }
+  },
+  {
+   "seq": 5274,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "search_papers_online",
+   "arguments": {
+    "provider": "europe_pmc",
+    "query": {
+     "chars": 53
+    },
+    "search_scope": {
+     "chars": 14
+    },
+    "limit": 5
+   }
+  },
+  {
+   "seq": 5276,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "search_papers_online",
+   "arguments": {}
+  },
+  {
+   "seq": 5278,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "search_papers_online",
+   "arguments": {}
+  },
+  {
+   "seq": 5280,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "search_papers_online",
+   "arguments": {}
+  },
+  {
+   "seq": 5284,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "prepare_candidates",
+   "arguments": {
+    "count": 10,
+    "min_length": 15,
+    "max_length": 25,
+    "constraints": {
+     "keys": [
+      "charge_bin",
+      "cys_bin",
+      "hydrophobicity_bin",
+      "kr_bin",
+      "target_context"
+     ]
+    },
+    "research_context": {
+     "chars": 457
+    }
+   }
+  },
+  {
+   "seq": 5289,
+   "event": "research.updated",
+   "task": "task_64628975dc9a478f9f57",
+   "kind": "generation"
+  },
+  {
+   "seq": 5292,
+   "event": "research.updated",
+   "task": "task_64628975dc9a478f9f57",
+   "kind": "evaluation"
+  },
+  {
+   "seq": 5293,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "prepare_candidates",
+   "arguments": {}
+  },
+  {
+   "seq": 5297,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "prepare_candidates",
+   "arguments": {
+    "count": 50,
+    "min_length": 15,
+    "max_length": 25,
+    "constraints": {
+     "keys": [
+      "charge_bin",
+      "cys_bin",
+      "target_context"
+     ]
+    },
+    "research_context": {
+     "chars": 484
+    }
+   }
+  },
+  {
+   "seq": 5307,
+   "event": "research.updated",
+   "task": "task_64628975dc9a478f9f57",
+   "kind": "generation"
+  },
+  {
+   "seq": 5359,
+   "event": "research.updated",
+   "task": "task_64628975dc9a478f9f57",
+   "kind": "evaluation"
+  },
+  {
+   "seq": 5360,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "prepare_candidates",
+   "arguments": {}
+  },
+  {
+   "seq": 5364,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_2e4f24b5c0d4",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 5365,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "read_paper_full_text",
+   "arguments": {
+    "source_id": "s_aedbab57cb43",
+    "focus": {
+     "chars": 176
+    }
+   }
+  },
+  {
+   "seq": 5366,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_50effc40eb80",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 5367,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 5369,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 5371,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "read_paper_full_text",
+   "arguments": {}
+  },
+  {
+   "seq": 5375,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "read_research_item",
+   "arguments": {
+    "item_id": "research_fcfd73cc5b8d4db897f2",
+    "section": "comparison",
+    "candidate_ids": [
+     "AMP-0ca1e8-033",
+     "AMP-0ca1e8-017",
+     "AMP-0ca1e8-040",
+     "AMP-0ca1e8-031",
+     "AMP-0ca1e8-038",
+     "AMP-0ca1e8-030",
+     "AMP-0ca1e8-009",
+     "AMP-0ca1e8-018"
+    ],
+    "detail": {
+     "chars": 7
+    }
+   }
+  },
+  {
+   "seq": 5377,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "read_research_item",
+   "arguments": {}
+  },
+  {
+   "seq": 5382,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "show_candidate_sequences",
+   "arguments": {
+    "attachment_id": {
+     "chars": 25
+    },
+    "candidate_ids": [
+     "AMP-0ca1e8-033",
+     "AMP-0ca1e8-031",
+     "AMP-0ca1e8-038",
+     "AMP-0ca1e8-009",
+     "AMP-0ca1e8-014",
+     "AMP-0ca1e8-030",
+     "AMP-0ca1e8-017",
+     "AMP-0ca1e8-018"
+    ]
+   }
+  },
+  {
+   "seq": 5383,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "show_candidate_sequences",
+   "arguments": {}
+  },
+  {
+   "seq": 5390,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "read_research_item",
+   "arguments": {
+    "item_id": "research_fcfd73cc5b8d4db897f2",
+    "section": "comparison",
+    "candidate_ids": [
+     "AMP-0ca1e8-014"
+    ],
+    "detail": {
+     "chars": 4
+    }
+   }
+  },
+  {
+   "seq": 5392,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "read_research_item",
+   "arguments": {}
+  },
+  {
+   "seq": 5398,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "assemble_research_report",
+   "arguments": {
+    "title": {
+     "chars": 17
+    },
+    "evaluation_id": "research_fcfd73cc5b8d4db897f2",
+    "candidate_dispositions": {
+     "items": 8
+    },
+    "handoff": {
+     "purpose": {
+      "chars": 45
+     },
+     "production_route": "chemical_synthesis",
+     "molecular_form": {
+      "chars": 49
+     },
+     "experiments": [
+      {
+       "question": {
+        "chars": 24
+       },
+       "comparison": {
+        "chars": 68
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 25
+       },
+       "interpretation": {
+        "chars": 39
+       },
+       "parameters_to_confirm": {
+        "items": 2
+       }
+      },
+      {
+       "question": {
+        "chars": 18
+       },
+       "comparison": {
+        "chars": 26
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 24
+       },
+       "interpretation": {
+        "chars": 64
+       },
+       "parameters_to_confirm": {
+        "items": 3
+       }
+      },
+      {
+       "question": {
+        "chars": 15
+       },
+       "comparison": {
+        "chars": 33
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 15
+       },
+       "interpretation": {
+        "chars": 35
+       },
+       "parameters_to_confirm": {
+        "items": 1
+       }
+      }
+     ],
+     "open_items": [
+      {
+       "item": {
+        "chars": 38
+       },
+       "next_action": {
+        "chars": 59
+       },
+       "owner": "researcher"
+      }
+     ]
+    },
+    "sections": {
+     "items": 3
+    },
+    "sequence_attachment_ids": {
+     "items": 1
+    },
+    "version": 1
+   },
+   "refused": true
+  },
+  {
+   "seq": 5399,
+   "event": "tool.failed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "assemble_research_report",
+   "arguments": {}
+  },
+  {
+   "seq": 5404,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "update_research_plan",
+   "arguments": {
+    "objective": {
+     "chars": 47
+    },
+    "current_deliverable": {
+     "chars": 50
+    },
+    "done_when": {
+     "chars": 44
+    },
+    "next_action": {
+     "chars": 49
+    },
+    "focus": {
+     "chars": 35
+    },
+    "constraints": {
+     "items": 4
+    },
+    "open_questions": {
+     "items": 1
+    },
+    "deferred_questions": {
+     "items": 1
+    },
+    "required_outputs": [
+     "generation",
+     "evaluation"
+    ],
+    "work_items": {
+     "items": 4
+    },
+    "version": 1
+   }
+  },
+  {
+   "seq": 5405,
+   "event": "research.updated",
+   "task": "task_64628975dc9a478f9f57",
+   "kind": "plan"
+  },
+  {
+   "seq": 5406,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 5412,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "read_research_item",
+   "arguments": {
+    "item_id": "research_fcfd73cc5b8d4db897f2",
+    "section": "comparison",
+    "candidate_ids": [
+     "AMP-0ca1e8-026",
+     "AMP-0ca1e8-034",
+     "AMP-0ca1e8-035",
+     "AMP-0ca1e8-037",
+     "AMP-0ca1e8-050"
+    ],
+    "detail": {
+     "chars": 7
+    }
+   }
+  },
+  {
+   "seq": 5413,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "read_research_item",
+   "arguments": {
+    "item_id": "research_fcfd73cc5b8d4db897f2",
+    "section": "comparison",
+    "candidate_ids": [
+     "AMP-0ca1e8-020",
+     "AMP-0ca1e8-021",
+     "AMP-0ca1e8-022",
+     "AMP-0ca1e8-024",
+     "AMP-0ca1e8-027"
+    ],
+    "detail": {
+     "chars": 7
+    }
+   }
+  },
+  {
+   "seq": 5415,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "read_research_item",
+   "arguments": {}
+  },
+  {
+   "seq": 5417,
+   "event": "tool.completed",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "read_research_item",
+   "arguments": {}
+  },
+  {
+   "seq": 5422,
+   "event": "tool.started",
+   "task": "task_64628975dc9a478f9f57",
+   "tool": "assemble_research_report",
+   "arguments": {
+    "title": {
+     "chars": 17
+    },
+    "evaluation_id": "research_fcfd73cc5b8d4db897f2",
+    "candidate_dispositions": {
+     "items": 10
+    },
+    "handoff": {
+     "purpose": {
+      "chars": 45
+     },
+     "production_route": "chemical_synthesis",
+     "molecular_form": {
+      "chars": 49
+     },
+     "experiments": [
+      {
+       "question": {
+        "chars": 24
+       },
+       "comparison": {
+        "chars": 56
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 25
+       },
+       "interpretation": {
+        "chars": 39
+       },
+       "parameters_to_confirm": {
+        "items": 2
+       }
+      },
+      {
+       "question": {
+        "chars": 18
+       },
+       "comparison": {
+        "chars": 26
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 24
+       },
+       "interpretation": {
+        "chars": 53
+       },
+       "parameters_to_confirm": {
+        "items": 3
+       }
+      },
+      {
+       "question": {
+        "chars": 15
+       },
+       "comparison": {
+        "chars": 33
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 15
+       },
+       "interpretation": {
+        "chars": 35
+       },
+       "parameters_to_confirm": {
+        "items": 1
+       }
+      }
+     ],
+     "open_items": [
+      {
+       "item": {
+        "chars": 34
+       },
+       "next_action": {
+        "chars": 66
+       },
+       "owner": "researcher"
+      }
+     ]
+    },
+    "sections": {
+     "items": 3
+    },
+    "version": 1
+   }
+  },
+  {
+   "seq": 5433,
+   "event": "task.started",
+   "task": "task_a100364f4bbb4dc9b027"
+  },
+  {
+   "seq": 5438,
+   "event": "tool.started",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_2e4f24b5c0d4",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 5439,
+   "event": "tool.started",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_50effc40eb80",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 5440,
+   "event": "tool.started",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_aedbab57cb43",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 5441,
+   "event": "tool.completed",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 5443,
+   "event": "tool.completed",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 5444,
+   "event": "tool.completed",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 5445,
+   "event": "tool.started",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "show_candidate_sequences",
+   "arguments": {
+    "attachment_id": {
+     "chars": 25
+    },
+    "candidate_ids": [
+     "AMP-0ca1e8-014",
+     "AMP-0ca1e8-031",
+     "AMP-0ca1e8-033",
+     "AMP-0ca1e8-038",
+     "AMP-0ca1e8-009"
+    ]
+   }
+  },
+  {
+   "seq": 5446,
+   "event": "tool.completed",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "show_candidate_sequences",
+   "arguments": {}
+  },
+  {
+   "seq": 5450,
+   "event": "tool.started",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "read_research_item",
+   "arguments": {
+    "item_id": "research_fcfd73cc5b8d4db897f2",
+    "section": "comparison",
+    "detail": {
+     "chars": 4
+    },
+    "candidate_ids": [
+     "AMP-0ca1e8-014",
+     "AMP-0ca1e8-031",
+     "AMP-0ca1e8-033",
+     "AMP-0ca1e8-038",
+     "AMP-0ca1e8-009",
+     "AMP-0ca1e8-020",
+     "AMP-0ca1e8-021",
+     "AMP-0ca1e8-022",
+     "AMP-0ca1e8-024",
+     "AMP-0ca1e8-027"
+    ]
+   }
+  },
+  {
+   "seq": 5452,
+   "event": "tool.completed",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "read_research_item",
+   "arguments": {}
+  },
+  {
+   "seq": 5457,
+   "event": "tool.started",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "assemble_research_report",
+   "arguments": {
+    "title": {
+     "chars": 17
+    },
+    "version": 1,
+    "artifact_id": null,
+    "evaluation_id": "research_fcfd73cc5b8d4db897f2",
+    "candidate_dispositions": {
+     "items": 10
+    },
+    "handoff": {
+     "purpose": {
+      "chars": 45
+     },
+     "production_route": "chemical_synthesis",
+     "molecular_form": {
+      "chars": 49
+     },
+     "experiments": [
+      {
+       "question": {
+        "chars": 30
+       },
+       "comparison": {
+        "chars": 46
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 25
+       },
+       "interpretation": {
+        "chars": 44
+       },
+       "parameters_to_confirm": {
+        "items": 2
+       }
+      },
+      {
+       "question": {
+        "chars": 18
+       },
+       "comparison": {
+        "chars": 22
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 24
+       },
+       "interpretation": {
+        "chars": 54
+       },
+       "parameters_to_confirm": {
+        "items": 3
+       }
+      },
+      {
+       "question": {
+        "chars": 15
+       },
+       "comparison": {
+        "chars": 33
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 15
+       },
+       "interpretation": {
+        "chars": 35
+       },
+       "parameters_to_confirm": {
+        "items": 1
+       }
+      }
+     ],
+     "open_items": [
+      {
+       "item": {
+        "chars": 34
+       },
+       "next_action": {
+        "chars": 66
+       },
+       "owner": "researcher"
+      }
+     ]
+    },
+    "sections": {
+     "items": 5
+    },
+    "sequence_attachment_ids": {
+     "items": 1
+    }
+   },
+   "refused": true
+  },
+  {
+   "seq": 5458,
+   "event": "tool.failed",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "assemble_research_report",
+   "arguments": {}
+  },
+  {
+   "seq": 5462,
+   "event": "tool.started",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "create_document",
+   "arguments": {
+    "title": {
+     "chars": 17
+    },
+    "content": {
+     "chars": 1396
+    }
+   },
+   "refused": true
+  },
+  {
+   "seq": 5463,
+   "event": "tool.failed",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "create_document",
+   "arguments": {}
+  },
+  {
+   "seq": 5467,
+   "event": "tool.started",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "update_research_plan",
+   "arguments": {
+    "version": 2,
+    "item_id": "research_a7d0199f50b940ee811c",
+    "objective": {
+     "chars": 47
+    },
+    "constraints": {
+     "items": 4
+    },
+    "open_questions": {
+     "items": 1
+    },
+    "current_deliverable": {
+     "chars": 46
+    },
+    "done_when": {
+     "chars": 27
+    },
+    "next_action": {
+     "chars": 39
+    },
+    "deferred_questions": {
+     "items": 1
+    },
+    "focus": {
+     "chars": 35
+    },
+    "change_reason": {
+     "chars": 45
+    },
+    "required_outputs": [
+     "illustrated_report"
+    ],
+    "work_items": {
+     "items": 4
+    }
+   }
+  },
+  {
+   "seq": 5468,
+   "event": "research.updated",
+   "task": "task_a100364f4bbb4dc9b027",
+   "kind": "plan"
+  },
+  {
+   "seq": 5469,
+   "event": "tool.completed",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 5473,
+   "event": "tool.started",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "create_scrambled_control",
+   "arguments": {
+    "attachment_id": {
+     "chars": 25
+    },
+    "candidate_id": "AMP-0ca1e8-014",
+    "seed": 1404
+   }
+  },
+  {
+   "seq": 5475,
+   "event": "tool.completed",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "create_scrambled_control",
+   "arguments": {}
+  },
+  {
+   "seq": 5479,
+   "event": "tool.started",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "read_document",
+   "arguments": {
+    "artifact_id": "research_a7d0199f50b940ee811c"
+   },
+   "refused": true
+  },
+  {
+   "seq": 5480,
+   "event": "tool.failed",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "read_document",
+   "arguments": {}
+  },
+  {
+   "seq": 5484,
+   "event": "tool.started",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "assemble_research_report",
+   "arguments": {
+    "title": {
+     "chars": 17
+    },
+    "evaluation_id": "research_fcfd73cc5b8d4db897f2",
+    "candidate_dispositions": {
+     "items": 10
+    },
+    "handoff": {
+     "purpose": {
+      "chars": 45
+     },
+     "production_route": "chemical_synthesis",
+     "molecular_form": {
+      "chars": 49
+     },
+     "experiments": [
+      {
+       "question": {
+        "chars": 30
+       },
+       "comparison": {
+        "chars": 46
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 25
+       },
+       "interpretation": {
+        "chars": 44
+       },
+       "parameters_to_confirm": {
+        "items": 2
+       }
+      },
+      {
+       "question": {
+        "chars": 18
+       },
+       "comparison": {
+        "chars": 22
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 24
+       },
+       "interpretation": {
+        "chars": 54
+       },
+       "parameters_to_confirm": {
+        "items": 3
+       }
+      },
+      {
+       "question": {
+        "chars": 15
+       },
+       "comparison": {
+        "chars": 33
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 15
+       },
+       "interpretation": {
+        "chars": 35
+       },
+       "parameters_to_confirm": {
+        "items": 1
+       }
+      }
+     ],
+     "open_items": [
+      {
+       "item": {
+        "chars": 34
+       },
+       "next_action": {
+        "chars": 66
+       },
+       "owner": "researcher"
+      }
+     ]
+    },
+    "sections": {
+     "items": 5
+    },
+    "sequence_attachment_ids": {
+     "items": 2
+    }
+   },
+   "refused": true
+  },
+  {
+   "seq": 5485,
+   "event": "tool.failed",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "assemble_research_report",
+   "arguments": {}
+  },
+  {
+   "seq": 5489,
+   "event": "tool.started",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "assemble_research_report",
+   "arguments": {
+    "title": {
+     "chars": 17
+    },
+    "evaluation_id": "research_fcfd73cc5b8d4db897f2",
+    "candidate_dispositions": {
+     "items": 10
+    },
+    "handoff": {
+     "purpose": {
+      "chars": 45
+     },
+     "production_route": "chemical_synthesis",
+     "molecular_form": {
+      "chars": 49
+     },
+     "experiments": [
+      {
+       "question": {
+        "chars": 30
+       },
+       "comparison": {
+        "chars": 46
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 25
+       },
+       "interpretation": {
+        "chars": 44
+       },
+       "parameters_to_confirm": {
+        "items": 2
+       }
+      },
+      {
+       "question": {
+        "chars": 18
+       },
+       "comparison": {
+        "chars": 22
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 24
+       },
+       "interpretation": {
+        "chars": 54
+       },
+       "parameters_to_confirm": {
+        "items": 3
+       }
+      },
+      {
+       "question": {
+        "chars": 15
+       },
+       "comparison": {
+        "chars": 33
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 15
+       },
+       "interpretation": {
+        "chars": 35
+       },
+       "parameters_to_confirm": {
+        "items": 1
+       }
+      }
+     ],
+     "open_items": [
+      {
+       "item": {
+        "chars": 34
+       },
+       "next_action": {
+        "chars": 66
+       },
+       "owner": "researcher"
+      }
+     ]
+    },
+    "sections": {
+     "items": 5
+    }
+   }
+  },
+  {
+   "seq": 5492,
+   "event": "document.delivery",
+   "task": "task_a100364f4bbb4dc9b027",
+   "delivery_kind": "",
+   "status": "pending"
+  },
+  {
+   "seq": 5493,
+   "event": "research.updated",
+   "task": "task_a100364f4bbb4dc9b027",
+   "kind": "figure"
+  },
+  {
+   "seq": 5496,
+   "event": "document.delivery",
+   "task": "task_a100364f4bbb4dc9b027",
+   "delivery_kind": "illustrated_report",
+   "status": "saved"
+  },
+  {
+   "seq": 5497,
+   "event": "tool.completed",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "assemble_research_report",
+   "arguments": {}
+  },
+  {
+   "seq": 5505,
+   "event": "tool.started",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "update_research_plan",
+   "arguments": {
+    "version": 3,
+    "item_id": "research_a7d0199f50b940ee811c",
+    "objective": {
+     "chars": 47
+    },
+    "constraints": {
+     "items": 4
+    },
+    "current_deliverable": {
+     "chars": 45
+    },
+    "done_when": {
+     "chars": 40
+    },
+    "next_action": {
+     "chars": 55
+    },
+    "deferred_questions": {
+     "items": 1
+    },
+    "focus": {
+     "chars": 35
+    },
+    "change_reason": {
+     "chars": 49
+    },
+    "open_questions": {
+     "items": 1
+    },
+    "work_items": {
+     "items": 4
+    }
+   }
+  },
+  {
+   "seq": 5506,
+   "event": "research.updated",
+   "task": "task_a100364f4bbb4dc9b027",
+   "kind": "plan"
+  },
+  {
+   "seq": 5507,
+   "event": "tool.completed",
+   "task": "task_a100364f4bbb4dc9b027",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 5509,
+   "event": "task.completed",
+   "task": "task_a100364f4bbb4dc9b027"
+  },
+  {
+   "seq": 5511,
+   "event": "task.started",
+   "task": "task_4b9aa93de33c42409401"
+  },
+  {
+   "seq": 5516,
+   "event": "tool.started",
+   "task": "task_4b9aa93de33c42409401",
+   "tool": "show_candidate_sequences",
+   "arguments": {
+    "attachment_id": {
+     "chars": 25
+    },
+    "candidate_ids": [
+     "AMP-0ca1e8-009",
+     "AMP-0ca1e8-014",
+     "AMP-0ca1e8-020",
+     "AMP-0ca1e8-021",
+     "AMP-0ca1e8-022",
+     "AMP-0ca1e8-024",
+     "AMP-0ca1e8-027",
+     "AMP-0ca1e8-031",
+     "AMP-0ca1e8-033",
+     "AMP-0ca1e8-038"
+    ]
+   }
+  },
+  {
+   "seq": 5517,
+   "event": "tool.completed",
+   "task": "task_4b9aa93de33c42409401",
+   "tool": "show_candidate_sequences",
+   "arguments": {}
+  },
+  {
+   "seq": 5521,
+   "event": "tool.started",
+   "task": "task_4b9aa93de33c42409401",
+   "tool": "update_research_plan",
+   "arguments": {
+    "version": 4,
+    "item_id": "research_a7d0199f50b940ee811c",
+    "objective": {
+     "chars": 47
+    },
+    "constraints": {
+     "items": 4
+    },
+    "current_deliverable": {
+     "chars": 52
+    },
+    "done_when": {
+     "chars": 59
+    },
+    "next_action": {
+     "chars": 73
+    },
+    "deferred_questions": {
+     "items": 1
+    },
+    "work_items": {
+     "items": 2
+    }
+   }
+  },
+  {
+   "seq": 5522,
+   "event": "research.updated",
+   "task": "task_4b9aa93de33c42409401",
+   "kind": "plan"
+  },
+  {
+   "seq": 5523,
+   "event": "tool.completed",
+   "task": "task_4b9aa93de33c42409401",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 5532,
+   "event": "tool.started",
+   "task": "task_4b9aa93de33c42409401",
+   "tool": "show_candidate_sequences",
+   "arguments": {
+    "attachment_id": {
+     "chars": 25
+    },
+    "candidate_ids": [
+     "AMP-0ca1e8-009",
+     "AMP-0ca1e8-014",
+     "AMP-0ca1e8-020",
+     "AMP-0ca1e8-021",
+     "AMP-0ca1e8-022",
+     "AMP-0ca1e8-024",
+     "AMP-0ca1e8-027",
+     "AMP-0ca1e8-031",
+     "AMP-0ca1e8-033",
+     "AMP-0ca1e8-038"
+    ]
+   }
+  },
+  {
+   "seq": 5533,
+   "event": "tool.completed",
+   "task": "task_4b9aa93de33c42409401",
+   "tool": "show_candidate_sequences",
+   "arguments": {}
+  },
+  {
+   "seq": 5538,
+   "event": "tool.started",
+   "task": "task_4b9aa93de33c42409401",
+   "tool": "update_research_plan",
+   "arguments": {
+    "version": 5,
+    "item_id": "research_a7d0199f50b940ee811c",
+    "objective": {
+     "chars": 47
+    },
+    "current_deliverable": {
+     "chars": 42
+    },
+    "done_when": {
+     "chars": 66
+    },
+    "next_action": {
+     "chars": 33
+    },
+    "deferred_questions": {
+     "items": 1
+    },
+    "work_items": {
+     "items": 2
+    },
+    "open_questions": {
+     "items": 1
+    },
+    "change_reason": {
+     "chars": 65
+    }
+   }
+  },
+  {
+   "seq": 5539,
+   "event": "research.updated",
+   "task": "task_4b9aa93de33c42409401",
+   "kind": "plan"
+  },
+  {
+   "seq": 5540,
+   "event": "tool.completed",
+   "task": "task_4b9aa93de33c42409401",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 5546,
+   "event": "task.completed",
+   "task": "task_4b9aa93de33c42409401"
+  },
+  {
+   "seq": 5548,
+   "event": "task.started",
+   "task": "task_c7a912a28ced44f3aaf6"
+  },
+  {
+   "seq": 5553,
+   "event": "tool.started",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "read_research_item",
+   "arguments": {
+    "item_id": "research_fcfd73cc5b8d4db897f2",
+    "section": "comparison",
+    "candidate_ids": [
+     "AMP-0ca1e8-031",
+     "AMP-0ca1e8-032",
+     "AMP-0ca1e8-033",
+     "AMP-0ca1e8-034",
+     "AMP-0ca1e8-035",
+     "AMP-0ca1e8-036",
+     "AMP-0ca1e8-037",
+     "AMP-0ca1e8-038",
+     "AMP-0ca1e8-039",
+     "AMP-0ca1e8-040",
+     "AMP-0ca1e8-041",
+     "AMP-0ca1e8-042",
+     "AMP-0ca1e8-043",
+     "AMP-0ca1e8-044",
+     "AMP-0ca1e8-045",
+     "AMP-0ca1e8-046",
+     "AMP-0ca1e8-047",
+     "AMP-0ca1e8-048",
+     "AMP-0ca1e8-049",
+     "AMP-0ca1e8-050"
+    ],
+    "detail": {
+     "chars": 4
+    }
+   }
+  },
+  {
+   "seq": 5554,
+   "event": "tool.started",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "read_research_item",
+   "arguments": {
+    "item_id": "research_fcfd73cc5b8d4db897f2",
+    "section": "comparison",
+    "candidate_ids": [
+     "AMP-0ca1e8-009",
+     "AMP-0ca1e8-010",
+     "AMP-0ca1e8-011",
+     "AMP-0ca1e8-012",
+     "AMP-0ca1e8-013",
+     "AMP-0ca1e8-014",
+     "AMP-0ca1e8-015",
+     "AMP-0ca1e8-016",
+     "AMP-0ca1e8-017",
+     "AMP-0ca1e8-018",
+     "AMP-0ca1e8-019",
+     "AMP-0ca1e8-020",
+     "AMP-0ca1e8-021",
+     "AMP-0ca1e8-022",
+     "AMP-0ca1e8-023",
+     "AMP-0ca1e8-024",
+     "AMP-0ca1e8-025",
+     "AMP-0ca1e8-026",
+     "AMP-0ca1e8-027",
+     "AMP-0ca1e8-028",
+     "AMP-0ca1e8-029",
+     "AMP-0ca1e8-030"
+    ],
+    "detail": {
+     "chars": 4
+    }
+   }
+  },
+  {
+   "seq": 5556,
+   "event": "tool.completed",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "read_research_item",
+   "arguments": {}
+  },
+  {
+   "seq": 5558,
+   "event": "tool.completed",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "read_research_item",
+   "arguments": {}
+  },
+  {
+   "seq": 5562,
+   "event": "tool.started",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "read_research_item",
+   "arguments": {
+    "item_id": "research_fcfd73cc5b8d4db897f2",
+    "section": "comparison",
+    "candidate_ids": [
+     "AMP-0ca1e8-045",
+     "AMP-0ca1e8-046",
+     "AMP-0ca1e8-047",
+     "AMP-0ca1e8-048",
+     "AMP-0ca1e8-049",
+     "AMP-0ca1e8-050"
+    ],
+    "detail": {
+     "chars": 4
+    }
+   }
+  },
+  {
+   "seq": 5563,
+   "event": "tool.started",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "read_research_item",
+   "arguments": {
+    "item_id": "research_fcfd73cc5b8d4db897f2",
+    "section": "comparison",
+    "candidate_ids": [
+     "AMP-0ca1e8-039",
+     "AMP-0ca1e8-040",
+     "AMP-0ca1e8-041",
+     "AMP-0ca1e8-042",
+     "AMP-0ca1e8-043",
+     "AMP-0ca1e8-044"
+    ],
+    "detail": {
+     "chars": 4
+    }
+   }
+  },
+  {
+   "seq": 5566,
+   "event": "tool.completed",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "read_research_item",
+   "arguments": {}
+  },
+  {
+   "seq": 5567,
+   "event": "tool.completed",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "read_research_item",
+   "arguments": {}
+  },
+  {
+   "seq": 5572,
+   "event": "tool.started",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "read_research_item",
+   "arguments": {
+    "item_id": "research_fcfd73cc5b8d4db897f2",
+    "section": "comparison",
+    "candidate_ids": [
+     "AMP-0ca1e8-017",
+     "AMP-0ca1e8-018",
+     "AMP-0ca1e8-019",
+     "AMP-0ca1e8-020",
+     "AMP-0ca1e8-021",
+     "AMP-0ca1e8-022",
+     "AMP-0ca1e8-023"
+    ],
+    "detail": {
+     "chars": 4
+    }
+   }
+  },
+  {
+   "seq": 5573,
+   "event": "tool.started",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "read_research_item",
+   "arguments": {
+    "item_id": "research_fcfd73cc5b8d4db897f2",
+    "section": "comparison",
+    "candidate_ids": [
+     "AMP-0ca1e8-024",
+     "AMP-0ca1e8-025",
+     "AMP-0ca1e8-026",
+     "AMP-0ca1e8-027",
+     "AMP-0ca1e8-028",
+     "AMP-0ca1e8-029",
+     "AMP-0ca1e8-030"
+    ],
+    "detail": {
+     "chars": 4
+    }
+   }
+  },
+  {
+   "seq": 5575,
+   "event": "tool.completed",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "read_research_item",
+   "arguments": {}
+  },
+  {
+   "seq": 5577,
+   "event": "tool.completed",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "read_research_item",
+   "arguments": {}
+  },
+  {
+   "seq": 5582,
+   "event": "tool.started",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "show_candidate_sequences",
+   "arguments": {
+    "attachment_id": {
+     "chars": 25
+    },
+    "candidate_ids": [
+     "AMP-0ca1e8-019",
+     "AMP-0ca1e8-016",
+     "AMP-0ca1e8-012",
+     "AMP-0ca1e8-010",
+     "AMP-0ca1e8-022",
+     "AMP-0ca1e8-026"
+    ]
+   }
+  },
+  {
+   "seq": 5583,
+   "event": "tool.completed",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "show_candidate_sequences",
+   "arguments": {}
+  },
+  {
+   "seq": 5589,
+   "event": "tool.started",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "update_research_plan",
+   "arguments": {
+    "version": 6,
+    "objective": {
+     "chars": 60
+    },
+    "constraints": {
+     "items": 4
+    },
+    "current_deliverable": {
+     "chars": 73
+    },
+    "done_when": {
+     "chars": 74
+    },
+    "next_action": {
+     "chars": 35
+    },
+    "deferred_questions": {
+     "items": 1
+    },
+    "focus": {
+     "chars": 41
+    },
+    "change_reason": {
+     "chars": 68
+    },
+    "required_outputs": [
+     "evaluation"
+    ],
+    "work_items": {
+     "items": 3
+    }
+   }
+  },
+  {
+   "seq": 5590,
+   "event": "research.updated",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "kind": "plan"
+  },
+  {
+   "seq": 5591,
+   "event": "tool.completed",
+   "task": "task_c7a912a28ced44f3aaf6",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 5599,
+   "event": "task.started",
+   "task": "task_c6f91d9e20964cccb5ec"
+  },
+  {
+   "seq": 5604,
+   "event": "task.started",
+   "task": "task_d4eefb5d3ee74ad28ae1"
+  }
+ ]
+}

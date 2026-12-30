@@ -1,0 +1,417 @@
+{
+  "protocol": "Means over studies after averaging seeds; component bootstrap, H2 4000 / H3 3000 draws, seed 97. Exploratory contrasts, no multiplicity correction.",
+  "scope": "Retrospective development-region reanalysis, not a new independent confirmation.",
+  "h2": {
+    "replays": 900,
+    "contrasts": [
+      {
+        "contrast": "bayes_r1 - plug_in_offset",
+        "metric": "log_score",
+        "mean": 0.12758111202336667,
+        "component_ci95": [
+          0.021070722353199057,
+          0.20072981947900692
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 1
+      },
+      {
+        "contrast": "bayes_r1 - plug_in_offset",
+        "metric": "mae_log2",
+        "mean": -0.07079999804177263,
+        "component_ci95": [
+          -0.2332010828268424,
+          0.19006938844384527
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 1
+      },
+      {
+        "contrast": "bayes_r1 - plug_in_offset",
+        "metric": "undetermined_share",
+        "mean": 0.2646587671587671,
+        "component_ci95": [
+          0.13148387560152267,
+          0.32105541517306224
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 1
+      },
+      {
+        "contrast": "bayes_r2 - bayes_r1",
+        "metric": "log_score",
+        "mean": -0.019160365245388333,
+        "component_ci95": [
+          -0.028428648658068913,
+          0.005079302604901148
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 1
+      },
+      {
+        "contrast": "bayes_r2 - bayes_r1",
+        "metric": "mae_log2",
+        "mean": -0.02187549587508433,
+        "component_ci95": [
+          -0.06255922988913637,
+          0.005245114673656303
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 1
+      },
+      {
+        "contrast": "bayes_r2 - bayes_r1",
+        "metric": "undetermined_share",
+        "mean": 0.007498242498242499,
+        "component_ci95": [
+          -0.0015561780267662594,
+          0.03190164954870837
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 1
+      },
+      {
+        "contrast": "bayes_r3 - bayes_r1",
+        "metric": "log_score",
+        "mean": -0.050263619587041036,
+        "component_ci95": [
+          -0.06774541260829389,
+          -0.007460928808727282
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 1
+      },
+      {
+        "contrast": "bayes_r3 - bayes_r1",
+        "metric": "mae_log2",
+        "mean": -0.002131160396014441,
+        "component_ci95": [
+          -0.1090741114606033,
+          0.045137989172284954
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 1
+      },
+      {
+        "contrast": "bayes_r3 - bayes_r1",
+        "metric": "undetermined_share",
+        "mean": -0.009351142684476014,
+        "component_ci95": [
+          -0.07688085335144158,
+          0.016382383049049716
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 1
+      },
+      {
+        "contrast": "bayes_r1 - plug_in_offset",
+        "metric": "log_score",
+        "mean": 0.03863233295524881,
+        "component_ci95": [
+          0.013118032505048966,
+          0.060470628473187626
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 5
+      },
+      {
+        "contrast": "bayes_r1 - plug_in_offset",
+        "metric": "mae_log2",
+        "mean": 0.04918063796360563,
+        "component_ci95": [
+          -0.004491594082187326,
+          0.14673203264013226
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 5
+      },
+      {
+        "contrast": "bayes_r1 - plug_in_offset",
+        "metric": "undetermined_share",
+        "mean": 0.04990830157496824,
+        "component_ci95": [
+          -0.05272331154684096,
+          0.10472838708132826
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 5
+      },
+      {
+        "contrast": "bayes_r2 - bayes_r1",
+        "metric": "log_score",
+        "mean": 0.005781812916300204,
+        "component_ci95": [
+          -0.004890797228590076,
+          0.012496390400914168
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 5
+      },
+      {
+        "contrast": "bayes_r2 - bayes_r1",
+        "metric": "mae_log2",
+        "mean": -0.03835929088952162,
+        "component_ci95": [
+          -0.07137570396121577,
+          -0.02246160108423114
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 5
+      },
+      {
+        "contrast": "bayes_r2 - bayes_r1",
+        "metric": "undetermined_share",
+        "mean": -0.046401253067919736,
+        "component_ci95": [
+          -0.07670825906120024,
+          -0.019389978213507623
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 5
+      },
+      {
+        "contrast": "bayes_r3 - bayes_r1",
+        "metric": "log_score",
+        "mean": 0.00365542739864102,
+        "component_ci95": [
+          -0.011460100004907853,
+          0.013515101813880106
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 5
+      },
+      {
+        "contrast": "bayes_r3 - bayes_r1",
+        "metric": "mae_log2",
+        "mean": -0.06351281309735964,
+        "component_ci95": [
+          -0.10810271584482042,
+          -0.03941340942020852
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 5
+      },
+      {
+        "contrast": "bayes_r3 - bayes_r1",
+        "metric": "undetermined_share",
+        "mean": -0.04424137590804257,
+        "component_ci95": [
+          -0.0807939337351102,
+          -0.014002011060834589
+        ],
+        "bootstrap_draws": 4000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90,
+        "support": 5
+      }
+    ]
+  },
+  "h3_ranking": [
+    {
+      "policy": "knowledge_gradient",
+      "mean_loss": 0.9117049631802296,
+      "rank": 1
+    },
+    {
+      "policy": "greedy_mean",
+      "mean_loss": 0.9210670447964212,
+      "rank": 2
+    },
+    {
+      "policy": "pes_argmin_entropy",
+      "mean_loss": 1.0240222536437618,
+      "rank": 3
+    },
+    {
+      "policy": "target_contrast_weighted",
+      "mean_loss": 1.0660942115188736,
+      "rank": 4
+    },
+    {
+      "policy": "random",
+      "mean_loss": 1.1410593885943383,
+      "rank": 5
+    },
+    {
+      "policy": "censored_bald",
+      "mean_loss": 1.2059372841842921,
+      "rank": 6
+    },
+    {
+      "policy": "max_predictive_variance",
+      "mean_loss": 1.2059372841842921,
+      "rank": 6
+    },
+    {
+      "policy": "c_optimal_unweighted",
+      "mean_loss": 1.2096181093693303,
+      "rank": 8
+    },
+    {
+      "policy": "thompson",
+      "mean_loss": 1.2430752458155585,
+      "rank": 9
+    }
+  ],
+  "h3": {
+    "replays": 810,
+    "contrasts": [
+      {
+        "contrast": "c_optimal_unweighted - random",
+        "metric": "loss_log2",
+        "mean": 0.06855872077499216,
+        "component_ci95": [
+          -0.3796250602513293,
+          0.25803049809733447
+        ],
+        "bootstrap_draws": 3000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90
+      },
+      {
+        "contrast": "censored_bald - random",
+        "metric": "loss_log2",
+        "mean": 0.0648778955899539,
+        "component_ci95": [
+          -0.3796250602513293,
+          0.2517829890694258
+        ],
+        "bootstrap_draws": 3000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90
+      },
+      {
+        "contrast": "greedy_mean - random",
+        "metric": "loss_log2",
+        "mean": -0.21999234379791707,
+        "component_ci95": [
+          -0.4494550854178023,
+          -0.06032011363639264
+        ],
+        "bootstrap_draws": 3000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90
+      },
+      {
+        "contrast": "knowledge_gradient - random",
+        "metric": "loss_log2",
+        "mean": -0.2293544254141086,
+        "component_ci95": [
+          -0.5347553483088753,
+          -0.10225810634177664
+        ],
+        "bootstrap_draws": 3000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90
+      },
+      {
+        "contrast": "max_predictive_variance - random",
+        "metric": "loss_log2",
+        "mean": 0.0648778955899539,
+        "component_ci95": [
+          -0.3796250602513293,
+          0.2517829890694258
+        ],
+        "bootstrap_draws": 3000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90
+      },
+      {
+        "contrast": "pes_argmin_entropy - random",
+        "metric": "loss_log2",
+        "mean": -0.11703713495057652,
+        "component_ci95": [
+          -0.42652318850751436,
+          0.007038030596697176
+        ],
+        "bootstrap_draws": 3000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90
+      },
+      {
+        "contrast": "target_contrast_weighted - random",
+        "metric": "loss_log2",
+        "mean": -0.0749651770754646,
+        "component_ci95": [
+          -0.3809184939515187,
+          0.11615047459890147
+        ],
+        "bootstrap_draws": 3000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90
+      },
+      {
+        "contrast": "thompson - random",
+        "metric": "loss_log2",
+        "mean": 0.1020158572212203,
+        "component_ci95": [
+          -0.18286595433508382,
+          0.4235921570579345
+        ],
+        "bootstrap_draws": 3000,
+        "studies": 30,
+        "components": 17,
+        "paired_replays": 90
+      }
+    ]
+  }
+}

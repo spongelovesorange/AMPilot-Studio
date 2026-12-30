@@ -1,0 +1,4 @@
+# Additional Python 3.11 application dependencies for native ESM-2 routes.
+# Separate from the Python 3.10 TC-SRF environment (torch 2.1.0).
+torch==2.6.0
+transformers==4.43.3

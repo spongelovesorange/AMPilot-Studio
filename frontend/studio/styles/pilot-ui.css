@@ -1,0 +1,157 @@
+/* AMPilot: exact pixel identity, quiet research surfaces{ display: inline-block; flex-shrink: 0; overflow: hidden; image-rendering: pixelated; }
+.brand-astronaut { width: 36px; height: 32px; }
+.assistant-astronaut { width: 27px; height: 25px; }
+.brand-row { padding-top: 5px; }
+.brand span { font-weight: 650; }
+.new-research { border-color: var(--line); background: var(--paper); }
+.new-research:hover { border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); }
+.primary { background: var(--accent); color: #fff; }
+.send-button:not(:disabled) { background: var(--accent); color: #fff; }
+:root[data-theme='dark'] .primary, :root[data-theme='dark'] .send-button:not(:disabled) { background: var(--accent); color: var(--paper); }
+/* The press is a colour step now, set in controls.css. Nothing in this interface moves when
+   you point at it or push it. */
+.primary:active:not(:disabled), .send-button:active:not(:disabled) { transform: none; }
+/* The composer.
+ *
+ * The shape that works is three things: a pill you type in, a small round control tucked inside its
+ * right edge, and a row of settings underneath -- outside the pill, no border, no ground, no
+ * box. What we had drew a frame around all three, then a second frame around the text area
+ * inside it, and hung the send key on the outer frame as a bordered square. Two borders and a
+ * key that belonged to neither. A composer only needs one line: the edge of the field.
+ *
+ * So the field owns the border and nothing else does. The send control is a child of the
+ * field, which is why it stays on the first line when attachments appear above it and when
+ * the field grows downward -- it used to be anchored to the whole composer, so either of
+ * those moved it off the text it belongs to.
+ */
+.composer { position: relative; display: grid; gap: 6px; padding: 0;
+            border: 0; background: none; border-radius: 0; box-shadow: none; }
+
+.composer-field { position: relative; }
+
+.workspace .composer-field textarea {
+  border: 1px solid var(--line); border-radius: 21px; background: var(--surface);
+  min-height: 42px; padding: 10px 46px 10px 18px; line-height: 1.5;
+  transition: border-color .15s var(--ease);
+}
+.workspace .composer-field:focus-within textarea { border-color: var(--line-strong); }
+
+/* Round, small, and inside the edge -- 7px from a 42px field puts a 28px control on the
+   optical centre of the first line, which is where the caret is. */
+.workspace .composer .composer-field :is(.send-button, .stop-button) {
+  position: absolute; top: 7px; right: 7px; z-index: 1;
+  width: 28px; height: 28px; min-height: 28px; padding: 0; border-radius: 50%;
+}
+
+/* Nothing to send yet. The shared disabled rule drops the ground to transparent, which on a
+   28px circle means the control simply vanishes -- the field looks like it has no send at all
+   until you type. It stays, dimmed: present, and plainly not ready. */
+.workspace .composer .composer-field .send-button:is(:disabled, [aria-disabled='true']) {
+  background: var(--sunken); border-color: transparent; color: var(--faint);
+}
+
+/* Settings, not a toolbar: a plain row under the field. */
+.composer-toolbar { padding: 0 2px; min-height: 28px; }
+/* The hint moved up into the settings row: the composer is two rows, like the thing it is
+   modelled on. The third row carried a busy message that repeated the steer hint beside it. */
+.composer-toolbar .keyboard-hint { margin-right: 4px; }
+
+/* Every sidebar row opens with the same mark in the same place. Half of them had one and
+   half did not, so the labels started at two different x positions down a single column and
+   the eye had nothing to run along. The mark is muted: it is there to align the text and to
+   tell two rows apart at a glance, not to be read. */
+.sidebar :is(.new-research, .nav-search, .nav-link, .workspace-nav > button) > svg:first-child {
+  flex-shrink: 0; color: var(--muted); transition: color .15s var(--ease);
+}
+.sidebar :is(.nav-search, .nav-link):hover > svg:first-child { color: var(--secondary); }
+.sidebar .workspace-nav > button.active > svg:first-child { color: var(--accent); }
+.sidebar .new-research > svg:first-child { color: var(--ink); }
+.welcome { max-width: 860px; padding-top: clamp(25px, 7vh, 70px); position: relative; }
+.welcome-introduction { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.welcome-copy { min-width: 0; }
+.welcome-eyebrow { font-size: 13px; line-height: 1.6; color: var(--muted); display: flex; align-items: center; }
+.welcome h1 { font-size: clamp(28px, 2.7vw, 40px); line-height: 1.32; letter-spacing: -.04em; font-weight: 550; }
+.welcome h1 span { color: var(--secondary); }
+.welcome-description { margin: 20px 0 26px; font-size: 13px; line-height: 1.9; }
+.welcome .starters { margin-top: 10px; max-width: none; }
+.starters button { border-radius: 8px; padding: 16px 11px; margin-left: -11px; width: calc(100% + 22px); }
+.starters button:hover { background: var(--accent-soft); }
+.starters button > svg:first-child { color: var(--accent); }
+.pilot-activity { display: flex; align-items: center; gap: 4px; min-width: 0; }
+.pilot-activity .activity-line { min-width: 0; }
+.pilot-activity .activity-line > span { overflow-wrap: anywhere; }
+.pilot-activity .activity-line { padding-left: 2px; }
+.evidence-search-progress { display: flex; align-items: center; gap: 6px; }
+.pilot-question-heading { display: flex; align-items: center; gap: 9px; margin-bottom: 8px; }
+.pilot-question-heading h3 { margin-top: 4px; margin-bottom: 0; }
+.pilot-segmented { flex-shrink: 0; display: flex; gap: 3px; padding: 4px; border: 1px solid var(--line); border-radius: 9px; }
+.pilot-segmented button { font-size: 12px; padding: 7px 11px; border-radius: 5px; }
+.pilot-segmented button[aria-pressed='true'] { background: var(--accent-soft); color: var(--accent); }
+button.pilot-mascot { cursor: pointer; }
+
+
+
+
+
+
+
+
+
+
+
+
+:root[data-pilot-motion='full'] .dot-two { animation-delay: .22s; }
+:root[data-pilot-motion='full'] .dot-three { animation-delay: .44s; }
+
+.star-a { top: 28%; left: 12%; }.star-b { top: 21%; right: 14%; font-size: 15px; }
+@media (max-width: 850px) { .welcome { padding-top: 30px; } }
+@media (max-width: 650px) {
+  .welcome-introduction { align-items: flex-start; position: relative; }.welcome-eyebrow { font-size: 12px; max-width: calc(100% - 90px); line-height: 1.9; min-height: 42px; margin: 0 0 19px; gap: 8px; }.welcome h1 { font-size: clamp(25px, 6.3vw, 34px); }.welcome-description { font-size: 12px; }.welcome-description br { display: none; }.pilot-segmented { width: 100%; }.pilot-segmented button { flex: 1; min-height: 34px; }
+}
+@media (max-height: 780px) and (min-width: 651px) { .welcome { padding-top: 23px; }.welcome-eyebrow { margin-bottom: 13px; }.welcome-description { margin-top: 14px; margin-bottom: 12px; }.welcome .starters button { padding-top: 13px; padding-bottom: 13px; } }
+/* Drop feedback, materials overlays and the research history browser. */
+.pilot-drop-overlay { position: fixed; inset: 12px; z-index: 1000; display: grid; place-items: center; pointer-events: none; border: 2px dashed color-mix(in srgb, var(--accent) 65%, transparent); border-radius: 18px; background: color-mix(in srgb, var(--paper) 90%, transparent); backdrop-filter: blur(5px); }
+.pilot-drop-overlay > div { display: flex; align-items: center; flex-direction: column; gap: 8px; }
+.pilot-drop-overlay strong { font-size: 20px; font-weight: 550; }
+.pilot-drop-overlay span { color: var(--secondary); font-size: 12px; }
+.materials-scrim { position: fixed; inset: 0; z-index: 24; background: var(--scrim); cursor: default; }
+.research-search-field { display: flex; align-items: center; gap: 11px; padding: 13px 12px; border: 1px solid var(--line); border-radius: 9px; color: var(--accent); }
+.research-search-field:focus-within { border-color: var(--line-strong); }
+.research-search-field input { background: transparent; border: 0; outline: 0; padding: 0; flex: 1; min-width: 0; font-size: 13px; color: var(--ink); box-shadow: none; }
+.research-search-field input:focus { outline: 0; box-shadow: none; }
+.research-search-label { display: flex; align-items: center; justify-content: space-between; margin: 22px 0 9px; color: var(--secondary); font-size: 12px; min-height: 18px; }
+.research-search-results { max-height: min(380px, 44dvh); min-height: 40px; overflow: auto; overscroll-behavior: contain; margin: 0 -7px; scrollbar-gutter: stable; }
+.research-search-results > button { width: 100%; display: flex; align-items: center; gap: 12px; padding: 12px 11px; border-radius: 7px; text-align: left; color: var(--secondary); }
+.research-search-results > button > span { flex: 1; min-width: 0; }
+.research-search-results strong { display: block; color: var(--ink); font-size: 13px; font-weight: 500; line-height: 1.5; overflow-wrap: anywhere; }
+.research-search-results small { display: block; font-size: 12px; color: var(--muted); margin-top: 4px; }
+.research-search-results > button[aria-selected='true'] { background: var(--accent-soft); color: var(--accent); }
+/* A whole results list mid-fetch is one case where opacity is the right tool: it is the
+   container that is provisional, not any text in particular. */
+.research-search-results[aria-busy='true'] { opacity: .5; }
+.research-search-empty { padding: 28px 12px 15px; text-align: center; color: var(--secondary); font-size: 12px; }
+.research-search-empty strong { display: block; margin-top: 14px; font-weight: 550; color: var(--ink); }
+.research-search-empty p { line-height: 1.8; }
+.research-search-empty .text-button { margin: 12px auto 0; }
+.research-search-footer { display: flex; justify-content: space-between; gap: 15px; border-top: 1px solid var(--line); margin-top: 17px; padding-top: 14px; font-size: 12px; color: var(--muted); }
+.research-search-footer kbd { display: inline-block; font-family: inherit; font-size: 12px; border: 1px solid var(--line); border-bottom-width: 2px; padding: 1px 4px; margin: 0 3px; border-radius: 4px; }
+.question-context-label { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin: 17px 0 8px; font-size: 12px; color: var(--secondary); }
+.question-context-label .text-button { font-size: 12px; }
+.question-check { flex-shrink: 0; color: var(--accent); margin-left: auto; }
+.research-options label { transition: border-color .15s, background-color .15s; }
+.research-options label:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.research-options label.selected { background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 65%, var(--line)); }
+.research-question textarea { font-size: 13px; line-height: 1.75; padding: 11px 12px; min-height: 79px; }
+.question-resolved { display: flex; align-items: center; gap: 7px; }
+@media (max-width: 950px) { .workspace > .inspector { z-index: 25; } }
+@media (max-width: 650px) {.research-search-field input { font-size: 15px; }
+  .research-search-footer { font-size: 12px; }.question-footer { align-items: flex-start; gap: 12px; }
+  .question-footer small { line-height: 1.7; }
+}
+.database-active-filters { display: flex; flex-wrap: wrap; gap: 7px; padding: 0 28px 15px; }
+.database-active-filters button { display: inline-flex; align-items: center; gap: 7px; background: var(--accent-soft); color: var(--accent); padding: 5px 9px; border-radius: 5px; font-size: 12px; max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+.database-active-filters button:hover { box-shadow: inset 0 0 0 1px var(--accent); }
+.database-filter-scrim { display: none; }
+.database-table-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+@media (max-width: 850px) { .database-filter-scrim { display: block; position: absolute; inset: 57px 0 0; background: var(--scrim); z-index: 11; }.database-active-filters { padding-left: 18px; padding-right: 18px; }.database-active-filters button { min-height: 31px; } }
+

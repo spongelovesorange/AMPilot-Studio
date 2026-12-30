@@ -1,0 +1,36 @@
+# Only source needed by the web image enters the build context.
+**
+!Dockerfile
+!ops/
+!ops/assets.json
+!requirements.txt
+!requirements.lock
+!pyproject.toml
+!README.md
+!server.py
+!package.json
+!package-lock.json
+!backend/
+!backend/**
+!frontend/
+!frontend/**
+!packages/
+!packages/amp-select/
+!packages/amp-select/**
+!tools/
+!tools/third-party-notices.mjs
+# The first account is created with this, so the image has to carry it: without it the
+# documented `docker compose` path reaches a login screen that can never be passed.
+!tools/accounts.py
+!tools/runtime_archive.py
+!tools/deployment_smoke.py
+!tools/scripts/
+!tools/scripts/**
+**/__pycache__
+**/*.pyc
+**/*.egg-info
+frontend/studio-dist
+packages/amp-select/outputs
+packages/amp-select/results
+packages/amp-select/tests
+packages/amp-select/benchmarks/manifests/results

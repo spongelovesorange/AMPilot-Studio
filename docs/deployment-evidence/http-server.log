@@ -1,0 +1,5 @@
+{"timestamp":"2026-10-20T01:57:47.513483Z","level":"WARNING","logger":"ampilot.launcher","event":"server.port_unavailable","message":"Requested port is unavailable; trying the next port.","request_id":"-","method":"-","path":"-","module":"server","function":"<module>","line":36,"host":"127.0.0.1","port":18765,"error":"[Errno 1] Operation not permitted"}
+Traceback (most recent call last):
+  File "/private/tmp/ampilot-deployment-audit/source/server.py", line 42, in <module>
+    raise RuntimeError(f"No available port found for {host} starting at {os.environ.get('PORT', '8000')} after {max_attempts} attempt(s): {last_error}")
+RuntimeError: No available port found for 127.0.0.1 starting at 18765 after 1 attempt(s): [Errno 1] Operation not permitted

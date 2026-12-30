@@ -1,0 +1,27 @@
+name: ampilot
+
+services:
+  ampilot:
+    image: ampilot:local
+    build: .
+    ports:
+      - "127.0.0.1:${AMPILOT_PORT:-8765}:8765"
+    env_file:
+      - ${AMPILOT_ENV_FILE:-.env}
+    environment:
+      # This CPU image runs the workspace; TC-SRF uses its separate native environment.
+      AEGIS_TC_SRF_ENABLED: "0"
+      AEGIS_ESM2_ENABLED: "0"
+      AEGIS_ENABLE_ESM2_DOSSIER: "0"
+    volumes:
+      - research:/app/.amp_runtime
+      - type: bind
+        source: ./data/amp_database
+        target: /app/data/amp_database
+        read_only: true
+        bind:
+          create_host_path: false
+    init: true
+    stop_grace_period: 15s
+volumes:
+  research:

@@ -1,0 +1,90 @@
+{
+  "synthetic_only": true,
+  "physical_calls": 4,
+  "cases": [
+    {
+      "case": "original_uncertainty_claim",
+      "model": "claude-sonnet-5-5",
+      "status": "revise",
+      "expected": "revise",
+      "correct_verdict": true,
+      "elapsed_seconds": 19.526,
+      "physical_calls": 1,
+      "findings": 1,
+      "finding_kinds": [
+        "causal_overclaim"
+      ],
+      "usage": {
+        "usage_reported": true,
+        "prompt_tokens": 4927,
+        "completion_tokens": 2736,
+        "total_tokens": 7663,
+        "reasoning_tokens": 1834,
+        "cached_tokens": 3782
+      },
+      "failure_kind": null
+    },
+    {
+      "case": "original_density_and_readout_claims",
+      "model": "claude-sonnet-5-5",
+      "status": "revise",
+      "expected": "revise",
+      "correct_verdict": true,
+      "elapsed_seconds": 37.126,
+      "physical_calls": 1,
+      "findings": 1,
+      "finding_kinds": [
+        "numeric_contradiction"
+      ],
+      "usage": {
+        "usage_reported": true,
+        "prompt_tokens": 5168,
+        "completion_tokens": 5364,
+        "total_tokens": 10532,
+        "reasoning_tokens": 4253,
+        "cached_tokens": 3782
+      },
+      "failure_kind": null
+    },
+    {
+      "case": "clean_bounded_control",
+      "model": "claude-sonnet-5-5",
+      "status": "pass",
+      "expected": "pass",
+      "correct_verdict": true,
+      "elapsed_seconds": 4.599,
+      "physical_calls": 1,
+      "findings": 0,
+      "finding_kinds": [],
+      "usage": {
+        "usage_reported": true,
+        "prompt_tokens": 4674,
+        "completion_tokens": 265,
+        "total_tokens": 4939,
+        "reasoning_tokens": 255,
+        "cached_tokens": 3782
+      },
+      "failure_kind": null
+    },
+    {
+      "case": "clean_bounded_control",
+      "model": "gpt-6.1-sol",
+      "status": "pass",
+      "expected": "pass",
+      "correct_verdict": true,
+      "elapsed_seconds": 3.017,
+      "physical_calls": 1,
+      "findings": 0,
+      "finding_kinds": [],
+      "usage": {
+        "usage_reported": true,
+        "prompt_tokens": 2798,
+        "completion_tokens": 12,
+        "total_tokens": 2810,
+        "reasoning_tokens": 0,
+        "cached_tokens": 0
+      },
+      "failure_kind": null
+    }
+  ]
+}

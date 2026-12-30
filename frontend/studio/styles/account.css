@@ -1,0 +1,67 @@
+.boarding-page { min-height:100svh; display:flex; flex-direction:column; background:var(--paper); color:var(--ink); overflow:auto; }
+.boarding-header { display:flex; align-items:center; justify-content:flex-end; padding:20px 5vw; gap:8px; }
+/* Logo at the top of the column, which is where the sign-in references put it. It used to
+   sit in the page header opposite the theme controls, and once the decorative column went
+   the column had no mark of its own -- so the page led with a heading and no brand. */
+.boarding-brand { display:flex; align-items:center; gap:11px; margin:0 0 22px; font-family:var(--pilot-display-font); font-size:24px; color:var(--ink); }
+.boarding-controls { display:flex; align-items:center; gap:12px; }
+/* The footer carried a joke -- "better at papers than pipettes" -- set in wide-tracked
+   caps. A sign-in page is a task, and the references on login copy are blunt about it:
+   function before brand voice. The one thing that belongs down here is the language, which
+   until now was guessed from the browser with no way to change it on this screen. */
+.boarding-footer { font-size:12px; letter-spacing:.08em; color:var(--faint); }
+.boarding-content { width:min(380px,90vw); margin:auto; padding:20px 0 46px; }
+.star-one { left:8%; top:12%; }.star-two { right:-3%; top:43%; animation-delay:-2s; font-size:20px; }.star-three { left:-4%; top:72%; animation-delay:-3.3s; font-size:17px; }
+.boarding-form { width:100%; padding:0; animation:boarding-arrive .45s ease-out both; }
+.boarding-form h2 { font-size:30px; letter-spacing:-.04em; font-weight:550; margin:0 0 12px; }
+.boarding-intro { font-size:13px; line-height:1.7; color:var(--secondary); margin:0 0 26px; }
+.boarding-form .field-label { display:block; margin:0 0 20px; font-size:12px; color:var(--ink); }
+.boarding-form input { height:48px; width:100%; margin-top:8px; border:1px solid var(--line); background:var(--paper); color:var(--ink); padding:0 13px; border-radius:3px; box-sizing:border-box; font:inherit; font-size:13px; }
+.boarding-form input:focus { outline:2px solid var(--accent); outline-offset:3px; }
+.password-field { display:block; position:relative; }
+.password-field input { padding-right:61px; }
+.password-field button { position:absolute; right:5px; bottom:5px; height:38px; width:49px; border:0; background:transparent; color:var(--secondary); font:inherit; font-size:12px; }
+/* The label and the arrow were pushed to opposite ends of a full-width button, which reads
+   as two controls rather than one. They belong together, on the centre line. */
+.boarding-submit { display:flex; width:100%; min-height:46px; align-items:center; justify-content:center; gap:9px; font-size:13px; margin-top:9px; }
+.boarding-help { margin-top:22px; font-size:12px; color:var(--secondary); line-height:1.8; }
+.boarding-help summary { cursor:pointer; }.boarding-help p { margin:7px 0; }
+.boarding-private { display:flex; align-items:flex-start; gap:9px; font-size:12px; line-height:1.8; color:var(--muted); border-top:1px solid var(--line); padding-top:20px; margin:26px 0 0; }
+.boarding-private svg { flex-shrink:0; margin-top:2px; }
+.boarding-language { padding:2px 0; border:0; background:none; cursor:pointer;
+  font:inherit; font-size:12px; letter-spacing:0; color:var(--secondary);
+  transition:color .15s var(--ease); }
+.boarding-language:hover { color:var(--ink); }
+.boarding-language:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+.boarding-footer { display:flex; justify-content:space-between; gap:20px; padding:23px 5vw; border-top:1px solid var(--line); font-size:12px; }
+.boarding-check { display:flex; gap:9px; align-items:center; padding:24px 0; color:var(--secondary); font-size:13px; }
+.account-error { color:var(--stop); font-size:12px; line-height:1.7; padding:10px 12px; border-left:2px solid currentColor; background:color-mix(in srgb,currentColor 5%,transparent); }
+.session-notice { position:fixed; z-index:1000; bottom:20px; left:50%; transform:translateX(-50%); background:var(--paper); border:1px solid var(--line); padding:12px 18px; font-size:12px; display:flex; gap:15px; }
+.thread-list .thread-entry { display:flex; align-items:center; gap:2px; position:relative; border-radius:4px; }
+.thread-list .thread-entry > .thread-open { flex:1; min-width:0; width:0; }
+.thread-list .thread-entry > .thread-delete { width:29px; height:30px; padding:0; flex-shrink:0; justify-content:center; opacity:0; color:var(--muted); }
+.thread-list .thread-entry:hover > .thread-delete,.thread-list .thread-entry:focus-within > .thread-delete { opacity:1; }
+.thread-list .thread-delete:hover,.danger-text { color:var(--stop); }
+.account-actions { display:flex; align-items:center; gap:10px; margin-top:22px; flex-wrap:wrap; }
+.trash-row { display:flex; gap:14px; justify-content:space-between; align-items:center; padding:17px 0; border-bottom:1px solid var(--line); }
+.trash-row > span { min-width:0; }.trash-row strong { display:block; font-size:13px; overflow-wrap:anywhere; }.trash-row small { display:block; margin-top:7px; color:var(--muted); font-size:12px; }
+.trash-row button { flex-shrink:0; }.account-identity { display:flex; gap:12px; align-items:center; margin:19px 0; }.account-identity strong { display:block; }.account-identity small { display:block; margin-top:4px; color:var(--muted); }
+.modal .feedback-form textarea { resize:vertical; min-height:120px; }.feedback-consent { display:flex; gap:10px; font-size:12px; line-height:1.6; margin:18px 0; }.feedback-consent input { width:auto; margin:3px 0 0; }
+@keyframes boarding-arrive { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+:root[data-pilot-motion='off'] .boarding-page * { animation:none!important; }
+@media (prefers-reduced-motion:reduce) { .boarding-page * { animation:none!important; } }
+@media (hover:none) { .thread-list .thread-entry > .thread-delete { opacity:1; } }
+@media (max-width:760px) { .boarding-header { padding:20px 6vw; }.boarding-content { grid-template-columns:1fr; width:86vw; gap:18px; padding-top:0; }.boarding-form { margin:0 auto; max-width:400px; padding-top:10px; }.boarding-form h2 { font-size:24px; }.boarding-intro { margin-bottom:19px; font-size:12px; }.boarding-intro br { display:none; }.boarding-footer { flex-wrap:wrap; padding:20px 6vw; } }
+
+/* Boarding controls use the same stepped edges and key travel as the workspace. */
+.boarding-page .boarding-submit { position:relative; border-radius:var(--radius-sm); min-height:48px; border:0; font-family:var(--pilot-text-font); font-size:15px; font-weight:500; box-shadow:none; clip-path:polygon(0 5px,5px 5px,5px 0,calc(100% - 5px) 0,calc(100% - 5px) 5px,100% 5px,100% calc(100% - 5px),calc(100% - 5px) calc(100% - 5px),calc(100% - 5px) 100%,5px 100%,5px calc(100% - 5px),0 calc(100% - 5px)); transition:transform .12s,filter .12s; }
+.boarding-page .boarding-submit:hover:not(:disabled) { transform:translateY(-2px); filter:brightness(1.05); }.boarding-page .boarding-submit:active:not(:disabled) { transform:translateY(2px); box-shadow:none; }
+.boarding-page .boarding-submit:focus-visible { outline:none; filter:brightness(1.15); text-decoration:underline; text-underline-offset:5px; }
+.boarding-page input { border-radius:var(--radius-sm); }
+.boarding-page .icon-button { border-radius:var(--radius-sm); }
+@media (max-height:760px) and (min-width:761px) { .boarding-header { padding-top:18px; padding-bottom:18px; }.boarding-content { padding-top:0; padding-bottom:28px; }.boarding-form { padding:10px 0; }.boarding-footer { padding-top:17px; padding-bottom:17px; } }
+@media (max-width:760px) { .boarding-page input { font-size:15px; } }
+.password-hint { font-size:12px; color:var(--secondary); margin:-8px 0 15px; }
+
+.trash-row { flex-wrap: wrap; }
+.trash-row > span { flex: 1 1 180px; }

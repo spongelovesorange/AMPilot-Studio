@@ -1,0 +1,8755 @@
+{
+ "schema": "amp_external_panel_v1",
+ "panel_id": "apexgo_2026",
+ "title": "Antimicrobial activity of templates and APEXgo-generated peptides against 11 clinically relevant strains",
+ "source": {
+  "citation": "Torres MDT, Zeng Y, Wan F, Maus N, Gardner J, de la Fuente-Nunez C. A generative artificial intelligence approach for peptide antibiotic optimization. Nature Machine Intelligence 8, 841-856 (2026).",
+  "doi": "10.1038/s42256-026-01237-5",
+  "licence": "CC BY 4.0",
+  "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+  "mic_table": "Supplementary Data 1, https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs42256-026-01237-5/MediaObjects/42256_2026_1237_MOESM3_ESM.csv",
+  "sequence_table": "Supplementary Tables 1 and 2, in Supplementary Information, https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs42256-026-01237-5/MediaObjects/42256_2026_1237_MOESM1_ESM.pdf",
+  "mic_table_sha256": "5e908dd89ed0a9d4aca684c0ef5bcb2d6350ae035e8b935cfe2c9960bb653929",
+  "sequence_table_sha256": "50468f8a43815cf3f1f0957255781475b42d424cad2c6a57f9af6366b384f48a"
+ },
+ "what_it_is_not": [
+  "One study, not eleven. The 11 strains were measured in one laboratory by one group; they are not independent laboratories and must not be counted as such.",
+  "A published pre-screened panel, not an open generative distribution: these are the peptides that group chose to synthesise.",
+  "'>64' is a bound. It is not 64, and the true value is not identifiable from it.",
+  "Not our wet-lab work. Replaying it is a retrospective external test and nothing about this project's own experiments."
+ ],
+ "strains": [
+  "A. baumannii ATCC 19606",
+  "E. coli ATCC 11775",
+  "E. coli AIC221",
+  "E. coli AIC222 - CRE",
+  "K. pneumoniae ATCC 13883",
+  "P. aeruginosa PAO1",
+  "P. aeruginosa PA14",
+  "S. aureus ATCC 12600",
+  "S. aureus ATCC BAA-1556 - MRSA",
+  "E. faecalis ATCC 700802 - VRE",
+  "E. faecium ATCC 700221 - VRE"
+ ],
+ "peptides": {
+  "Equusin-4": "CVLLFSQLPAVKARGTKHRIKWNRK",
+  "Equusin-4-1": "CHLEFRQLPAVKARLLKLRIKWNRK",
+  "Equusin-4-2": "CHELFRQLPAVKARLLKLRIKWNRK",
+  "Equusin-4-3": "CELHFRQLPAVKARLLKLRIKWNRK",
+  "Equusin-4-4": "CELRFHQLPAVKARLLKLRIKWNRK",
+  "Equusin-4-5": "CRLLFRQLPAVKERLLKLRIKWNRK",
+  "Equusin-4-6": "IWLLFAQLIAVKARLTKIRIKWNRK",
+  "Equusin-4-7": "IWLLASQLIAVKARLLKHRIKWNRK",
+  "Equusin-4-8": "IWLLASQLIAVKARLIKHRIKWNRK",
+  "Equusin-4-9": "IWLLFSQLAAVKARALKIRIKWNRK",
+  "Equusin-4-10": "IWLLFAQLWAVKARITKLRIKWNRK",
+  "Arctoterin-1": "GHLLIHLIGKATLAL",
+  "Arctoterin-1-1": "GHKLIHLIGKAKLKL",
+  "Arctoterin-1-2": "GHLSIHLIGKAKLKL",
+  "Arctoterin-1-3": "GHLKIHLIGKAKLNL",
+  "Arctoterin-1-4": "GHLKIHLIGKASLKL",
+  "Arctoterin-1-5": "GHLLIKLIGKATLKLK",
+  "Arctoterin-1-6": "GHLLISLIGKLTLKL",
+  "Arctoterin-1-7": "GHLLIRLIGKLTLKL",
+  "Arctoterin-1-8": "GHLSIHLIGKLTLKL",
+  "Arctoterin-1-9": "GHLLIGLIGKLTLKL",
+  "Arctoterin-1-10": "GHLSLIHLIGKLTLKL",
+  "Lophiosin-1": "HWITINTIKLSISLKI",
+  "Lophiosin-1-1": "KMIGINKIKLSISLKI",
+  "Lophiosin-1-2": "EIKINTIKLSIKLKI",
+  "Lophiosin-1-3": "HKIKINTIKLKIKLKI",
+  "Lophiosin-1-4": "HKITINIKLKIKLKI",
+  "Lophiosin-1-5": "EKITINGIKLSIKLKI",
+  "Lophiosin-1-6": "HWIRINAIKLRISLKIW",
+  "Lophiosin-1-7": "HWIRINTIKLRIALKIW",
+  "Lophiosin-1-8": "HWIAINGIKLRISLKIW",
+  "Lophiosin-1-9": "HWIAINAIKLRISLKW",
+  "Lophiosin-1-10": "HWIGINAIKLRISLKIW",
+  "Mylodonin-3": "KIYKKLSTPPFTLNIRTLPKVKFPK",
+  "Mylodonin-3-1": "KINKKLSIPPFKLKIRFLGKVKFPK",
+  "Mylodonin-3-2": "KINKILSLPPFKLKIRGLPKVKFPK",
+  "Mylodonin-3-3": "KIGKKLSIPPFKLKIRNLFKVKFPK",
+  "Mylodonin-3-4": "KIGKKLSLPPFKLKIRQLMKVKFPK",
+  "Mylodonin-3-5": "KINKKLSIPPFKLKIRGLPQVKFPK",
+  "Mylodonin-3-6": "WIAKKLSLRWFRLNIRTLPKVKFPK",
+  "Mylodonin-3-7": "WIYAKLSLRWFRLNIRTLPKVKFPK",
+  "Mylodonin-3-8": "FIYAKLSLRWFRLNIRTLPKVKFPK",
+  "Mylodonin-3-9": "KIGKKLSRWLFRLNIRGLPKVKFPK",
+  "Mylodonin-3-10": "FIAKKLSLRWFRLNIRTLPKVKFPK",
+  "Mylodonin-2": "KRKRGLKLATALSLNNKF",
+  "Mylodonin-2-1": "KIKIGLKLAKALSLNNKL",
+  "Mylodonin-2-2": "KMKIGLKLATALSLKNKL",
+  "Mylodonin-2-3": "KIKIGLKLATKLSLNNKL",
+  "Mylodonin-2-4": "KVKRILKLATALKLNNKL",
+  "Mylodonin-2-5": "KIKRLLKLATKLSLNNKL",
+  "Mylodonin-2-6": "IRKRILWLARALSLNNKF",
+  "Mylodonin-2-7": "IRKRLLWLARALSLNNKF",
+  "Mylodonin-2-8": "IRKIGLKLAWALSLKNKF",
+  "Mylodonin-2-9": "KRKIGLKLAWALSLKLKF",
+  "Mylodonin-2-10": "KIIRGLKLAWALSLKNKF",
+  "Mammuthusin-3": "KTLKIIRLLF",
+  "Mammuthusin-3-1": "KTLKIIRLLFCK",
+  "Mammuthusin-3-2": "KTSKIIRLLFK",
+  "Mammuthusin-3-3": "KTLKIIRLLCK",
+  "Mammuthusin-3-4": "KTNKIIRLLFK",
+  "Mammuthusin-3-5": "KTLKIQRLLFK",
+  "Mammuthusin-3-6": "KWLKIIRLRLF",
+  "Mammuthusin-3-7": "KWLRKIIRLLF",
+  "Mammuthusin-3-8": "KTWLKIIRLLKF",
+  "Mammuthusin-3-9": "KWLKRIIRLLF",
+  "Mammuthusin-3-10": "KWTLKIIRLLKF",
+  "Mammuthusin-2": "RACLHARSIARLHKRWRPVHQGLGLK",
+  "Mammuthusin-2-1": "IQKLHARSIARLLKRWRPVHQLLELK",
+  "Mammuthusin-2-2": "RKELHARQIARLHKLWRPVHQELWLK",
+  "Mammuthusin-2-3": "RKELHARQIARLHKLWRPVHQWLELK",
+  "Mammuthusin-2-4": "IQKLHARSIARLHKLWRPVHQFLELK",
+  "Mammuthusin-2-5": "IQKLHARSIARLLKRWRPVHQELNLK",
+  "Mammuthusin-2-6": "IASLHARSIARLLKIWRNVHQGLGLKW",
+  "Mammuthusin-2-7": "IASLHARSIARLLKRWINVHQGLGLKW",
+  "Mammuthusin-2-8": "IAWLHARSIARLLKRWINVHQGLGLKW",
+  "Mammuthusin-2-9": "IASLHARSIARLLKLWRNVHQGLGLKW",
+  "Mammuthusin-2-10": "IASLHARSIARLLKRWLNVHQGLGLKW",
+  "Hydrodamin-2": "RMARNLVRYVQGLKKKKVI",
+  "Hydrodamin-2-1": "RLARNLVRYVQLLKWKKVK",
+  "Hydrodamin-2-2": "RPARNLVRYVAGLKKLKVW",
+  "Hydrodamin-2-3": "RPARNLVRYVQGLKLKKVWK",
+  "Hydrodamin-2-4": "RLARNLVRYVQALKKLKVW",
+  "Hydrodamin-2-5": "RLARNLVRYVQALKWKKVW",
+  "Hydrodamin-2-6": "RIARWLVRYVQWLKKKKVW",
+  "Hydrodamin-2-7": "IWARNLVRYVWGLKKKKVIW",
+  "Hydrodamin-2-8": "IWARNLVRYVWGLKKKKVW",
+  "Hydrodamin-2-9": "IWARNLVRYVQWLKKKKVIW",
+  "Hydrodamin-2-10": "RIARNLVRWVLGLKKKKVW",
+  "Hydrodamin-3": "RNLVRYVQGLKKKKVIVIPVGIGPHANIK",
+  "Hydrodamin-3-1": "KNLSRIVQGLKKFKKKINIPVGIGPFANIK",
+  "Hydrodamin-3-2": "KNLSRIVQGLKKFKKQIRIPVGIGPFANIK",
+  "Hydrodamin-3-3": "KNLIRPVQGLKFKKKIKIPVGIGPFANIK",
+  "Hydrodamin-3-4": "KNLFRKVQGLKLKKKLIVRPVGIGPFANIK",
+  "Hydrodamin-3-5": "KNLVRKVQGLKKFKKPIKIPVGIGPNANFK",
+  "Hydrodamin-3-6": "RNLARYVWGLKLKKVIKIKVGIGRWANIK",
+  "Hydrodamin-3-7": "RNLARYVWGLKLKKVIKIVGIGRWANIK",
+  "Hydrodamin-3-8": "RNLVRWVIGLKLKKKVIKIKVGIGRWANIK",
+  "Hydrodamin-3-9": "RNLVRWVAGLKLKKKVIKIKVGIGRWANIK",
+  "Hydrodamin-3-10": "RNLWRYVAGLKLKKVIKIKVGIGRWANIK",
+  "Hesperelin-3": "RQKNHGIHFRVLAKALR",
+  "Hesperelin-3-1": "RQKNLPIKFRVLAKALRP",
+  "Hesperelin-3-2": "RQKNLKIPFRVLAKALRP",
+  "Hesperelin-3-3": "RQKNPLIKLRVLAKALR",
+  "Hesperelin-3-4": "RQKNPLIKFRVLAKALRP",
+  "Hesperelin-3-5": "RQKNLPIPFRVLAKALK",
+  "Hesperelin-3-6": "WLKNHAIHFRVLAKALW",
+  "Hesperelin-3-7": "LAKNHWIHFRVLAKALW",
+  "Hesperelin-3-8": "RLKNHWIAFRVLAKALW",
+  "Hesperelin-3-9": "LRIKNHWIHFRVLAKALW",
+  "Hesperelin-3-10": "RLKNWAIHFRVLAKALW",
+  "Free-1": "KIIRTLKVKFCK",
+  "Free-2": "KKIRLKFTCKFK",
+  "Free-3": "KIRKIFKIFKCK",
+  "Free-4": "KLRKISLTLKLKKLKLKLLALKLRLKTSIA",
+  "Free-5": "KLRKISLKSLLKKLKKLLKLRLKLLKLTIA",
+  "Broad-free-1": "ILGGTLSKLAKLLSKLKLLASSK",
+  "Broad-free-2": "LIGAAKSSLSLLSAKLL",
+  "Broad-free-3": "LIASALGKAKLLLSKLKTLL",
+  "Broad-free-4": "IISGKLLASKLLASKLLLSALK",
+  "Broad-free-5": "IIGAKLAKNLKLLSKLLALLSK",
+  "Free-75diff-1": "KLRIIKFKVTCKK",
+  "Free-75diff-2": "KKLSSLRIKLLKKLKKLLLRKLASKLLQSG",
+  "Free-75diff-3": "KIPKIRINLKVKVFK",
+  "Free-75diff-4": "KPIKKIKIKIGLSKFKNLNFPLK",
+  "Free-75diff-5": "KFKFNVQFKKIKKLKKIRWDNEFFLPNNNS",
+  "Broad-free-75diff-1": "ILIAARIWLKRLLK",
+  "Broad-free-75diff-2": "KLRWRIFKFKKIF",
+  "Broad-free-75diff-3": "KIWLKRIRIKIKFF",
+  "Broad-free-75diff-4": "LIGLSGKLGLLLKKKLAL",
+  "Broad-free-75diff-5": "FIRWRLRFRLRIRFL"
+ },
+ "readings": [
+  {
+   "peptide": "Equusin-4",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-1",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-2",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-3",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-4",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-4",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-4",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-4",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-4",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-4",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-4",
+   "strain": "P. aeruginosa PA14",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-4",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-4",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-4",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-4",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-5",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-5",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-5",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-5",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-5",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-5",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-5",
+   "strain": "P. aeruginosa PA14",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-5",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-5",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-5",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-5",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-6",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-6",
+   "strain": "E. coli ATCC 11775",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-6",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-6",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-6",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-6",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-6",
+   "strain": "P. aeruginosa PA14",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-6",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-6",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-6",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-6",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-7",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-7",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-7",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-7",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-7",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-7",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-7",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-7",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-7",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-7",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-7",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-8",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-8",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-8",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-8",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-8",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-8",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-8",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-8",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-8",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-8",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-8",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-9",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-9",
+   "strain": "E. coli ATCC 11775",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-9",
+   "strain": "E. coli AIC221",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-9",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-9",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-9",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-9",
+   "strain": "P. aeruginosa PA14",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-9",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-9",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-9",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-9",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-10",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-10",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-10",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-10",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-10",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-10",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-10",
+   "strain": "P. aeruginosa PA14",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Equusin-4-10",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-10",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-10",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Equusin-4-10",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-1",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-2",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-3",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-4",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-4",
+   "strain": "E. coli ATCC 11775",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-4",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-4",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-4",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-4",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-4",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-4",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-4",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-4",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-4",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-5",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-5",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-5",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-5",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-5",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-5",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-5",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-5",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-5",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-5",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-5",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-6",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-6",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-6",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-6",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-6",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-6",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-6",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-6",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-6",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-6",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-6",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-7",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-7",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-7",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-7",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-7",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-7",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-7",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-7",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-7",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-7",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-7",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-8",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-8",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-8",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-8",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-8",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-8",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-8",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-8",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-8",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-8",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-8",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-9",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-9",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-9",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-9",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-9",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-9",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-9",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-9",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-9",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-9",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-9",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-10",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-10",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-10",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-10",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-10",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Arctoterin-1-10",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-10",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-10",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-10",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-10",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Arctoterin-1-10",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Lophiosin-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Lophiosin-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Lophiosin-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Lophiosin-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Lophiosin-1-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-1",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Lophiosin-1-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Lophiosin-1-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-2",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Lophiosin-1-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Lophiosin-1-3",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Lophiosin-1-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Lophiosin-1-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 2.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Lophiosin-1-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-4",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-4",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-4",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-4",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-4",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-4",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-4",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-4",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-4",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-4",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-4",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-5",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-5",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-5",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-5",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-5",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-5",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-5",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-5",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-5",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-5",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-5",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-6",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-6",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-6",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-6",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-6",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-6",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-6",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-6",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-6",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-6",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-6",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-7",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-7",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-7",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-7",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-7",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-7",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-7",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-7",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-7",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-7",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-7",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-8",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-8",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-8",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-8",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-8",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-8",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-8",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-8",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-8",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-8",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-8",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-9",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-9",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-9",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-9",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-9",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-9",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-9",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-9",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-9",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-9",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-9",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-10",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-10",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-10",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-10",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-10",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-10",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-10",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-10",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-10",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-10",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Lophiosin-1-10",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-1",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-2",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-3",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-4",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-4",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-4",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-4",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-4",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-4",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-4",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-4",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-4",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-4",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-4",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-5",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-5",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-5",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-5",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-5",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-5",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-5",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-5",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-5",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-5",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-5",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-6",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-6",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-6",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-6",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-6",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-6",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-6",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-6",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-6",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-6",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-6",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-7",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-7",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-7",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-7",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-7",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-7",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-7",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-7",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-7",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-7",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-7",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-8",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-8",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-8",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-8",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-8",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-8",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-8",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-8",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-8",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-8",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-8",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-9",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 2.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-9",
+   "strain": "E. coli ATCC 11775",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-9",
+   "strain": "E. coli AIC221",
+   "uM": 1.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-9",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-9",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-9",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-9",
+   "strain": "P. aeruginosa PA14",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-9",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-9",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-9",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-9",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-10",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 2.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-10",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-10",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-10",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-10",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-10",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-10",
+   "strain": "P. aeruginosa PA14",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-3-10",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-10",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-10",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-3-10",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-1",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-2",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-3",
+   "strain": "E. coli AIC221",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-4",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-4",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-4",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-4",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-4",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-4",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-4",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-4",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-4",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-4",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-4",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-5",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-5",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-5",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-5",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-5",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-5",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-5",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-5",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-5",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-5",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-5",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-6",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-6",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-6",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-6",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-6",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-6",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-6",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-6",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-6",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-6",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-6",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-7",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 2.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-7",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-7",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-7",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-7",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-7",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-7",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-7",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-7",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-7",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-7",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-8",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-8",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-8",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-8",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-8",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-8",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-8",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-8",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-8",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-8",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-8",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-9",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-9",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-9",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-9",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-9",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-9",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-9",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-9",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-9",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-9",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-9",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-10",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-10",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-10",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-10",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 2.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-10",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mylodonin-2-10",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-10",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-10",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-10",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-10",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mylodonin-2-10",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-1",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-2",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-3",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-4",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-4",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-4",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-4",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-4",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-4",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-4",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-4",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-4",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-4",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-4",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-5",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-5",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-5",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-5",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-5",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-5",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-5",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-5",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-5",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-5",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-5",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-6",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-6",
+   "strain": "E. coli ATCC 11775",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-6",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-6",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-6",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-6",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-6",
+   "strain": "P. aeruginosa PA14",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-6",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-6",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-6",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-6",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-7",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-7",
+   "strain": "E. coli ATCC 11775",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-7",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-7",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-7",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-7",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-7",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-7",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-7",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-7",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-7",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-8",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-8",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-8",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-8",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-8",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-8",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-8",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-8",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-8",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-8",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-8",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-9",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-9",
+   "strain": "E. coli ATCC 11775",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-9",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-9",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-9",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-9",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-9",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-9",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-9",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-9",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-9",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-10",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-10",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-10",
+   "strain": "E. coli AIC221",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-10",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-10",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-3-10",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-10",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-10",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-10",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-10",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-3-10",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-1",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-2",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-3",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-4",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-4",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-4",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-4",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-4",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-4",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-4",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-4",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-4",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-4",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-4",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-5",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-5",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-5",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-5",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-5",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-5",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-5",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-5",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-5",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-5",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-5",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-6",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-6",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-6",
+   "strain": "E. coli AIC221",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-6",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-6",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-6",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-6",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-6",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-6",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-6",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-6",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-7",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-7",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-7",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-7",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-7",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-7",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-7",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-7",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-7",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-7",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-7",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-8",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-8",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-8",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-8",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-8",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-8",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-8",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-8",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-8",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-8",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-8",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-9",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-9",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-9",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-9",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-9",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-9",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-9",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-9",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-9",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-9",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-9",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-10",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-10",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-10",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-10",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-10",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Mammuthusin-2-10",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-10",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-10",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-10",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-10",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Mammuthusin-2-10",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-1",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-2",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-3",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-4",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-4",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-4",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-4",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-4",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-4",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-4",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-4",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-4",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-4",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-4",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-5",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-5",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-5",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-5",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-5",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-5",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-5",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-5",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-5",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-5",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-5",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-6",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-6",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-6",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-6",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-6",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-6",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-6",
+   "strain": "P. aeruginosa PA14",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-6",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-6",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-6",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-6",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-7",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-7",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-7",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-7",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-7",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-7",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-7",
+   "strain": "P. aeruginosa PA14",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-7",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-7",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-7",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-7",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-8",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-8",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-8",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-8",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-8",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-8",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-8",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-8",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-8",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-8",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-8",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-9",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-9",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-9",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-9",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-9",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-9",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-9",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-9",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-9",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-9",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-9",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-10",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 1.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-10",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-10",
+   "strain": "E. coli AIC221",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-10",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-10",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-10",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-10",
+   "strain": "P. aeruginosa PA14",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-10",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-2-10",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-10",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-2-10",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-1",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-2",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-3",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-4",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-4",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-4",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-4",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-4",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-4",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-4",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-4",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-4",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-4",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-4",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-5",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-5",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-5",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-5",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-5",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-5",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-5",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-5",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-5",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-5",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-5",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-6",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-6",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-6",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-6",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-6",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-6",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-6",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-6",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-6",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-6",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-6",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-7",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-7",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-7",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-7",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-7",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-7",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-7",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-7",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-7",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-7",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-7",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-8",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-8",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-8",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-8",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-8",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-8",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-8",
+   "strain": "P. aeruginosa PA14",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-8",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-8",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-8",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-8",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-9",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-9",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-9",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-9",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-9",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-9",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-9",
+   "strain": "P. aeruginosa PA14",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-9",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-9",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-9",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-9",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-10",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-10",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-10",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-10",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-10",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-10",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-10",
+   "strain": "P. aeruginosa PA14",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hydrodamin-3-10",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-10",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-10",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hydrodamin-3-10",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-1",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-2",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-3",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-4",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-4",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-4",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-4",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-4",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-4",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-4",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-4",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-4",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-4",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-4",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-5",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-5",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-5",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-5",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-5",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-5",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-5",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-5",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-5",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-5",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-5",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-6",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-6",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-6",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-6",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-6",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-6",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-6",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-6",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-6",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-6",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-6",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-7",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-7",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-7",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-7",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-7",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-7",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-7",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-7",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-7",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-7",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-7",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-8",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-8",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-8",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-8",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-8",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-8",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-8",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-8",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-8",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-8",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-8",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-9",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 2.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-9",
+   "strain": "E. coli ATCC 11775",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-9",
+   "strain": "E. coli AIC221",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-9",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-9",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-9",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-9",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-9",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-9",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-9",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-9",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-10",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-10",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-10",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-10",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-10",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Hesperelin-3-10",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-10",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-10",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-10",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-10",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Hesperelin-3-10",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-1",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-2",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-3",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-4",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-4",
+   "strain": "E. coli ATCC 11775",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-4",
+   "strain": "E. coli AIC221",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-4",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-4",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 2.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-4",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-4",
+   "strain": "P. aeruginosa PA14",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-4",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-4",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-4",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-4",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-5",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-5",
+   "strain": "E. coli ATCC 11775",
+   "uM": 2.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-5",
+   "strain": "E. coli AIC221",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-5",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-5",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 1.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-5",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-5",
+   "strain": "P. aeruginosa PA14",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-5",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-5",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-5",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-5",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 1.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-1",
+   "strain": "E. coli AIC221",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 2.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-2",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-3",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-4",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-4",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-4",
+   "strain": "E. coli AIC221",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-4",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-4",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-4",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-4",
+   "strain": "P. aeruginosa PA14",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-4",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-4",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-4",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-4",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-5",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 2.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-5",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-5",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-5",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-5",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-5",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-5",
+   "strain": "P. aeruginosa PA14",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-5",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-5",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-5",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-5",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-1",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 1.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 4.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-2",
+   "strain": "E. coli AIC221",
+   "uM": 1.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 2.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 1.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 1.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 1.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 1.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-3",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-4",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-4",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-4",
+   "strain": "E. coli AIC221",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-4",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-4",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-4",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-4",
+   "strain": "P. aeruginosa PA14",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-4",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-4",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-4",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-4",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-5",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-5",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-5",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-5",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-5",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-5",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Free-75diff-5",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-5",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-5",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-5",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Free-75diff-5",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-1",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-1",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-1",
+   "strain": "E. coli AIC221",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-1",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-1",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-1",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-1",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-1",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-1",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-1",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-1",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-2",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-2",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-2",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-2",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-2",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-2",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-2",
+   "strain": "P. aeruginosa PA14",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-2",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-2",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-2",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-2",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 8.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-3",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-3",
+   "strain": "E. coli ATCC 11775",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-3",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-3",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-3",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-3",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-3",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-3",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-3",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-3",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-3",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-4",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-4",
+   "strain": "E. coli ATCC 11775",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-4",
+   "strain": "E. coli AIC221",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-4",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-4",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 64.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-4",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-4",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-4",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-4",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-4",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-4",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 32.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-5",
+   "strain": "A. baumannii ATCC 19606",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-5",
+   "strain": "E. coli ATCC 11775",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-5",
+   "strain": "E. coli AIC221",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-5",
+   "strain": "E. coli AIC222 - CRE",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-5",
+   "strain": "K. pneumoniae ATCC 13883",
+   "uM": 16.0,
+   "censor": ""
+  },
+  {
+   "peptide": "Broad-free-75diff-5",
+   "strain": "P. aeruginosa PAO1",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-5",
+   "strain": "P. aeruginosa PA14",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-5",
+   "strain": "S. aureus ATCC 12600",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-5",
+   "strain": "S. aureus ATCC BAA-1556 - MRSA",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-5",
+   "strain": "E. faecalis ATCC 700802 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  },
+  {
+   "peptide": "Broad-free-75diff-5",
+   "strain": "E. faecium ATCC 700221 - VRE",
+   "uM": 64.0,
+   "censor": ">"
+  }
+ ],
+ "counts": {
+  "peptides": 130,
+  "strains": 11,
+  "readings": 1430,
+  "exact": 576,
+  "right_censored": 854
+ }
+}

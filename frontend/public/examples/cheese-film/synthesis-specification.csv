@@ -1,0 +1,4 @@
+candidate_id,sequence,length_aa,N_terminus,C_terminus,chirality,salt_form,proposed_purity,average_neutral_mass_Da,monoisotopic_neutral_mass_Da,status
+AMP-e5ad37-010,KAHLLAREIREYHGKR,16,free,free acid,L,acetate,>=95% analytical RP-HPLC; research specification,1977.2767,1976.118045,proposed; not ordered or synthesized
+AMP-e5ad37-038,LLFKLVTKKIERLEKWTFNKWARGNPI,27,free,free acid,L,acetate,>=95% analytical RP-HPLC; research specification,3329.97786,3327.933593,proposed; not ordered or synthesized
+AMP-e5ad37-041,KLKRIFPKALKGIESAGKRLYIAKKKLGD,29,free,free acid,L,acetate,>=95% analytical RP-HPLC; research specification,3270.997,3269.022742,proposed; not ordered or synthesized

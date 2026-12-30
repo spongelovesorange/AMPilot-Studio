@@ -1,0 +1,20 @@
+--- analysis-card
++++ production-card
+@@ -4,7 +4,7 @@
+   "task": "MIC per reading, with a per-study adaptation and a measurement-planning rule over it",
+   "model_artifact": "backend/amp/data/trained_models/measure_study_model.joblib",
+   "built_by": "tools/scripts/train_measurement_model.py",
+-  "artifact_bytes": 18130355,
++  "artifact_bytes": 18130344,
+   "training_dataset": "ampilot_explorer_catalog observation table, wet-lab tier",
+   "observation_channels": {
+     "exact": 60584,
+@@ -22,7 +22,7 @@
+   },
+   "manifest": {
+     "schema": "amp_measurement_bundle_v1",
+-    "fitted_at": "2026-10-16T01:39:29Z",
++    "fitted_at": "2026-10-15T09:42:28Z",
+     "catalogue_payload_sha256": "87f9c8c41b5ca74f1f87790b7e0b544602637886772fb57ffacc8c4a88b4c6b9",
+     "split": {
+       "schema": "amp_measure_split_manifest_v1",

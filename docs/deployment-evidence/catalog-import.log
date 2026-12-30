@@ -1,0 +1,8 @@
+{
+  "schema": "ampilot_explorer_v1",
+  "source_sha256": "e6e1b488bee784e45ea2b9abc855ca1ae7265bdc3c910b7b7700723a590b0214",
+  "payload_sha256": "87f9c8c41b5ca74f1f87790b7e0b544602637886772fb57ffacc8c4a88b4c6b9",
+  "catalog_sha256": "19b50eb20ec9b41bbce3eac82205c1c55db2b8b1dd0c5de4bb3ab62d71b3b097",
+  "records": 25585,
+  "mic_records": 101823
+}

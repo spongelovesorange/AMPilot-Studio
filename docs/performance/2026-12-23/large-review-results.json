@@ -1,0 +1,102 @@
+[
+  {
+    "model": "gpt-6.1-sol",
+    "format": "original",
+    "n": 2,
+    "latencies_seconds": [
+      10.363,
+      9.379
+    ],
+    "median_seconds": 9.870999999999999,
+    "prompt_tokens": [
+      91947,
+      91947
+    ],
+    "completion_tokens": [
+      430,
+      426
+    ],
+    "reasoning_tokens": [
+      36,
+      43
+    ],
+    "all_expected_issues_detected": true,
+    "unexpected_findings": 0,
+    "failures": 0
+  },
+  {
+    "model": "gpt-6.1-sol",
+    "format": "compact",
+    "n": 2,
+    "latencies_seconds": [
+      8.935,
+      8.742
+    ],
+    "median_seconds": 8.8385,
+    "prompt_tokens": [
+      20712,
+      20712
+    ],
+    "completion_tokens": [
+      426,
+      421
+    ],
+    "reasoning_tokens": [
+      32,
+      30
+    ],
+    "all_expected_issues_detected": true,
+    "unexpected_findings": 0,
+    "failures": 0
+  },
+  {
+    "model": "claude-sonnet-5-5",
+    "format": "original",
+    "n": 2,
+    "latencies_seconds": [
+      36.144,
+      21.013
+    ],
+    "median_seconds": 28.5785,
+    "prompt_tokens": [
+      147525,
+      147525
+    ],
+    "completion_tokens": [
+      4680,
+      2740
+    ],
+    "reasoning_tokens": [
+      3422,
+      1650
+    ],
+    "all_expected_issues_detected": true,
+    "unexpected_findings": 0,
+    "failures": 0
+  },
+  {
+    "model": "claude-sonnet-5-5",
+    "format": "compact",
+    "n": 2,
+    "latencies_seconds": [
+      15.12,
+      14.089
+    ],
+    "median_seconds": 14.6045,
+    "prompt_tokens": [
+      36863,
+      36863
+    ],
+    "completion_tokens": [
+      1683,
+      1719
+    ],
+    "reasoning_tokens": [
+      1018,
+      1117
+    ],
+    "all_expected_issues_detected": true,
+    "unexpected_findings": 0,
+    "failures": 0
+  }
+]

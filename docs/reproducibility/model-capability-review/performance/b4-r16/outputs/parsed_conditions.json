@@ -1,0 +1,21 @@
+[
+  {
+    "prompt_name": "performance",
+    "natural_prompt": "Generate a short highly cationic antimicrobial peptide rich in lysine and arginine with no cysteine.",
+    "structured_prompt": "activity: active; target: unknown; length_bin: short; charge: high_positive; kr_ratio: high; hydrophobicity: medium; cys: none; toxicity: unknown",
+    "activity": "active",
+    "target": "unknown",
+    "length_bin": "short",
+    "charge_bin": "high_positive",
+    "kr_bin": "high",
+    "hydrophobicity_bin": "medium",
+    "cys_bin": "none",
+    "toxicity": "unknown",
+    "label": 1,
+    "length_bin_id": 1,
+    "charge_bin_id": 3,
+    "kr_bin_id": 2,
+    "hydrophobicity_bin_id": 1,
+    "cys_bin_id": 0
+  }
+]

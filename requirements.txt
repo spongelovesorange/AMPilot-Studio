@@ -1,0 +1,43 @@
+# Web application and research tools. Optional neural models: pip install '.[models]'.
+fastapi==0.128.8
+uvicorn==0.39.0
+pydantic==2.11.3
+httpx==0.28.1
+jsonschema==4.23.0
+python-dotenv==1.2.1
+requests==2.32.3
+beautifulsoup4==4.13.4
+pypdf==6.9.2
+rapidfuzz==3.13.0
+markdown-it-py==3.0.0
+bleach==6.2.0
+
+# Synthetic biology's own data standard, so a construct designed here can be read by
+# the rest of the field's tools rather than re-parsed out of a flat file.
+sbol3==1.2.0.post0
+
+# Sequence analysis, local data preparation and bundled regression models.
+biopython==1.85
+# Eisenberg's hydrophobic moment, on his scale, over a window, at the right angle -- the
+# implementation the AMP field publishes with (Mueller et al., Bioinformatics 2017;33:2753,
+# BSD-3-Clause). Ours was Kyte-Doolittle over the whole sequence, which scored poly-lysine at
+# 30% of melittin and above the published amphipathicity threshold.
+modlamp==4.3.3
+# A published AMP classifier, so the AMP probability has a paper behind it instead of being a
+# rule proxy this deployment excluded from every evaluation. Santos-Junior et al., PeerJ
+# 2020;8:e10555, MIT. Also gives a second published hemolysis opinion beside HemoPI2's.
+macrel==1.6.1
+numpy==2.0.2
+pandas==2.2.3
+PyYAML==6.0.2
+scikit-learn==1.6.1
+joblib==1.4.2
+# Spans and metrics for the model and tool calls, in OpenTelemetry's gen_ai semantic
+# conventions. Nothing is exported unless OTEL_EXPORTER_OTLP_ENDPOINT is set, and prompt
+# and completion text stays on the machine unless
+# OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT says otherwise. backend/runtime/
+# telemetry.py degrades to no-ops without these, so a checkout that skips them still runs.
+opentelemetry-api==1.45.0
+opentelemetry-sdk==1.45.0
+# Declares and validates the environment at startup -- see backend/runtime/settings.py.
+pydantic-settings==2.15.0

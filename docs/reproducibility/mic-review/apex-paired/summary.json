@@ -1,0 +1,135 @@
+{
+  "scope": "New exploratory rerun; all strains retained. One external study, not eleven independent studies. Per-strain intervals are unadjusted and do not establish subgroup causality. No historical aggregate has been replaced.",
+  "source_commit": "61348b7244a211d5393bb0238e76c48e731d7905",
+  "training_readings": 32152,
+  "calibration_readings": 8263,
+  "evaluation_readings": 1430,
+  "strains": [
+    {
+      "strain": "Acinetobacter baumannii|ATCC 19606",
+      "readings": 130,
+      "peptides": 130,
+      "censored_fraction": 0.17692307692307693,
+      "D_minus_B": 0.0014018683753889765,
+      "peptide_bootstrap_ci95": [
+        -0.02445535196674092,
+        0.026058292913672156
+      ]
+    },
+    {
+      "strain": "Enterococcus faecalis|ATCC 700802 - VRE",
+      "readings": 130,
+      "peptides": 130,
+      "censored_fraction": 0.9461538461538461,
+      "D_minus_B": 0.04137700889042355,
+      "peptide_bootstrap_ci95": [
+        0.0009195612151862129,
+        0.08023621309704831
+      ]
+    },
+    {
+      "strain": "Enterococcus faecium|ATCC 700221 - VRE",
+      "readings": 130,
+      "peptides": 130,
+      "censored_fraction": 0.6538461538461539,
+      "D_minus_B": -0.0019075084928052185,
+      "peptide_bootstrap_ci95": [
+        -0.043097503649166195,
+        0.04027632127536304
+      ]
+    },
+    {
+      "strain": "Escherichia coli|AIC221",
+      "readings": 130,
+      "peptides": 130,
+      "censored_fraction": 0.2076923076923077,
+      "D_minus_B": -0.0011198539574956636,
+      "peptide_bootstrap_ci95": [
+        -0.0280329022249888,
+        0.02428763154503422
+      ]
+    },
+    {
+      "strain": "Escherichia coli|AIC222 - CRE",
+      "readings": 130,
+      "peptides": 130,
+      "censored_fraction": 0.23846153846153847,
+      "D_minus_B": -0.0031400000370774036,
+      "peptide_bootstrap_ci95": [
+        -0.03389201708120338,
+        0.027233084074056432
+      ]
+    },
+    {
+      "strain": "Escherichia coli|ATCC 11775",
+      "readings": 130,
+      "peptides": 130,
+      "censored_fraction": 0.6230769230769231,
+      "D_minus_B": -0.009247535262691847,
+      "peptide_bootstrap_ci95": [
+        -0.048324123355961986,
+        0.029304481178802865
+      ]
+    },
+    {
+      "strain": "Klebsiella pneumoniae|ATCC 13883",
+      "readings": 130,
+      "peptides": 130,
+      "censored_fraction": 0.5615384615384615,
+      "D_minus_B": 0.054047743267250585,
+      "peptide_bootstrap_ci95": [
+        0.024211206446730905,
+        0.08358293603670756
+      ]
+    },
+    {
+      "strain": "Pseudomonas aeruginosa|PA14",
+      "readings": 130,
+      "peptides": 130,
+      "censored_fraction": 0.6076923076923076,
+      "D_minus_B": 0.0293763323670591,
+      "peptide_bootstrap_ci95": [
+        -0.0013032093264022727,
+        0.059452499565212084
+      ]
+    },
+    {
+      "strain": "Pseudomonas aeruginosa|PAO1",
+      "readings": 130,
+      "peptides": 130,
+      "censored_fraction": 0.6461538461538462,
+      "D_minus_B": 0.026170312795529217,
+      "peptide_bootstrap_ci95": [
+        -0.006715565980103974,
+        0.058408384898541284
+      ]
+    },
+    {
+      "strain": "Staphylococcus aureus|ATCC 12600",
+      "readings": 130,
+      "peptides": 130,
+      "censored_fraction": 0.9307692307692308,
+      "D_minus_B": 0.03931524511270736,
+      "peptide_bootstrap_ci95": [
+        0.0012272216547706163,
+        0.07661529190163785
+      ]
+    },
+    {
+      "strain": "Staphylococcus aureus|ATCC BAA-1556 - MRSA",
+      "readings": 130,
+      "peptides": 130,
+      "censored_fraction": 0.9769230769230769,
+      "D_minus_B": 0.040217086715213346,
+      "peptide_bootstrap_ci95": [
+        0.0014664646494741162,
+        0.07828612240111564
+      ]
+    }
+  ],
+  "source_sha256": {
+    "tools/measure_external_panel.py": "084157470e1daeebd5d26aa2d043aa99377114c51fb311f986403f20febdf8d4",
+    "tools/external_panel_receipt.py": "8cec147b62762ebd79ecde87a402610b1d50eba18bcffc8718d0dd717683d7df",
+    "backend/amp/data/external_panels/apexgo_2026.json": "e3f790af90fcd09e73adb490c3fb7856b93e6040fa1618c5cee1d3e25f33274b"
+  }
+}

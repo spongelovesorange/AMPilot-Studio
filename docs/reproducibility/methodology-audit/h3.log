@@ -1,0 +1,114 @@
+tier measured   region development   budget 5   r = 3
+  per-fold refit: base model, basis, prior and planning bounds all exclude the replayed study's components
+  reference fit on the whole region, for scale only -- base B_per_reading_censored_dropped: sd 2.355;  study offset sd 1.393, slope sd 1.956, within-study sigma 1.918
+  planning bounds for 305 keys; studies 30; policies 9; control none
+  [1/30] PMID:17961502         35s
+  [2/30] PMID:18554256         57s
+  [3/30] PMID:14596922         71s
+  [4/30] PMID:18568863        115s
+  [5/30] PMID:20736034        175s
+  [6/30] PMID:19544481        203s
+  [7/30] PMID:18942691        218s
+  [8/30] PMID:21168911        230s
+  [9/30] PMID:21319749        282s
+  [10/30] PMID:23344198        315s
+  [11/30] PMID:10606532        328s
+  [12/30] PMID:30842436        340s
+  [13/30] PMID:32698035        376s
+  [14/30] PMID:10387056        405s
+  [15/30] PMID:17328560        431s
+  [16/30] PMID:17980935        444s
+  [17/30] PMID:21110126        465s
+  [18/30] PMID:22965637        490s
+  [19/30] PMID:23570790        501s
+  [20/30] PMID:16621155        522s
+  [21/30] PMID:17272268        541s
+  [22/30] PMID:18098173        563s
+  [23/30] PMID:10195441        574s
+  [24/30] PMID:12110678        596s
+  [25/30] PMID:12297012        614s
+  [26/30] PMID:15298176        631s
+  [27/30] PMID:15885852        649s
+  [28/30] PMID:16889633        662s
+  [29/30] PMID:18852279        676s
+  [30/30] PMID:22426384        694s
+
+  fold isolation: 30 folds, 17 distinct training sets, component overlap with the replayed study 0 in every one
+  loss bounds: loss_log2 below is the point imputation; the interval the record bounds is at most 1.000 log2 wide on any replay, and 0 threshold candidates were excluded for carrying no label the data supports
+  wrote docs/reproducibility/methodology-audit/h3-folds.json
+
+  truth identification: 4 of 30 studies carry a decision-target pair the record does not pin down; widest interval 1.000 log2. The loss below takes the upper end of those intervals, which is the pessimistic choice for a policy that recommends such a candidate.
+
+=== ranking decision, reference pool = all ===
+  policy                     replays      loss_log2     acceptable  accep..rmined  found..e_best  found..rmined    margin_log2  censored
+  random                          90         1.1411         0.6111         0.0333         0.4333         0.0000         0.1983      0.17
+  greedy_mean                     90         0.9211         0.6000         0.0333         0.5000         0.0000         0.2109      0.13
+  max_predictive_variance         90         1.2059         0.6000         0.0333         0.5000         0.0000         0.2828      0.03
+  c_optimal_unweighted            90         1.2096         0.6000         0.0333         0.4667         0.0000         0.2772      0.07
+  censored_bald                   90         1.2059         0.6000         0.0333         0.5000         0.0000         0.2596      0.03
+  thompson                        90         1.2431         0.5778         0.0333         0.4444         0.0000         0.2290      0.09
+  knowledge_gradient              90         0.9117         0.7000         0.0333         0.5000         0.0000         0.2239      0.07
+  pes_argmin_entropy              90         1.0240         0.6000         0.0333         0.5000         0.0000         0.2939      0.10
+  target_contrast_weighted        90         1.0661         0.6000         0.0333         0.4667         0.0000         0.2681      0.03
+
+  paired over studies against the strong baselines:
+    loss_log2                greedy_mean                - random                 -0.2200 [-0.4523, -0.0134] YES 3/30  by component [-0.4495, -0.0603] YES
+    loss_log2                max_predictive_variance    - random                 +0.0649 [-0.2975, +0.4488] no  7/30  by component [-0.3796, +0.2518] no
+    loss_log2                c_optimal_unweighted       - random                 +0.0686 [-0.2979, +0.4479] no  7/30  by component [-0.3796, +0.2580] no
+    loss_log2                censored_bald              - random                 +0.0649 [-0.2878, +0.4426] no  7/30  by component [-0.3796, +0.2518] no
+    loss_log2                thompson                   - random                 +0.1020 [-0.2196, +0.4772] no  6/30  by component [-0.1829, +0.4236] no
+    loss_log2                knowledge_gradient         - random                 -0.2294 [-0.5278, +0.0982] no  4/30  by component [-0.5348, -0.1023] YES
+    loss_log2                pes_argmin_entropy         - random                 -0.1170 [-0.3833, +0.1571] no  4/30  by component [-0.4265, +0.0070] no
+    loss_log2                target_contrast_weighted   - random                 -0.0750 [-0.3670, +0.2233] no  5/30  by component [-0.3809, +0.1162] no
+    acceptable               greedy_mean                - random                 -0.0111 [-0.1111, +0.0667] no  4/30  by component [-0.0580, +0.0980] no
+    acceptable               max_predictive_variance    - random                 -0.0111 [-0.1444, +0.1000] no  5/30  by component [-0.0580, +0.0980] no
+    acceptable               c_optimal_unweighted       - random                 -0.0111 [-0.1333, +0.0889] no  5/30  by component [-0.0580, +0.0980] no
+    acceptable               censored_bald              - random                 -0.0111 [-0.1444, +0.1111] no  5/30  by component [-0.0580, +0.0980] no
+    acceptable               thompson                   - random                 -0.0333 [-0.1333, +0.0556] no  4/30  by component [-0.1000, +0.0588] no
+    acceptable               knowledge_gradient         - random                 +0.0889 [-0.0111, +0.2000] no  6/30  by component [+0.0392, +0.1765] YES
+    acceptable               pes_argmin_entropy         - random                 -0.0111 [-0.1111, +0.0667] no  4/30  by component [-0.0580, +0.0980] no
+    acceptable               target_contrast_weighted   - random                 -0.0111 [-0.1333, +0.1000] no  5/30  by component [-0.0580, +0.0980] no
+    found_the_best           greedy_mean                - random                 +0.0667 [-0.0444, +0.1667] no  6/30  by component [+0.0111, +0.2157] YES
+    found_the_best           max_predictive_variance    - random                 +0.0667 [-0.0444, +0.1889] no  6/30  by component [+0.0111, +0.2157] YES
+    found_the_best           c_optimal_unweighted       - random                 +0.0333 [-0.0667, +0.1333] no  5/30  by component [-0.0388, +0.2157] no
+    found_the_best           censored_bald              - random                 +0.0667 [-0.0556, +0.1889] no  6/30  by component [+0.0111, +0.2157] YES
+    found_the_best           thompson                   - random                 +0.0111 [-0.0889, +0.1000] no  5/30  by component [-0.0388, +0.1373] no
+    found_the_best           knowledge_gradient         - random                 +0.0667 [-0.0333, +0.1778] no  5/30  by component [+0.0111, +0.2157] YES
+    found_the_best           pes_argmin_entropy         - random                 +0.0667 [+0.0000, +0.1444] YES 5/30  by component [+0.0111, +0.2157] YES
+    found_the_best           target_contrast_weighted   - random                 +0.0333 [-0.0667, +0.1222] no  5/30  by component [-0.0388, +0.2157] no
+    loss_log2                random                     - greedy_mean            +0.2200 [+0.0104, +0.4589] YES 11/30  by component [+0.0603, +0.4507] YES
+    loss_log2                max_predictive_variance    - greedy_mean            +0.2849 [-0.0587, +0.7149] no  5/30  by component [+0.0000, +0.4324] no
+    loss_log2                c_optimal_unweighted       - greedy_mean            +0.2886 [-0.0521, +0.7449] no  4/30  by component [+0.0000, +0.4375] no
+    loss_log2                censored_bald              - greedy_mean            +0.2849 [-0.0667, +0.7175] no  5/30  by component [+0.0000, +0.4324] no
+    loss_log2                thompson                   - greedy_mean            +0.3220 [-0.0534, +0.8330] no  5/30  by component [+0.0000, +0.8927] no
+    loss_log2                knowledge_gradient         - greedy_mean            -0.0094 [-0.3417, +0.3839] no  3/30  by component [-0.2742, +0.0682] no
+    loss_log2                pes_argmin_entropy         - greedy_mean            +0.1030 [-0.0715, +0.3261] no  4/30  by component [-0.0252, +0.1654] no
+    loss_log2                target_contrast_weighted   - greedy_mean            +0.1450 [-0.0563, +0.4039] no  3/30  by component [+0.0000, +0.2647] no
+    acceptable               random                     - greedy_mean            +0.0111 [-0.0667, +0.1000] no  3/30  by component [-0.0980, +0.0580] no
+    acceptable               thompson                   - greedy_mean            -0.0222 [-0.1444, +0.0889] no  2/30  by component [-0.1765, +0.0179] no
+    acceptable               knowledge_gradient         - greedy_mean            +0.1000 [-0.0333, +0.2333] no  4/30  by component [+0.0000, +0.1765] no
+    acceptable               target_contrast_weighted   - greedy_mean            +0.0000 [-0.1000, +0.1000] no  1/30  by component [+0.0000, +0.0000] no
+    found_the_best           random                     - greedy_mean            -0.0667 [-0.1667, +0.0444] no  1/30  by component [-0.2157, -0.0111] YES
+    found_the_best           c_optimal_unweighted       - greedy_mean            -0.0333 [-0.1000, +0.0000] no  0/30  by component [-0.0536, +0.0000] no
+    found_the_best           thompson                   - greedy_mean            -0.0556 [-0.1667, +0.0444] no  1/30  by component [-0.1765, +0.0000] no
+    found_the_best           target_contrast_weighted   - greedy_mean            -0.0333 [-0.1000, +0.0000] no  0/30  by component [-0.0536, +0.0000] no
+    loss_log2                random                     - censored_bald          -0.0649 [-0.4455, +0.2908] no  9/30  by component [-0.2516, +0.3809] no
+    loss_log2                greedy_mean                - censored_bald          -0.2849 [-0.7240, +0.0667] no  1/30  by component [-0.4324, +0.0000] no
+    loss_log2                c_optimal_unweighted       - censored_bald          +0.0037 [-0.1890, +0.2000] no  1/30  by component [+0.0000, +0.0059] no
+    loss_log2                thompson                   - censored_bald          +0.0371 [-0.5554, +0.6772] no  4/30  by component [-0.2315, +0.7163] no
+    loss_log2                knowledge_gradient         - censored_bald          -0.2942 [-0.7798, +0.1803] no  2/30  by component [-0.4475, +0.0000] no
+    loss_log2                pes_argmin_entropy         - censored_bald          -0.1819 [-0.6192, +0.1459] no  3/30  by component [-0.2988, +0.0385] no
+    loss_log2                target_contrast_weighted   - censored_bald          -0.1398 [-0.4552, +0.1333] no  1/30  by component [-0.2247, +0.0000] no
+    acceptable               random                     - censored_bald          +0.0111 [-0.1111, +0.1444] no  4/30  by component [-0.0980, +0.0580] no
+    acceptable               thompson                   - censored_bald          -0.0222 [-0.1667, +0.1222] no  3/30  by component [-0.1765, +0.0179] no
+    acceptable               knowledge_gradient         - censored_bald          +0.1000 [-0.0333, +0.2333] no  4/30  by component [+0.0000, +0.1765] no
+    acceptable               target_contrast_weighted   - censored_bald          +0.0000 [-0.1000, +0.1000] no  1/30  by component [+0.0000, +0.0000] no
+    found_the_best           random                     - censored_bald          -0.0667 [-0.1778, +0.0444] no  2/30  by component [-0.2157, -0.0111] YES
+    found_the_best           c_optimal_unweighted       - censored_bald          -0.0333 [-0.1000, +0.0000] no  0/30  by component [-0.0536, +0.0000] no
+    found_the_best           thompson                   - censored_bald          -0.0556 [-0.1889, +0.0667] no  2/30  by component [-0.1765, +0.0000] no
+    found_the_best           target_contrast_weighted   - censored_bald          -0.0333 [-0.1000, +0.0000] no  0/30  by component [-0.0536, +0.0000] no
+
+696s
+`acceptable` and `found_the_best` are the share of replays whose WHOLE loss interval satisfies the criterion; the two _undetermined columns are the share the record cannot settle because the interval straddles it, and clearly-failed is the remainder, so the three sum to one. They were computed from the point imputation until 2026-10-15, which reported a verdict the readings do not support.
+Lower is better for loss_log2, error_rate, balanced_error_rate, mean_probability_error, undetermined_share and the two _undetermined columns (a share the record cannot settle is not a good outcome, it is an absent one).
+Higher is better for acceptable, found_the_best and margin_log2.

@@ -1,0 +1,9 @@
+{
+  "backend/amp/measure/baselines.py": "e7601a960d41b1c1019254e5e902890f061786f2a50f0f7ab255ef720fc4b5d6",
+  "backend/amp/measure/service.py": "62da9bc8bc1a12e2c8fef31082f051dae03b10525fe58f03927559f3b24e7769",
+  "tools/measure_study_adaptation.py": "0a49893b11f1a1c7c3735a63c80e1d7c13779405bf2165f7697a207dd6450bf3",
+  "tools/measure_acquisition_policies.py": "bd066b47b29b86f82d789ed70a23f987beed4bb681c3a67913e2664f1218c039",
+  "tools/audit_methodology_receipts.py": "3d32b226d0d1fd0d29a1587480f660e307493b8af2678f69898095d971abdf98",
+  "tools/summarize_methodology_receipts.py": "0865aa7dccd37ab3ce4ac5176feada0417efdc63c0aaaaa774b0fb75416254cb",
+  "backend/amp/data/model_cards/measure_study_model.json": "dc9b6b31410c239a23fbf07982dec0a9db8519385dd6a0513618d09fff602f0c"
+}

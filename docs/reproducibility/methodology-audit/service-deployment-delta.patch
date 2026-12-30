@@ -1,0 +1,18 @@
+diff --git a/backend/amp/measure/service.py bDEPLOYMENT/backend/amp/measure/service.py
+index 07319d4..359ce10 100644
+--- a/backend/amp/measure/service.py
++++ bDEPLOYMENT/backend/amp/measure/service.py
+@@ -310,6 +310,13 @@ def plan(bundle: Bundle, *, candidates: Sequence[dict[str, Any]],
+                       "reference readings, or a different threshold, would be needed.")
+     response = {
+         "schema": "amp_measurement_plan_v1",
++        "validation_status": "experimental_planning",
++        "planning_assumptions": {
++            "measurement_cost": "equal unit cost; heterogeneous costs are not evaluated here",
++            "posterior": "approximate update for censored observations",
++            "defaults": "threshold and budget are editable scenario settings, not validated optima",
++            "policy_comparison": "shuffle and corrected threshold-policy comparisons remain to be evaluated",
++        },
+         "selection_policy": {
+             "name": selection_policy,
+             "status": "experimental" if selection_policy == TARGET_CONTRAST else "baseline",

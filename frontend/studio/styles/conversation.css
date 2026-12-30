@@ -1,0 +1,142 @@
+/* The researcher's own message.
+ *
+ * Two wrong answers, in order. It started as a chat bubble -- gradient fill, tinted border,
+ * 19px corners and a tail pointing back at them -- which is the shape of a messaging app. I
+ * then removed the container entirely and set it flush left as plain text, which lost the one
+ * thing it has to do: be told apart from the assistant's prose at a glance.
+ *
+ * The container stays and goes quiet instead: a flat fill a step off the page, generous
+ * padding, soft corners, the block sitting right while the text inside stays left. No border,
+ * no tail, no gradient, and no speaker label -- the fill already says whose it is.
+ */
+
+.workspace .message.user {
+  display: flex; flex-direction: column; align-items: flex-end;
+  margin-block: var(--s5) var(--s6);
+}
+
+/* The label went with the bubble: a block that is visibly theirs does not need naming. */
+.user-message-label { display: none; }
+
+.workspace .message.user .user-text {
+  max-width: min(78%, 56ch);
+  padding: var(--s3) var(--s4);
+  border: 0; border-radius: var(--radius-lg);
+  background: var(--said);
+  color: var(--ink); text-align: left;
+  font-size: 15.5px; line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+.workspace .message.user .user-text::after { content: none; }
+
+/* Their own actions line up under their block, on the same right edge. */
+.workspace .user-decision-action { margin: var(--s2) 0 0; display: flex; gap: var(--s2); }
+.workspace .user-decision-action .text-button { font-size: 12px; color: var(--faint); }
+.workspace .user-decision-action .text-button:hover,
+.workspace .user-decision-action .text-button:focus-visible { color: var(--accent); }
+
+/* Who is speaking, at the weight of a caption. The old header reserved 55px and set the name
+ * at 18px, which made every turn open with a title. */
+.workspace .assistant-label {
+  display: flex; align-items: center; gap: var(--s2);
+  margin-bottom: var(--s3); min-height: 0;
+}
+.assistant-identity { display: flex; align-items: baseline; gap: var(--s2); }
+.assistant-identity strong { font-size: 13px; font-weight: 500; color: var(--ink); }
+.assistant-identity small { font-size: 12px; color: var(--faint); }
+
+.assistant-writing-dots { letter-spacing: 2px; margin-left: var(--s1); color: var(--accent); }
+.workspace .message.assistant .markdown { font-weight: 400; }
+.workspace .message.assistant .markdown strong { font-weight: 600; }
+
+@media (max-width: 620px) {
+  .workspace .message.user .user-text { max-width: 100%; font-size: 13px; }
+  .workspace .user-decision-action .text-button { min-height: 36px; }
+}
+
+/* A turn the researcher replaced by typing again: say so where it happened,
+   so stacked user messages never look like a send that silently failed. */
+.superseded-turn { margin: 10px 0 4px; display: grid; gap: 6px; }
+.superseded-turn > span { font-size: 12px; color: var(--muted); border-left: 2px solid var(--line); padding-left: 10px; }
+
+/* A finished turn that published no prose still shows its work where it happened,
+   left-aligned like an assistant turn rather than trailing the user's own bubble. */
+.message.user .replyless-turn { margin: 14px 0 2px; display: grid; gap: 8px; justify-items: start; text-align: left; width: 100%; }
+.message.user .replyless-turn .assistant-label { display: flex; align-items: center; gap: 8px; }
+.message.user .replyless-turn .assistant-identity { display: grid; }
+.message.user .replyless-turn .assistant-identity small { font-size: 12px; color: var(--muted); }
+.message.user .replyless-turn > * { max-width: 100%; }
+/* A turn whose only trace is an answered question chip does not need a full
+   AMPilot header above it: the chip already says what was asked and answered. */
+.message.user .replyless-turn--quiet { margin: 6px 0 2px; gap: 4px; }
+
+/* The formulation card names every axis it judged, including the ones that came
+   back unassessed: "needs review" alone told the researcher nothing. */
+.formulation-assessments { display: grid; gap: 12px; margin: 8px 0 4px; }
+.formulation-assessment { border-left: 2px solid var(--line); padding-left: 10px; display: grid; gap: 6px; }
+.formulation-assessment-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.formulation-assessment-head strong { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
+.formulation-assessment-head small { color: var(--muted); font-size: 12px; }
+.formulation-axes { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 0; font-size: 12px; }
+.formulation-axes dt { color: var(--muted); }
+.formulation-axes dd { margin: 0; }
+.formulation-axes dd.axis-unknown { color: var(--muted); font-style: italic; }
+.formulation-rationale { margin: 2px 0 0; font-size: 12px; color: var(--muted); line-height: 1.5; }
+.formulation-rationale--gap { border-left: 2px solid var(--line); padding-left: 8px; }
+@media (max-width: 560px) { .formulation-axes { grid-template-columns: 1fr; gap: 0 0; } .formulation-axes dd { margin-bottom: 4px; } }
+
+/* Said instead of a blank frame when a map cannot be fetched. */
+.sequence-frame-failed { font-size: 12px; color: var(--muted); border-left: 2px solid var(--line); padding-left: 10px; margin: 10px 0; }
+
+/* ---------------------------------------------------------------- what the turn did
+ *
+ * A run of calls collapses into one plain sentence with the verb in colour and a
+ * chevron to open the list -- "Ran 4 commands, used a tool". Everything a researcher needs to
+ * decide whether to look closer is in that line, and the log is one click away rather than
+ * always on screen.
+ */
+
+.workspace .activity-section { margin: var(--s4) 0 var(--s5); }
+
+.workspace .activity-line {
+  display: flex; align-items: center; gap: var(--s2);
+  padding: var(--s1) 0; border: 0; background: none;
+  font: inherit; font-size: 13px; color: var(--muted);
+  cursor: pointer; text-align: left;
+  transition: color .15s var(--ease);
+}
+.workspace .activity-line:hover { color: var(--ink); }
+.workspace .activity-line svg { color: var(--faint); transition: transform .15s var(--ease); }
+.workspace .activity-line svg.rotated { transform: rotate(180deg); }
+
+/* The leading clause carries the accent; the rest of the sentence stays quiet. */
+.workspace .activity-done i { font-style: normal; color: var(--accent); }
+.workspace .activity-now { color: var(--ink); }
+.workspace .activity-now::before {
+  content: ''; display: inline-block; width: 5px; height: 5px; margin-right: var(--s2);
+  border-radius: 50%; background: var(--accent); vertical-align: 1px;
+  animation: activity-pulse 1.6s var(--ease) infinite;
+}
+@keyframes activity-pulse { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
+:root[data-pilot-motion='off'] .workspace .activity-now::before { animation: none; }
+
+.workspace .activity-elapsed { color: var(--faint); font-size: 12px; font-variant-numeric: tabular-nums; }
+
+/* The log. Indented one step under the line it belongs to, mono for machine output. */
+.workspace .trace {
+  display: grid; gap: var(--s1);
+  margin: var(--s2) 0 0; padding-left: var(--s4);
+  border-left: 1px solid var(--line);
+  font-size: 12px; color: var(--muted);
+}
+.workspace .trace > div, .workspace .trace summary { display: flex; align-items: baseline; gap: var(--s2); }
+.workspace .trace-point {
+  width: 4px; height: 4px; border-radius: 50%; background: var(--line-strong);
+  flex: none; transform: translateY(-2px);
+}
+.workspace .trace-failed .trace-point { background: var(--stop); }
+.workspace .trace-count { font-style: normal; color: var(--faint); margin-left: var(--s2); font-variant-numeric: tabular-nums; }
+.workspace .trace-group summary { cursor: pointer; list-style: none; }
+.workspace .trace-group summary::-webkit-details-marker { display: none; }
+.workspace .trace-subitem { padding-left: var(--s4); color: var(--faint); }
+.workspace .activity-wait-note { margin: var(--s2) 0 0; font-size: 12px; color: var(--faint); }

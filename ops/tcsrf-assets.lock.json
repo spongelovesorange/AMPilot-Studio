@@ -1,0 +1,124 @@
+{
+  "checked_on": "2026-10-19",
+  "repository": "Canana040217/tc-srf-amp-models",
+  "revision": "91dbbb7106deb64ac6cae1e7cb4441a24ba1a7c3",
+  "private": false,
+  "gated": false,
+  "source_commit": "472493cad819c7f6591a4c64c61fead9dbcf7c9c",
+  "assets": [
+    {
+      "path": "esm2_t12_35M_UR50D/.gitattributes",
+      "size": 1438,
+      "sha256": "20cb01c2bd9b0ae0863422f9da41b20f10f93e009e657f411a41402f51ccf391",
+      "hf_lfs_sha256": null,
+      "local_matches_hf_lfs": null
+    },
+    {
+      "path": "esm2_t12_35M_UR50D/README.md",
+      "size": 1705,
+      "sha256": "462a2f24724e19c6be0efab926315c294a863c9a9770e2c8b3d859b2d81a07de",
+      "hf_lfs_sha256": null,
+      "local_matches_hf_lfs": null
+    },
+    {
+      "path": "esm2_t12_35M_UR50D/config.json",
+      "size": 778,
+      "sha256": "ae07364efa51e0fa1d81da3fe608f6d948abdbbb69785ba6e1df379a458e58ee",
+      "hf_lfs_sha256": null,
+      "local_matches_hf_lfs": null
+    },
+    {
+      "path": "esm2_t12_35M_UR50D/model.safetensors",
+      "size": 136008798,
+      "sha256": "e35647818e0e064351d4531ed480d225a002567b4b2b93ad3a9246d753150fc0",
+      "hf_lfs_sha256": "e35647818e0e064351d4531ed480d225a002567b4b2b93ad3a9246d753150fc0",
+      "local_matches_hf_lfs": true
+    },
+    {
+      "path": "esm2_t12_35M_UR50D/pytorch_model.bin",
+      "size": 136051985,
+      "sha256": "4e62e632f8e625ec86d5f82925afdab71fdf9f1378666a953ad3ab22f5f51b3e",
+      "hf_lfs_sha256": "4e62e632f8e625ec86d5f82925afdab71fdf9f1378666a953ad3ab22f5f51b3e",
+      "local_matches_hf_lfs": true
+    },
+    {
+      "path": "esm2_t12_35M_UR50D/special_tokens_map.json",
+      "size": 125,
+      "sha256": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+      "hf_lfs_sha256": null,
+      "local_matches_hf_lfs": null
+    },
+    {
+      "path": "esm2_t12_35M_UR50D/tokenizer_config.json",
+      "size": 95,
+      "sha256": "7e9161ecdb548ec45a41cbc6b24aa4476fdd418461f491c4207baa99419a29ad",
+      "hf_lfs_sha256": null,
+      "local_matches_hf_lfs": null
+    },
+    {
+      "path": "esm2_t12_35M_UR50D/vocab.txt",
+      "size": 93,
+      "sha256": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03",
+      "hf_lfs_sha256": null,
+      "local_matches_hf_lfs": null
+    },
+    {
+      "path": "prot_flow/checkpoints/compressor/compressor-esm2-35M-peptides_pretrain.pth",
+      "size": 307121267,
+      "sha256": "f6e0e37fc3a8cbb63712563adcc9eb6319ec8bbc78a638acf890362b10f7e16b",
+      "hf_lfs_sha256": "f6e0e37fc3a8cbb63712563adcc9eb6319ec8bbc78a638acf890362b10f7e16b",
+      "local_matches_hf_lfs": true
+    },
+    {
+      "path": "prot_flow/checkpoints/decoder-esm2-35M-peptides_pretrain.pth",
+      "size": 993942,
+      "sha256": "af256e29e58c60513e63f4941be08fcd047e42c5fed471cbd7d8936134e27fdc",
+      "hf_lfs_sha256": "af256e29e58c60513e63f4941be08fcd047e42c5fed471cbd7d8936134e27fdc",
+      "local_matches_hf_lfs": true
+    },
+    {
+      "path": "prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "size": 1577709539,
+      "sha256": "7844641c72de4dc16978c1ee2f898651ae85bd31d4d3c46e33ecd6cd354410d6",
+      "hf_lfs_sha256": "7844641c72de4dc16978c1ee2f898651ae85bd31d4d3c46e33ecd6cd354410d6",
+      "local_matches_hf_lfs": true
+    },
+    {
+      "path": "scibert_scivocab_uncased/.gitattributes",
+      "size": 437,
+      "sha256": "0441e38c416cb84be774e963898fe5e19d4a3ed854c1f5e4f4938b5d08220aaa",
+      "hf_lfs_sha256": null,
+      "local_matches_hf_lfs": null
+    },
+    {
+      "path": "scibert_scivocab_uncased/README.md",
+      "size": 1135,
+      "sha256": "dbf7cf7e4365de6032a9677a4e305113c46f4597ea7f2f25b9ca4e4e6dafcfe5",
+      "hf_lfs_sha256": null,
+      "local_matches_hf_lfs": null
+    },
+    {
+      "path": "scibert_scivocab_uncased/config.json",
+      "size": 385,
+      "sha256": "488e7dbd68e27a38337ecb16358810da6df4226ac3b8880a0fde44bfdc37ccf0",
+      "hf_lfs_sha256": null,
+      "local_matches_hf_lfs": null
+    },
+    {
+      "path": "scibert_scivocab_uncased/pytorch_model.bin",
+      "size": 442221694,
+      "sha256": "e492944d88ac97dee6baa547671d3c526a3d067676883efb058311f4e5882e1a",
+      "hf_lfs_sha256": "e492944d88ac97dee6baa547671d3c526a3d067676883efb058311f4e5882e1a",
+      "local_matches_hf_lfs": true
+    },
+    {
+      "path": "scibert_scivocab_uncased/vocab.txt",
+      "size": 227845,
+      "sha256": "f0a650346e51ede8996710f79ba65d83fdb8da05b159f17037b74ba4e3a36c6f",
+      "hf_lfs_sha256": null,
+      "local_matches_hf_lfs": null
+    }
+  ],
+  "zenodo_version_doi": "10.5281/zenodo.23466117",
+  "scope": "TC-SRF inference assets; separate from endpoint regressors in ops/assets.json. Source/config must match the release source manifest."
+}

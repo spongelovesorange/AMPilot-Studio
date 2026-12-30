@@ -1,0 +1,583 @@
+{
+  "format": "ampilot-constrained-generation-in-the-product-v1",
+  "what_this_is": "Both arms are studio.candidates.prepare_candidates on the same request at the same seed. Verdicts come from amp.tools.sequence_constraints.check, which reads the sequence alone and shares no code with the decoder.",
+  "what_this_is_not": "Evidence about activity. Every number is about whether a sequence satisfies stated constraints, which a sequence settles by itself. Nothing here has been assayed.",
+  "run": {
+    "checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+    "first_chunk_seed": 0,
+    "count": 16,
+    "draws_per_arm": 3,
+    "generator_script": "run_strict_nl_prompt_benchmark.py",
+    "platform": "macOS-26.0-arm64-arm-64bit"
+  },
+  "reproducibility": "prepare_candidates draws a fresh seed per chunk, so --seed fixes only the first draw and no run of this tool repeats another. Each arm is therefore run --draws times and every draw is below; a difference that does not survive all of them is not a difference.",
+  "requests": [
+    {
+      "name": "prompt_made_precise",
+      "stated": "12-18 residues, no cysteine, net charge +4 to +8, 4-10 cationic residues, no hydrophobic run past 4",
+      "judged_against": {
+        "length": [
+          12,
+          18
+        ],
+        "counts": {
+          "cationic": [
+            4,
+            10
+          ],
+          "cysteine": [
+            0,
+            0
+          ]
+        },
+        "net_charge": [
+          4,
+          8
+        ],
+        "max_run": {
+          "hydrophobic": 4
+        }
+      },
+      "the_old_path_could_not_be_told": [
+        "max_run",
+        "net_charge"
+      ],
+      "arms": [
+        {
+          "arm": "constrained",
+          "draws": [
+            {
+              "arm": "constrained",
+              "seconds": 19.05,
+              "status": "prepared",
+              "requested": 16,
+              "returned": 16,
+              "satisfying_the_request": 16,
+              "violations": {},
+              "sequences_drawn": 18,
+              "chunks": 2,
+              "lengths": {
+                "12": 4,
+                "13": 1,
+                "15": 2,
+                "16": 2,
+                "17": 3,
+                "18": 4
+              },
+              "shortfall": null,
+              "decoder": {
+                "sampled": 18,
+                "refused": 0,
+                "refusals": {},
+                "checker_rejected": 0,
+                "checker_violations": {},
+                "feasible_lengths": [
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18
+                ],
+                "max_edits": null
+              },
+              "draw": 0
+            },
+            {
+              "arm": "constrained",
+              "seconds": 17.58,
+              "status": "prepared",
+              "requested": 16,
+              "returned": 16,
+              "satisfying_the_request": 16,
+              "violations": {},
+              "sequences_drawn": 19,
+              "chunks": 2,
+              "lengths": {
+                "12": 3,
+                "13": 1,
+                "14": 2,
+                "15": 3,
+                "16": 2,
+                "17": 2,
+                "18": 3
+              },
+              "shortfall": null,
+              "decoder": {
+                "sampled": 19,
+                "refused": 0,
+                "refusals": {},
+                "checker_rejected": 0,
+                "checker_violations": {},
+                "feasible_lengths": [
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18
+                ],
+                "max_edits": null
+              },
+              "draw": 1
+            },
+            {
+              "arm": "constrained",
+              "seconds": 11.97,
+              "status": "prepared",
+              "requested": 16,
+              "returned": 16,
+              "satisfying_the_request": 16,
+              "violations": {},
+              "sequences_drawn": 16,
+              "chunks": 1,
+              "lengths": {
+                "12": 3,
+                "14": 1,
+                "15": 3,
+                "16": 1,
+                "17": 3,
+                "18": 5
+              },
+              "shortfall": null,
+              "decoder": {
+                "sampled": 16,
+                "refused": 0,
+                "refusals": {},
+                "checker_rejected": 0,
+                "checker_violations": {},
+                "feasible_lengths": [
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18
+                ],
+                "max_edits": null
+              },
+              "draw": 2
+            }
+          ],
+          "draws_prepared": 3,
+          "returned": 48,
+          "satisfying_the_request": 48,
+          "sequences_drawn": 53,
+          "violations": {},
+          "satisfying_per_draw": [
+            16,
+            16,
+            16
+          ],
+          "seconds_per_draw": [
+            19.05,
+            17.58,
+            11.97
+          ],
+          "refused_per_draw": [
+            0,
+            0,
+            0
+          ],
+          "checker_rejected_per_draw": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "arm": "generate_then_filter",
+          "draws": [
+            {
+              "arm": "generate_then_filter",
+              "seconds": 27.9,
+              "status": "prepared",
+              "requested": 16,
+              "returned": 16,
+              "satisfying_the_request": 16,
+              "violations": {},
+              "sequences_drawn": 31,
+              "chunks": 3,
+              "lengths": {
+                "14": 3,
+                "15": 2,
+                "16": 4,
+                "17": 3,
+                "18": 4
+              },
+              "shortfall": null,
+              "draw": 0
+            },
+            {
+              "arm": "generate_then_filter",
+              "seconds": 30.06,
+              "status": "prepared",
+              "requested": 16,
+              "returned": 16,
+              "satisfying_the_request": 9,
+              "violations": {
+                "count:cationic": 3,
+                "max_run:hydrophobic": 1,
+                "net_charge": 6
+              },
+              "sequences_drawn": 43,
+              "chunks": 2,
+              "lengths": {
+                "12": 2,
+                "13": 2,
+                "14": 1,
+                "15": 1,
+                "16": 4,
+                "17": 4,
+                "18": 2
+              },
+              "shortfall": null,
+              "draw": 1
+            },
+            {
+              "arm": "generate_then_filter",
+              "seconds": 27.08,
+              "status": "prepared",
+              "requested": 16,
+              "returned": 16,
+              "satisfying_the_request": 10,
+              "violations": {
+                "count:cationic": 4,
+                "net_charge": 6
+              },
+              "sequences_drawn": 37,
+              "chunks": 2,
+              "lengths": {
+                "14": 1,
+                "15": 3,
+                "16": 2,
+                "17": 5,
+                "18": 5
+              },
+              "shortfall": null,
+              "draw": 2
+            }
+          ],
+          "draws_prepared": 3,
+          "returned": 48,
+          "satisfying_the_request": 35,
+          "sequences_drawn": 111,
+          "violations": {
+            "count:cationic": 7,
+            "max_run:hydrophobic": 1,
+            "net_charge": 12
+          },
+          "satisfying_per_draw": [
+            16,
+            9,
+            10
+          ],
+          "seconds_per_draw": [
+            27.9,
+            30.06,
+            27.08
+          ],
+          "refused_per_draw": [
+            null,
+            null,
+            null
+          ],
+          "checker_rejected_per_draw": [
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "name": "disulfide_scaffold",
+      "stated": "18-22 residues, cysteine fixed at positions 4 and 18, net charge +4 to +6, at most 2 tryptophans, 5-12 cationic residues, no hydrophobic run past 4",
+      "judged_against": {
+        "length": [
+          18,
+          22
+        ],
+        "fixed": {
+          "4": "C",
+          "18": "C"
+        },
+        "counts": {
+          "W": [
+            0,
+            2
+          ],
+          "cationic": [
+            5,
+            12
+          ]
+        },
+        "net_charge": [
+          4,
+          6
+        ],
+        "max_run": {
+          "hydrophobic": 4
+        }
+      },
+      "the_old_path_could_not_be_told": [
+        "fixed",
+        "max_run",
+        "net_charge"
+      ],
+      "arms": [
+        {
+          "arm": "constrained",
+          "draws": [
+            {
+              "arm": "constrained",
+              "seconds": 19.96,
+              "status": "prepared",
+              "requested": 16,
+              "returned": 16,
+              "satisfying_the_request": 16,
+              "violations": {},
+              "sequences_drawn": 18,
+              "chunks": 2,
+              "lengths": {
+                "18": 1,
+                "19": 4,
+                "20": 8,
+                "21": 2,
+                "22": 1
+              },
+              "shortfall": null,
+              "decoder": {
+                "sampled": 18,
+                "refused": 0,
+                "refusals": {},
+                "checker_rejected": 0,
+                "checker_violations": {},
+                "feasible_lengths": [
+                  18,
+                  19,
+                  20,
+                  21,
+                  22
+                ],
+                "max_edits": null
+              },
+              "draw": 0
+            },
+            {
+              "arm": "constrained",
+              "seconds": 13.78,
+              "status": "prepared",
+              "requested": 16,
+              "returned": 16,
+              "satisfying_the_request": 16,
+              "violations": {},
+              "sequences_drawn": 16,
+              "chunks": 1,
+              "lengths": {
+                "18": 5,
+                "19": 1,
+                "21": 4,
+                "22": 6
+              },
+              "shortfall": null,
+              "decoder": {
+                "sampled": 16,
+                "refused": 0,
+                "refusals": {},
+                "checker_rejected": 0,
+                "checker_violations": {},
+                "feasible_lengths": [
+                  18,
+                  19,
+                  20,
+                  21,
+                  22
+                ],
+                "max_edits": null
+              },
+              "draw": 1
+            },
+            {
+              "arm": "constrained",
+              "seconds": 12.36,
+              "status": "prepared",
+              "requested": 16,
+              "returned": 16,
+              "satisfying_the_request": 16,
+              "violations": {},
+              "sequences_drawn": 16,
+              "chunks": 1,
+              "lengths": {
+                "19": 4,
+                "20": 4,
+                "21": 4,
+                "22": 4
+              },
+              "shortfall": null,
+              "decoder": {
+                "sampled": 16,
+                "refused": 0,
+                "refusals": {},
+                "checker_rejected": 0,
+                "checker_violations": {},
+                "feasible_lengths": [
+                  18,
+                  19,
+                  20,
+                  21,
+                  22
+                ],
+                "max_edits": null
+              },
+              "draw": 2
+            }
+          ],
+          "draws_prepared": 3,
+          "returned": 48,
+          "satisfying_the_request": 48,
+          "sequences_drawn": 50,
+          "violations": {},
+          "satisfying_per_draw": [
+            16,
+            16,
+            16
+          ],
+          "seconds_per_draw": [
+            19.96,
+            13.78,
+            12.36
+          ],
+          "refused_per_draw": [
+            0,
+            0,
+            0
+          ],
+          "checker_rejected_per_draw": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "arm": "generate_then_filter",
+          "draws": [
+            {
+              "arm": "generate_then_filter",
+              "seconds": 47.31,
+              "status": "prepared",
+              "requested": 16,
+              "returned": 16,
+              "satisfying_the_request": 0,
+              "violations": {
+                "count:cationic": 3,
+                "fixed:18C": 16,
+                "fixed:4C": 16,
+                "net_charge": 10
+              },
+              "sequences_drawn": 80,
+              "chunks": 2,
+              "lengths": {
+                "18": 5,
+                "19": 3,
+                "20": 3,
+                "21": 4,
+                "22": 1
+              },
+              "shortfall": null,
+              "draw": 0
+            },
+            {
+              "arm": "generate_then_filter",
+              "seconds": 47.35,
+              "status": "prepared",
+              "requested": 16,
+              "returned": 16,
+              "satisfying_the_request": 0,
+              "violations": {
+                "count:cationic": 2,
+                "fixed:18C": 16,
+                "fixed:4C": 16,
+                "max_run:hydrophobic": 2,
+                "net_charge": 7
+              },
+              "sequences_drawn": 80,
+              "chunks": 2,
+              "lengths": {
+                "18": 3,
+                "19": 4,
+                "20": 3,
+                "21": 4,
+                "22": 2
+              },
+              "shortfall": null,
+              "draw": 1
+            },
+            {
+              "arm": "generate_then_filter",
+              "seconds": 47.57,
+              "status": "prepared",
+              "requested": 16,
+              "returned": 16,
+              "satisfying_the_request": 0,
+              "violations": {
+                "count:W": 2,
+                "count:cationic": 2,
+                "fixed:18C": 16,
+                "fixed:4C": 16,
+                "max_run:hydrophobic": 1,
+                "net_charge": 9
+              },
+              "sequences_drawn": 80,
+              "chunks": 2,
+              "lengths": {
+                "18": 4,
+                "19": 6,
+                "20": 4,
+                "21": 1,
+                "22": 1
+              },
+              "shortfall": null,
+              "draw": 2
+            }
+          ],
+          "draws_prepared": 3,
+          "returned": 48,
+          "satisfying_the_request": 0,
+          "sequences_drawn": 240,
+          "violations": {
+            "count:W": 2,
+            "count:cationic": 7,
+            "fixed:18C": 48,
+            "fixed:4C": 48,
+            "max_run:hydrophobic": 3,
+            "net_charge": 26
+          },
+          "satisfying_per_draw": [
+            0,
+            0,
+            0
+          ],
+          "seconds_per_draw": [
+            47.31,
+            47.35,
+            47.57
+          ],
+          "refused_per_draw": [
+            null,
+            null,
+            null
+          ],
+          "checker_rejected_per_draw": [
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  ]
+}

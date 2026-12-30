@@ -1,0 +1,76 @@
+{
+  "model_name": "hc50_random_forest_baseline",
+  "version": "v2.0-local-baseline",
+  "task": "hemolysis HC50 regression baseline",
+  "training_dataset": "repository_local_APD_DRAMP_DBAASP_curated_metadata",
+  "train_size": 569,
+  "valid_size": 228,
+  "test_size": 195,
+  "split_strategy": "similarity_cluster_components_train_calibration_test_v2",
+  "validation_provenance": {
+    "label_parser": "endpoint_bound_v2",
+    "sequence_split": "similarity_components_v2",
+    "similarity_metric": "normalized_levenshtein",
+    "similarity_threshold": 0.8,
+    "calibration_disjoint_from_test": true
+  },
+  "metrics": {
+    "mae": 88.6349,
+    "rmse": 144.6523,
+    "r2": 0.0982,
+    "spearman": 0.4335,
+    "target_space": "log10",
+    "r2_in_fitted_space": 0.138,
+    "median_fold_error_x": 2.5541,
+    "censoring": {
+      "right_censored_training_rows": 333,
+      "right_censored_holdout_rows": 106,
+      "how_used": "Each row enters as its own lower bound on the fitted target, never as a point value; read only from the catalogue's structured censor field, never from free text. Buckley & James, Biometrika 66:429-436, 1979.",
+      "self_consistency_rounds": 10,
+      "self_consistency_converged": true,
+      "self_consistency_mean_move_log10": 0.00169,
+      "training_bound_strata_uM": {
+        "<100": 34,
+        "100-199": 127,
+        "200-499": 131,
+        ">=500": 41
+      },
+      "bound_satisfaction_rate": 0.1604,
+      "median_shortfall_x": 1.8925,
+      "not_claimed": "No ranking gain is attributed to the bound values. Against one constant for every censored row the difference is -0.0142 (95% CI [-0.0354, +0.0073]); against shuffled bounds, +0.0105 (95% CI [-0.0050, +0.0257]). Neither interval excludes zero, so by this repository's shipping rule neither is claimed. What is claimed is only that including these rows as bounds beats excluding them: +0.0262 Spearman, 95% CI [+0.0065, +0.0474], over 16 cluster-disjoint splits."
+    }
+  },
+  "training_recipe": {
+    "target_space": "log10",
+    "extra_features": "aac",
+    "max_features": "sklearn_default",
+    "feature_count": 34,
+    "why": "Each setting was measured on this split over 10 seeds; see docs/evaluation.md. log10 for concentrations and not for the bounded percentage; amino-acid composition only where it improved R-squared, rank correlation and fold error together; max_features='sqrt' only where its interval excluded zero."
+  },
+  "valid_sequence_length": [
+    5,
+    80
+  ],
+  "supports_modification": false,
+  "out_of_domain_warning": "Flags sequences outside local metadata distribution or with unsupported modifications.",
+  "calibration_status": "split_conformal_residual_calibrated_v1",
+  "calibration": {
+    "method": "independent_split_conformal_residual_quantiles_v2",
+    "holdout_size": 228,
+    "absolute_error_quantiles": {
+      "q50": 55.5915,
+      "q80": 119.8029,
+      "q90": 176.853,
+      "q95": 252.2165
+    },
+    "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+    "partition": "independent_calibration"
+  },
+  "evidence_grade": "E4",
+  "model_artifact": "backend/amp/data/trained_models/hc50_regressor.joblib",
+  "limitations": [
+    "Baseline model trained from local metadata labels only.",
+    "Assay conditions are heterogeneous and not interchangeable.",
+    "Predictions are decision support and not experimental facts."
+  ]
+}

@@ -1,0 +1,2581 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "AMP-001",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.2929,
+        "composition_signature": {
+          "C": 0,
+          "G": 1,
+          "P": 0
+        },
+        "compositions": {
+          "C": 0,
+          "G": 1,
+          "H": 0,
+          "K": 4,
+          "P": 0,
+          "R": 1
+        },
+        "hydrophobic_moment": 0.767087,
+        "hydrophobicity": -0.921,
+        "length": 14,
+        "net_charge": 4.547,
+        "solubility_proxy": 1.0
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-001",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "RKIKNGMKAFKQAA",
+      "sequence_canonical": "RKIKNGMKAFKQAA",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    },
+    {
+      "candidate_id": "AMP-003",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.4235,
+        "composition_signature": {
+          "C": 0,
+          "G": 2,
+          "P": 1
+        },
+        "compositions": {
+          "C": 0,
+          "G": 2,
+          "H": 0,
+          "K": 4,
+          "P": 1,
+          "R": 0
+        },
+        "hydrophobic_moment": 0.636238,
+        "hydrophobicity": 0.371,
+        "length": 17,
+        "net_charge": 2.548,
+        "solubility_proxy": 0.8403
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-003",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "GLKGIVKNVADKIKPLI",
+      "sequence_canonical": "GLKGIVKNVADKIKPLI",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    },
+    {
+      "candidate_id": "AMP-005",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.3417,
+        "composition_signature": {
+          "C": 0,
+          "G": 2,
+          "P": 0
+        },
+        "compositions": {
+          "C": 0,
+          "G": 2,
+          "H": 0,
+          "K": 5,
+          "P": 0,
+          "R": 0
+        },
+        "hydrophobic_moment": 0.828374,
+        "hydrophobicity": -0.158,
+        "length": 12,
+        "net_charge": 4.545,
+        "solubility_proxy": 0.993
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-005",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "LKKIIKAGKKLG",
+      "sequence_canonical": "LKKIIKAGKKLG",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    },
+    {
+      "candidate_id": "AMP-007",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.3824,
+        "composition_signature": {
+          "C": 0,
+          "G": 2,
+          "P": 0
+        },
+        "compositions": {
+          "C": 0,
+          "G": 2,
+          "H": 0,
+          "K": 2,
+          "P": 0,
+          "R": 2
+        },
+        "hydrophobic_moment": 0.78478,
+        "hydrophobicity": 0.176,
+        "length": 17,
+        "net_charge": 2.554,
+        "solubility_proxy": 0.8601
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-007",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "GEALWNKIKGILRRILA",
+      "sequence_canonical": "GEALWNKIKGILRRILA",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    },
+    {
+      "candidate_id": "AMP-009",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.5667,
+        "composition_signature": {
+          "C": 0,
+          "G": 1,
+          "P": 0
+        },
+        "compositions": {
+          "C": 0,
+          "G": 1,
+          "H": 0,
+          "K": 3,
+          "P": 0,
+          "R": 0
+        },
+        "hydrophobic_moment": 0.58493,
+        "hydrophobicity": 1.317,
+        "length": 12,
+        "net_charge": 2.55,
+        "solubility_proxy": 0.7458
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-009",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "LLGKVAKKILAV",
+      "sequence_canonical": "LLGKVAKKILAV",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    },
+    {
+      "candidate_id": "AMP-011",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.1,
+        "composition_signature": {
+          "C": 0,
+          "G": 0,
+          "P": 0
+        },
+        "compositions": {
+          "C": 0,
+          "G": 0,
+          "H": 0,
+          "K": 5,
+          "P": 0,
+          "R": 3
+        },
+        "hydrophobic_moment": 0.83523,
+        "hydrophobicity": -2.212,
+        "length": 17,
+        "net_charge": 6.544,
+        "solubility_proxy": 1.0
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-011",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "NRAYKARKWFKKWRKWD",
+      "sequence_canonical": "NRAYKARKWFKKWRKWD",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    },
+    {
+      "candidate_id": "AMP-013",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.4474,
+        "composition_signature": {
+          "C": 0,
+          "G": 1,
+          "P": 1
+        },
+        "compositions": {
+          "C": 0,
+          "G": 1,
+          "H": 0,
+          "K": 6,
+          "P": 1,
+          "R": 0
+        },
+        "hydrophobic_moment": 0.437566,
+        "hydrophobicity": -0.105,
+        "length": 19,
+        "net_charge": 4.543,
+        "solubility_proxy": 0.9876
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-013",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "NIKALKDLGAIPVAKVKKK",
+      "sequence_canonical": "NIKALKDLGAIPVAKVKKK",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    },
+    {
+      "candidate_id": "AMP-015",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.3762,
+        "composition_signature": {
+          "C": 0,
+          "G": 3,
+          "P": 0
+        },
+        "compositions": {
+          "C": 0,
+          "G": 3,
+          "H": 0,
+          "K": 3,
+          "P": 0,
+          "R": 0
+        },
+        "hydrophobic_moment": 0.565088,
+        "hydrophobicity": 0.686,
+        "length": 21,
+        "net_charge": 2.547,
+        "solubility_proxy": 0.8088
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-015",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "IIGYILIQAGKKLISGQNLVK",
+      "sequence_canonical": "IIGYILIQAGKKLISGQNLVK",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    },
+    {
+      "candidate_id": "AMP-017",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.4,
+        "composition_signature": {
+          "C": 0,
+          "G": 1,
+          "P": 0
+        },
+        "compositions": {
+          "C": 0,
+          "G": 1,
+          "H": 0,
+          "K": 2,
+          "P": 0,
+          "R": 2
+        },
+        "hydrophobic_moment": 0.731525,
+        "hydrophobicity": 0.067,
+        "length": 12,
+        "net_charge": 2.553,
+        "solubility_proxy": 0.8709
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-017",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "LLGRILDALKKR",
+      "sequence_canonical": "LLGRILDALKKR",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    },
+    {
+      "candidate_id": "AMP-019",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.4,
+        "composition_signature": {
+          "C": 0,
+          "G": 1,
+          "P": 0
+        },
+        "compositions": {
+          "C": 0,
+          "G": 1,
+          "H": 0,
+          "K": 3,
+          "P": 0,
+          "R": 1
+        },
+        "hydrophobic_moment": 0.825548,
+        "hydrophobicity": 0.008,
+        "length": 12,
+        "net_charge": 2.601,
+        "solubility_proxy": 0.8792
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-019",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "AGKIIKELLRAK",
+      "sequence_canonical": "AGKIIKELLRAK",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    },
+    {
+      "candidate_id": "AMP-021",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.4,
+        "composition_signature": {
+          "C": 0,
+          "G": 2,
+          "P": 0
+        },
+        "compositions": {
+          "C": 0,
+          "G": 2,
+          "H": 2,
+          "K": 3,
+          "P": 0,
+          "R": 0
+        },
+        "hydrophobic_moment": 0.548909,
+        "hydrophobicity": 0.367,
+        "length": 18,
+        "net_charge": 2.623,
+        "solubility_proxy": 0.8445
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-021",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "INGGKLMSAALKVVHKHL",
+      "sequence_canonical": "INGGKLMSAALKVVHKHL",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    },
+    {
+      "candidate_id": "AMP-023",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.3417,
+        "composition_signature": {
+          "C": 0,
+          "G": 1,
+          "P": 0
+        },
+        "compositions": {
+          "C": 0,
+          "G": 1,
+          "H": 0,
+          "K": 4,
+          "P": 0,
+          "R": 0
+        },
+        "hydrophobic_moment": 0.552812,
+        "hydrophobicity": 0.15,
+        "length": 12,
+        "net_charge": 3.547,
+        "solubility_proxy": 0.9123
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-023",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "LKGIFKNAVKKV",
+      "sequence_canonical": "LKGIFKNAVKKV",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    },
+    {
+      "candidate_id": "AMP-025",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.3647,
+        "composition_signature": {
+          "C": 0,
+          "G": 0,
+          "P": 0
+        },
+        "compositions": {
+          "C": 0,
+          "G": 0,
+          "H": 0,
+          "K": 5,
+          "P": 0,
+          "R": 1
+        },
+        "hydrophobic_moment": 0.723704,
+        "hydrophobicity": -0.106,
+        "length": 17,
+        "net_charge": 5.196,
+        "solubility_proxy": 1.0
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-025",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "TLKKAASRVKKLLKNVL",
+      "sequence_canonical": "TLKKAASRVKKLLKNVL",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    },
+    {
+      "candidate_id": "AMP-027",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.5357,
+        "composition_signature": {
+          "C": 0,
+          "G": 1,
+          "P": 1
+        },
+        "compositions": {
+          "C": 0,
+          "G": 1,
+          "H": 0,
+          "K": 3,
+          "P": 1,
+          "R": 0
+        },
+        "hydrophobic_moment": 0.668653,
+        "hydrophobicity": 1.143,
+        "length": 14,
+        "net_charge": 2.55,
+        "solubility_proxy": 0.7632
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-027",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "GAAKIFPILVKAIK",
+      "sequence_canonical": "GAAKIFPILVKAIK",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    },
+    {
+      "candidate_id": "AMP-029",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.3444,
+        "composition_signature": {
+          "C": 0,
+          "G": 0,
+          "P": 0
+        },
+        "compositions": {
+          "C": 0,
+          "G": 0,
+          "H": 0,
+          "K": 8,
+          "P": 0,
+          "R": 0
+        },
+        "hydrophobic_moment": 0.862098,
+        "hydrophobicity": -0.278,
+        "length": 18,
+        "net_charge": 6.539,
+        "solubility_proxy": 1.0
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-029",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "KKKLKKLLKIIKNILKID",
+      "sequence_canonical": "KKKLKKLLKIIKNILKID",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    },
+    {
+      "candidate_id": "AMP-031",
+      "condition_id": "COND-ec634e0b7f",
+      "constraint_tags": [
+        "tc_srf_attr",
+        "structured_condition",
+        "proposal_only",
+        "constraint_verified"
+      ],
+      "generated_by": "tc_srf_amp_strict_frozen_text_10k",
+      "generation_mode": "structured_attribute_conditioning",
+      "generation_rationale": "Generated under structured TC-SRF-AMP design constraints for downstream screening.",
+      "metrics": {
+        "aggregation_proxy": 0.3429,
+        "composition_signature": {
+          "C": 0,
+          "G": 2,
+          "P": 0
+        },
+        "compositions": {
+          "C": 0,
+          "G": 2,
+          "H": 0,
+          "K": 2,
+          "P": 0,
+          "R": 1
+        },
+        "hydrophobic_moment": 0.545438,
+        "hydrophobicity": 0.45,
+        "length": 14,
+        "net_charge": 2.246,
+        "solubility_proxy": 0.8173
+      },
+      "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "modifications": [
+        "none"
+      ],
+      "parent_template": null,
+      "proposal_notice": "Proposed candidate; requires downstream AMP-Select, predictor, evidence, and human review.",
+      "provenance": {
+        "adapter_version": null,
+        "batch_id": "BATCH-4dc23c1642",
+        "candidate_id": "AMP-031",
+        "created_at": "2026-12-23T21:38:10Z",
+        "filter_status": {},
+        "generation_condition": {
+          "activity": "unknown",
+          "adapter_attrs": null,
+          "attribute_sources": {
+            "activity": "unknown",
+            "charge_bin": "explicit_research_constraint",
+            "cys_bin": "explicit_research_constraint",
+            "hydrophobicity_bin": "explicit_research_constraint",
+            "kr_bin": "unknown",
+            "length_bin": "measured_delivered_length_medians",
+            "target_context": "explicit_research_constraint"
+          },
+          "brief_condition_attrs": null,
+          "charge_bin": "positive",
+          "condition_id": "COND-ec634e0b7f",
+          "confidence": {
+            "activity": 0.0,
+            "charge_bin": 0.9,
+            "cys_bin": 0.9,
+            "hydrophobicity_bin": 0.9,
+            "kr_bin": 0.0,
+            "length_bin": 0.0
+          },
+          "conflicts": [],
+          "constraints": {
+            "design_space": {
+              "generation_routes": [
+                "tc_srf_attr_generator"
+              ],
+              "length_range": [
+                12,
+                24
+              ]
+            },
+            "environment": {
+              "matrix": "Pasteurised whole milk stored at 4 °C; peptide added after pasteurisation. Actual milk pH and ionic composition unspecified.",
+              "ph": 7,
+              "salt_context": "Whole-milk ionic environment; no numerical salt concentration specified."
+            },
+            "evidence": {
+              "directives": {},
+              "flags": {},
+              "review_requirements": []
+            },
+            "scenario": {
+              "assay_capabilities": [],
+              "max_length": 24,
+              "min_length": 12,
+              "priority_objectives": []
+            }
+          },
+          "created_at": "2026-12-23T21:37:56Z",
+          "cys_bin": "none",
+          "evidence_design_context": null,
+          "hydrophobicity_bin": "medium",
+          "kr_bin": "unknown",
+          "length_bin": "medium",
+          "parser_attrs": {
+            "activity": "unknown",
+            "charge_bin": "positive",
+            "confidence": {
+              "charge_bin": 0.9,
+              "cys_bin": 0.9,
+              "hydrophobicity_bin": 0.9
+            },
+            "constraints": {},
+            "cys_bin": "none",
+            "hydrophobicity_bin": "medium",
+            "kr_bin": "unknown",
+            "length_bin": "unknown",
+            "target_context": "gram_negative",
+            "toxicity_objective": "screen_later",
+            "unresolved_constraints": []
+          },
+          "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+          "safety_scope": null,
+          "source": "rule_parser",
+          "target_context": "gram_negative",
+          "toxicity_objective": "screen_later",
+          "unresolved_constraints": [
+            "gram_negative_context_not_generator_specific"
+          ]
+        },
+        "generation_mode": "structured_attribute_conditioning",
+        "model_checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+        "parser_version": "rule_parser_v1",
+        "raw_user_prompt": "Approved exploratory food-spoilage design targeting Pseudomonas fluorescens in pasteurised whole milk held at 4 °C, added after pasteurisation. Exactly 16 linear standard all-L candidates with free N and C termini, no cysteine, formal K+R−D−E charge +3 to +7. Condition on positive charge, medium hydrophobicity and Gram-negative target. Activity in milk at 4 °C, haemolysis, cytotoxicity, stability, solubility, sensory compatibility and food-use safety cannot be guaranteed by generation; later experimental plan and illustrated report remain in scope. pH 7 is a provisional calculation setting only.",
+        "runtime_versions": {
+          "aegis_generator_contract": "candidate_proposal_engine_v1",
+          "tc_srf_enabled": true
+        },
+        "sampling_params": {
+          "guidance_scale": 4.0,
+          "n_samples": 16,
+          "seed": 42
+        },
+        "seed": 42,
+        "source_model": "tc_srf_amp_strict_frozen_text_10k",
+        "source_type": "generated"
+      },
+      "risk_flags": [],
+      "sequence": "SLGYSAVKLIGKVR",
+      "sequence_canonical": "SLGYSAVKLIGKVR",
+      "source": "tc_srf_amp_strict_frozen_text_10k",
+      "source_model": "tc_srf_amp_strict_frozen_text_10k",
+      "status": "generated"
+    }
+  ],
+  "diagnostics": {
+    "backend": "tc_srf_attr_generator",
+    "combined_json": "/project/AMPilot/.amp_runtime_dev/generated_assets/tc_srf/tc_srf_8e535abe5c/combined.json",
+    "command": [
+      "/project/AMPilot/.venv-generator/bin/python",
+      "scripts/run_strict_nl_prompt_benchmark.py",
+      "--ckpt",
+      "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "--output-dir",
+      "/project/AMPilot/.amp_runtime_dev/generated_assets/tc_srf/tc_srf_8e535abe5c",
+      "--num",
+      "16",
+      "--seed",
+      "42",
+      "--guidance-scale",
+      "4.0",
+      "--prompt",
+      "mas_condition=activity: active; target: gram_negative; length_bin: medium; charge: positive; kr_ratio: medium; hydrophobicity: medium; cys: none; toxicity: screen_later",
+      "--cpu",
+      "--constraints",
+      "/project/AMPilot/.amp_runtime_dev/generated_assets/tc_srf/tc_srf_8e535abe5c/constraints.json"
+    ],
+    "config": {
+      "auto_local_available": true,
+      "backend": "local_subprocess",
+      "checkpoint": "/project/AMPilot/models/tc_srf_amp/prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "checkpoint_exists": true,
+      "enabled": true,
+      "enabled_source": "AEGIS_TC_SRF_ENABLED",
+      "force_cpu": true,
+      "generator_imports": {
+        "ml_collections": true,
+        "torch": true
+      },
+      "legacy_script_exists": false,
+      "missing_generator_imports": [],
+      "python": "/project/AMPilot/.venv-generator/bin/python",
+      "python_exists": true,
+      "remote_configured": false,
+      "remote_url": "",
+      "script": "/project/AMPilot/models/tc_srf_amp/prot_flow/scripts/run_strict_nl_prompt_benchmark.py",
+      "script_exists": true,
+      "script_name": "run_strict_nl_prompt_benchmark.py",
+      "strict_script_exists": true,
+      "workdir": "/project/AMPilot/models/tc_srf_amp/prot_flow",
+      "workdir_exists": true
+    },
+    "constrained_decoding": {
+      "attached": 16,
+      "checker_rejected": 0,
+      "checker_rejected_examples": [],
+      "checker_violations": {},
+      "constraint_set": "constraints",
+      "constraints_file": "/project/AMPilot/.amp_runtime_dev/generated_assets/tc_srf/tc_srf_8e535abe5c/constraints.json",
+      "decides": "admissibility only; nothing here is evidence of activity",
+      "feasible_lengths": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "lengths_emitted": [
+        12,
+        14,
+        17,
+        18,
+        19,
+        21
+      ],
+      "max_edits": null,
+      "max_len": 48,
+      "refusal_note": "A refusal is the decoder declining to emit rather than relaxing the constraint. It produced no sequence, so it is not a violation and is never counted as one.",
+      "refusals": {},
+      "refused": 0,
+      "rejection_note": "A sequence this checker rejects is a decoder defect and is dropped rather than attached. Refusals are separate: those produced no sequence at all.",
+      "requested": {
+        "counts": {
+          "C": [
+            0,
+            0
+          ],
+          "cysteine": [
+            0,
+            0
+          ]
+        },
+        "length": [
+          12,
+          24
+        ],
+        "net_charge": [
+          3,
+          7
+        ]
+      },
+      "returned": 16,
+      "sampled": 16,
+      "verified_by": "amp.tools.sequence_constraints.check"
+    },
+    "defaults_used_for_unknown_attrs": {
+      "activity": "active",
+      "kr_bin": "medium"
+    },
+    "generator_ids": {
+      "charge_bin_id": 2,
+      "cys_bin_id": 0,
+      "hydrophobicity_bin_id": 1,
+      "kr_bin_id": 1,
+      "label": 1,
+      "length_bin_id": 2
+    },
+    "length_sampling": {
+      "clip_min": 1,
+      "distinct_raw_lengths": 40,
+      "file": "/project/AMPilot/models/tc_srf_amp/prot_flow/data/peptides_pretrain/train.lengths.json",
+      "file_sha256": "571e22663574cfdb80d40328db0e4defaaa95d56d92aecb2febb6e2089652f1e",
+      "max_len": 48,
+      "mode": "original_empirical_length_counts",
+      "source": {
+        "biopython_version": "1.85",
+        "parser": "utils.preprocessing.load_fasta_file (Bio.SeqIO fasta)",
+        "relative_path": "data/peptides_pretrain/train.fasta",
+        "sha256": "116c6f8c894687356c28a383488919cd958ed9219a696191c29fc04ebb37745e",
+        "size_bytes": 109644925
+      },
+      "total_records": 2003080
+    },
+    "load_mode": "ema",
+    "record_count": 16,
+    "returncode": 0,
+    "started_at": "2026-12-23T21:37:57Z",
+    "status": "ok",
+    "stderr_tail": "Some weights of EsmModel were not initialized from the model checkpoint at /project/AMPilot/models/tc_srf_amp/esm2_t12_35M_UR50D and are newly initialized: ['esm.pooler.dense.bias', 'esm.pooler.dense.weight']\nYou should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.\n/project/AMPilot/.venv-generator/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()\n  return self.fget.__get__(instance, owner)()\n",
+    "stdout_tail": "onditions.json\n{\"prompt_name\": \"mas_condition\", \"natural_prompt\": \"activity: active; target: gram_negative; length_bin: medium; charge: positive; kr_ratio: medium; hydrophobicity: medium; cys: none; toxicity: screen_later\", \"structured_prompt\": \"activity: active; target: gram_negative; length_bin: medium; charge: positive; kr_ratio: medium; hydrophobicity: medium; cys: none; toxicity: screen_later\", \"activity\": \"active\", \"target\": \"gram_negative\", \"length_bin\": \"medium\", \"charge_bin\": \"positive\", \"kr_bin\": \"medium\", \"hydrophobicity_bin\": \"medium\", \"cys_bin\": \"none\", \"toxicity\": \"screen_later\", \"label\": 1, \"length_bin_id\": 2, \"charge_bin_id\": 2, \"kr_bin_id\": 1, \"hydrophobicity_bin_id\": 1, \"cys_bin_id\": 0}\nUsing tanh layer at bottleneck...\nlength_sampling={\"clip_min\": 1, \"distinct_raw_lengths\": 40, \"file\": \"/project/AMPilot/models/tc_srf_amp/prot_flow/data/peptides_pretrain/train.lengths.json\", \"file_sha256\": \"571e22663574cfdb80d40328db0e4defaaa95d56d92aecb2febb6e2089652f1e\", \"max_len\": 48, \"mode\": \"original_empirical_length_counts\", \"source\": {\"biopython_version\": \"1.85\", \"parser\": \"utils.preprocessing.load_fasta_file (Bio.SeqIO fasta)\", \"relative_path\": \"data/peptides_pretrain/train.fasta\", \"sha256\": \"116c6f8c894687356c28a383488919cd958ed9219a696191c29fc04ebb37745e\", \"size_bytes\": 109644925}, \"total_records\": 2003080}\nload_mode=ema\nconstrained seed=42 produced=16 refused=0 {}\n/project/AMPilot/.amp_runtime_dev/generated_assets/tc_srf/tc_srf_8e535abe5c/mas_condition_g4_seed42.json\ncombined=/project/AMPilot/.amp_runtime_dev/generated_assets/tc_srf/tc_srf_8e535abe5c/combined.json\nsummary=/project/AMPilot/.amp_runtime_dev/generated_assets/tc_srf/tc_srf_8e535abe5c/summary.json\n\nSUMMARY\n{\"prompt_name\": \"mas_condition\", \"natural_prompt\": \"activity: active; target: gram_negative; length_bin: medium; charge: positive; kr_ratio: medium; hydrophobicity: medium; cys: none; toxicity: screen_later\", \"structured_prompt\": \"activity: active; target: gram_negative; length_bin: medium; charge: positive; kr_ratio: medium; hydrophobicity: medium; cys: none; toxicity: screen_later\", \"requested_guidance_scale\": 4.0, \"used_guidance_scale\": 4.0, \"constrained_decoding\": {\"constraint_set\": \"constraints\", \"constraints\": {\"length\": [12, 24], \"counts\": {\"C\": [0, 0], \"cysteine\": [0, 0]}, \"net_charge\": [3, 7]}, \"feasible_lengths\": [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], \"max_edits\": null, \"requested\": 16, \"produced\": 16, \"refused\": 0, \"refusals\": {}, \"lengths_emitted\": [12, 14, 17, 18, 19, 21], \"decode_seconds\": 0.011, \"refusal_note\": \"A refusal is the decoder declining to emit rather than relaxing the constraint. It is not a violation.\", \"grading_note\": \"Admissibility is decided by the caller's own checker, which shares no code with these decoders. Nothing here is evidence of activity.\"}, \"load_mode\": \"ema\", \"length_sampling\": {\"mode\": \"original_empirical_length_counts\", \"file\": \"/project/AMPilot/models/tc_srf_amp/prot_flow/data/peptides_pretrain/train.lengths.json\", \"file_sha256\": \"571e22663574cfdb80d40328db0e4defaaa95d56d92aecb2febb6e2089652f1e\", \"source\": {\"relative_path\": \"data/peptides_pretrain/train.fasta\", \"sha256\": \"116c6f8c894687356c28a383488919cd958ed9219a696191c29fc04ebb37745e\", \"size_bytes\": 109644925, \"parser\": \"utils.preprocessing.load_fasta_file (Bio.SeqIO fasta)\", \"biopython_version\": \"1.85\"}, \"total_records\": 2003080, \"distinct_raw_lengths\": 40, \"clip_min\": 1, \"max_len\": 48}, \"target_condition\": {\"length_bin\": \"medium\", \"charge_bin\": \"positive\", \"kr_bin\": \"medium\", \"hydrophobicity_bin\": \"medium\", \"cys_bin\": \"none\"}, \"length\": 15.375, \"net_charge\": 4.1375, \"kr_frac\": 0.301, \"hydrophobic_frac\": 0.4987, \"cys_count\": 0.0, \"length_match_rate\": 0.0625, \"charge_match_rate\": 0.625, \"kr_match_rate\": 0.375, \"hydrophobicity_match_rate\": 0.875, \"cys_match_rate\": 1.0, \"all_property_match_rate\": 0.0625, \"n\": 16, \"unique\": 16}\n",
+    "structured_prompt": "activity: active; target: gram_negative; length_bin: medium; charge: positive; kr_ratio: medium; hydrophobicity: medium; cys: none; toxicity: screen_later"
+  }
+}

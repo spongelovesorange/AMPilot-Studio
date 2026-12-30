@@ -1,0 +1,186 @@
+/* AMPilot design tokens.
+ *
+ * One ground, one accent, warm neutrals. The rule that does most of the work here is that
+ * every neutral carries a warm undertone -- R above B in each of them -- because a cool
+ * blue-grey is what a default template looks like and a warm grey is what considered work
+ * looks like. The old palette was cool throughout (#fcfcff paper at R252/B255, #75798c
+ * muted), which is why the interface read as generic however much care went into the words.
+ *
+ * The accent stays purple, because the mark is purple and a research tool that changes its
+ * colour every season has no identity. What changes is the purple: #6552b4 was a bright,
+ * slightly synthetic violet sitting 79 points cool of neutral, which fights a warm ground.
+ * #6A4C7C is a plum -- 18 points cool, near enough neutral to sit on warm paper, deep enough
+ * to carry white text at 7.15:1.
+ *
+ * Every pair below was measured, not guessed:
+ *   light  ink 13.78  muted 5.27  faint 4.60  accent 6.79  white-on-accent 7.15
+ *   dark   ink 14.63  muted 6.77  faint 4.65  accent 7.80
+ * Every one of the three text steps clears 4.5:1. None of them is decoration.
+ * Keep it that way: if you change a value, re-check the pair it belongs to.
+ */
+
+:root {
+  /* Ground. Warm off-white, not cream -- cream reads as a notebook, this reads as paper. */
+  --paper: #faf9f6;
+  --surface: #ffffff;
+  --sunken: #f4f2ed;
+  --line: #e6e2da;
+  --line-strong: #d8d3c9;
+
+  /* Text. Three steps is enough; a fourth is how hierarchy turns into noise. */
+  --ink: #2b2926;
+  --muted: #6b6862;
+  /* Third step. It has to clear 4.5:1 like the others, because it labels things -- the
+   * speaker caption, an elapsed clock, a log line -- and a caption at 12px is body text by
+   * every measure that matters. It was #928e86 at 3.10:1, which looked right and was not. */
+  --faint: #767168;
+
+  /* ---- The accent, used sparingly: links, the selected state, one button per view. ----
+   *
+   * Written in OKLCH, where L is perceptually linear: oklch(0.5 ...) reads as the same
+   * brightness whatever the hue. HSL cannot do that -- its yellow and its blue at one L look
+   * nothing alike, so a palette built in HSL has to be hand-tuned hue by hue, which is
+   * exactly how this one went wrong. Keeping the intent in the file instead of a hex means
+   * the rule stays visible to whoever changes it next.
+   *
+   * The accent sits darker than the semantic family because it is the only one that carries
+   * white text; 4.5:1 is what pins its lightness. Its chroma is slightly the highest here, so
+   * the brand stays the most saturated thing on any screen. */
+  --accent: oklch(0.468 0.083 312);
+  --accent-deep: oklch(0.390 0.080 312);
+  --accent-soft: oklch(0.960 0.016 312);
+  --accent-line: oklch(0.900 0.030 312);
+  --said: #eeebe4;          /* the reader's own message; 1.13 against paper */
+
+  /* ---- Status: one family, not three picks. ----
+   *
+   * These were chosen by eye and desaturated by assertion. Converted to OKLCH the damage was
+   * plain: lightness ran 0.468 to 0.546 and chroma 0.059 to 0.107, so stop carried nearly
+   * twice the chroma of ok. On screen that is a shouting pink beside a muddy green -- they
+   * did not look like one system because they were not one.
+   *
+   * Lightness and chroma are locked now and only the hue turns. */
+  --ok: oklch(0.500 0.072 150);
+  --warn: oklch(0.500 0.072 75);
+  --stop: oklch(0.500 0.072 27);
+  --ok-soft: oklch(0.960 0.016 150);
+  --warn-soft: oklch(0.960 0.016 75);
+  --stop-soft: oklch(0.960 0.016 27);
+
+  /* Type. A humanist sans for everything: a serif display would be the obvious borrow, and
+   * it breaks on CJK, where the available serifs are heavy and render differently per
+   * platform. Hierarchy comes from size, weight and space instead. */
+  --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+          'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+  --mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* Space. A 4px base: every gap in the interface is a multiple, so nothing is eyeballed. */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px;
+
+  --radius: 8px;
+  --radius-sm: 5px;
+  --radius-lg: 14px;
+
+  /* Shadows. Two, both barely there. A research surface that floats is a surface that
+   * distracts; these exist to separate a layer, not to decorate it. */
+  --lift: 0 1px 2px rgb(43 41 38 / 6%), 0 1px 1px rgb(43 41 38 / 4%);
+  --lift-lg: 0 8px 24px rgb(43 41 38 / 8%), 0 2px 6px rgb(43 41 38 / 4%);
+
+  /* The dim behind a layer that has taken over. Seven surfaces each carried their own --
+   * five different colours at four opacities, left over from two earlier palettes, so a
+   * drawer dimmed the page green and a dialog dimmed it blue. One job, one value. */
+  --scrim: rgb(43 41 38 / 30%);
+  --scrim-deep: rgb(43 41 38 / 62%);
+
+  /* Type. Twenty-four declared sizes became eight, because five to seven steps that each
+   * have a job beat twelve where four are never used and two are used interchangeably --
+   * 12 and 12.5 were both in the interface, and so were 11 and 11.5, differences nobody can
+   * see as hierarchy and everybody inherits as inconsistency.
+   *
+   * The floor is 12px. Carbon's smallest label is 12, Material's basic set starts at 12, and
+   * roughly four hundred declarations here sat below it, down to 7px. Where a caption used to
+   * be smaller than the label above it, the difference is now carried by colour and weight,
+   * which is what the type literature says to reach for once you are at the floor.
+   *
+   * 15.5 is the reading register and stays out of this ladder: it belongs to conversation
+   * prose, which is measured against reading comfort rather than interface density. */
+  --t-sm: 12px;    /* secondary, metadata, captions -- the floor */
+  --t: 13px;       /* the dense default: controls, navigation, most labels */
+  --t-md: 15px;    /* prominent labels, primary actions */
+  --t-lg: 17px;    /* panel headings */
+  --t-xl: 20px;
+  --t-2xl: 24px;
+  --t-display: 30px;
+  --t-hero: 38px;
+  --t-read: 15.5px;
+
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ---- The names the app already uses, pointed at the new palette. ----
+   * Nothing was renamed: 283 rules reference --line, 224 --muted, 216 --secondary. Redefining
+   * them here recolours the whole interface at once and leaves those rules readable, which is
+   * a far smaller change than rewriting 1,600 lines of CSS by hand and getting some of it wrong.
+   */
+  --side: var(--sunken);
+  --secondary: #6b6862;          /* body-secondary; 5.27:1 on paper */
+  --hover: #f0ede7;
+  --user: var(--sunken);         /* the reader's own message: quiet, never accent-tinted */
+  --error: var(--stop);
+  --text-secondary: var(--muted);
+  --shadow: var(--lift);
+
+  /* The stepped 3D surfaces the pixel chrome was made of. Flattened rather than deleted: the
+   * rules that use them stay valid and simply stop drawing a bevel. */
+
+  /* One face. The display font was 'Pixelify Sans'; hierarchy is size, weight and space now. */
+  --pilot-text-font: var(--font);
+  --pilot-ui-font: var(--font);
+  --pilot-display-font: var(--font);
+}
+
+:root[data-theme='dark'] {
+  --paper: #1a1917;
+  --surface: #222120;
+  --sunken: #151413;
+  --line: #343230;
+  --line-strong: #454240;
+
+  --ink: #edeae4;
+  --muted: #a5a099;
+  --faint: #87837b;   /* 4.65:1 on paper; was #7c7871 at 4.00 */
+
+  /* The same construction inverted: on a dark ground the family lifts rather than darkens,
+   * and the accent is the lightest of the four because it is what the eye should find first. */
+  --accent: oklch(0.760 0.075 312);
+  --accent-deep: oklch(0.845 0.060 312);
+  --accent-soft: oklch(0.265 0.032 312);
+  --accent-line: oklch(0.345 0.040 312);
+  --said: #2a2826;          /* 1.20 against paper */
+
+  --ok: oklch(0.740 0.068 150);
+  --warn: oklch(0.740 0.068 75);
+  --stop: oklch(0.740 0.068 27);
+  --ok-soft: oklch(0.265 0.028 150);
+  --warn-soft: oklch(0.265 0.028 75);
+  --stop-soft: oklch(0.265 0.028 27);
+
+  --lift: 0 1px 2px rgb(0 0 0 / 30%);
+  --lift-lg: 0 8px 24px rgb(0 0 0 / 36%);
+  --scrim: rgb(0 0 0 / 52%);
+  --scrim-deep: rgb(0 0 0 / 74%);
+
+  --side: var(--sunken);
+  --secondary: #a5a099;
+  --hover: #2a2827;
+  --user: var(--sunken);
+  --error: var(--stop);
+  --text-secondary: var(--muted);
+  --shadow: var(--lift);
+}
+
+/* The body once inherited paper and ink from pilot-ui.css's :root, which no longer sets them. */
+html { color: var(--ink); background: var(--paper); }
+body { font-family: var(--font); }
+
+/* Numbers in a research interface are read in columns. */
+.numeric, .count, [class*='-count'], td, th, kbd, time { font-variant-numeric: tabular-nums; }

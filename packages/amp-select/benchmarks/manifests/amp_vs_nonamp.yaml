@@ -1,0 +1,27 @@
+name: amp_vs_nonamp
+task_type: classification
+dataset_csv: benchmarks/datasets/amp_vs_nonamp/test.csv
+reference_csv: examples/reference_amp_library.csv
+
+pipeline:
+  config_path: configs/default_scoring.yaml
+  overrides:
+    reference_handling:
+      drop_exact_reference_match: false
+
+evaluation:
+  primary_score_field: activity_score
+  positive_label_column: label_main
+  topk: [5, 10]
+  tier_positive: ["Tier 1", "Tier 2"]
+  metrics:
+    - auroc
+    - auprc
+    - pos_score_mean
+    - neg_score_mean
+    - cliffs_delta
+    - topk_amp_precision
+    - tier_enrichment
+
+report:
+  output_dir: results/validation/amp_vs_nonamp

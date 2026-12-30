@@ -1,0 +1,24 @@
+[
+  {
+    "batch": 1,
+    "n": 20,
+    "p50_s": 6.213969541480765,
+    "p95_s": 6.828639128734357,
+    "min_s": 5.699381208047271,
+    "max_s": 6.897189625073224,
+    "sequences_per_second": 0.159254991136129,
+    "max_generator_rss_bytes": 2884321280,
+    "max_sampled_server_plus_generator_rss_bytes": 2662645760
+  },
+  {
+    "batch": 4,
+    "n": 20,
+    "p50_s": 8.670553395990282,
+    "p95_s": 8.962886177445762,
+    "min_s": 8.229621208272874,
+    "max_s": 9.029887499753386,
+    "sequences_per_second": 0.4640951919647831,
+    "max_generator_rss_bytes": 2689744896,
+    "max_sampled_server_plus_generator_rss_bytes": 2602319872
+  }
+]

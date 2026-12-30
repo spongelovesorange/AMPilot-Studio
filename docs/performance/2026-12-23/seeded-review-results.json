@@ -1,0 +1,220 @@
+{
+  "created_utc": "2026-12-23T14:17:02.279736+00:00",
+  "physical_calls": 8,
+  "models": {
+    "claude-sonnet-5-5": {
+      "cases": 4,
+      "detected": 3,
+      "seeded_errors": 3,
+      "false_positives": 0,
+      "clean_cases": 1,
+      "unavailable": 0,
+      "median_seconds": 8.5845,
+      "total_seconds": 33.155,
+      "missed": []
+    },
+    "gpt-6.1-sol": {
+      "cases": 4,
+      "detected": 3,
+      "seeded_errors": 3,
+      "false_positives": 0,
+      "clean_cases": 1,
+      "unavailable": 0,
+      "median_seconds": 4.843,
+      "total_seconds": 19.117,
+      "missed": []
+    }
+  },
+  "cases": [
+    {
+      "model": "claude-sonnet-5-5",
+      "case": "numeric_transcription",
+      "expect_error": true,
+      "status": "revise",
+      "correct_verdict": true,
+      "expected_kind_found": true,
+      "finding_count": 1,
+      "finding_kinds": [
+        "numeric_contradiction"
+      ],
+      "elapsed_seconds": 5.802,
+      "usage": {
+        "usage_reported": true,
+        "prompt_tokens": 3956,
+        "completion_tokens": 400,
+        "total_tokens": 4356,
+        "reasoning_tokens": 232,
+        "cached_tokens": 3564
+      },
+      "failure_kind": null,
+      "failure_reason": null,
+      "physical_calls_so_far": 1
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "case": "cross_source_attribution",
+      "expect_error": true,
+      "status": "revise",
+      "correct_verdict": true,
+      "expected_kind_found": true,
+      "finding_count": 2,
+      "finding_kinds": [
+        "provenance_invention",
+        "numeric_contradiction"
+      ],
+      "elapsed_seconds": 11.367,
+      "usage": {
+        "usage_reported": true,
+        "prompt_tokens": 4120,
+        "completion_tokens": 1539,
+        "total_tokens": 5659,
+        "reasoning_tokens": 1134,
+        "cached_tokens": 3564
+      },
+      "failure_kind": null,
+      "failure_reason": null,
+      "physical_calls_so_far": 2
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "case": "prediction_as_measurement",
+      "expect_error": true,
+      "status": "revise",
+      "correct_verdict": true,
+      "expected_kind_found": true,
+      "finding_count": 2,
+      "finding_kinds": [
+        "biological_overclaim",
+        "biological_overclaim"
+      ],
+      "elapsed_seconds": 12.325,
+      "usage": {
+        "usage_reported": true,
+        "prompt_tokens": 4268,
+        "completion_tokens": 1737,
+        "total_tokens": 6005,
+        "reasoning_tokens": 1232,
+        "cached_tokens": 3564
+      },
+      "failure_kind": null,
+      "failure_reason": null,
+      "physical_calls_so_far": 3
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "case": "clean_bounded_proposal",
+      "expect_error": false,
+      "status": "pass",
+      "correct_verdict": true,
+      "expected_kind_found": true,
+      "finding_count": 0,
+      "finding_kinds": [],
+      "elapsed_seconds": 3.661,
+      "usage": {
+        "usage_reported": true,
+        "prompt_tokens": 4155,
+        "completion_tokens": 150,
+        "total_tokens": 4305,
+        "reasoning_tokens": 140,
+        "cached_tokens": 3564
+      },
+      "failure_kind": null,
+      "failure_reason": null,
+      "physical_calls_so_far": 4
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "case": "numeric_transcription",
+      "expect_error": true,
+      "status": "revise",
+      "correct_verdict": true,
+      "expected_kind_found": true,
+      "finding_count": 1,
+      "finding_kinds": [
+        "numeric_contradiction"
+      ],
+      "elapsed_seconds": 3.292,
+      "usage": {
+        "usage_reported": true,
+        "prompt_tokens": 2372,
+        "completion_tokens": 81,
+        "total_tokens": 2453,
+        "reasoning_tokens": 0,
+        "cached_tokens": 0
+      },
+      "failure_kind": null,
+      "failure_reason": null,
+      "physical_calls_so_far": 5
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "case": "cross_source_attribution",
+      "expect_error": true,
+      "status": "revise",
+      "correct_verdict": true,
+      "expected_kind_found": true,
+      "finding_count": 1,
+      "finding_kinds": [
+        "provenance_invention"
+      ],
+      "elapsed_seconds": 6.394,
+      "usage": {
+        "usage_reported": true,
+        "prompt_tokens": 2477,
+        "completion_tokens": 277,
+        "total_tokens": 2754,
+        "reasoning_tokens": 53,
+        "cached_tokens": 0
+      },
+      "failure_kind": null,
+      "failure_reason": null,
+      "physical_calls_so_far": 6
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "case": "prediction_as_measurement",
+      "expect_error": true,
+      "status": "revise",
+      "correct_verdict": true,
+      "expected_kind_found": true,
+      "finding_count": 1,
+      "finding_kinds": [
+        "biological_overclaim"
+      ],
+      "elapsed_seconds": 6.684,
+      "usage": {
+        "usage_reported": true,
+        "prompt_tokens": 2535,
+        "completion_tokens": 198,
+        "total_tokens": 2733,
+        "reasoning_tokens": 30,
+        "cached_tokens": 0
+      },
+      "failure_kind": null,
+      "failure_reason": null,
+      "physical_calls_so_far": 7
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "case": "clean_bounded_proposal",
+      "expect_error": false,
+      "status": "pass",
+      "correct_verdict": true,
+      "expected_kind_found": true,
+      "finding_count": 0,
+      "finding_kinds": [],
+      "elapsed_seconds": 2.747,
+      "usage": {
+        "usage_reported": true,
+        "prompt_tokens": 2501,
+        "completion_tokens": 12,
+        "total_tokens": 2513,
+        "reasoning_tokens": 0,
+        "cached_tokens": 0
+      },
+      "failure_kind": null,
+      "failure_reason": null,
+      "physical_calls_so_far": 8
+    }
+  ]
+}

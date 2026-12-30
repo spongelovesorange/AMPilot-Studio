@@ -1,0 +1,304 @@
+/* Reading and orientation share the existing pixel identity and theme tokens. */
+.welcome-guide { width: 100%; }
+.welcome-example { width:100%; background:transparent; font:inherit; cursor:pointer; display: flex; align-items: center; gap: 24px; max-width: 580px; margin: 28px auto 12px; padding: 20px 22px; border: 1px solid var(--line); border-radius: 14px; color: var(--ink); text-align: left; }
+.welcome-example:hover { background: var(--hover); border-color: var(--accent); }
+.welcome-example > span { display: grid; gap: 5px; flex: 1; min-width: 0; }
+.welcome-example small { color: var(--accent); font-size: 12px; }
+.welcome-example strong { font-size: 16px; font-weight: 550; line-height: 1.5; }
+.welcome-example span span { color: var(--secondary); font-size: 12px; line-height: 1.6; }
+.welcome-example > svg { color: var(--accent); }
+.starters .starter-preview { display: inline-flex; align-items: center; gap: 7px; color: var(--muted); font-size: 12px; flex: 0 0 auto; margin-left: auto; }
+.starters button[aria-expanded="true"] { color: var(--accent); }
+.example-preview { padding: 22px 0 8px; border-top: 1px solid var(--line); animation: workspace-reveal 160ms ease-out; }
+.example-preview header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.example-preview h2 { font-size: 17px; font-weight: 550; margin: 10px 0 18px; }
+.example-preview dl { display: grid; grid-template-columns: minmax(130px, 1fr) 2fr; gap: 12px 24px; font-size: 13px; line-height: 1.7; margin: 0 0 22px; }
+.example-preview dt { color: var(--ink); }.example-preview dd { margin: 0; color: var(--secondary); }
+.example-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }.example-actions small { font-size: 12px; color: var(--muted); }
+.research-overview { flex-shrink: 0; border-bottom: 1px solid var(--line); background: var(--paper); min-width: 0; }
+/* Ten small marks, not a wizard. The stages exist whether or not the researcher
+   knows the list; this makes one that never happened visible without asking them
+   to learn a process first. Hover gives each stage's evidence or what it would
+   have produced. */
+/* Five phases, not twelve stages.
+ *
+ * Twelve names at equal weight wrapped to two rows and none of them could be clicked, so the
+ * researcher read a wall and got no answer to the two questions they have: where is this, and
+ * how far. The grouping is the field's own -- framing, design, computational evaluation, what
+ * it takes to make and use, handoff -- and each phase opens to the stages inside it with the
+ * evidence that made each one count. */
+.phase-row { display: flex; align-items: flex-start; gap: var(--s3); padding: 2px 14px 10px; }
+.phase-total { font-size: 12px; color: var(--faint); font-variant-numeric: tabular-nums;
+               white-space: nowrap; }
+/* A bare "3/11" does not say what it counts, the same way the navigator's tally did not. */
+.phase-total i { font-style: normal; }
+
+.phases { list-style: none; display: flex; gap: var(--s2); margin: 0; padding: 0; flex: 1; min-width: 0; }
+/* Each phase is as wide as the share of the pipeline it actually holds: framing is two
+   stages, computational evaluation is three. Equal fifths made the bar lie about the shape
+   of the work, and it truncated the one phase with the longest name to "Computational
+   eval..." because that phase got the same width as the shortest one. The grow factor comes
+   from the stage count in the template. */
+.phases li { flex-basis: 0; min-width: 0; }
+.phases button {
+  display: grid; gap: 4px; width: 100%; padding: 0; border: 0; background: none;
+  font: inherit; text-align: left; cursor: pointer; color: var(--faint);
+  transition: color .15s var(--ease);
+}
+.phases button:hover, .phases li.open button { color: var(--ink); }
+.phases button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+/* One segment per stage inside the phase, so the bar still shows the real granularity. */
+.phase-bar { display: flex; gap: 2px; }
+.phase-bar i { flex: 1; height: 5px; border-radius: 3px; background: var(--line);
+               transition: background-color .2s var(--ease); }
+.phase-bar i.done { background: var(--accent); }
+/* Only completed steps get a solid accent. Keep every earlier gap hollow. */
+.phase-bar i.current, .phase-bar i.gap { background: transparent; box-shadow: inset 0 0 0 1px var(--accent); }
+.phase-bar i.current.waiting, .phase-bar i.gap { box-shadow: inset 0 0 0 1px var(--warn); }
+.phase-bar i.recorded { background: repeating-linear-gradient(115deg, var(--accent) 0 2px, transparent 2px 5px);
+  box-shadow: inset 0 0 0 1px var(--accent); }
+.phase-bar i.not-applicable { background: repeating-linear-gradient(90deg, var(--line) 0 3px, transparent 3px 6px); }
+.phase-name { font-size: 12px; line-height: 1.35; overflow-wrap: break-word; }
+.phases li.current .phase-name, .phases li.open .phase-name { color: var(--ink); }
+.phase-count { font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.phases li.current .phase-count, .phases li.open .phase-count { color: var(--accent); }
+
+/* The stages inside the opened phase. */
+.phase-stages {
+  display: grid; grid-template-columns: max-content 1fr; gap: 3px var(--s4);
+  margin: 0 14px 10px; padding: var(--s3) 0 0; border-top: 1px solid var(--line);
+  font-size: 12px;
+}
+.phase-stages dt { color: var(--muted); white-space: nowrap; }
+.phase-stages dt.done { color: var(--ink); }
+.phase-stages dt.done::before { content: '\2713\2009'; color: var(--accent); }
+.phase-stages dt.not-applicable { text-decoration: line-through; color: var(--faint); }
+.phase-stages dd { margin: 0; color: var(--faint); }
+
+.phase-after { margin: 0 14px 10px; font-size: 12px; color: var(--faint); }
+
+@media (max-width: 720px) {
+  .phase-name, .later-result { display: none; }
+  .phase-stages { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); overflow-wrap: anywhere; }
+  .phase-stages dt { white-space: normal; }
+}
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+/* Out of scope for this request, which is not the same as still to do: a dashed, struck
+   entry reads as "not part of this" where a grey dot read as "you have not got there yet". */
+.screen-establishes { margin: 2px 0 0; font-size: 12px; color: var(--text-secondary); line-height: 1.55; }
+.milestone-precedent { border: 1px solid var(--line); border-left-width: 3px; border-radius: 0 12px 12px 0; padding: 12px 14px; margin: 10px 0 0; display: grid; gap: 4px; }
+.milestone-precedent.negative { border-left-color: var(--warn); }
+.milestone-precedent p { margin: 0; font-size: 12px; color: var(--text-secondary); line-height: 1.55; }
+.milestone-precedent ul { margin: 4px 0 0; padding-left: 18px; font-size: 12px; color: var(--text-secondary); }
+.milestone-precedent li { margin-bottom: 4px; }
+.precedent-title { opacity: .75; }
+.precedent-reading { padding-top: 4px; border-top: 1px solid var(--line); }
+.milestone-tension { margin: 8px 0 0; font-size: 12px; color: var(--text-secondary); line-height: 1.6; }
+.milestone-tension strong { display: block; color: var(--ink); margin-bottom: 2px; }
+.milestone-route { margin: 10px 0 0; }
+.milestone-route p { margin: 3px 0 0; font-size: 12px; color: var(--text-secondary); line-height: 1.55; }
+.assay-more { list-style: none; margin-top: 4px; }
+.next-step { display: flex; flex-wrap: wrap; gap: 3px 8px; align-items: baseline;
+             margin: 0 14px 10px; font-size: 12px; line-height: 1.55; }
+.next-step strong { font-weight: 500; color: var(--ink); }
+.next-step .text-button { font-size: 12px; }
+.pipeline li.not-applicable { opacity: .45; }
+.pipeline li.not-applicable .pipeline-name { text-decoration: line-through; text-decoration-thickness: 1px; }
+.pipeline li.not-applicable .pipeline-dot { background: none; box-shadow: inset 0 0 0 1px var(--line); }
+.pipeline li.done .pipeline-name { color: var(--secondary); }
+.pipeline-count { margin-left: auto; font-variant-numeric: tabular-nums; }
+@media (max-width: 620px) { .pipeline-name { display: none; } .pipeline li { gap: 0; } }
+.overview-toggle { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 12px 28px; text-align: left; }
+.overview-toggle > span { display: flex; align-items: baseline; gap: 15px; flex-wrap: wrap; }.overview-toggle strong { font-size: 12px; font-weight: 550; }.overview-toggle small { font-size: 12px; color: var(--secondary); }
+.overview-body { max-height: min(52dvh, 490px); overflow-y: auto; overscroll-behavior: contain; padding: 7px 28px 22px; font-size: 13px; line-height: 1.75; animation: workspace-reveal 160ms ease-out; }
+.overview-goal { padding-bottom: 18px; border-bottom: 1px solid var(--line); }.overview-goal p { margin: 9px 0 12px; white-space: pre-wrap; overflow-wrap: anywhere; max-width: 82ch; }.overview-goal > div { display: flex; gap: 20px; flex-wrap: wrap; }
+.overview-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin: 4px 0 16px; }.overview-columns > section { min-width: 0; }.overview-columns h3 { font-size: 12px; margin: 18px 0 8px; }.overview-columns .subtle { font-size: 12px; margin: 8px 0; }.overview-columns details { margin-top: 14px; font-size: 12px; color: var(--secondary); }.overview-columns summary { cursor: pointer; }
+.overview-record { display: flex; justify-content: space-between; text-align: left; gap: 12px; width: 100%; padding: 8px 0; font: 12px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: var(--secondary); overflow-wrap: anywhere; }.overview-record:hover { color: var(--accent); }.overview-record svg { flex-shrink: 0; margin-top: 4px; }.overview-record small { display: block; color: var(--muted); font-size: 12px; margin-top: 3px; }
+.sequence-library-entry { border-bottom: 1px solid var(--line); padding: 25px 0; }.sequence-library-entry h3 { margin: 9px 0; font-size: 15px; font-weight: 550; line-height: 1.6; overflow-wrap: anywhere; }.sequence-library-entry p { font-size: 12px; line-height: 1.8; }.sequence-library-entry .text-button { margin-top: 8px; }
+.sequence-library-empty { padding: 30px 0 15px; }.sequence-library-empty h3 { font-size: 15px; }.sequence-library-empty p { font-size: 13px; line-height: 1.85; color: var(--secondary); }.sequence-library-empty .text-button { white-space: normal; text-align: left; line-height: 1.7; }
+.analysis-library { margin-bottom: 30px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+.analysis-library-heading h2 { margin: 0 0 8px; font-size: 20px; font-weight: 550; }.analysis-library-heading p { color: var(--secondary); font-size: 13px; line-height: 1.7; margin: 0 0 10px; }.analysis-library-heading > button { margin-bottom: 20px; min-height: 34px; }
+.analysis-library-controls { display: grid; gap: 12px; }.analysis-search { display: flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--line); min-height: 44px; color: var(--secondary); }.analysis-search:focus-within { border-color: var(--accent); }.analysis-search > svg { flex-shrink: 0; }.analysis-search input { min-width: 0; flex: 1; background: transparent; border: 0; border-radius: 0; padding: 10px 0; font: 13px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: var(--ink); }.analysis-search input::-webkit-search-cancel-button { display: none; }
+.analysis-kind { display: flex; align-items: center; gap: 14px; font-size: 12px; color: var(--secondary); }.analysis-kind select { flex: 1; min-width: 0; min-height: 38px; font-size: 13px; padding: 6px 10px; }
+.analysis-count { display: flex; gap: 10px; flex-wrap: wrap; justify-content: space-between; color: var(--secondary); font-size: 12px; line-height: 1.6; margin: 20px 0 4px; }.analysis-count span { color: var(--muted); }
+.analysis-library-list { margin-top: 0; }.analysis-library-list > button { min-height: 80px; gap: 12px; padding-block: 18px; }.analysis-library-list > button > span { min-width: 0; }.analysis-library-list strong { font-size: 13px; line-height: 1.65; }.analysis-library-list .analysis-type { color: var(--secondary); margin: 0 0 6px; font-size: 12px; }.analysis-library-list small { line-height: 1.65; }.analysis-library-list .analysis-review-needed { color: var(--accent); }
+.analysis-library-list .analysis-type { display: flex; justify-content: space-between; gap: 6px 14px; flex-wrap: wrap; }.analysis-type time { color: var(--muted); font-size: 12px; }.analysis-library-list strong, .analysis-library-list .analysis-description { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }.analysis-library-list .analysis-description { font-size: 12px; }
+.analysis-no-match { color: var(--secondary); font-size: 13px; line-height: 1.8; padding: 20px 0; }.analysis-no-match p { margin-top: 0; }
+.material-return { display: flex; gap: 12px; align-items: center; width: 100%; text-align: left; padding: 12px 0 16px; margin-bottom: 16px; border-bottom: 1px solid var(--line); color: var(--secondary); }.material-return > svg { flex-shrink: 0; }.material-return > span { min-width: 0; font-size: 12px; }.material-return strong { display: block; font: 13px/1.65 -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 4px; }.material-return:hover strong { color: var(--accent); }
+.researcher-note { scroll-margin-block: 20px; }.researcher-note--located { background: var(--accent-soft); box-shadow: -3px 0 0 var(--accent); padding-inline: 14px; }.researcher-note--located:focus { outline: 2px solid var(--accent); outline-offset: 4px; }.researcher-input:focus { outline: none; }.researcher-input:focus > .input-heading { outline: 2px solid var(--accent); outline-offset: 5px; }
+.research-links .direct-sequence-link { align-items: center; gap: 10px; text-align: left; padding: 12px 0; border-bottom: 1px solid var(--line); }.direct-sequence-link small { display: block; color: var(--muted); font-size: 12px; margin-top: 4px; }
+.message-actions { gap: 14px; flex-wrap: wrap; }.message-actions .perspective-action { font-size: 12px; min-height: 32px; color: var(--secondary); opacity: 1; }.message-actions .perspective-action:hover { color: var(--accent); }
+.passage-actions { position: sticky; bottom: 8px; z-index: 2; display: flex; align-items: center; flex-wrap: wrap; gap: 14px; padding: 10px 14px; background: var(--paper); border: 1px solid var(--accent); box-shadow: var(--lift); margin-top: 12px; }.passage-actions > span { color: var(--muted); font-size: 12px; }.passage-actions button { font-size: 12px; min-height: 30px; }
+.input-seed-notice { padding: 14px; background: var(--accent-soft); font-size: 12px; line-height: 1.8; margin: 12px 0; }.input-seed-notice .text-button { margin-right: 18px; }
+.research-reading .reading-table { max-width: 100%; overflow: auto; overscroll-behavior-x: contain; margin: 18px 0; }.research-reading .reading-table table { margin: 0; }.reading-sections > details > summary { min-height: 40px; line-height: 1.7; }
+.inspector-tabs { overflow-x: auto; flex-shrink: 0; scrollbar-width: thin; gap: 0; padding-inline: 10px; }.inspector-tabs > button { flex: 1 0 auto; white-space: nowrap; min-height: 43px; padding-inline: 6px; font-size: 12px; gap: 4px; }.inspector-tabs > button > svg { width: 13px; height: 13px; }
+.workspace .inspector-tabs > button { font-size: 13px !important; }.workspace .inspector-tabs > button > svg { display: none; }
+.workspace button:focus-visible, .workspace a:focus-visible, .workspace summary:focus-visible, .workspace [tabindex="0"]:focus-visible, dialog button:focus-visible, dialog summary:focus-visible, dialog [tabindex="0"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.workspace .icon-button { touch-action: manipulation; }.conversation, .inspector-scroll { scrollbar-gutter: stable; }
+.message .markdown { overflow-wrap: anywhere; }.message .markdown pre, .sequence-display { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+/* The mascot stays present{ animation-play-state: paused !important; }
+@keyframes workspace-reveal { from { opacity: .65; transform: translateY(-3px); } to { opacity: 1; transform: none; } }
+@media (max-width: 1150px) { .top-actions .maps-access > span { display: none; }.overview-toggle { padding-inline: 20px; }.overview-body { padding-inline: 20px; } }
+@media (max-width: 600px) {
+  .overview-toggle { padding: 10px 18px; }.overview-toggle > span { display: block; }.overview-toggle small { display: block; margin-top: 4px; }.overview-body { padding-inline: 18px; max-height: 48dvh; }.overview-columns { grid-template-columns: 1fr; gap: 0; }
+  .example-preview dl { grid-template-columns: 1fr; gap: 3px; }.example-preview dd { margin-bottom: 12px; }.example-actions { align-items: flex-start; }.example-actions small { width: 100%; }.starter-preview { font-size: 0 !important; }
+  .top-actions { gap: 4px; }.top-actions .materials-button { min-width: 34px; min-height: 38px; padding: 7px; }.top-actions .materials-button > span { display: none; }.top-actions .count { display: none; }
+  .top-actions .maps-access > span:first-of-type { display: inline; font-size: 12px; }.top-actions .maps-access { gap: 4px; }
+  .inspector-tabs { gap: 0; padding-inline: 10px; }.inspector-tabs > button { font-size: 12px; }.passage-actions { gap: 8px 14px; }.passage-actions > span { width: 100%; }
+}
+:root[data-pilot-motion="off"] .example-preview, :root[data-pilot-motion="off"] .overview-body { animation: none; }
+@media (prefers-reduced-motion: reduce) { .example-preview, .overview-body { animation: none; } }
+
+/* The brief is three things, not six rows: what the generator is told, what it
+   cannot be told, and what comes back. Read as one flat list, a post-generation
+   check gets mistaken for a guarantee. */
+.design-brief-card .brief-title { grid-column: 1 / -1; margin: 0 0 2px; font-size: 12px; font-weight: 600; }
+.design-brief-card .brief-group { grid-column: 1 / -1; margin: 6px 0 0; font-size: 12px; color: var(--muted); }
+
+/* An open stage that a decision has already released. It is not done, and it is not idle
+   either: the researcher chose the route and what it commits to has not been built. A blank
+   cell here is what left one of them reading 10/12 with nothing to act on. */
+.phase-stages dd.released { color: var(--ink); }
+.phase-stages dd.released::before { content: "· "; color: var(--accent); }
+
+/* Chemical synthesis design. The recombinant route has drawn its construct since the
+   beginning; this is the same idea for a peptide, which is short enough to draw residue by
+   residue. The point of the strip is that a liability appears WHERE IT IS rather than being
+   named in a sentence the reader has to search. */
+.synthesis-design { margin: 10px 0 0; border: 1px solid var(--line); border-radius: 12px;
+                    padding: 12px 14px; display: grid; gap: 10px; }
+.synthesis-design > header { display: grid; gap: 2px; }
+.synthesis-design > header small { font-size: 11.5px; color: var(--faint); line-height: 1.5; }
+
+.synthesis-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; list-style: none;
+                    margin: 0; padding: 0; font-size: 11.5px; color: var(--text-secondary); }
+.synthesis-legend li { display: inline-flex; align-items: center; gap: 5px; }
+.legend-swatch { width: 9px; height: 9px; border-radius: 3px; background: var(--muted); }
+.marker-aspartimide .legend-swatch { background: var(--warn); }
+.marker-racemisation .legend-swatch,
+.marker-oxidation .legend-swatch { background: var(--accent); }
+
+.synthesis-candidates { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.synthesis-candidates > li { display: grid; gap: 7px; }
+
+/* Monospace and a fixed cell so the residues line up in a column a reader can count along. */
+.synthesis-sequence { display: flex; flex-wrap: wrap; gap: 2px; }
+/* --lift is a BOX-SHADOW value, so `background: var(--lift)` was invalid and the unmarked
+   residues had no background at all -- the strip read as loose letters rather than cells. */
+.synthesis-sequence .residue { position: relative; min-width: 17px; padding: 3px 0;
+                               text-align: center; font: 12px/1 ui-monospace, SFMono-Regular,
+                               Menlo, monospace; color: var(--text-secondary);
+                               border-radius: 4px; background: var(--sunken); }
+.synthesis-sequence .residue.marked { color: var(--ink); font-weight: 600; padding-bottom: 11px; }
+.synthesis-sequence .residue.marked i { position: absolute; left: 0; right: 0; bottom: 1px;
+                                        font-size: 8.5px; font-style: normal; opacity: .8; }
+.synthesis-sequence .residue.marker-aspartimide { background: color-mix(in srgb, var(--warn) 22%, transparent);
+                                                  box-shadow: inset 0 -2px 0 var(--warn); }
+.synthesis-sequence .residue.marker-racemisation,
+.synthesis-sequence .residue.marker-oxidation { background: color-mix(in srgb, var(--accent) 18%, transparent);
+                                                box-shadow: inset 0 -2px 0 var(--accent); }
+
+/* Severity was emitted by the backend, bound as a class, and had no rule -- so an Asp-Gly
+   (singled out by the source) and an Asp-Ser (merely named) looked identical, as did a
+   C-terminal Cys that has to be raised before synthesis starts. The distinction only exists
+   if it is visible. */
+.synthesis-sequence .residue.marked.high { box-shadow: inset 0 -3px 0 var(--stop); }
+.synthesis-sequence .residue.marked.high::after { content: ''; position: absolute; top: 1px;
+                                                  right: 1px; width: 3px; height: 3px;
+                                                  border-radius: 50%; background: var(--stop); }
+.synthesis-markers li.high { border-left-width: 3px; border-left-color: var(--stop); }
+.synthesis-markers li.high strong { color: var(--stop); }
+
+/* The vial-to-stock arithmetic. Same shape as the facts row above it, set apart because it is
+   a different moment at the bench: the facts are read before ordering, this after it arrives. */
+.synthesis-stock { display: flex; flex-wrap: wrap; gap: 3px 16px; margin: 0; padding: 7px 9px;
+                   background: var(--sunken); border-radius: 7px;
+                   border-left: 2px solid var(--accent-line); }
+.synthesis-stock > div { display: inline-flex; align-items: baseline; gap: 5px; }
+.synthesis-stock dt { font-size: 11px; color: var(--faint); }
+.synthesis-stock dd { margin: 0; font-size: 12px; color: var(--ink); }
+.synthesis-stock dd i { font-style: normal; font-size: 10.5px; color: var(--faint); margin-left: 4px; }
+
+.synthesis-facts { display: flex; flex-wrap: wrap; gap: 3px 16px; margin: 0; }
+.synthesis-facts > div { display: inline-flex; align-items: baseline; gap: 5px; }
+.synthesis-facts dt { font-size: 11px; color: var(--faint); }
+.synthesis-facts dd { margin: 0; font-size: 12px; color: var(--ink); }
+.synthesis-facts dd i { font-style: normal; font-size: 10.5px; color: var(--faint); margin-left: 4px; }
+.synthesis-facts dd.unavailable { color: var(--warn); }
+
+/* The plate check. "bracketed" is a quiet confirmation; the other two states are a plate that
+   will return a bound instead of a number, which is worth the stop colour. */
+.plate-bracket { margin: 0; font-size: 11.5px; line-height: 1.55; color: var(--text-secondary);
+                 padding: 6px 9px; border-radius: 7px; background: var(--sunken);
+                 border-left: 2px solid var(--line); }
+.plate-bracket.bracketed { border-left-color: var(--ok); }
+.plate-bracket.no_headroom,
+.plate-bracket.below_prediction { border-left-color: var(--stop);
+                                  background: color-mix(in srgb, var(--stop) 7%, var(--sunken)); }
+.plate-bracket strong { color: var(--ink); }
+.plate-bracket.no_headroom strong,
+.plate-bracket.below_prediction strong { color: var(--stop); }
+.plate-bracket i { display: block; margin-top: 3px; font-style: normal; color: var(--faint); }
+
+/* The acceptance checklist. A box rather than a real input: this card does not collect
+   answers, it tells a researcher what to demand and what number to check it against. */
+.acceptance-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; }
+.acceptance-list li { display: grid; grid-template-columns: 11px 1fr auto; gap: 3px 7px;
+                      align-items: baseline; font-size: 11.5px; line-height: 1.5; }
+.acceptance-box { width: 9px; height: 9px; border: 1px solid var(--line-strong);
+                  border-radius: 2px; align-self: center; }
+.acceptance-ask { color: var(--text-secondary); }
+.acceptance-ask strong { color: var(--ink); font-weight: 600; }
+.acceptance-bar { font-size: 11px; color: var(--ink); font-weight: 600; white-space: nowrap; }
+.acceptance-list i { grid-column: 2 / -1; font-style: normal; font-size: 10.5px;
+                     color: var(--faint); }
+
+/* Printed, this card is a form a researcher carries to the bench, so it should not break
+   across pages and the collapsed rows should be open. */
+@media print {
+  .synthesis-design { break-inside: avoid; }
+  .synthesis-field .field-body { display: block !important; }
+  .acceptance-box { border-color: #000; }
+}
+
+.synthesis-markers { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; }
+.synthesis-markers li { border-left: 2px solid var(--line); padding-left: 9px;
+                        font-size: 11.5px; line-height: 1.5; display: grid; gap: 1px; }
+.synthesis-markers li.marker-aspartimide { border-left-color: var(--warn); }
+.synthesis-markers li.marker-racemisation,
+.synthesis-markers li.marker-oxidation { border-left-color: var(--accent); }
+.synthesis-markers strong { font-size: 11.5px; color: var(--ink); }
+.synthesis-markers span { color: var(--text-secondary); }
+.synthesis-markers em { font-style: normal; color: var(--warn); }
+.synthesis-clean { margin: 0; font-size: 11.5px; color: var(--faint); }
+
+.synthesis-fields { display: grid; gap: 3px; padding-top: 8px; border-top: 1px solid var(--line); }
+.synthesis-field { border-radius: 8px; }
+/* Segment headings inside the order form. The three segments are the order the work happens
+   in, not a grouping of the form's own layout. */
+.field-segment { display: grid; gap: 1px; padding: 9px 2px 3px; }
+.field-segment + .synthesis-field { margin-top: 0; }
+.field-segment b { font-size: 11.5px; color: var(--ink); }
+.field-segment small { font-size: 10.5px; color: var(--faint); line-height: 1.5; }
+/* The three rows computed from these sequences are the reason the panel exists, so they are
+   marked and opened; the seven generic ones are the same on every order. */
+.synthesis-field.computed > .field-toggle strong::after { content: '·'; margin: 0 5px; color: var(--faint); }
+.synthesis-field.computed > .field-toggle strong { color: var(--accent); }
+.field-toggle { width: 100%; display: flex; align-items: center; justify-content: space-between;
+                gap: 10px; background: none; border: 0; padding: 6px 2px; cursor: pointer;
+                text-align: left; color: inherit; }
+.field-toggle > span { display: grid; gap: 1px; min-width: 0; }
+.field-toggle strong { font-size: 12px; color: var(--ink); }
+.field-toggle small { font-size: 11.5px; color: var(--text-secondary); line-height: 1.5; }
+.field-toggle .rotated { transform: rotate(180deg); }
+.field-body { padding: 0 2px 8px; display: grid; gap: 5px; }
+.field-body p { margin: 0; font-size: 11.5px; color: var(--text-secondary); line-height: 1.55; }
+.field-body b { display: block; color: var(--ink); font-weight: 600; margin-bottom: 1px; }
+.field-reference { color: var(--faint) !important; font-size: 11px !important; }
+
+.examples-modal { width:min(600px, calc(100vw - 32px)); }

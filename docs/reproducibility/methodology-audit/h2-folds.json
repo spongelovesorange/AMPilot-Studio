@@ -1,0 +1,853 @@
+{
+ "tier": "measured",
+ "region": "development",
+ "base": "B_per_reading_censored_dropped",
+ "isolation": {
+  "folds": 30,
+  "component_overlap_total": 0,
+  "distinct_training_digests": 17,
+  "calibration_digest": "f52283a16e5eb776"
+ },
+ "folds": [
+  {
+   "study": "PMID:17961502",
+   "training": {
+    "rows": 31647,
+    "digest": "edf25324ff1fdbf7",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 96,
+    "digest": "e1a2508a3f18b9d6",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 70,
+    "digest": "c63cf0fcf3831046"
+   },
+   "query": {
+    "rows": 26,
+    "digest": "406ff1600791b73d"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:18554256",
+   "training": {
+    "rows": 32019,
+    "digest": "bfde4fb80f1a54e6",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 61,
+    "digest": "291895b23aec9e2a",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 47,
+    "digest": "4b4dcebe6d658f4a"
+   },
+   "query": {
+    "rows": 14,
+    "digest": "83126e058a3bcd6f"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:14596922",
+   "training": {
+    "rows": 32096,
+    "digest": "139a0fdb5c85100d",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 36,
+    "digest": "3a1ba9358ed51bcb",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 24,
+    "digest": "9d0b58901143fcc3"
+   },
+   "query": {
+    "rows": 12,
+    "digest": "aa40159916f63ebc"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:18568863",
+   "training": {
+    "rows": 26481,
+    "digest": "38ddcc3fa2b73ce1",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 186,
+    "digest": "e43360dddc42ca69",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 177,
+    "digest": "aa80ceae65b43c48"
+   },
+   "query": {
+    "rows": 9,
+    "digest": "49f967ec11ed3282"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:20736034",
+   "training": {
+    "rows": 26481,
+    "digest": "38ddcc3fa2b73ce1",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 232,
+    "digest": "bbfe15d396c79709",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 220,
+    "digest": "35d8c19bc15cf6bd"
+   },
+   "query": {
+    "rows": 12,
+    "digest": "10e9b149610f45c9"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:19544481",
+   "training": {
+    "rows": 26481,
+    "digest": "38ddcc3fa2b73ce1",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 101,
+    "digest": "994a00eb834a063b",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 90,
+    "digest": "2d295d282cb66dd9"
+   },
+   "query": {
+    "rows": 11,
+    "digest": "0f0ee086d0edbc22"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:18942691",
+   "training": {
+    "rows": 32104,
+    "digest": "50bf1a3cd0f04b04",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 38,
+    "digest": "2bd115b888a7dcf8",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 29,
+    "digest": "ef0f7f23f11735c0"
+   },
+   "query": {
+    "rows": 9,
+    "digest": "0f734bc4a5d6ca82"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:21168911",
+   "training": {
+    "rows": 26481,
+    "digest": "38ddcc3fa2b73ce1",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 29,
+    "digest": "a41e7996b6a00644",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 19,
+    "digest": "e2cf2188e0611c11"
+   },
+   "query": {
+    "rows": 10,
+    "digest": "e396b3ddaf91ae83"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:21319749",
+   "training": {
+    "rows": 31786,
+    "digest": "90040a0b50f6d3b1",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 210,
+    "digest": "942ca648e05ef527",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 200,
+    "digest": "6ab06b7e81b7cb94"
+   },
+   "query": {
+    "rows": 10,
+    "digest": "7f539f7178e73a4b"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:23344198",
+   "training": {
+    "rows": 26481,
+    "digest": "38ddcc3fa2b73ce1",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 109,
+    "digest": "a9ccadb22f7613af",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 99,
+    "digest": "29eb53348026468c"
+   },
+   "query": {
+    "rows": 10,
+    "digest": "5d0320a882dda633"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:10606532",
+   "training": {
+    "rows": 26481,
+    "digest": "38ddcc3fa2b73ce1",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 36,
+    "digest": "05351b23379db0c2",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 27,
+    "digest": "eaf9834d2b0e48bb"
+   },
+   "query": {
+    "rows": 9,
+    "digest": "42fbf2a406dd9fa0"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:30842436",
+   "training": {
+    "rows": 32125,
+    "digest": "2b6e4e45a0ed0281",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 27,
+    "digest": "dfa252327f7fbbdd",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 18,
+    "digest": "6bd1576fcaa1ffef"
+   },
+   "query": {
+    "rows": 9,
+    "digest": "2c493ab80af6ee22"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:32698035",
+   "training": {
+    "rows": 32016,
+    "digest": "5f19df3e4040b9ca",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 126,
+    "digest": "d32ccf43202806d6",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 117,
+    "digest": "f72ebef7810d7f5b"
+   },
+   "query": {
+    "rows": 9,
+    "digest": "b35faebe0adeef71"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:10387056",
+   "training": {
+    "rows": 26481,
+    "digest": "38ddcc3fa2b73ce1",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 96,
+    "digest": "e1075dc81be21ffe",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 83,
+    "digest": "c57c407f482c1244"
+   },
+   "query": {
+    "rows": 13,
+    "digest": "50e81e875412ecf5"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:17328560",
+   "training": {
+    "rows": 31578,
+    "digest": "cfce4499efe1f184",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 81,
+    "digest": "431f7ffaddde2511",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 73,
+    "digest": "1ba5cf6f3b35c016"
+   },
+   "query": {
+    "rows": 8,
+    "digest": "fbc9c2bad03f6d42"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:17980935",
+   "training": {
+    "rows": 26481,
+    "digest": "38ddcc3fa2b73ce1",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 38,
+    "digest": "da38105bc9624498",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 32,
+    "digest": "2bbdb969d71f1d64"
+   },
+   "query": {
+    "rows": 6,
+    "digest": "3dafb32993b3db24"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:21110126",
+   "training": {
+    "rows": 26481,
+    "digest": "38ddcc3fa2b73ce1",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 70,
+    "digest": "aee4072d3d575e18",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 62,
+    "digest": "05048320f5d66d20"
+   },
+   "query": {
+    "rows": 8,
+    "digest": "21fbcdd1e2e24f42"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:22965637",
+   "training": {
+    "rows": 32059,
+    "digest": "d02a573053cf8ca6",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 93,
+    "digest": "35d95942adbcd629",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 82,
+    "digest": "2e0b680e4af60ac0"
+   },
+   "query": {
+    "rows": 11,
+    "digest": "dba9c47d33f35ab7"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:23570790",
+   "training": {
+    "rows": 32105,
+    "digest": "41211c184c73a79f",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 24,
+    "digest": "23ae0d9d0518bb61",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 17,
+    "digest": "72506e08a95b857a"
+   },
+   "query": {
+    "rows": 7,
+    "digest": "5c0ada9ade75c5fc"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:16621155",
+   "training": {
+    "rows": 26481,
+    "digest": "38ddcc3fa2b73ce1",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 70,
+    "digest": "a14b682e74e6dd76",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 61,
+    "digest": "5cd0e89171174947"
+   },
+   "query": {
+    "rows": 9,
+    "digest": "e898e65016a180c1"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:17272268",
+   "training": {
+    "rows": 26481,
+    "digest": "38ddcc3fa2b73ce1",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 70,
+    "digest": "4c51a2b7403068e8",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 50,
+    "digest": "21a0ef2a78d56bae"
+   },
+   "query": {
+    "rows": 20,
+    "digest": "ae8d4fe7adfeeb9b"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:18098173",
+   "training": {
+    "rows": 26481,
+    "digest": "38ddcc3fa2b73ce1",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 74,
+    "digest": "ac0cf3dca2fc7f6f",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 67,
+    "digest": "62739398a0110aaa"
+   },
+   "query": {
+    "rows": 7,
+    "digest": "40901d7afbb070dc"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:10195441",
+   "training": {
+    "rows": 32108,
+    "digest": "34f58ebb8292c55e",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 24,
+    "digest": "056368ba5f088ecd",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 12,
+    "digest": "552b1b94109ff5d4"
+   },
+   "query": {
+    "rows": 12,
+    "digest": "f391aa91d6cd83f7"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:12110678",
+   "training": {
+    "rows": 26481,
+    "digest": "38ddcc3fa2b73ce1",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 78,
+    "digest": "6b4b7939e732e1e5",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 68,
+    "digest": "4e91815b05d28cd0"
+   },
+   "query": {
+    "rows": 10,
+    "digest": "729191d4f5dc1f92"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:12297012",
+   "training": {
+    "rows": 31928,
+    "digest": "3a69399aa7c6cee9",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 54,
+    "digest": "3276b84b8d57be21",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 41,
+    "digest": "b9d61a19eb8ad5a3"
+   },
+   "query": {
+    "rows": 13,
+    "digest": "9baef93ec4dcbbd6"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:15298176",
+   "training": {
+    "rows": 32056,
+    "digest": "9ab0f5ce0f22fff2",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 64,
+    "digest": "b5b19b0a4a050b55",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 59,
+    "digest": "45c04629e0ba9145"
+   },
+   "query": {
+    "rows": 5,
+    "digest": "aacc6259369363c2"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:15885852",
+   "training": {
+    "rows": 32079,
+    "digest": "1768523dc9f3d466",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 57,
+    "digest": "edf0bfe5800f1437",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 48,
+    "digest": "e6ed9dab3b8fa7db"
+   },
+   "query": {
+    "rows": 9,
+    "digest": "00d579c94f553bbb"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:16889633",
+   "training": {
+    "rows": 26481,
+    "digest": "38ddcc3fa2b73ce1",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 36,
+    "digest": "e07e94c92bb0bfd8",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 30,
+    "digest": "39ff96d5ed7d1c1d"
+   },
+   "query": {
+    "rows": 6,
+    "digest": "2a5ccd7c1ac8947f"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:18852279",
+   "training": {
+    "rows": 32037,
+    "digest": "0322005e5489272b",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 36,
+    "digest": "87c2b93634d67b25",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 30,
+    "digest": "8cd2f76c627fd5a6"
+   },
+   "query": {
+    "rows": 6,
+    "digest": "0fe6ed8e33ec0ef6"
+   },
+   "support_query_overlap": 0
+  },
+  {
+   "study": "PMID:22426384",
+   "training": {
+    "rows": 31854,
+    "digest": "1a5ee8b0d515048d",
+    "components": 1835
+   },
+   "calibration": {
+    "rows": 8263,
+    "digest": "f52283a16e5eb776"
+   },
+   "held_out": {
+    "rows": 55,
+    "digest": "60fc11f51e108374",
+    "components": 1
+   },
+   "component_overlap": 0,
+   "peptide_overlap": 0,
+   "support": {
+    "rows": 43,
+    "digest": "5585df51a9ef93e6"
+   },
+   "query": {
+    "rows": 12,
+    "digest": "c57aa5305a87f6ca"
+   },
+   "support_query_overlap": 0
+  }
+ ]
+}

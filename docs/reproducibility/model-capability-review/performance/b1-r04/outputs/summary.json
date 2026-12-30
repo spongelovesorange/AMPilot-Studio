@@ -1,0 +1,46 @@
+[
+  {
+    "prompt_name": "performance",
+    "natural_prompt": "Generate a short highly cationic antimicrobial peptide rich in lysine and arginine with no cysteine.",
+    "structured_prompt": "activity: active; target: unknown; length_bin: short; charge: high_positive; kr_ratio: high; hydrophobicity: medium; cys: none; toxicity: unknown",
+    "requested_guidance_scale": 4.0,
+    "used_guidance_scale": 4.0,
+    "load_mode": "ema",
+    "length_sampling": {
+      "mode": "original_empirical_length_counts",
+      "file": "/project/AMPilot/models/tc_srf_amp/prot_flow/data/peptides_pretrain/train.lengths.json",
+      "file_sha256": "571e22663574cfdb80d40328db0e4defaaa95d56d92aecb2febb6e2089652f1e",
+      "source": {
+        "relative_path": "data/peptides_pretrain/train.fasta",
+        "sha256": "116c6f8c894687356c28a383488919cd958ed9219a696191c29fc04ebb37745e",
+        "size_bytes": 109644925,
+        "parser": "utils.preprocessing.load_fasta_file (Bio.SeqIO fasta)",
+        "biopython_version": "1.85"
+      },
+      "total_records": 2003080,
+      "distinct_raw_lengths": 40,
+      "clip_min": 1,
+      "max_len": 48
+    },
+    "target_condition": {
+      "length_bin": "short",
+      "charge_bin": "high_positive",
+      "kr_bin": "high",
+      "hydrophobicity_bin": "medium",
+      "cys_bin": "none"
+    },
+    "length": 7.0,
+    "net_charge": 1.0,
+    "kr_frac": 0.1429,
+    "hydrophobic_frac": 0.4286,
+    "cys_count": 0.0,
+    "length_match_rate": 0.0,
+    "charge_match_rate": 0.0,
+    "kr_match_rate": 0.0,
+    "hydrophobicity_match_rate": 1.0,
+    "cys_match_rate": 1.0,
+    "all_property_match_rate": 0.0,
+    "n": 1,
+    "unique": 1
+  }
+]

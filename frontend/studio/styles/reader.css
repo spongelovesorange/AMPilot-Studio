@@ -1,0 +1,83 @@
+/* A quiet reading layer; the scientific content stays complete and selectable. */
+.response-cursor { display: inline-block; width: .42em; height: .85em; margin-left: .22em; vertical-align: -.06em; background: var(--accent); animation: response-cursor-pulse 1.1s ease-in-out infinite; }
+@keyframes response-cursor-pulse { 50% { opacity: .35; } }
+:root[data-pilot-motion="off"] .response-cursor { animation: none; }
+@media (prefers-reduced-motion: reduce) { .response-cursor { animation: none; } }
+.research-reading, .focus-scroll { container-type: inline-size; container-name: research-prose; }
+.reading-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin: 0 0 21px; padding: 0 0 12px; border-bottom: 1px solid var(--line); font-size: 12px; color: var(--secondary); }
+.reading-toolbar > div { display: flex; gap: 13px; }
+.reading-toolbar button { display: inline-flex; align-items: center; gap: 5px; min-height: 30px; color: var(--secondary); font-size: 12px; }
+.reading-toolbar button:hover, .reading-toolbar button[aria-pressed='true'] { color: var(--accent); }
+.reading-sections > details { border-bottom: 1px solid var(--line); padding-bottom: 0; }
+.reading-sections > details > summary { cursor: pointer; color: var(--ink); font-size: 15px; font-weight: 600; line-height: 1.6; padding: 18px 0; }
+.reading-sections > details[open] { padding-bottom: 20px; }
+.reading-sections > details[open] > summary { color: var(--accent); }
+.reading-intro { margin-bottom: 20px; }
+.reading-hint { font-size: 12px; line-height: 1.6; color: var(--secondary); margin: 12px 0 0; }
+.discuss-section { display: inline-flex; align-items: center; gap: 5px; color: var(--accent); font-size: 12px; margin-top: 17px; min-height: 28px; }
+.research-reading .markdown { line-height: 1.8; }
+.research-reading .markdown > p { margin-bottom: 17px; }
+.research-reading .markdown h2 { font-size: 17px; margin: 30px 0 13px; line-height: 1.5; letter-spacing: -.2px; }
+.research-reading .markdown h3 { font-size: 15px; margin: 25px 0 11px; line-height: 1.6; }
+.research-reading .markdown li + li { margin-top: 8px; }
+.research-reading .markdown li > ul, .research-reading .markdown li > ol { margin-top: 6px; margin-bottom: 13px; }
+.research-reading .markdown table { line-height: 1.65; }
+.research-reading .markdown td { min-width: 130px; }
+.research-reading .markdown th { position: sticky; top: 0; }
+.research-reading .markdown > h1, .research-reading .markdown > h2, .research-reading .markdown > h3, .research-reading .markdown > h4 { scroll-margin-top: 24px; }
+.focus-reader { width: min(1100px, calc(100vw - 48px)); height: min(880px, calc(100dvh - 48px)); max-width: none; max-height: none; padding: 0; margin: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); color: var(--ink); box-shadow: 0 30px 100px #0005; overflow: hidden; }
+.focus-reader::backdrop { background: var(--scrim-deep); backdrop-filter: blur(5px); }
+.focus-reader > header { height: 65px; padding: 0 23px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.focus-reader > header > div { display: flex; align-items: center; gap: 10px; font-size: 13px; }
+.focus-reader > header img { width: 25px; height: 25px; }
+.focus-reader > header span { font-size: 12px; color: var(--secondary); font-weight: 400; margin-left: 9px; }
+.focus-controls { gap: 4px !important; }.focus-controls .reader-size { color: var(--secondary); font-size: 13px; min-width: 32px; min-height: 34px; }.focus-controls .reader-size:disabled { opacity: .35; }.focus-controls .icon-button { margin-left: 9px; }
+.focus-layout { display: flex; height: calc(100% - 65px); }
+.focus-layout > nav { width: 225px; flex-shrink: 0; padding: 27px 18px; border-right: 1px solid var(--line); overflow: auto; }
+.focus-layout > nav > span { display: block; margin: 0 8px 15px; font-size: 12px; color: var(--secondary); text-transform: uppercase; letter-spacing: .08em; }
+.focus-layout > nav > button { display: block; width: 100%; padding: 9px 8px; margin: 3px 0; border-radius: 5px; font-size: 12px; line-height: 1.55; text-align: left; overflow-wrap: anywhere; color: var(--secondary); }
+.focus-layout > nav > button:hover, .focus-layout > nav > button:focus-visible { color: var(--accent); background: var(--accent-soft); }
+.focus-scroll { flex: 1; min-width: 0; overflow: auto; padding: 32px clamp(25px, 4vw, 58px) 42px; overscroll-behavior: contain; }
+.focus-reader .focus-scroll > .markdown { max-width: 70ch; margin: auto; font-size: var(--reader-font-size, 17px); line-height: 1.85; }
+.focus-reader .focus-scroll .markdown h2 { font-size: 20px; }
+.focus-reader .focus-scroll .markdown h3 { font-size: 17px; }
+.focus-reader .focus-scroll .markdown table { font-size: .88em; }
+.focus-reader .focus-scroll .markdown table.reading-comparison td { font-size: inherit; }
+.focus-end { max-width: 70ch; margin: 40px auto 0; padding-top: 20px; border-top: 1px solid var(--line); font-size: 12px; color: var(--secondary); }
+@media (max-width: 720px) {
+  .focus-reader { width: 100vw; height: 100dvh; border-radius: 0; border: 0; }
+  .focus-layout { flex-direction: column; }
+  .focus-layout > nav { width: 100%; max-height: 115px; padding: 12px 20px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .focus-layout > nav > span { margin: 0 5px 5px; }
+  .focus-layout > nav > button { display: inline-block; width: auto; margin: 0 8px 0 0; padding: 6px; font-size: 12px; }
+  .focus-scroll { padding: 26px 24px 36px; }
+  .focus-reader > header { padding: 0 18px; }
+  .focus-reader > header span { display: none; }
+  .reading-toolbar > div { gap: 10px; }
+}
+@media print { .reading-toolbar, .focus-reader { display: none; } }
+@container research-prose (max-width: 600px) {
+  .markdown table.reading-comparison { display: block; overflow: visible; margin: 18px 0; }
+  .markdown table.reading-comparison thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .markdown table.reading-comparison tbody, .markdown table.reading-comparison tr { display: block; }
+  .markdown table.reading-comparison tr { padding: 0 0 20px; margin-bottom: 22px; border-bottom: 1px solid var(--line); }
+  .markdown table.reading-comparison td { display: block; min-width: 0; width: 100%; padding: 6px 0; border: 0; font-size: 13px; }
+  .markdown table.reading-comparison td:first-child { font-size: 15px; font-weight: 600; margin-bottom: 8px; }
+  .markdown table.reading-comparison td:not(:first-child)::before { content: attr(data-label); display: block; color: var(--secondary); font-weight: 600; font-size: 12px; margin-bottom: 5px; }
+}
+
+.markdown .document-workspace-link { display: inline-block; margin-left: 10px; padding: 1px 6px; border: 1px solid var(--line); border-radius: 5px; font-size: 12px; color: var(--accent); white-space: normal; }
+.research-reading .markdown > :first-child { margin-top: 0; }
+.research-reading .markdown { line-height: 1.85; }
+.research-reading .markdown a.source-citation { min-height: 25px; }
+.focus-layout > nav > button[aria-current='location'] { color: var(--accent); background: var(--accent-soft); }
+.focus-mobile-jump { display: none; }
+@media (max-width: 720px) {
+  .focus-layout > nav { display: none; }
+  .focus-mobile-jump { display: flex; align-items: center; gap: 12px; padding: 11px 19px; border-bottom: 1px solid var(--line); }
+  .focus-mobile-jump > span { flex-shrink: 0; font-size: 12px; color: var(--secondary); }
+  .focus-mobile-jump select { min-width: 0; width: 100%; font-size: 12px; padding: 8px; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); background: var(--paper); }
+  .focus-mobile-jump + .focus-layout { height: calc(100% - 122px); }
+}
+
+.report-sequence-frame{display:block;width:100%;height:720px;border:1px solid var(--line, var(--line));border-radius:16px;background:white;margin:20px 0} @media(max-width:700px){.report-sequence-frame{height:980px}}

@@ -1,0 +1,14 @@
+{
+  "schema": "ampilot-deployment-smoke-v1",
+  "python": "3.11.16",
+  "platform": "macOS-26.0-arm64-arm-64bit",
+  "checks": {
+    "tcsrf": {
+      "status": "failed",
+      "error_type": "RuntimeError",
+      "error": "TC-SRF returned no valid neural record",
+      "seconds": 14.401
+    }
+  },
+  "agent": "not tested: requires a separate provider/tool-call acceptance test"
+}

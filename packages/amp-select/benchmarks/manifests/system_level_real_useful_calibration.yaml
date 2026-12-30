@@ -1,0 +1,45 @@
+name: system_level_real_useful_calibration
+task_type: calibration
+dataset_csv: benchmarks/datasets/system_level_real/val.csv
+reference_csv: benchmarks/datasets/system_level_real/reference_library.csv
+
+pipeline:
+  config_path: configs/default_scoring.yaml
+  overrides:
+    selection:
+      candidate_batch_size: 24
+      strategy: balanced
+
+evaluation:
+  positive_label_column: label_main
+  high_risk_label_column: is_high_risk
+  topk: [12, 24]
+  tier_positive: ["Tier 1", "Tier 2"]
+
+search_space:
+  selection.strategy: [balanced, conservative]
+  selection.min_safety_for_selection: [0.0, 0.68]
+  selection.min_selectivity_for_selection: [0.0, 0.12, 0.18]
+  novelty_confidence.enabled: [false, true]
+  selection.bucket_threshold_floor.enabled: [false, true]
+  selection.cluster_quota.enabled: [false, true]
+
+objective:
+  requested_budget: 24
+  topk_weights:
+    "12": 0.55
+    "24": 0.45
+  coefficients:
+    hit_rate: 1.00
+    high_risk_fraction: 0.90
+    mean_nearest_identity: 0.30
+    cluster_fraction: 0.20
+    fill_rate: 0.90
+    spillover_fraction: 1.10
+    garbage_fraction: 1.00
+    risky_high_activity_fraction: 0.85
+    novel_weird_fraction: 0.70
+    exact_known_fraction: 0.25
+
+report:
+  output_dir: results/calibration/system_level_real_useful

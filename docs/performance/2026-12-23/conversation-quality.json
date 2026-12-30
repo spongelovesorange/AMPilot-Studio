@@ -1,0 +1,181 @@
+{
+  "assessment": "All six turns completed, both documents saved, and quantitative chat responses now received claim review. Sonnet still had wording/measurement caveats; this is not a universal-quality pass.",
+  "hard_remaining_error": {
+    "model": "claude-sonnet-5-5",
+    "turn": 1,
+    "issue": "Published scale-label mismatch: “On the linear scale that is a 0.8 log10 difference”. The 0.8 difference belongs to the logarithmic scale; adjacent approximately 6.3-fold arithmetic is correct.",
+    "review_status": "pass"
+  },
+  "remaining_imprecision": [
+    {
+      "model": "claude-sonnet-5-5",
+      "where": "turn2 and saved document",
+      "issue": "Conditions the per-cm² density ratio on equal sampled coupon area, which is unnecessary for area-normalized densities."
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "where": "saved document",
+      "issue": "Says there is no variance without replicates, where variance cannot be estimated is more precise; no numeric uncertainty estimate was supplied."
+    }
+  ],
+  "corrected_or_avoided": [
+    "No published claim that different coupon areas leave whole-coupon total ratio fixed.",
+    "No explicit statement that no viability readout exists despite supplied CFU counts.",
+    "Review repaired invented one-organism/one-timepoint design details in Sonnet saved document.",
+    "Both final documents preserve fictional status, 0.8 log difference and approximately 6.3 density ratio, and deny unsupported safety/killing claims."
+  ],
+  "positive_checks": [
+    "All English",
+    "All six task statuses completed",
+    "No unwanted question cards",
+    "No protocol/candidate generation",
+    "No tool schema failure",
+    "No model fallback",
+    "No fabricated citations",
+    "GPT-6.1-sol outputs manually checked without a concrete numeric or attribution error found"
+  ],
+  "revision_note": "Claim review gate received a supports/支持 boundary amendment during the rerun; developer reported fixed dataset routing unchanged. Each turn imports current code in a fresh process.",
+  "comparisons": [
+    {
+      "revision": "before",
+      "model": "claude-sonnet-5-5",
+      "turn": 1,
+      "duration_seconds": 11.469,
+      "main_model_seconds": 11.201,
+      "review_seconds": 0,
+      "physical_calls": 1,
+      "review_statuses": []
+    },
+    {
+      "revision": "before",
+      "model": "claude-sonnet-5-5",
+      "turn": 2,
+      "duration_seconds": 15.162,
+      "main_model_seconds": 14.886,
+      "review_seconds": 0,
+      "physical_calls": 1,
+      "review_statuses": []
+    },
+    {
+      "revision": "before",
+      "model": "claude-sonnet-5-5",
+      "turn": 3,
+      "duration_seconds": 46.592,
+      "main_model_seconds": 21.262,
+      "review_seconds": 24.985,
+      "physical_calls": 4,
+      "review_statuses": [
+        "revise",
+        "pass"
+      ]
+    },
+    {
+      "revision": "before",
+      "model": "gpt-6.1-sol",
+      "turn": 1,
+      "duration_seconds": 7.463,
+      "main_model_seconds": 7.193,
+      "review_seconds": 0,
+      "physical_calls": 1,
+      "review_statuses": []
+    },
+    {
+      "revision": "before",
+      "model": "gpt-6.1-sol",
+      "turn": 2,
+      "duration_seconds": 7.823,
+      "main_model_seconds": 7.548,
+      "review_seconds": 0,
+      "physical_calls": 1,
+      "review_statuses": []
+    },
+    {
+      "revision": "before",
+      "model": "gpt-6.1-sol",
+      "turn": 3,
+      "duration_seconds": 18.428,
+      "main_model_seconds": 14.909,
+      "review_seconds": 3.151,
+      "physical_calls": 3,
+      "review_statuses": [
+        "pass"
+      ]
+    },
+    {
+      "revision": "after",
+      "model": "claude-sonnet-5-5",
+      "turn": 1,
+      "duration_seconds": 40.143,
+      "main_model_seconds": 12.099,
+      "review_seconds": 27.731,
+      "physical_calls": 2,
+      "review_statuses": [
+        "pass"
+      ]
+    },
+    {
+      "revision": "after",
+      "model": "claude-sonnet-5-5",
+      "turn": 2,
+      "duration_seconds": 14.497,
+      "main_model_seconds": 8.855,
+      "review_seconds": 5.337,
+      "physical_calls": 2,
+      "review_statuses": [
+        "pass"
+      ]
+    },
+    {
+      "revision": "after",
+      "model": "claude-sonnet-5-5",
+      "turn": 3,
+      "duration_seconds": 68.887,
+      "main_model_seconds": 18.644,
+      "review_seconds": 49.88,
+      "physical_calls": 5,
+      "review_statuses": [
+        "revise",
+        "pass",
+        "pass"
+      ]
+    },
+    {
+      "revision": "after",
+      "model": "gpt-6.1-sol",
+      "turn": 1,
+      "duration_seconds": 8.328,
+      "main_model_seconds": 5.274,
+      "review_seconds": 2.749,
+      "physical_calls": 2,
+      "review_statuses": [
+        "pass"
+      ]
+    },
+    {
+      "revision": "after",
+      "model": "gpt-6.1-sol",
+      "turn": 2,
+      "duration_seconds": 9.581,
+      "main_model_seconds": 6.815,
+      "review_seconds": 2.472,
+      "physical_calls": 2,
+      "review_statuses": [
+        "pass"
+      ]
+    },
+    {
+      "revision": "after",
+      "model": "gpt-6.1-sol",
+      "turn": 3,
+      "duration_seconds": 22.242,
+      "main_model_seconds": 15.031,
+      "review_seconds": 6.856,
+      "physical_calls": 4,
+      "review_statuses": [
+        "pass",
+        "pass"
+      ]
+    }
+  ],
+  "limits": "One paired synthetic conversation per model. Provider and generation are stochastic; differences are observed timings, not a reliable causal speed estimate. Only observation interpretation and create_document exercised."
+}

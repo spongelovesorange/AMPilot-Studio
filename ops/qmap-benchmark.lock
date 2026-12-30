@@ -1,0 +1,46 @@
+# What tools/measure_qmap_benchmark.py was run against, pinned so the measurement can be
+# reproduced and checked. Neither the package nor the data is in this repository: the package
+# is third-party and the splits are published by their authors, so what is tracked here is
+# the identity of both.
+#
+# Every sha256 below was verified against the digest the publisher reports for that file at
+# download time, and the wheels are the ones that import under this project's Python 3.11 on
+# macOS arm64. `pip install qmap-benchmark==0.1.1` is the supported route; pip does not work
+# on this machine (its vendored truststore crashes on macOS 26), so the wheels were fetched
+# by hand onto PYTHONPATH -- the same workaround this project already uses for pyflakes.
+#
+#   PYTHONPATH=<dir holding qmap>:<dir holding the deps> \
+#       .venv/bin/python tools/measure_qmap_benchmark.py --data <dir with the splits>
+
+[package]
+# The benchmark itself. The compiled _pwiden_engine in this wheel is what computes the
+# official homology mask, so the wheel is the protocol and a reimplementation would not be.
+qmap_benchmark-0.1.1-cp311-cp311-macosx_11_0_arm64.whl  b7c5e2e7486110b68a06f30b25657758f061c1eedc379f8dbcd14ec219945c69
+
+[dependencies]
+# huggingface_hub is pinned at the package's own declared MINIMUM rather than the newest:
+# 2.2.0 imports httpx2, which is not here, while the 0.34 line uses requests, which is.
+huggingface_hub-0.34.3-py3-none-any.whl                 5444550099e2d86e68b2898b09e85878fbd788fc2957b506c6a79ce060e39492
+hf_xet-1.7.0-cp38-abi3-macosx_11_0_arm64.whl            59fba37039233c7fcbe196817d6cdcf1b40dfb17b410f229d85b0cf0a1848da4
+filelock-4.2.0-py3-none-any.whl                         2ff5690882e8cdb00ef31fb3d01a3094c29f30985426c59495afb1733f3b7238
+fsspec-2026.9.0-py3-none-any.whl                        8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f
+tqdm-4.70.1-py3-none-any.whl                            c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73
+texttable-1.7.1-py2.py3-none-any.whl                    f1af220bea35ea5cf2bc86105a46a3ca4c5acadf3949cb5a8d3a088d6c03dbda
+# igraph and leidenalg are needed only because `import qmap` pulls in its clustering toolkit;
+# nothing in this measurement uses them. Both ship abi3 wheels, so the cp38/cp39 tags are
+# correct for 3.11.
+igraph-1.0.0-cp39-abi3-macosx_11_0_arm64.whl            1a27753cd80680a8f676c2d5a467aaa4a95e510b30748398ec4e4aeb982130e8
+leidenalg-0.12.0-cp38-abi3-macosx_11_0_arm64.whl        2e0e1c2321c2e06a7f4f8a73ca15fcd54e0139a62afb448933c42badcfab8adc
+
+[data]
+# Hugging Face dataset anthol42/qmap_benchmark_2025. The five splits are the test sets; the
+# protocol masks OUR training peptides against them. dbaasp.json is the authors' own training
+# pool and is NOT used here -- our model is trained on this project's observation table -- but
+# it is pinned because its presence or absence changes nothing and its identity should be
+# checkable either way.
+benchmark_split_0.json   3434141  a610267e987120a7f7395d7e4abcac1b263c0e39e39237cf3a9028809e3e1e4d
+benchmark_split_1.json   3476163  acb07e5f9723540f38de552c4aa03e2a052d5a9f4f89f5b5bfe07af0b0505d5b
+benchmark_split_2.json   3560263  0f39ffbe6801df72ea622aa7fc11fc0ede2cfc2f5db7869aa6682618dde31ed4
+benchmark_split_3.json   3846939  3ccc4cd7c4ed48450cdb67b4cc2f63a38552d7f1e320d3e2319420e5eb70e50e
+benchmark_split_4.json   3414029  1ac7cf4afe457fe666ec8a78f61f4c2cc8de3e2411e1153ac55164b21951f8a8
+dbaasp.json             16572351  1f68ca0228f8deb3899af992cc8ff4729aff636e3d1af10dba19ba34227f404f

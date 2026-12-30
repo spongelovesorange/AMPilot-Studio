@@ -1,0 +1,110 @@
+embeddings 9,474 sequences x 480 columns   esm2_t12_35M_UR50D
+tier measured   region development   seed 20261015   similarity 0.8000   families 3965
+  forest n_jobs 1
+  observations 62617   region 32152   calibration 8263
+  held-out studies 30
+  censored share: region 3.511%
+  [1/30] PMID:17961502      readings   96  D -2.207  D -2.221   best D_per_reading_censored_as_bounds+desc     350s
+  [2/30] PMID:18554256      readings   61  D -2.010  D -2.091   best D_per_reading_censored_as_bounds+desc     688s
+  [3/30] PMID:14596922      readings   36  D -2.395  D -2.335   best D_per_reading_censored_as_bounds+embe    1033s
+  [4/30] PMID:18568863      readings  186  D -2.123  D -2.168   best D_per_reading_censored_as_bounds+desc    1205s
+  [5/30] PMID:20736034      readings  232  D -2.174  D -2.562   best D_per_reading_censored_as_bounds+desc    1378s
+  [6/30] PMID:19544481      readings  101  D -2.363  D -2.810   best D_per_reading_censored_as_bounds+desc    1552s
+  [7/30] PMID:18942691      readings   38  D -1.965  D -2.052   best D_per_reading_censored_as_bounds+desc    1898s
+  [8/30] PMID:21168911      readings   29  D -2.775  D -3.244   best D_per_reading_censored_as_bounds+desc    2071s
+  [9/30] PMID:21319749      readings  210  D -1.922  D -1.969   best D_per_reading_censored_as_bounds+desc    2415s
+  [10/30] PMID:23344198      readings  109  D -2.068  D -1.870   best D_per_reading_censored_as_bounds+embe    2588s
+  [11/30] PMID:10606532      readings   36  D -2.439  D -2.486   best D_per_reading_censored_as_bounds+desc    2764s
+  [12/30] PMID:30842436      readings   27  D -1.846  D -1.831   best D_per_reading_censored_as_bounds+embe    3109s
+  [13/30] PMID:32698035      readings  126  D -1.930  D -2.087   best D_per_reading_censored_as_bounds+desc    3456s
+  [14/30] PMID:10387056      readings   96  D -2.208  D -2.274   best D_per_reading_censored_as_bounds+desc    3629s
+  [15/30] PMID:17328560      readings   81  D -1.978  D -2.001   best D_per_reading_censored_as_bounds+desc    3967s
+  [16/30] PMID:17980935      readings   38  D -2.008  D -2.234   best D_per_reading_censored_as_bounds+desc    4135s
+  [17/30] PMID:21110126      readings   70  D -2.115  D -2.269   best D_per_reading_censored_as_bounds+desc    4308s
+  [18/30] PMID:22965637      readings   93  D -2.146  D -2.320   best D_per_reading_censored_as_bounds+desc    4658s
+  [19/30] PMID:23570790      readings   24  D -2.208  D -2.125   best D_per_reading_censored_as_bounds+embe    5001s
+  [20/30] PMID:16621155      readings   70  D -2.166  D -2.174   best D_per_reading_censored_as_bounds+desc    5169s
+  [21/30] PMID:17272268      readings   70  D -2.436  D -2.375   best D_per_reading_censored_as_bounds+embe    5337s
+  [22/30] PMID:18098173      readings   74  D -2.302  D -2.324   best D_per_reading_censored_as_bounds+desc    5505s
+  [23/30] PMID:10195441      readings   24  D -2.107  D -2.202   best D_per_reading_censored_as_bounds+desc    5844s
+  [24/30] PMID:12110678      readings   78  D -2.084  D -2.232   best D_per_reading_censored_as_bounds+desc    6012s
+  [25/30] PMID:12297012      readings   54  D -1.988  D -2.058   best D_per_reading_censored_as_bounds+desc    6351s
+  [26/30] PMID:15298176      readings   64  D -1.889  D -1.931   best D_per_reading_censored_as_bounds+desc    6693s
+  [27/30] PMID:15885852      readings   57  D -2.313  D -2.626   best D_per_reading_censored_as_bounds+desc    7031s
+  [28/30] PMID:16889633      readings   36  D -1.918  D -1.897   best D_per_reading_censored_as_bounds+embe    7199s
+  [29/30] PMID:18852279      readings   36  D -2.364  D -2.334   best D_per_reading_censored_as_bounds+embe    7538s
+  [30/30] PMID:22426384      readings   55  D -2.199  D -2.233   best D_per_reading_censored_as_bounds+desc    7874s
+
+  fold isolation: 30 folds, 17 distinct training sets, component overlap with the scored study 0 in every one
+
+=== per-treatment means over 30 held-out studies ===
+  treatment                           log score  MAE log2     rho  within 1  bound ok  test rows
+  D_per_reading_censored_as_bounds+desc    -2.1548     1.707   0.463     0.318     0.000         77
+  D_per_reading_censored_as_bounds+embe    -2.2445     1.855   0.359     0.316     0.000         77
+
+=== paired contrasts over studies, bootstrap 95% CI ===
+
+  log_score  (higher is better except mae_log2)
+    D+embe - D+desc   -0.0897  95% CI [-0.1457, -0.0400]  excludes zero: YES  positive in 7/30   by component [-0.1174, -0.0272] YES
+
+  mae_log2  (higher is better except mae_log2)
+    D+embe - D+desc   +0.1472  95% CI [+0.0304, +0.2682]  excludes zero: YES  positive in 19/30   by component [+0.0290, +0.2070] YES
+
+  spearman  (higher is better except mae_log2)
+    D+embe - D+desc   -0.1042  95% CI [-0.1788, -0.0305]  excludes zero: YES  positive in 12/30   by component [-0.1593, +0.0161] no
+
+  within_one_dilution  (higher is better except mae_log2)
+    D+embe - D+desc   -0.0021  95% CI [-0.0336, +0.0384]  excludes zero: no   positive in 10/30   by component [-0.0433, +0.0153] no
+
+  bound_satisfaction  (higher is better except mae_log2)
+    D+embe - D+desc   +0.0000  95% CI [+0.0000, +0.0000]  excludes zero: no   positive in 0/5   by component [+0.0000, +0.0000] no
+
+7874s
+{
+ "tier": "measured",
+ "region": "development",
+ "similarity_threshold": 0.8,
+ "partition_seed": 20261015,
+ "region_digest": {
+  "development": "a79a6c7c978d7f22",
+  "calibration": "f52283a16e5eb776",
+  "confirmation": "877738c6ef087f17"
+ },
+ "redraw_protection": null,
+ "studies": [
+  "PMID:10195441",
+  "PMID:10387056",
+  "PMID:10606532",
+  "PMID:12110678",
+  "PMID:12297012",
+  "PMID:14596922",
+  "PMID:15298176",
+  "PMID:15885852",
+  "PMID:16621155",
+  "PMID:16889633",
+  "PMID:17272268",
+  "PMID:17328560",
+  "PMID:17961502",
+  "PMID:17980935",
+  "PMID:18098173",
+  "PMID:18554256",
+  "PMID:18568863",
+  "PMID:18852279",
+  "PMID:18942691",
+  "PMID:19544481",
+  "PMID:20736034",
+  "PMID:21110126",
+  "PMID:21168911",
+  "PMID:21319749",
+  "PMID:22426384",
+  "PMID:22965637",
+  "PMID:23344198",
+  "PMID:23570790",
+  "PMID:30842436",
+  "PMID:32698035"
+ ],
+ "columns": [
+  "D_per_reading_censored_as_bounds+desc",
+  "D_per_reading_censored_as_bounds+embe"
+ ]
+}

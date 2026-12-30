@@ -1,0 +1,207 @@
+/* Controls.
+ *
+ * This replaces the pixel keycaps: notched clip-path corners, a drop-shadow standing the key
+ * off the page, and a press that moved it down three pixels. That is a lot of apparatus for a
+ * button, and it is what made every screen look like a theme rather than a tool.
+ *
+ * What a control needs is to be legible, to say whether it is the main action, and to respond.
+ * Nothing here moves on hover -- a terminal does not lift things when you point at them -- so
+ * the response is colour, which also costs nothing to render.
+ *
+ * The selector list is carried over unchanged from pilot-controls.css so every control the old
+ * file reached is still reached.
+ */
+
+:root {
+  --control-h: 32px;
+  --control-h-sm: 26px;
+}
+
+
+/* ---------------------------------------------------------------- every control */
+
+:is(.workspace, .sequence-dialog) :is(
+  .primary, .quiet, .new-research, .send-button, .stop-button, .materials-button, .save-document, .pilot-segmented > button,
+  .evidence-scope > button, .analysis-tabs > button, .sequence-modes > button,
+  .document-tools > div:first-child > button, .pixel-button
+) {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s2);
+  min-height: var(--control-h); padding: 0 var(--s3);
+  border: 1px solid transparent; border-radius: var(--radius-sm);
+  /* 450 only renders on a variable font. Inter is one; PingFang SC and Noto Sans SC are not,
+   * so a Chinese label snapped to 400 or 500 while the English beside it sat at 450 -- the
+   * two halves of a bilingual interface at different weights. 400 is real in every family
+   * here, and the weight that carries meaning is on .primary, which asks for 500. */
+  font: inherit; font-size: 13px; font-weight: 400; letter-spacing: 0;
+  text-decoration: none; cursor: pointer;
+  transition: background-color .15s var(--ease), color .15s var(--ease), border-color .15s var(--ease);
+}
+
+/* Everything that is not the one filled action.
+ *
+ * The exception is written down rather than fought out on specificity. `:is()` takes the
+ * weight of its most specific argument, and this list holds
+ * `.document-tools > div:first-child > button`, so the selector weighs (0,3,2) while
+ * `.workspace .primary` weighs (0,2,0). The ghost background won every time: the
+ * answer-and-continue button under a research question, and the send button in the composer,
+ * were both dark text on a dark ground with no fill at all. A researcher who chose an option
+ * had nothing to press. */
+:is(.workspace, .sequence-dialog) :is(
+  .primary, .quiet, .new-research, .send-button, .stop-button, .materials-button, .save-document, .pilot-segmented > button,
+  .evidence-scope > button, .analysis-tabs > button, .sequence-modes > button,
+  .document-tools > div:first-child > button, .pixel-button
+):not(.primary):not(.send-button) {
+  background: transparent; color: var(--secondary);
+}
+
+:is(.workspace, .sequence-dialog) :is(
+  .primary, .quiet, .new-research, .send-button, .stop-button, .materials-button, .save-document, .pilot-segmented > button,
+  .evidence-scope > button, .analysis-tabs > button, .sequence-modes > button,
+  .document-tools > div:first-child > button, .pixel-button
+):not(.primary):not(.send-button):hover:not(:disabled):not([aria-disabled='true']) {
+  background: var(--hover); color: var(--ink);
+}
+
+/* Pressed. Every control had hover and focus and nothing for the press itself, so a click
+ * landed on something that did not react -- the one moment a control most needs to. The
+ * ground goes one step deeper; nothing moves. */
+:is(.workspace, .sequence-dialog) :is(
+  .primary, .quiet, .new-research, .send-button, .stop-button, .materials-button, .save-document, .pilot-segmented > button,
+  .evidence-scope > button, .analysis-tabs > button, .sequence-modes > button,
+  .document-tools > div:first-child > button, .pixel-button, .icon-button
+):not(.primary):not(.send-button):active:not(:disabled):not([aria-disabled='true']) {
+  background: var(--line);
+}
+
+/* One ring, drawn outside so it never changes the control's size.
+ *
+ * This list used to be shorter than the hover list: the state picker, the playback controls,
+ * the evidence scope and the document tools had no focus ring at all, so a keyboard user lost
+ * their place on four kinds of button. It matches now, and it is the same list everywhere in
+ * this file for exactly that reason. */
+:is(.workspace, .sequence-dialog) :is(
+  .primary, .quiet, .new-research, .send-button, .stop-button, .materials-button, .save-document, .pilot-segmented > button,
+  .evidence-scope > button, .analysis-tabs > button, .sequence-modes > button,
+  .document-tools > div:first-child > button, .pixel-button
+):focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 2px;
+}
+
+/* Disabled was opacity: .45 on the whole control, which fades the icon and the count inside
+ * it too and drops the label under every contrast floor this palette was measured against.
+ * Explicit colours instead, so a disabled control stays readable while reading as inert. */
+:is(.workspace, .sequence-dialog) :is(
+  .primary, .quiet, .new-research, .send-button, .stop-button, .materials-button, .save-document, .pilot-segmented > button,
+  .evidence-scope > button, .analysis-tabs > button, .sequence-modes > button,
+  .document-tools > div:first-child > button, .pixel-button, .icon-button
+):not(.primary):not(.send-button):is(:disabled, [aria-disabled='true']) {
+  background: transparent; border-color: var(--line); color: var(--faint);
+  cursor: default; box-shadow: none;
+}
+.workspace :is(.primary, .send-button):is(:disabled, [aria-disabled='true']) {
+  background: var(--sunken); border-color: var(--line); color: var(--faint);
+}
+
+/* A ring on everything that can take focus.
+ *
+ * The list above names the controls that get one, which means a control is only findable
+ * by keyboard if someone remembered to add it to the list. Thirty-six kinds had none: the
+ * sidebar's rows, the search, the new-research button, every thread in the history, the
+ * delete beside it, the connection line, the brand, and every select in the interface.
+ *
+ * :focus-visible only matches keyboard focus, so a baseline costs a mouse user nothing,
+ * and the named rules above still win where they say something different. The outline
+ * follows each control's own radius, so nothing changes shape.
+ */
+:is(.workspace, .sequence-dialog) :is(
+  a[href], button, input, select, textarea, summary, [tabindex]:not([tabindex='-1'])
+):focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 2px;
+}
+/* A 16px checkbox is under the 24px target size, and the box is the right size to look at.
+   The label around it carries the target instead, which is also what makes the whole row
+   clickable rather than just the square. */
+.workspace :is(.candidate-pick, .field-label, .feedback-consent) input[type='checkbox'] {
+  margin: 4px; outline-offset: 1px;
+}
+.workspace .candidate-pick { display: inline-flex; align-items: center; padding: 2px; cursor: pointer; }
+
+/* ---------------------------------------------------------------- the one filled action */
+/* One filled button per screen. Everything else is a ghost, so the eye finds the action
+ * without reading the labels. */
+
+.workspace .primary,
+.workspace .send-button {
+  background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 500;
+}
+.workspace .primary:hover:not(:disabled),
+.workspace .send-button:hover:not(:disabled) {
+  background: var(--accent-deep); border-color: var(--accent-deep); color: #fff;
+}
+/* Dark-theme label colour, for the enabled state only. Unqualified it weighed (0,4,0) and
+   beat the disabled rule at (0,3,0), so a disabled filled button took --paper on --sunken:
+   near-black on near-black. The answer-and-continue button spends most of its life disabled,
+   waiting for a choice, and that is exactly when it vanished. */
+:root[data-theme='dark'] .workspace :is(.primary, .send-button):not(:disabled):not([aria-disabled='true']) { color: var(--paper); }
+
+/* A bordered ghost, for the actions that need to be findable without being the action. */
+.workspace :is(.new-research, .materials-button, .save-document, .quiet) {
+  border-color: var(--line);
+}
+.workspace :is(.new-research, .materials-button, .save-document, .quiet):hover:not(:disabled) {
+  border-color: var(--line-strong); background: var(--hover);
+}
+
+/* Stop is the one place a warm signal earns itself: it interrupts work in progress. */
+.workspace .stop-button { border-color: var(--line); color: var(--muted); }
+.workspace .stop-button:hover:not(:disabled) { color: var(--stop); border-color: var(--stop); background: var(--stop-soft); }
+
+/* ---------------------------------------------------------------- segmented groups */
+
+.workspace :is(.pilot-segmented, .analysis-tabs, .sequence-modes, .evidence-scope) {
+  display: inline-flex; gap: 2px; padding: 2px;
+  background: var(--sunken); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.workspace :is(.pilot-segmented, .analysis-tabs, .sequence-modes, .evidence-scope) > button {
+  min-height: var(--control-h-sm); padding: 0 var(--s3); font-size: 12px;
+}
+.workspace :is(.pilot-segmented, .analysis-tabs, .sequence-modes, .evidence-scope) > button:is([aria-pressed='true'], .active, [aria-selected='true']) {
+  background: var(--surface); color: var(--ink); box-shadow: var(--lift);
+}
+:root[data-theme='dark'] .workspace :is(.pilot-segmented, .analysis-tabs, .sequence-modes, .evidence-scope) > button:is([aria-pressed='true'], .active, [aria-selected='true']) {
+  background: var(--line);
+}
+
+/* ---------------------------------------------------------------- icon-only */
+
+.workspace .icon-button {
+  display: inline-grid; place-items: center; width: var(--control-h); height: var(--control-h);
+  padding: 0; border: 1px solid transparent; border-radius: var(--radius-sm);
+  background: transparent; color: var(--muted); cursor: pointer;
+  transition: background-color .15s var(--ease), color .15s var(--ease);
+}
+.workspace .icon-button:hover:not(:disabled) { background: var(--hover); color: var(--ink); }
+.workspace .icon-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* The send button is square and icon-only, so it does not inherit the text padding. */
+.workspace .send-button { width: var(--control-h); min-height: var(--control-h); padding: 0; }
+
+/* Row actions -- revisit, copy, more -- are their own line or their own cell, not words in
+   a sentence, so the inline exception to the 24px target size does not cover them. They were
+   15 to 19px tall. The height comes from padding, so nothing about them looks different. */
+.workspace :is(.revisit, .candidate-copy, .candidate-summary-more, .work-results > button) {
+  display: inline-flex; align-items: center; min-height: 24px;
+}
+
+/* ---------------------------------------------------------------- text-only */
+
+.workspace .text-button {
+  display: inline-flex; align-items: center; gap: var(--s1);
+  padding: 0; border: 0; background: none; color: var(--accent);
+  font: inherit; font-size: 13px; cursor: pointer;
+  transition: color .15s var(--ease);
+}
+.workspace .text-button:hover { color: var(--accent-deep); text-decoration: underline; }
+
+.workspace .small-button { min-height: var(--control-h-sm); padding: 0 var(--s2); font-size: 12px; }
+.workspace .full-width { width: 100%; }

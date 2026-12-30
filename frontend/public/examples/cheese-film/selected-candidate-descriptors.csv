@@ -1,0 +1,4 @@
+candidate_id,length,formal_charge,net_charge_at_ph_7_4,hydrophobic_fraction,hydrophobic_moment_alpha_proxy,average_mass_da,monoisotopic_mass_da,status
+AMP-e5ad37-010,16,3,2.6254,0.375,0.6528,1977.2767,1976.118045,unvalidated
+AMP-e5ad37-038,27,5,4.5471,0.4444,0.7501,3329.97786,3327.933593,unvalidated
+AMP-e5ad37-041,29,8,7.5377,0.4138,0.8116,3270.997,3269.022742,unvalidated

@@ -1,0 +1,59 @@
+{
+  "model_name": "mic_random_forest_baseline",
+  "version": "v2.0-local-baseline",
+  "task": "target-aware MIC regression baseline",
+  "training_dataset": "repository_local_APD_DRAMP_DBAASP_curated_metadata",
+  "train_size": 5601,
+  "valid_size": 1867,
+  "test_size": 1867,
+  "split_strategy": "similarity_cluster_components_train_calibration_test_v2",
+  "validation_provenance": {
+    "label_parser": "endpoint_bound_v2",
+    "sequence_split": "similarity_components_v2",
+    "similarity_metric": "normalized_levenshtein",
+    "similarity_threshold": 0.8,
+    "calibration_disjoint_from_test": true
+  },
+  "metrics": {
+    "mae": 20.6537,
+    "rmse": 63.0106,
+    "r2": 0.048,
+    "spearman": 0.4629,
+    "target_space": "log10",
+    "r2_in_fitted_space": 0.2051,
+    "median_fold_error_x": 3.3612
+  },
+  "training_recipe": {
+    "target_space": "log10",
+    "extra_features": "aac",
+    "max_features": "sqrt",
+    "feature_count": 34,
+    "why": "Each setting was measured on this split over 10 seeds; see docs/evaluation.md. log10 for concentrations and not for the bounded percentage; amino-acid composition only where it improved R-squared, rank correlation and fold error together; max_features='sqrt' only where its interval excluded zero."
+  },
+  "valid_sequence_length": [
+    5,
+    80
+  ],
+  "supports_modification": false,
+  "out_of_domain_warning": "Flags sequences outside local metadata distribution or with unsupported modifications.",
+  "calibration_status": "split_conformal_residual_calibrated_v1",
+  "calibration": {
+    "method": "independent_split_conformal_residual_quantiles_v2",
+    "holdout_size": 1867,
+    "absolute_error_quantiles": {
+      "q50": 4.6452,
+      "q80": 21.2474,
+      "q90": 58.6871,
+      "q95": 97.8247
+    },
+    "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+    "partition": "independent_calibration"
+  },
+  "evidence_grade": "E4",
+  "model_artifact": "backend/amp/data/trained_models/mic_regressor.joblib",
+  "limitations": [
+    "Baseline model trained from local metadata labels only.",
+    "Assay conditions are heterogeneous and not interchangeable.",
+    "Predictions are decision support and not experimental facts."
+  ]
+}

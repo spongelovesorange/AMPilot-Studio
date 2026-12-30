@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-23",
+  "scope": "Synthetic provider calls through configured models and actual StudioRunner; not a full design-workflow certification",
+  "models": [
+    "claude-sonnet-5-5",
+    "gpt-6.1-sol"
+  ],
+  "synthetic_studio_turns": 46,
+  "standalone_review_calls": 20,
+  "total_physical_api_calls": 84,
+  "backend_regression_tests_passed": 330,
+  "frontend_build": "passed",
+  "runtime_isolated": true,
+  "production_research_mutated": false,
+  "private_research_exported_in_this_suite": false,
+  "selected_model_preserved": true,
+  "fallback_used": false,
+  "deployment": {
+    "status": "deployed",
+    "application_commit": "f50b75c82829540236c140cb0e550b8fb3b6d6ec",
+    "verified_at_utc": "2026-12-23T14:35:15.747376+00:00",
+    "public_url": "https://ampilotlab.com/",
+    "local_health_status": 200,
+    "public_health_status": 200,
+    "homepage_and_entry_assets_match_release": true,
+    "active_tasks_before_restart": 0,
+    "application_restarted": true,
+    "tunnel_changed": false,
+    "gitlab_changed": false,
+    "old_hashed_frontend_assets_retained": true,
+    "github_sync_target": "origin/main"
+  }
+}

@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ampilot"
+version = "0.1.0"
+description = "Evidence-first, formulation-aware, human-in-the-loop AMP workbench."
+requires-python = ">=3.11"
+# PEP 639. setuptools>=77 reads these; the same terms are in package.json and LICENSE.
+# Apache-2.0 is what iGEM seeds a software repository with and recommends: as permissive
+# as MIT for reuse, and it grants patent rights explicitly, which a sequence-design tool
+# has a real reason to want.
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+dynamic = ["dependencies"]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.2", "pyflakes==4.0.3"]
+models = ["torch>=2.2,<3", "transformers>=4.40,<5"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "packages/amp-select/tests"]
+pythonpath = [".", "backend", "packages/amp-select"]
+addopts = "-p no:cacheprovider"
+
+[tool.setuptools]
+py-modules = ["server"]
+
+[tool.setuptools.packages.find]
+where = ["backend", "packages/amp-select"]
+include = [
+    "amp*",
+    "api*",
+    "runtime*",
+    "studio*",
+    "amp_select*",
+]
+
+[tool.setuptools.package-data]
+studio = ["skills/*/SKILL.md"]

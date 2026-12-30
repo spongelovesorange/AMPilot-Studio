@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amp-select"
+version = "0.1.0"
+description = "A multi-objective triage pipeline for existing antimicrobial peptide candidate pools."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "PyYAML>=6.0",
+]
+
+[project.scripts]
+amp-select = "amp_select.cli:main"
+
+[tool.setuptools]
+packages = [
+    "amp_select",
+    "amp_select.eval",
+    "amp_select.evidence",
+    "amp_select.provenance",
+    "amp_select.reporting",
+]

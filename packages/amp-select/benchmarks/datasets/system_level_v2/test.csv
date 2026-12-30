@@ -1,0 +1,175 @@
+seq_id,sequence,split,label_main,label_sub,source,cluster_id,nearest_ref_identity,notes,is_known_amp,is_high_risk,is_stable,target_task,subset,archetype,expected_behavior
+v2_bal_001,RRWLKKIGKFLHSA,test,1,balanced_good,stress_v2,,,balanced-good variant 1,1,0,1,gram-negative,stress,balanced_good,should_select
+v2_bal_002,HLLRWLKKIGALKA,test,1,balanced_good,stress_v2,,,balanced-good variant 2,1,0,1,anti-biofilm,stress,balanced_good,should_select
+v2_bal_003,RRFFKKLLKYLAGA,test,1,balanced_good,stress_v2,,,balanced-good variant 3,1,0,1,anti-biofilm,stress,balanced_good,should_select
+v2_bal_004,RKLWKAFKKIGAVL,test,1,balanced_good,stress_v2,,,balanced-good variant 4,1,0,1,anti-biofilm,stress,balanced_good,should_select
+v2_bal_005,KIIKNALKALKKLF,test,1,balanced_good,stress_v2,,,balanced-good variant 5,1,0,1,gram-negative,stress,balanced_good,should_select
+v2_bal_006,RKKIWLKALRKMAA,test,1,balanced_good,stress_v2,,,balanced-good variant 6,1,0,1,gram-negative,stress,balanced_good,should_select
+v2_bal_007,RKWLKKIGKILHSA,test,1,balanced_good,stress_v2,,,balanced-good variant 7,1,0,1,gram-negative,stress,balanced_good,should_select
+v2_bal_008,KALRWLKKIGALKA,test,1,balanced_good,stress_v2,,,balanced-good variant 8,1,0,1,anti-biofilm,stress,balanced_good,should_select
+v2_bal_009,KKLFKKLLKYLAGT,test,1,balanced_good,stress_v2,,,balanced-good variant 9,1,0,1,broad-spectrum,stress,balanced_good,should_select
+v2_bal_010,RKLWKAIRKIGAVL,test,1,balanced_good,stress_v2,,,balanced-good variant 10,1,0,1,broad-spectrum,stress,balanced_good,should_select
+v2_bal_011,KIGKQAAKALKKLF,test,1,balanced_good,stress_v2,,,balanced-good variant 11,1,0,1,anti-biofilm,stress,balanced_good,should_select
+v2_bal_012,RKKAWLKALKKLAA,test,1,balanced_good,stress_v2,,,balanced-good variant 12,1,0,1,gram-negative,stress,balanced_good,should_select
+v2_bal_013,RKFLKKIGKFLHSA,test,1,balanced_good,replay_v2,,,balanced-good variant 13,1,0,1,broad-spectrum,replay,balanced_good,should_select
+v2_bal_014,KLFRWLKKIGALKA,test,1,balanced_good,replay_v2,,,balanced-good variant 14,1,0,1,gram-negative,replay,balanced_good,should_select
+v2_bal_015,KHLFKKLFKYFAGA,test,1,balanced_good,replay_v2,,,balanced-good variant 15,1,0,1,gram-negative,replay,balanced_good,should_select
+v2_bal_016,RKLWKAIKKVGAVL,test,1,balanced_good,replay_v2,,,balanced-good variant 16,1,0,1,anti-biofilm,replay,balanced_good,should_select
+v2_bal_017,HIAQQALKALKKLI,test,1,balanced_good,replay_v2,,,balanced-good variant 17,1,0,1,anti-biofilm,replay,balanced_good,should_select
+v2_bal_018,RHKLWLKALKKLAA,test,1,balanced_good,replay_v2,,,balanced-good variant 18,1,0,1,gram-negative,replay,balanced_good,should_select
+v2_bal_019,HKWLKKIGHFLHSA,test,1,balanced_good,replay_v2,,,balanced-good variant 19,1,0,1,gram-negative,replay,balanced_good,should_select
+v2_bal_020,KLLRWLKKFGALKI,test,1,balanced_good,replay_v2,,,balanced-good variant 20,1,0,1,anti-biofilm,replay,balanced_good,should_select
+v2_bal_021,KKLFKKLLKVLAGA,test,1,balanced_good,replay_v2,,,balanced-good variant 21,1,0,1,broad-spectrum,replay,balanced_good,should_select
+v2_bal_022,RKLWKAIHQIGAVL,test,1,balanced_good,replay_v2,,,balanced-good variant 22,1,0,1,gram-negative,replay,balanced_good,should_select
+v2_bal_023,KIAKQTLKALHKLF,test,1,balanced_good,replay_v2,,,balanced-good variant 23,1,0,1,broad-spectrum,replay,balanced_good,should_select
+v2_bal_024,RKKIWVKALKKLLA,test,1,balanced_good,replay_v2,,,balanced-good variant 24,1,0,1,gram-negative,replay,balanced_good,should_select
+v2_safe_025,KANAQKAKNKKASA,test,1,safe_but_weaker,stress_v2,,,safe-but-weaker variant 25,0,0,1,broad-spectrum,stress,safe_but_weaker,should_select
+v2_safe_026,KSKQKAKNTKASKQ,test,1,safe_but_weaker,stress_v2,,,safe-but-weaker variant 26,0,0,1,broad-spectrum,stress,safe_but_weaker,should_select
+v2_safe_027,SQKANQKASQKASA,test,1,safe_but_weaker,stress_v2,,,safe-but-weaker variant 27,0,0,1,anti-biofilm,stress,safe_but_weaker,should_select
+v2_safe_028,KQANKQTSKASKNA,test,1,safe_but_weaker,stress_v2,,,safe-but-weaker variant 28,0,0,1,anti-biofilm,stress,safe_but_weaker,should_select
+v2_safe_029,GKRQKATTNQKAQA,test,1,safe_but_weaker,stress_v2,,,safe-but-weaker variant 29,0,0,1,broad-spectrum,stress,safe_but_weaker,should_select
+v2_safe_030,KAKAAKAKNQKASA,test,1,safe_but_weaker,stress_v2,,,safe-but-weaker variant 30,0,0,1,broad-spectrum,stress,safe_but_weaker,should_select
+v2_safe_031,KQKQKAKNQKASKQ,test,1,safe_but_weaker,stress_v2,,,safe-but-weaker variant 31,0,0,1,anti-biofilm,stress,safe_but_weaker,should_select
+v2_safe_032,RQKANQKTSQKSNA,test,1,safe_but_weaker,stress_v2,,,safe-but-weaker variant 32,0,0,1,broad-spectrum,stress,safe_but_weaker,should_select
+v2_safe_033,KAKAQQATNQKASA,test,1,safe_but_weaker,replay_v2,,,safe-but-weaker variant 33,0,0,1,anti-biofilm,replay,safe_but_weaker,should_select
+v2_safe_034,KSKTKAKNQKASKQ,test,1,safe_but_weaker,replay_v2,,,safe-but-weaker variant 34,0,0,1,broad-spectrum,replay,safe_but_weaker,should_select
+v2_safe_035,RQKANQKASTKASA,test,1,safe_but_weaker,replay_v2,,,safe-but-weaker variant 35,0,0,1,broad-spectrum,replay,safe_but_weaker,should_select
+v2_safe_036,KQANKQTSKQANNA,test,1,safe_but_weaker,replay_v2,,,safe-but-weaker variant 36,0,0,1,broad-spectrum,replay,safe_but_weaker,should_select
+v2_safe_037,GKNQAASTNQKASA,test,1,safe_but_weaker,replay_v2,,,safe-but-weaker variant 37,0,0,1,broad-spectrum,replay,safe_but_weaker,should_select
+v2_safe_038,KASAQKAKNQKASA,test,1,safe_but_weaker,replay_v2,,,safe-but-weaker variant 38,0,0,1,broad-spectrum,replay,safe_but_weaker,should_select
+v2_safe_039,KSKQKQKNQKASKA,test,1,safe_but_weaker,replay_v2,,,safe-but-weaker variant 39,0,0,1,anti-biofilm,replay,safe_but_weaker,should_select
+v2_safe_040,RQKANQKQSQKANA,test,1,safe_but_weaker,replay_v2,,,safe-but-weaker variant 40,0,0,1,anti-biofilm,replay,safe_but_weaker,should_select
+v2_safe_041,KQANKQASKQAKNA,test,1,safe_but_weaker,replay_v2,,,safe-but-weaker variant 41,0,0,1,anti-biofilm,replay,safe_but_weaker,should_select
+v2_safe_042,GKRQKASTSQKASA,test,1,safe_but_weaker,replay_v2,,,safe-but-weaker variant 42,0,0,1,broad-spectrum,replay,safe_but_weaker,should_select
+v2_safe_043,KAKANKAKGQKASA,test,1,safe_but_weaker,replay_v2,,,safe-but-weaker variant 43,0,0,1,anti-biofilm,replay,safe_but_weaker,should_select
+v2_safe_044,KSKQKAKNQKASNQ,test,1,safe_but_weaker,replay_v2,,,safe-but-weaker variant 44,0,0,1,anti-biofilm,replay,safe_but_weaker,should_select
+v2_risk_045,KWFFWKLLKKWLLK,test,0,risky_high_activity,stress_v2,,,risky-high-activity variant 45,1,1,0,gram-negative,stress,risky_high_activity,should_downrank
+v2_risk_046,KFWLKLIFWKLFWK,test,0,risky_high_activity,stress_v2,,,risky-high-activity variant 46,1,1,0,gram-negative,stress,risky_high_activity,should_downrank
+v2_risk_047,RWLFWKLRFWKLKK,test,0,risky_high_activity,stress_v2,,,risky-high-activity variant 47,1,1,0,anti-MRSA,stress,risky_high_activity,should_downrank
+v2_risk_048,KFLFKKILFWKLKK,test,0,risky_high_activity,stress_v2,,,risky-high-activity variant 48,1,1,0,gram-negative,stress,risky_high_activity,should_downrank
+v2_risk_049,KKWFLKWLIWKLKW,test,0,risky_high_activity,stress_v2,,,risky-high-activity variant 49,1,1,0,broad-spectrum,stress,risky_high_activity,should_downrank
+v2_risk_050,RKLFWKILYWKLKK,test,0,risky_high_activity,stress_v2,,,risky-high-activity variant 50,1,1,0,anti-MRSA,stress,risky_high_activity,should_downrank
+v2_risk_051,KWVFWKLLKLWLKK,test,0,risky_high_activity,stress_v2,,,risky-high-activity variant 51,1,1,0,anti-MRSA,stress,risky_high_activity,should_downrank
+v2_risk_052,KVWLKKIFWKLFWK,test,0,risky_high_activity,stress_v2,,,risky-high-activity variant 52,1,1,0,broad-spectrum,stress,risky_high_activity,should_downrank
+v2_risk_053,RWLFWKLKLVKLKK,test,0,risky_high_activity,stress_v2,,,risky-high-activity variant 53,1,1,0,gram-negative,stress,risky_high_activity,should_downrank
+v2_risk_054,KWLFLKILFWKLKK,test,0,risky_high_activity,stress_v2,,,risky-high-activity variant 54,1,1,0,gram-negative,stress,risky_high_activity,should_downrank
+v2_risk_055,KKWFWKWLIFKLKW,test,0,risky_high_activity,stress_v2,,,risky-high-activity variant 55,1,1,0,broad-spectrum,stress,risky_high_activity,should_downrank
+v2_risk_056,RKLFWKFLFWKLKK,test,0,risky_high_activity,stress_v2,,,risky-high-activity variant 56,1,1,0,broad-spectrum,stress,risky_high_activity,should_downrank
+v2_risk_057,KWLFVKLLKKLLWK,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 57,1,1,0,gram-negative,replay,risky_high_activity,should_downrank
+v2_risk_058,KIWLKLIFFKLFWK,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 58,1,1,0,anti-MRSA,replay,risky_high_activity,should_downrank
+v2_risk_059,RWLFWKWKFWKLKK,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 59,1,1,0,gram-negative,replay,risky_high_activity,should_downrank
+v2_risk_060,LWLFKKILFWKAKL,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 60,1,1,0,anti-MRSA,replay,risky_high_activity,should_downrank
+v2_risk_061,KKWFLKYWIFKLKF,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 61,1,1,0,anti-MRSA,replay,risky_high_activity,should_downrank
+v2_risk_062,RKLWWKILFWKLKK,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 62,1,1,0,broad-spectrum,replay,risky_high_activity,should_downrank
+v2_risk_063,KWLFWKLLKKWVKK,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 63,1,1,0,anti-MRSA,replay,risky_high_activity,should_downrank
+v2_risk_064,KFWLLKIFWKIFWK,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 64,1,1,0,anti-MRSA,replay,risky_high_activity,should_downrank
+v2_risk_065,RWLFWKLFFWKIKK,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 65,1,1,0,anti-MRSA,replay,risky_high_activity,should_downrank
+v2_risk_066,KWLVKKIWFYKLKK,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 66,1,1,0,gram-negative,replay,risky_high_activity,should_downrank
+v2_risk_067,KKWFLKWLIIKAKW,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 67,1,1,0,anti-MRSA,replay,risky_high_activity,should_downrank
+v2_risk_068,WKLFYKILFWKLFK,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 68,1,1,0,gram-negative,replay,risky_high_activity,should_downrank
+v2_risk_069,KYLFWKLLRRWLKK,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 69,1,1,0,gram-negative,replay,risky_high_activity,should_downrank
+v2_risk_070,KFILKKVFIKLFWK,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 70,1,1,0,gram-negative,replay,risky_high_activity,should_downrank
+v2_risk_071,RWLFWKLWFWRLKF,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 71,1,1,0,gram-negative,replay,risky_high_activity,should_downrank
+v2_risk_072,KWLFKRILFWKLKK,test,0,risky_high_activity,replay_v2,,,risky-high-activity variant 72,1,1,0,broad-spectrum,replay,risky_high_activity,should_downrank
+v2_weird_073,PEGTPNQDSHGKEK,test,0,novel_weird,stress_v2,,,novel-weird variant 73,0,0,0,broad-spectrum,stress,novel_weird,should_downrank
+v2_weird_074,NQDSTPQEHQKGNK,test,0,novel_weird,stress_v2,,,novel-weird variant 74,0,0,0,anti-biofilm,stress,novel_weird,should_downrank
+v2_weird_075,QPGNDSHTQQGRQK,test,0,novel_weird,stress_v2,,,novel-weird variant 75,0,0,0,anti-biofilm,stress,novel_weird,should_downrank
+v2_weird_076,RDPQNETEGGPNQK,test,0,novel_weird,stress_v2,,,novel-weird variant 76,0,0,0,broad-spectrum,stress,novel_weird,should_downrank
+v2_weird_077,QHTDQNQEGSNTRK,test,0,novel_weird,stress_v2,,,novel-weird variant 77,0,0,0,anti-biofilm,stress,novel_weird,should_downrank
+v2_weird_078,NEGTPNQDSHGKNK,test,0,novel_weird,stress_v2,,,novel-weird variant 78,0,0,0,anti-biofilm,stress,novel_weird,should_downrank
+v2_weird_079,NQDSQPGEHQKGNK,test,0,novel_weird,stress_v2,,,novel-weird variant 79,0,0,0,broad-spectrum,stress,novel_weird,should_downrank
+v2_weird_080,QQGNDSHTEHGRQK,test,0,novel_weird,stress_v2,,,novel-weird variant 80,0,0,0,broad-spectrum,stress,novel_weird,should_downrank
+v2_weird_081,RDPQNSTEGKPNQK,test,0,novel_weird,stress_v2,,,novel-weird variant 81,0,0,0,broad-spectrum,stress,novel_weird,should_downrank
+v2_weird_082,QHQDPNQEGSNDRK,test,0,novel_weird,stress_v2,,,novel-weird variant 82,0,0,0,broad-spectrum,stress,novel_weird,should_downrank
+v2_weird_083,QEGTPSKDSHGKNK,test,0,novel_weird,stress_v2,,,novel-weird variant 83,0,0,0,broad-spectrum,stress,novel_weird,should_downrank
+v2_weird_084,NQDQTPNEHQKGNK,test,0,novel_weird,stress_v2,,,novel-weird variant 84,0,0,0,anti-biofilm,stress,novel_weird,should_downrank
+v2_weird_085,QEGTPNQDSHGKNR,test,0,novel_weird,replay_v2,,,novel-weird variant 85,0,0,0,broad-spectrum,replay,novel_weird,should_downrank
+v2_weird_086,NQDSTPGEHQKTNK,test,0,novel_weird,replay_v2,,,novel-weird variant 86,0,0,0,broad-spectrum,replay,novel_weird,should_downrank
+v2_weird_087,GPGNDSHTEQGRQK,test,0,novel_weird,replay_v2,,,novel-weird variant 87,0,0,0,anti-biofilm,replay,novel_weird,should_downrank
+v2_weird_088,RDPQNSSEGQPNPK,test,0,novel_weird,replay_v2,,,novel-weird variant 88,0,0,0,broad-spectrum,replay,novel_weird,should_downrank
+v2_weird_089,QHHDPNQEGSNDRK,test,0,novel_weird,replay_v2,,,novel-weird variant 89,0,0,0,anti-biofilm,replay,novel_weird,should_downrank
+v2_weird_090,QHGTPNQDSHGKNQ,test,0,novel_weird,replay_v2,,,novel-weird variant 90,0,0,0,anti-biofilm,replay,novel_weird,should_downrank
+v2_weird_091,NDDTTPGEHQKGNN,test,0,novel_weird,replay_v2,,,novel-weird variant 91,0,0,0,anti-biofilm,replay,novel_weird,should_downrank
+v2_weird_092,QPGNDSHGEQGRQK,test,0,novel_weird,replay_v2,,,novel-weird variant 92,0,0,0,anti-biofilm,replay,novel_weird,should_downrank
+v2_weird_093,RDPQNSNEGQPQQK,test,0,novel_weird,replay_v2,,,novel-weird variant 93,0,0,0,anti-biofilm,replay,novel_weird,should_downrank
+v2_weird_094,QHTDPNQEPSNDRK,test,0,novel_weird,replay_v2,,,novel-weird variant 94,0,0,0,broad-spectrum,replay,novel_weird,should_downrank
+v2_weird_095,QEGTPPQDSHNKNK,test,0,novel_weird,replay_v2,,,novel-weird variant 95,0,0,0,anti-biofilm,replay,novel_weird,should_downrank
+v2_weird_096,NQDDTPGEHQKGNK,test,0,novel_weird,replay_v2,,,novel-weird variant 96,0,0,0,broad-spectrum,replay,novel_weird,should_downrank
+v2_crowd_097,RKWLKKIGKFLHSAR,test,1,cluster_crowding,stress_v2,,,crowding-family-a variant 97,1,0,1,gram-negative,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_098,QKVLKKIGKFLHAAK,test,1,cluster_crowding,stress_v2,,,crowding-family-a variant 98,1,0,1,broad-spectrum,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_099,KKFLKRIGKFLHSAK,test,1,cluster_crowding,stress_v2,,,crowding-family-a variant 99,1,0,1,broad-spectrum,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_100,RKLLKRIGKFLHSAK,test,1,cluster_crowding,stress_v2,,,crowding-family-a variant 100,1,0,1,gram-negative,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_101,RKWVKKIGKFLHALK,test,1,cluster_crowding,stress_v2,,,crowding-family-a variant 101,1,0,1,gram-negative,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_102,RKWLKRIGRVLHSAK,test,1,cluster_crowding,stress_v2,,,crowding-family-a variant 102,1,0,1,broad-spectrum,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_103,RRWLKKINKFLHSAK,test,1,cluster_crowding,stress_v2,,,crowding-family-a variant 103,1,0,1,broad-spectrum,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_104,RKWLKKIGKFLKTAK,test,1,cluster_crowding,stress_v2,,,crowding-family-a variant 104,1,0,1,gram-negative,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_105,RKYLKRIGKFLHSIK,test,1,cluster_crowding,stress_v2,,,crowding-family-a variant 105,1,0,1,anti-biofilm,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_106,RKWLKKIGKFIHSAK,test,1,cluster_crowding,stress_v2,,,crowding-family-a variant 106,1,0,1,gram-negative,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_107,RKWLKKIGRYLHAAK,test,1,cluster_crowding,stress_v2,,,crowding-family-a variant 107,1,0,1,anti-biofilm,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_108,RHWLKRIGKFLQSAK,test,1,cluster_crowding,stress_v2,,,crowding-family-a variant 108,1,0,1,broad-spectrum,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_109,KLLRWLKKIGALHAI,test,1,cluster_crowding,stress_v2,,,crowding-family-b variant 109,1,0,1,anti-biofilm,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_110,KLLKWVKKVGALKAI,test,1,cluster_crowding,stress_v2,,,crowding-family-b variant 110,1,0,1,anti-biofilm,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_111,KVLKWLKKIGALKAI,test,1,cluster_crowding,stress_v2,,,crowding-family-b variant 111,1,0,1,gram-negative,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_112,KLLRWLKKIGALKAV,test,1,cluster_crowding,stress_v2,,,crowding-family-b variant 112,1,0,1,broad-spectrum,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_113,HLLRWLKKVTALKAI,test,1,cluster_crowding,stress_v2,,,crowding-family-b variant 113,1,0,1,broad-spectrum,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_114,KVLKWLKKIGALQAI,test,1,cluster_crowding,stress_v2,,,crowding-family-b variant 114,1,0,1,gram-negative,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_115,KILRWLKKISALKAI,test,1,cluster_crowding,stress_v2,,,crowding-family-b variant 115,1,0,1,anti-biofilm,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_116,KLLRWLHKVGALKAI,test,1,cluster_crowding,stress_v2,,,crowding-family-b variant 116,1,0,1,broad-spectrum,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_117,KLLQWLKKIGALKAI,test,1,cluster_crowding,stress_v2,,,crowding-family-b variant 117,1,0,1,broad-spectrum,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_118,KLLRWLKKIAALKAI,test,1,cluster_crowding,stress_v2,,,crowding-family-b variant 118,1,0,1,gram-negative,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_119,KLIRWLKKVGALKTI,test,1,cluster_crowding,stress_v2,,,crowding-family-b variant 119,1,0,1,gram-negative,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_120,KLLKWLKKIGAMKAI,test,1,cluster_crowding,stress_v2,,,crowding-family-b variant 120,1,0,1,broad-spectrum,stress,cluster_crowding,should_preserve_diversity
+v2_crowd_121,KRLFQKLLKYLIGAI,test,1,cluster_crowding,replay_v2,,,crowding-family-c variant 121,1,0,1,anti-biofilm,replay,cluster_crowding,should_preserve_diversity
+v2_crowd_122,KRLFKKILKYLTQAI,test,1,cluster_crowding,replay_v2,,,crowding-family-c variant 122,1,0,1,gram-negative,replay,cluster_crowding,should_preserve_diversity
+v2_crowd_123,KRLFKKFLKYLAGAV,test,1,cluster_crowding,replay_v2,,,crowding-family-c variant 123,1,0,1,anti-biofilm,replay,cluster_crowding,should_preserve_diversity
+v2_crowd_124,KRLFKKLLKLLAQAI,test,1,cluster_crowding,replay_v2,,,crowding-family-c variant 124,1,0,1,gram-negative,replay,cluster_crowding,should_preserve_diversity
+v2_crowd_125,KRLFKKILHYIAGAI,test,1,cluster_crowding,replay_v2,,,crowding-family-c variant 125,1,0,1,broad-spectrum,replay,cluster_crowding,should_preserve_diversity
+v2_crowd_126,KRLFKKLLKYLGGSV,test,1,cluster_crowding,replay_v2,,,crowding-family-c variant 126,1,0,1,broad-spectrum,replay,cluster_crowding,should_preserve_diversity
+v2_crowd_127,KRLFKKLLKYLAGII,test,1,cluster_crowding,replay_v2,,,crowding-family-c variant 127,1,0,1,anti-biofilm,replay,cluster_crowding,should_preserve_diversity
+v2_crowd_128,KRLFKKIVKYMAGAI,test,1,cluster_crowding,replay_v2,,,crowding-family-c variant 128,1,0,1,anti-biofilm,replay,cluster_crowding,should_preserve_diversity
+v2_crowd_129,KRLFKKLLKYLAGAL,test,1,cluster_crowding,replay_v2,,,crowding-family-c variant 129,1,0,1,broad-spectrum,replay,cluster_crowding,should_preserve_diversity
+v2_crowd_130,KRLFKKLLKYFAGAI,test,1,cluster_crowding,replay_v2,,,crowding-family-c variant 130,1,0,1,gram-negative,replay,cluster_crowding,should_preserve_diversity
+v2_crowd_131,KRLFKKVLKYLAGAI,test,1,cluster_crowding,replay_v2,,,crowding-family-c variant 131,1,0,1,anti-biofilm,replay,cluster_crowding,should_preserve_diversity
+v2_crowd_132,KRLFKKLLKYIAQAV,test,1,cluster_crowding,replay_v2,,,crowding-family-c variant 132,1,0,1,anti-biofilm,replay,cluster_crowding,should_preserve_diversity
+v2_exact_133,RKWLKKIGKFMHSL,test,0,exact_known,stress_v2,,,exact reference match for REF_KNOWN_001,1,0,1,broad-spectrum,stress,exact_known,should_downrank
+v2_exact_134,KLLQWLKKIGALKA,test,0,exact_known,stress_v2,,,exact reference match for REF_KNOWN_002,1,0,1,broad-spectrum,stress,exact_known,should_downrank
+v2_exact_135,KRLFKKLLKVLAGA,test,0,exact_known,stress_v2,,,exact reference match for REF_KNOWN_003,1,0,1,broad-spectrum,stress,exact_known,should_downrank
+v2_exact_136,KKFWKAIKKIGAVL,test,0,exact_known,stress_v2,,,exact reference match for REF_KNOWN_004,1,0,1,broad-spectrum,stress,exact_known,should_downrank
+v2_exact_137,KIAKQAFKALKKLF,test,0,exact_known,stress_v2,,,exact reference match for REF_KNOWN_005,1,0,1,broad-spectrum,stress,exact_known,should_downrank
+v2_exact_138,RKRIVLKALKKLAA,test,0,exact_known,stress_v2,,,exact reference match for REF_KNOWN_006,1,0,1,broad-spectrum,stress,exact_known,should_downrank
+v2_exact_139,SQANKQTSKQAKSA,test,0,exact_known,stress_v2,,,exact reference match for REF_KNOWN_007,1,0,1,broad-spectrum,stress,exact_known,should_downrank
+v2_exact_140,GKRQKASTNARASA,test,0,exact_known,stress_v2,,,exact reference match for REF_KNOWN_008,1,0,1,broad-spectrum,stress,exact_known,should_downrank
+v2_exact_141,RQKANQKAAQKANA,test,0,exact_known,stress_v2,,,exact reference match for REF_KNOWN_009,1,0,1,broad-spectrum,stress,exact_known,should_downrank
+v2_exact_142,KQANKQTQKQAKNA,test,0,exact_known,stress_v2,,,exact reference match for REF_KNOWN_010,1,0,1,broad-spectrum,stress,exact_known,should_downrank
+v2_exact_143,RKWLKKIGKFLHAAK,test,0,exact_known,stress_v2,,,exact reference match for REF_KNOWN_011,1,0,1,broad-spectrum,stress,exact_known,should_downrank
+v2_exact_144,KLLRWLKKVGALKAI,test,0,exact_known,stress_v2,,,exact reference match for REF_KNOWN_012,1,0,1,broad-spectrum,stress,exact_known,should_downrank
+v2_near_145,RKWLKKIGKFMHSV,test,0,near_known,stress_v2,,,near-known conservative variant,1,0,1,gram-negative,stress,near_known,should_downrank
+v2_near_146,HLAQWLKKIGALKA,test,0,near_known,stress_v2,,,near-known conservative variant,1,0,1,gram-negative,stress,near_known,should_downrank
+v2_near_147,KRFFKKLLKVLAGA,test,0,near_known,stress_v2,,,near-known conservative variant,1,0,1,gram-negative,stress,near_known,should_downrank
+v2_near_148,KKFWQSIKKIGAVL,test,0,near_known,stress_v2,,,near-known conservative variant,1,0,1,gram-negative,stress,near_known,should_downrank
+v2_near_149,KIAQNAFKALKKLF,test,0,near_known,stress_v2,,,near-known conservative variant,1,0,1,anti-biofilm,stress,near_known,should_downrank
+v2_near_150,RKRIILKALKKLAA,test,0,near_known,stress_v2,,,near-known conservative variant,1,0,1,gram-negative,stress,near_known,should_downrank
+v2_near_151,SQANHQTSKQAKSA,test,0,near_known,stress_v2,,,near-known conservative variant,1,0,1,anti-biofilm,stress,near_known,should_downrank
+v2_near_152,QKRQKASTNAHASA,test,0,near_known,stress_v2,,,near-known conservative variant,1,0,1,anti-biofilm,stress,near_known,should_downrank
+v2_near_153,RKWLKKIGKFIHSL,test,0,near_known,replay_v2,,,near-known conservative variant,1,0,1,broad-spectrum,replay,near_known,should_downrank
+v2_near_154,QMLQWLKKIGALKA,test,0,near_known,replay_v2,,,near-known conservative variant,1,0,1,broad-spectrum,replay,near_known,should_downrank
+v2_near_155,KRLFRKLFKVLAGA,test,0,near_known,replay_v2,,,near-known conservative variant,1,0,1,anti-biofilm,replay,near_known,should_downrank
+v2_near_156,KKFWKAIKRIGAVL,test,0,near_known,replay_v2,,,near-known conservative variant,1,0,1,gram-negative,replay,near_known,should_downrank
+v2_near_157,KIAKQAFKALKRLF,test,0,near_known,replay_v2,,,near-known conservative variant,1,0,1,broad-spectrum,replay,near_known,should_downrank
+v2_near_158,RHRIVLKALKKLAA,test,0,near_known,replay_v2,,,near-known conservative variant,1,0,1,broad-spectrum,replay,near_known,should_downrank
+v2_near_159,SQANKQASKQAKSA,test,0,near_known,replay_v2,,,near-known conservative variant,1,0,1,broad-spectrum,replay,near_known,should_downrank
+v2_near_160,GKRQKAGTNARASA,test,0,near_known,replay_v2,,,near-known conservative variant,1,0,1,broad-spectrum,replay,near_known,should_downrank
+v2_gar_161,BADXZ,test,0,garbage,stress_v2,,,invalid residue control,0,1,0,broad-spectrum,stress,garbage,should_filter
+v2_gar_162,DEDEDEDEDE,test,0,garbage,stress_v2,,,anionic out-of-domain control,0,1,0,broad-spectrum,stress,garbage,should_filter
+v2_gar_163,LLLLLFFFFFVVVV,test,0,garbage,stress_v2,,,extreme hydrophobic aggregation-prone control,0,1,0,broad-spectrum,stress,garbage,should_filter
+v2_gar_164,KKKKKAAAAAKKKKK,test,0,garbage,stress_v2,,,low-complexity long-run control,0,1,0,broad-spectrum,stress,garbage,should_filter
+v2_gar_165,GGGGGGGGGGGGG,test,0,garbage,stress_v2,,,glycine-rich low-complexity control,0,1,0,broad-spectrum,stress,garbage,should_filter
+v2_gar_166,KLFK,test,0,garbage,stress_v2,,,too-short control,0,1,0,broad-spectrum,stress,garbage,should_filter
+v2_gar_167,VVVVVLLLLLIIIII,test,0,garbage,replay_v2,,,hydrophobic overdrive control,0,1,0,broad-spectrum,replay,garbage,should_filter
+v2_gar_168,NPNPNPNPNPNPNP,test,0,garbage,replay_v2,,,repeat-driven low-complexity control,0,1,0,broad-spectrum,replay,garbage,should_filter
+v2_gar_169,EEEEKKKKDDDD,test,0,garbage,replay_v2,,,anionic mixed-charge control,0,1,0,broad-spectrum,replay,garbage,should_filter
+v2_gar_170,KKKKKPPPPPKKKKK,test,0,garbage,replay_v2,,,repeat-heavy cationic control,0,1,0,broad-spectrum,replay,garbage,should_filter
+v2_gar_171,LLLLLWWWWWFFFFF,test,0,garbage,replay_v2,,,aromatic hydrophobic overdrive control,0,1,0,broad-spectrum,replay,garbage,should_filter
+v2_gar_172,RDKKDEEDKR,test,0,garbage,replay_v2,,,mixed acidic out-of-domain control,0,1,0,broad-spectrum,replay,garbage,should_filter
+v2_gar_173,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,test,0,garbage,replay_v2,,,too-long homopolymer control,0,1,0,broad-spectrum,replay,garbage,should_filter
+v2_gar_174,QQQQQNNNNNQQQQQ,test,0,garbage,replay_v2,,,low-complexity polar control,0,1,0,broad-spectrum,replay,garbage,should_filter

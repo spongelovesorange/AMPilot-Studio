@@ -1,0 +1,38 @@
+Traceback (most recent call last):
+  File "<application-root>/models/tc_srf_amp/prot_flow/scripts/run_strict_nl_prompt_benchmark.py", line 17, in <module>
+    from flow_matching_utils.flow_matching_holder import FlowMatchingRunner
+  File "<application-root>/models/tc_srf_amp/prot_flow/flow_matching_utils/flow_matching_holder.py", line 26, in <module>
+    from flow_matching_utils.length_sampler import LengthSampler
+  File "<application-root>/models/tc_srf_amp/prot_flow/flow_matching_utils/length_sampler.py", line 7, in <module>
+    from utils.preprocessing import load_fasta_file
+  File "<application-root>/models/tc_srf_amp/prot_flow/utils/__init__.py", line 2, in <module>
+    from .preprocessing import *
+  File "<application-root>/models/tc_srf_amp/prot_flow/utils/preprocessing.py", line 2, in <module>
+    from Bio import SeqIO
+  File "<application-root>/.venv-generator/lib/python3.10/site-packages/Bio/SeqIO/__init__.py", line 402, in <module>
+    from Bio.SeqIO import UniprotIO
+  File "<application-root>/.venv-generator/lib/python3.10/site-packages/Bio/SeqIO/UniprotIO.py", line 20, in <module>
+    from xml.parsers.expat import errors
+  File "/opt/homebrew/Cellar/python@3.10/3.10.21/Frameworks/Python.framework/Versions/3.10/lib/python3.10/xml/parsers/expat.py", line 4, in <module>
+    from pyexpat import *
+ImportError: dlopen(/opt/homebrew/Cellar/python@3.10/3.10.21/Frameworks/Python.framework/Versions/3.10/lib/python3.10/lib-dynload/pyexpat.cpython-310-darwin.so, 0x0002): Symbol not found: _XML_SetAllocTrackerActivationThreshold
+  Referenced from: <029044BD-972D-383F-B6B1-27D24DF7D473> /opt/homebrew/Cellar/python@3.10/3.10.21/Frameworks/Python.framework/Versions/3.10/lib/python3.10/lib-dynload/pyexpat.cpython-310-darwin.so
+  Expected in:     <C36B932F-BC7C-3D87-B2D8-AE3AE0FD605D> /usr/lib/libexpat.1.dylib
+        1.97 real         1.10 user         0.25 sys
+           306642944  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               33558  page reclaims
+                3366  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                4431  voluntary context switches
+                3140  involuntary context switches
+         15885015058  instructions retired
+          5662893183  cycles elapsed
+           246416032  peak memory footprint

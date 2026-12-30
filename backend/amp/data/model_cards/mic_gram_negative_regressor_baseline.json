@@ -1,0 +1,117 @@
+{
+  "model_name": "mic_gram_negative_random_forest_baseline",
+  "version": "v2.0-local-baseline",
+  "task": "MIC regression baseline, measured against Gram-negative bacteria",
+  "training_dataset": "repository_local_APD_DRAMP_DBAASP_curated_metadata",
+  "organism_class": "gram_negative",
+  "match_terms": [
+    "gram-negative",
+    "gram negative",
+    "革兰氏阴性",
+    "革兰阴性",
+    "g-",
+    "escherichia coli",
+    "e. coli",
+    "e.coli",
+    "大肠杆菌",
+    "pseudomonas",
+    "铜绿假单胞菌",
+    "绿脓杆菌",
+    "klebsiella",
+    "肺炎克雷伯",
+    "克雷伯",
+    "crkp",
+    "acinetobacter",
+    "鲍曼不动杆菌",
+    "不动杆菌",
+    "crab",
+    "salmonella",
+    "沙门氏菌",
+    "沙门菌",
+    "shigella",
+    "志贺菌",
+    "enterobacter",
+    "肠杆菌",
+    "serratia",
+    "沙雷菌",
+    "proteus mirabilis",
+    "奇异变形杆菌",
+    "stenotrophomonas",
+    "嗜麦芽",
+    "vibrio",
+    "弧菌",
+    "neisseria",
+    "淋球菌",
+    "奈瑟菌",
+    "haemophilus",
+    "流感嗜血杆菌",
+    "helicobacter",
+    "幽门螺杆菌",
+    "campylobacter",
+    "弯曲菌",
+    "burkholderia",
+    "洋葱伯克霍尔德"
+  ],
+  "pooled_comparison": {
+    "measured_gain_in_rank_correlation": 0.0371,
+    "gain_ci95": [
+      0.0282,
+      0.046
+    ],
+    "what": "Rank correlation of this model minus the pooled MIC model's, both scored on this class's own held-out split, with a paired bootstrap over it. Only classes whose interval excluded zero are served."
+  },
+  "train_size": 4919,
+  "valid_size": 1639,
+  "test_size": 1650,
+  "split_strategy": "similarity_cluster_components_train_calibration_test_v2",
+  "validation_provenance": {
+    "label_parser": "endpoint_bound_v2",
+    "sequence_split": "similarity_components_v2",
+    "similarity_metric": "normalized_levenshtein",
+    "similarity_threshold": 0.8,
+    "calibration_disjoint_from_test": true
+  },
+  "metrics": {
+    "mae": 25.0937,
+    "rmse": 68.183,
+    "r2": 0.0579,
+    "spearman": 0.5108,
+    "target_space": "log10",
+    "r2_in_fitted_space": 0.1984,
+    "median_fold_error_x": 3.0934
+  },
+  "training_recipe": {
+    "target_space": "log10",
+    "extra_features": "aac",
+    "max_features": "sqrt",
+    "feature_count": 34,
+    "why": "Each setting was measured on this split over 10 seeds; see docs/evaluation.md. log10 for concentrations and not for the bounded percentage; amino-acid composition only where it improved R-squared, rank correlation and fold error together; max_features='sqrt' only where its interval excluded zero."
+  },
+  "valid_sequence_length": [
+    5,
+    80
+  ],
+  "supports_modification": false,
+  "out_of_domain_warning": "Flags sequences outside local metadata distribution or with unsupported modifications.",
+  "calibration_status": "split_conformal_residual_calibrated_v1",
+  "calibration": {
+    "method": "independent_split_conformal_residual_quantiles_v2",
+    "holdout_size": 1639,
+    "absolute_error_quantiles": {
+      "q50": 6.855,
+      "q80": 28.9674,
+      "q90": 58.75,
+      "q95": 99.6431
+    },
+    "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+    "partition": "independent_calibration"
+  },
+  "evidence_grade": "E4",
+  "model_artifact": "backend/amp/data/trained_models/mic_gram_negative_regressor.joblib",
+  "limitations": [
+    "Baseline model trained from local metadata labels only.",
+    "Assay conditions are heterogeneous and not interchangeable.",
+    "Predictions are decision support and not experimental facts.",
+    "Trained only on readings against Gram-negative bacteria; it is used only when the request names an organism of that class, and says nothing about the others."
+  ]
+}

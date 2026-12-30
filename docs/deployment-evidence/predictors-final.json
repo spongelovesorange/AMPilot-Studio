@@ -1,0 +1,79 @@
+{
+  "schema": "ampilot-deployment-smoke-v1",
+  "python": "3.11.16",
+  "platform": "macOS-26.0-arm64-arm-64bit",
+  "checks": {
+    "predictors": {
+      "status": "passed",
+      "result": {
+        "models": {
+          "cytotoxicity_ic50_random_forest_baseline": {
+            "prediction_type": "mammalian cytotoxicity risk",
+            "value": 0.978,
+            "ic50_uM": 5.503
+          },
+          "hc50_random_forest_baseline": {
+            "prediction_type": "hemolysis risk / HC50",
+            "value": {
+              "risk": 0.6564,
+              "hc50_uM": 68.7205
+            }
+          },
+          "hemolysis_percent_random_forest_baseline": {
+            "prediction_type": "predicted percent hemolysis by concentration",
+            "value": {
+              "at_25_uM": 14.68,
+              "at_50_uM": 15.81,
+              "at_100_uM": 26.02
+            },
+            "training_rows_at_concentration": {
+              "at_25_uM": 151,
+              "at_50_uM": 409,
+              "at_100_uM": 597
+            },
+            "training_rows_total": 6286,
+            "unit": "percent lysis",
+            "limitation": "Percent lysis as read on a plate, which is what the source studies reported; red-cell source, incubation and buffer still differ between them. It is not an HC50 and must not be converted into one or into a selectivity ratio."
+          },
+          "mic_escherichia_coli_random_forest_baseline": {
+            "prediction_type": "predicted MIC uM",
+            "value": 2.7739,
+            "target": "Escherichia coli"
+          },
+          "mic_gram_negative_random_forest_baseline": {
+            "prediction_type": "predicted MIC uM",
+            "value": 2.4956,
+            "target": "Gram-negative bacteria"
+          },
+          "mic_gram_positive_random_forest_baseline": {
+            "prediction_type": "predicted MIC uM",
+            "value": 1.7826,
+            "target": "Gram-positive bacteria"
+          },
+          "mic_klebsiella_pneumoniae_random_forest_baseline": {
+            "prediction_type": "predicted MIC uM",
+            "value": 5.7754,
+            "target": "Klebsiella pneumoniae"
+          },
+          "mic_random_forest_baseline": {
+            "prediction_type": "predicted MIC uM",
+            "value": 1.5794
+          },
+          "mic_staphylococcus_aureus_random_forest_baseline": {
+            "prediction_type": "predicted MIC uM",
+            "value": 3.3379,
+            "target": "Staphylococcus aureus"
+          },
+          "mic_staphylococcus_epidermidis_random_forest_baseline": {
+            "prediction_type": "predicted MIC uM",
+            "value": 4.3864,
+            "target": "Staphylococcus epidermidis"
+          }
+        },
+        "scope": "Execution only; not biological validation"
+      },
+      "seconds": 6.329
+    }
+  },
+  "agent": "not tested: requires a separate provider/tool-call acceptance test"
+}

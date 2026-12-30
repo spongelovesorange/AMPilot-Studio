@@ -1,0 +1,15 @@
+{
+  "schema": "ampilot-deployment-smoke-v1",
+  "python": "3.11.16",
+  "platform": "macOS-26.0-arm64-arm-64bit",
+  "checks": {
+    "workspace": {
+      "status": "passed",
+      "result": {
+        "sqlite_write_read": true
+      },
+      "seconds": 0.042
+    }
+  },
+  "agent": "not tested: requires a separate provider/tool-call acceptance test"
+}

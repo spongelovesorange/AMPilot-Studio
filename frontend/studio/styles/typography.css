@@ -1,0 +1,134 @@
+/* Reading.
+ *
+ * The old settings were 13-14px at line-height 1.95 with no measure at all, which produced
+ * 78 latin characters a line on a 623px column -- past the 66-75 that reading research keeps
+ * landing on, and unbounded, so a wide window made it worse. Small type under a very loose
+ * leading reads as sparse and strained at the same time: the eye travels far between short
+ * lines and has nothing to hold on to.
+ *
+ * Measured on the running page, before and after:
+ *   was  14px / 1.85 / no max-width -> 78 latin, 45 CJK per line
+ *   now  15.5px / 1.75 / 66ch       -> 71 latin, 40 CJK per line
+ *
+ * 66ch rather than a pixel width because it follows the font: if the size changes, the
+ * measure stays in range instead of quietly drifting out of it.
+ *
+ * Loaded after styles.css so these win on equal specificity.
+ */
+
+.workspace .markdown {
+  font-size: 15.5px;
+  line-height: 1.75;
+  max-width: 66ch;
+}
+
+/* Space below a paragraph is set in em so it tracks the type size. */
+.workspace .markdown p { margin: 0 0 1em; }
+.workspace .markdown > :first-child { margin-top: 0; }
+.workspace .markdown > :last-child { margin-bottom: 0; }
+
+/* Headings take much more space above than below, which is what binds a heading to the text
+ * it introduces rather than letting it float between two blocks. */
+.workspace .markdown h1 { font-size: 24px; font-weight: 600; letter-spacing: -0.4px; line-height: 1.3; margin: 1.8em 0 0.6em; }
+.workspace .markdown h2 { font-size: 20px; font-weight: 600; letter-spacing: -0.2px; line-height: 1.4; margin: 2em 0 0.6em; }
+.workspace .markdown h3 { font-size: 15px; font-weight: 600; line-height: 1.5; margin: 1.6em 0 0.5em; }
+.workspace .markdown h4 { font-size: 15.5px; font-weight: 600; margin: 1.4em 0 0.4em; }
+.workspace .markdown :is(h1, h2, h3, h4):first-child { margin-top: 0; }
+
+.workspace .markdown ul,
+.workspace .markdown ol { padding-left: 1.5em; margin: 0.6em 0 1.2em; }
+.workspace .markdown li { margin: 0.35em 0; }
+.workspace .markdown li p { margin: 0.25em 0; }
+.workspace .markdown li::marker { color: var(--faint); }
+
+.workspace .markdown strong { font-weight: 600; color: var(--ink); }
+
+/* Inline code sits inside a sentence, so it takes the tint and not a border -- a border
+ * makes every mention of a filename look like a button. */
+.workspace .markdown code {
+  font-family: var(--mono); font-size: 0.88em;
+  background: var(--sunken); color: var(--ink);
+  padding: 0.1em 0.35em; border-radius: var(--radius-sm);
+  overflow-wrap: break-word;
+}
+
+/* A block is a panel, and a panel reads at its own size: 13px, because code is scanned by
+ * shape and does not want the reading measure. */
+.workspace .markdown pre {
+  background: var(--sunken); border: 1px solid var(--line);
+  padding: var(--s3) var(--s4); border-radius: var(--radius);
+  overflow: auto; font-size: 13px; line-height: 1.6;
+  max-width: 100%;
+}
+.workspace .markdown pre code { background: none; padding: 0; font-size: inherit; }
+
+/* One rule, in the neutral. The accent is reserved for what is interactive. */
+.workspace .markdown blockquote {
+  border-left: 2px solid var(--line-strong);
+  margin: 1.2em 0; padding: 0.1em 0 0.1em var(--s4);
+  color: var(--secondary);
+}
+
+.workspace .markdown table {
+  display: block; width: 100%; max-width: 100%; overflow: auto;
+  border-collapse: collapse; margin: 1.2em 0; font-size: 13px;
+}
+.workspace .markdown :is(th, td) { padding: var(--s2) var(--s3); border-bottom: 1px solid var(--line); text-align: left; }
+.workspace .markdown th { font-weight: 500; color: var(--secondary); white-space: nowrap; }
+.workspace .markdown td { font-variant-numeric: tabular-nums; }
+
+.workspace .markdown hr { border: 0; border-top: 1px solid var(--line); margin: 1.8em 0; }
+
+/* Sequences, IDs and concentrations are read character by character. */
+.workspace .markdown :is(code, .sequence, .candidate-id) { font-variant-ligatures: none; }
+
+@media (max-width: 620px) {
+  .workspace .markdown,
+  .workspace .message.user .user-text { font-size: 15px; line-height: 1.7; }
+  .workspace .message.user .user-text { max-width: 88%; }
+  .workspace .markdown h1 { font-size: 20px; }
+  .workspace .markdown h2 { font-size: 17px; }
+}
+
+
+/* ---------------------------------------------------------------- citations
+ *
+ * The pattern every product that cites its sources has converged on: a small numbered
+ * marker at the end of the claim, clickable to the source, and on hover a card naming it.
+ * The number is what lets a reader match a claim to a line in the source list; the card is
+ * what lets them decide whether to follow it without leaving the sentence.
+ *
+ * 12px is the floor this interface keeps, and a marker is not prose, so it takes the floor
+ * and is lifted rather than shrunk. line-height 0 keeps it from opening up the line it
+ * sits in, which is what vertical-align: super would do.
+ */
+.workspace .markdown a.source-citation,
+.research-reading .markdown a.source-citation,
+.focus-reader .markdown a.source-citation {
+  position: relative; top: -.3em;
+  display: inline-block; min-width: 16px; margin: 0 1px 0 2px; padding: 0 4px;
+  border-bottom: 0;
+  border-radius: 5px; background: var(--accent-soft); color: var(--accent);
+  font-size: 12px; line-height: 1.25; font-variant-numeric: tabular-nums;
+  text-align: center; text-decoration: none;
+  transition: background-color .15s var(--ease);
+}
+.workspace .markdown a.source-citation:hover, .research-reading .markdown a.source-citation:hover, .focus-reader .markdown a.source-citation:hover { background: var(--accent-line); }
+.workspace .markdown a.source-citation:focus-visible, .research-reading .markdown a.source-citation:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.workspace .markdown a.source-citation::after, .research-reading .markdown a.source-citation::after {
+  content: attr(data-source);
+  position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%);
+  z-index: 20; width: max-content; max-width: min(320px, 60vw);
+  padding: 8px 11px; border: 1px solid var(--line-strong); border-radius: var(--radius);
+  background: var(--surface); box-shadow: var(--lift-lg);
+  color: var(--ink); font-size: 12px; line-height: 1.5; text-align: left;
+  white-space: normal; opacity: 0; visibility: hidden; pointer-events: none;
+  transition: opacity .12s var(--ease), visibility .12s var(--ease);
+}
+.workspace .markdown a.source-citation:is(:hover, :focus-visible)::after,
+.research-reading .markdown a.source-citation:is(:hover, :focus-visible)::after { opacity: 1; visibility: visible; }
+@media (hover: none) {
+  .workspace .markdown a.source-citation::after,
+  .research-reading .markdown a.source-citation::after { display: none; }
+}

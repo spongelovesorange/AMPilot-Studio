@@ -1,0 +1,13 @@
+{
+  "source": "Wiki static/results-data.json",
+  "checked": [
+    "1 reference reading",
+    "5 reference readings",
+    "Censored BALD",
+    "Greedy mean",
+    "Knowledge gradient",
+    "Proposed rule"
+  ],
+  "point_and_component_interval_match_at_display_precision": true,
+  "scope": "2 H2 and 4 H3 plotted contrasts; historical study-bootstrap endpoints retained with declared replay-stream scope"
+}

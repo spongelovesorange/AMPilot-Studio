@@ -1,0 +1,665 @@
+{
+  "scope": "Current local assets, metadata and protected split reconstruction; not a new blind evaluation",
+  "frozen_split": {
+    "schema": "amp_measure_split_manifest_v1",
+    "seed": 20261015,
+    "similarity_threshold": 0.8,
+    "fractions": {
+      "development": 0.5,
+      "calibration": 0.15,
+      "confirmation": 0.35
+    },
+    "isolation": "joint connected components of the bipartite family-study graph; no sequence family and no study spans two regions",
+    "components": 3668,
+    "families": 3965,
+    "largest_component_share_of_peptides": 0.067,
+    "counts": {
+      "development": {
+        "peptides": 4737,
+        "observations": 32152,
+        "censored_observations": 1129,
+        "studies": 168,
+        "targets": 2316
+      },
+      "calibration": {
+        "peptides": 1421,
+        "observations": 8263,
+        "censored_observations": 256,
+        "studies": 52,
+        "targets": 1124
+      },
+      "confirmation": {
+        "peptides": 3316,
+        "observations": 22202,
+        "censored_observations": 648,
+        "studies": 112,
+        "targets": 2021
+      }
+    },
+    "region_observation_digest": {
+      "development": "a79a6c7c978d7f22",
+      "calibration": "f52283a16e5eb776",
+      "confirmation": "877738c6ef087f17"
+    },
+    "catalogue_payload_sha256": "",
+    "re_splitting": "A region that has been measured on may not be re-split. The digests above identify each region's rows, so a later run either reproduces this partition or reports that it did not."
+  },
+  "protected_redraws": [
+    {
+      "seed": 11,
+      "threshold": 0.8,
+      "protection": {
+        "pool_observations": 32152,
+        "pool_peptides": 4737,
+        "sealed_peptides_excluded": 3316,
+        "outside_the_frozen_partition": 0,
+        "unused_third_region": 0
+      },
+      "frozen_calibration_or_confirmation_overlap": 0,
+      "manifest": {
+        "schema": "amp_measure_split_manifest_v1",
+        "seed": 11,
+        "similarity_threshold": 0.8,
+        "fractions": {
+          "development": 0.7692307692307692,
+          "calibration": 0.23076923076923075,
+          "confirmation": 0.0
+        },
+        "isolation": "joint connected components of the bipartite family-study graph; no sequence family and no study spans two regions",
+        "components": 1836,
+        "families": 1970,
+        "largest_component_share_of_peptides": 0.1341,
+        "counts": {
+          "development": {
+            "peptides": 3644,
+            "observations": 24918,
+            "censored_observations": 871,
+            "studies": 134,
+            "targets": 2019
+          },
+          "calibration": {
+            "peptides": 1093,
+            "observations": 7234,
+            "censored_observations": 258,
+            "studies": 34,
+            "targets": 994
+          },
+          "confirmation": {
+            "peptides": 0,
+            "observations": 0,
+            "censored_observations": 0,
+            "studies": 0,
+            "targets": 0
+          }
+        },
+        "region_observation_digest": {
+          "development": "61afd7ce4f415f04",
+          "calibration": "f33d17b7301de1a9",
+          "confirmation": "e3b0c44298fc1c14"
+        },
+        "catalogue_payload_sha256": "",
+        "re_splitting": "A region that has been measured on may not be re-split. The digests above identify each region's rows, so a later run either reproduces this partition or reports that it did not."
+      },
+      "membership_file": "protected-11-0.8.csv.gz"
+    },
+    {
+      "seed": 22,
+      "threshold": 0.8,
+      "protection": {
+        "pool_observations": 32152,
+        "pool_peptides": 4737,
+        "sealed_peptides_excluded": 3316,
+        "outside_the_frozen_partition": 0,
+        "unused_third_region": 0
+      },
+      "frozen_calibration_or_confirmation_overlap": 0,
+      "manifest": {
+        "schema": "amp_measure_split_manifest_v1",
+        "seed": 22,
+        "similarity_threshold": 0.8,
+        "fractions": {
+          "development": 0.7692307692307692,
+          "calibration": 0.23076923076923075,
+          "confirmation": 0.0
+        },
+        "isolation": "joint connected components of the bipartite family-study graph; no sequence family and no study spans two regions",
+        "components": 1836,
+        "families": 1970,
+        "largest_component_share_of_peptides": 0.1341,
+        "counts": {
+          "development": {
+            "peptides": 3644,
+            "observations": 24854,
+            "censored_observations": 892,
+            "studies": 135,
+            "targets": 2039
+          },
+          "calibration": {
+            "peptides": 1093,
+            "observations": 7298,
+            "censored_observations": 237,
+            "studies": 33,
+            "targets": 932
+          },
+          "confirmation": {
+            "peptides": 0,
+            "observations": 0,
+            "censored_observations": 0,
+            "studies": 0,
+            "targets": 0
+          }
+        },
+        "region_observation_digest": {
+          "development": "476733e28d129444",
+          "calibration": "87e77fc0986688ea",
+          "confirmation": "e3b0c44298fc1c14"
+        },
+        "catalogue_payload_sha256": "",
+        "re_splitting": "A region that has been measured on may not be re-split. The digests above identify each region's rows, so a later run either reproduces this partition or reports that it did not."
+      },
+      "membership_file": "protected-22-0.8.csv.gz"
+    },
+    {
+      "seed": 33,
+      "threshold": 0.8,
+      "protection": {
+        "pool_observations": 32152,
+        "pool_peptides": 4737,
+        "sealed_peptides_excluded": 3316,
+        "outside_the_frozen_partition": 0,
+        "unused_third_region": 0
+      },
+      "frozen_calibration_or_confirmation_overlap": 0,
+      "manifest": {
+        "schema": "amp_measure_split_manifest_v1",
+        "seed": 33,
+        "similarity_threshold": 0.8,
+        "fractions": {
+          "development": 0.7692307692307692,
+          "calibration": 0.23076923076923075,
+          "confirmation": 0.0
+        },
+        "isolation": "joint connected components of the bipartite family-study graph; no sequence family and no study spans two regions",
+        "components": 1836,
+        "families": 1970,
+        "largest_component_share_of_peptides": 0.1341,
+        "counts": {
+          "development": {
+            "peptides": 3644,
+            "observations": 24474,
+            "censored_observations": 868,
+            "studies": 135,
+            "targets": 1915
+          },
+          "calibration": {
+            "peptides": 1093,
+            "observations": 7678,
+            "censored_observations": 261,
+            "studies": 33,
+            "targets": 1023
+          },
+          "confirmation": {
+            "peptides": 0,
+            "observations": 0,
+            "censored_observations": 0,
+            "studies": 0,
+            "targets": 0
+          }
+        },
+        "region_observation_digest": {
+          "development": "1965dddf2b9575eb",
+          "calibration": "a3269521a64f11f8",
+          "confirmation": "e3b0c44298fc1c14"
+        },
+        "catalogue_payload_sha256": "",
+        "re_splitting": "A region that has been measured on may not be re-split. The digests above identify each region's rows, so a later run either reproduces this partition or reports that it did not."
+      },
+      "membership_file": "protected-33-0.8.csv.gz"
+    },
+    {
+      "seed": 20261015,
+      "threshold": 0.7999,
+      "protection": {
+        "pool_observations": 32152,
+        "pool_peptides": 4737,
+        "sealed_peptides_excluded": 3316,
+        "outside_the_frozen_partition": 0,
+        "unused_third_region": 0
+      },
+      "frozen_calibration_or_confirmation_overlap": 0,
+      "manifest": {
+        "schema": "amp_measure_split_manifest_v1",
+        "seed": 20261015,
+        "similarity_threshold": 0.7999,
+        "fractions": {
+          "development": 0.7692307692307692,
+          "calibration": 0.23076923076923075,
+          "confirmation": 0.0
+        },
+        "isolation": "joint connected components of the bipartite family-study graph; no sequence family and no study spans two regions",
+        "components": 1779,
+        "families": 1908,
+        "largest_component_share_of_peptides": 0.1351,
+        "counts": {
+          "development": {
+            "peptides": 3644,
+            "observations": 24536,
+            "censored_observations": 897,
+            "studies": 135,
+            "targets": 2017
+          },
+          "calibration": {
+            "peptides": 1093,
+            "observations": 7616,
+            "censored_observations": 232,
+            "studies": 33,
+            "targets": 995
+          },
+          "confirmation": {
+            "peptides": 0,
+            "observations": 0,
+            "censored_observations": 0,
+            "studies": 0,
+            "targets": 0
+          }
+        },
+        "region_observation_digest": {
+          "development": "1761737b937b78c6",
+          "calibration": "9170207f2afd6392",
+          "confirmation": "e3b0c44298fc1c14"
+        },
+        "catalogue_payload_sha256": "",
+        "re_splitting": "A region that has been measured on may not be re-split. The digests above identify each region's rows, so a later run either reproduces this partition or reports that it did not."
+      },
+      "membership_file": "protected-20261015-0.7999.csv.gz"
+    }
+  ],
+  "cards": [
+    {
+      "card": "amp_probability_macrel_external.json",
+      "calibration_status": "not_calibrated_here",
+      "calibration": null,
+      "provenance": null,
+      "artifact": "installed Python package macrel==1.6.1",
+      "artifact_exists": false,
+      "artifact_sha256": null
+    },
+    {
+      "card": "cytotoxicity_ic50_regressor_baseline.json",
+      "calibration_status": "split_conformal_residual_calibrated_v1",
+      "calibration": {
+        "method": "independent_split_conformal_residual_quantiles_v2",
+        "holdout_size": 91,
+        "absolute_error_quantiles": {
+          "q50": 9.5725,
+          "q80": 37.3193,
+          "q90": 57.7802,
+          "q95": 77.6724
+        },
+        "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+        "partition": "independent_calibration"
+      },
+      "provenance": {
+        "label_parser": "endpoint_bound_v2",
+        "sequence_split": "similarity_components_v2",
+        "similarity_metric": "normalized_levenshtein",
+        "similarity_threshold": 0.8,
+        "calibration_disjoint_from_test": true
+      },
+      "artifact": "backend/amp/data/trained_models/cytotoxicity_ic50_regressor.joblib",
+      "artifact_exists": true,
+      "artifact_sha256": "629cb28cff88eaef76923f1303af762b66e8da4d76b471b679877bb576e6235e"
+    },
+    {
+      "card": "hc50_hemopi2_external.json",
+      "calibration_status": "uncalibrated_external_program",
+      "calibration": null,
+      "provenance": null,
+      "artifact": "models/hemopi2/hemopi2/Model/HemoPI2_reg.sav",
+      "artifact_exists": true,
+      "artifact_sha256": "72b8afc63ed7803955aae970ab93627bb710fab17db027bf6110a0237abb6955"
+    },
+    {
+      "card": "hc50_regressor_baseline.json",
+      "calibration_status": "split_conformal_residual_calibrated_v1",
+      "calibration": {
+        "method": "independent_split_conformal_residual_quantiles_v2",
+        "holdout_size": 228,
+        "absolute_error_quantiles": {
+          "q50": 55.5915,
+          "q80": 119.8029,
+          "q90": 176.853,
+          "q95": 252.2165
+        },
+        "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+        "partition": "independent_calibration"
+      },
+      "provenance": {
+        "label_parser": "endpoint_bound_v2",
+        "sequence_split": "similarity_components_v2",
+        "similarity_metric": "normalized_levenshtein",
+        "similarity_threshold": 0.8,
+        "calibration_disjoint_from_test": true
+      },
+      "artifact": "backend/amp/data/trained_models/hc50_regressor.joblib",
+      "artifact_exists": true,
+      "artifact_sha256": "23917680effe831efb53dd4d6defff9754fc9d9b7097e6c09cb62507d9fe8b03"
+    },
+    {
+      "card": "hemolysis_percent_regressor_baseline.json",
+      "calibration_status": "split_conformal_residual_calibrated_v1",
+      "calibration": {
+        "method": "independent_split_conformal_residual_quantiles_v2",
+        "holdout_size": 1256,
+        "absolute_error_quantiles": {
+          "q50": 18.4644,
+          "q80": 30.2841,
+          "q90": 44.473,
+          "q95": 65.5776
+        },
+        "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+        "partition": "independent_calibration"
+      },
+      "provenance": {
+        "label_parser": "endpoint_bound_v2",
+        "sequence_split": "similarity_components_v2",
+        "similarity_metric": "normalized_levenshtein",
+        "similarity_threshold": 0.8,
+        "calibration_disjoint_from_test": true
+      },
+      "artifact": "backend/amp/data/trained_models/hemolysis_percent_regressor.joblib",
+      "artifact_exists": true,
+      "artifact_sha256": "5ca71ab73bf86493d51d48cbc21818bae12965d60aa8059f922f7c7b36f59806"
+    },
+    {
+      "card": "measure_study_model.json",
+      "calibration_status": "not_declared",
+      "calibration": null,
+      "provenance": null,
+      "artifact": "backend/amp/data/trained_models/measure_study_model.joblib",
+      "artifact_exists": true,
+      "artifact_sha256": "382080a644ad80e1c7cb31b19e3cccbb08e271e504093688ce71897f232d0a0f"
+    },
+    {
+      "card": "mic_escherichia_coli_regressor_baseline.json",
+      "calibration_status": "split_conformal_residual_calibrated_v1",
+      "calibration": {
+        "method": "independent_split_conformal_residual_quantiles_v2",
+        "holdout_size": 1473,
+        "absolute_error_quantiles": {
+          "q50": 8.2698,
+          "q80": 33.9568,
+          "q90": 61.0717,
+          "q95": 97.8349
+        },
+        "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+        "partition": "independent_calibration"
+      },
+      "provenance": {
+        "label_parser": "endpoint_bound_v2",
+        "sequence_split": "similarity_components_v2",
+        "similarity_metric": "normalized_levenshtein",
+        "similarity_threshold": 0.8,
+        "calibration_disjoint_from_test": true
+      },
+      "artifact": "backend/amp/data/trained_models/mic_escherichia_coli_regressor.joblib",
+      "artifact_exists": true,
+      "artifact_sha256": "3aaac78da7333f8a6a6036134df4d3992addc2c74e79d1aea86d22d171038645"
+    },
+    {
+      "card": "mic_gram_negative_regressor_baseline.json",
+      "calibration_status": "split_conformal_residual_calibrated_v1",
+      "calibration": {
+        "method": "independent_split_conformal_residual_quantiles_v2",
+        "holdout_size": 1639,
+        "absolute_error_quantiles": {
+          "q50": 6.855,
+          "q80": 28.9674,
+          "q90": 58.75,
+          "q95": 99.6431
+        },
+        "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+        "partition": "independent_calibration"
+      },
+      "provenance": {
+        "label_parser": "endpoint_bound_v2",
+        "sequence_split": "similarity_components_v2",
+        "similarity_metric": "normalized_levenshtein",
+        "similarity_threshold": 0.8,
+        "calibration_disjoint_from_test": true
+      },
+      "artifact": "backend/amp/data/trained_models/mic_gram_negative_regressor.joblib",
+      "artifact_exists": true,
+      "artifact_sha256": "7722a0f72dba77c535b7fe791d002e2691dfb508a55a8fe9a424baaef0922f1e"
+    },
+    {
+      "card": "mic_gram_positive_regressor_baseline.json",
+      "calibration_status": "split_conformal_residual_calibrated_v1",
+      "calibration": {
+        "method": "independent_split_conformal_residual_quantiles_v2",
+        "holdout_size": 1542,
+        "absolute_error_quantiles": {
+          "q50": 7.5532,
+          "q80": 46.9225,
+          "q90": 88.5776,
+          "q95": 119.1921
+        },
+        "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+        "partition": "independent_calibration"
+      },
+      "provenance": {
+        "label_parser": "endpoint_bound_v2",
+        "sequence_split": "similarity_components_v2",
+        "similarity_metric": "normalized_levenshtein",
+        "similarity_threshold": 0.8,
+        "calibration_disjoint_from_test": true
+      },
+      "artifact": "backend/amp/data/trained_models/mic_gram_positive_regressor.joblib",
+      "artifact_exists": true,
+      "artifact_sha256": "e226bad954c872dfe844dde54392bc09bcff70649277d5466d0272fb4efab878"
+    },
+    {
+      "card": "mic_klebsiella_pneumoniae_regressor_baseline.json",
+      "calibration_status": "split_conformal_residual_calibrated_v1",
+      "calibration": {
+        "method": "independent_split_conformal_residual_quantiles_v2",
+        "holdout_size": 181,
+        "absolute_error_quantiles": {
+          "q50": 11.3971,
+          "q80": 49.3545,
+          "q90": 96.8959,
+          "q95": 108.6445
+        },
+        "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+        "partition": "independent_calibration"
+      },
+      "provenance": {
+        "label_parser": "endpoint_bound_v2",
+        "sequence_split": "similarity_components_v2",
+        "similarity_metric": "normalized_levenshtein",
+        "similarity_threshold": 0.8,
+        "calibration_disjoint_from_test": true
+      },
+      "artifact": "backend/amp/data/trained_models/mic_klebsiella_pneumoniae_regressor.joblib",
+      "artifact_exists": true,
+      "artifact_sha256": "36c0a214b07912dd11557d7357d916865fdc61919183f6e98d902bf477fb9023"
+    },
+    {
+      "card": "mic_regressor_baseline.json",
+      "calibration_status": "split_conformal_residual_calibrated_v1",
+      "calibration": {
+        "method": "independent_split_conformal_residual_quantiles_v2",
+        "holdout_size": 1867,
+        "absolute_error_quantiles": {
+          "q50": 4.6452,
+          "q80": 21.2474,
+          "q90": 58.6871,
+          "q95": 97.8247
+        },
+        "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+        "partition": "independent_calibration"
+      },
+      "provenance": {
+        "label_parser": "endpoint_bound_v2",
+        "sequence_split": "similarity_components_v2",
+        "similarity_metric": "normalized_levenshtein",
+        "similarity_threshold": 0.8,
+        "calibration_disjoint_from_test": true
+      },
+      "artifact": "backend/amp/data/trained_models/mic_regressor.joblib",
+      "artifact_exists": true,
+      "artifact_sha256": "452fe6b7da4730f5fe7d688765de7cb07f3fa34f3a166beb18e49981ed6bf3af"
+    },
+    {
+      "card": "mic_staphylococcus_aureus_regressor_baseline.json",
+      "calibration_status": "split_conformal_residual_calibrated_v1",
+      "calibration": {
+        "method": "independent_split_conformal_residual_quantiles_v2",
+        "holdout_size": 1283,
+        "absolute_error_quantiles": {
+          "q50": 11.2387,
+          "q80": 46.9389,
+          "q90": 91.3974,
+          "q95": 123.135
+        },
+        "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+        "partition": "independent_calibration"
+      },
+      "provenance": {
+        "label_parser": "endpoint_bound_v2",
+        "sequence_split": "similarity_components_v2",
+        "similarity_metric": "normalized_levenshtein",
+        "similarity_threshold": 0.8,
+        "calibration_disjoint_from_test": true
+      },
+      "artifact": "backend/amp/data/trained_models/mic_staphylococcus_aureus_regressor.joblib",
+      "artifact_exists": true,
+      "artifact_sha256": "5eb46e034f82a8665961b5940e1e31cd533086d660bcd26222729c172abdd8e1"
+    },
+    {
+      "card": "mic_staphylococcus_epidermidis_regressor_baseline.json",
+      "calibration_status": "split_conformal_residual_calibrated_v1",
+      "calibration": {
+        "method": "independent_split_conformal_residual_quantiles_v2",
+        "holdout_size": 261,
+        "absolute_error_quantiles": {
+          "q50": 5.5934,
+          "q80": 26.7018,
+          "q90": 58.8418,
+          "q95": 110.7955
+        },
+        "coverage_note": "Use holdout residual quantiles as additive uncertainty bands; not an external validation.",
+        "partition": "independent_calibration"
+      },
+      "provenance": {
+        "label_parser": "endpoint_bound_v2",
+        "sequence_split": "similarity_components_v2",
+        "similarity_metric": "normalized_levenshtein",
+        "similarity_threshold": 0.8,
+        "calibration_disjoint_from_test": true
+      },
+      "artifact": "backend/amp/data/trained_models/mic_staphylococcus_epidermidis_regressor.joblib",
+      "artifact_exists": true,
+      "artifact_sha256": "ea683deff7a6d0242fc414b224b61a4759e4d381db148547ba581a61cd6ea2f5"
+    },
+    {
+      "card": "organism_model_decisions.json",
+      "calibration_status": "not_declared",
+      "calibration": null,
+      "provenance": null,
+      "artifact": null,
+      "artifact_exists": false,
+      "artifact_sha256": null
+    },
+    {
+      "card": "predictor_ensemble_proxy.json",
+      "calibration_status": "not_declared",
+      "calibration": null,
+      "provenance": null,
+      "artifact": null,
+      "artifact_exists": false,
+      "artifact_sha256": null
+    }
+  ],
+  "measurement_bundle": {
+    "independent_affine_recalculation": {
+      "slope": 1.0377943119597728,
+      "intercept": -0.5839281942103969,
+      "sd": 2.354979352679875
+    },
+    "matches_installed_scale": true,
+    "sd": 2.354979352679875,
+    "calibration_rows": 8007,
+    "fit_membership_present": false,
+    "manifest": {
+      "schema": "amp_measurement_bundle_v1",
+      "fitted_at": "2026-10-16T01:39:29Z",
+      "catalogue_payload_sha256": "87f9c8c41b5ca74f1f87790b7e0b544602637886772fb57ffacc8c4a88b4c6b9",
+      "split": {
+        "schema": "amp_measure_split_manifest_v1",
+        "seed": 20261015,
+        "similarity_threshold": 0.8,
+        "fractions": {
+          "development": 0.5,
+          "calibration": 0.15,
+          "confirmation": 0.35
+        },
+        "isolation": "joint connected components of the bipartite family-study graph; no sequence family and no study spans two regions",
+        "components": 3668,
+        "families": 3965,
+        "largest_component_share_of_peptides": 0.067,
+        "counts": {
+          "development": {
+            "peptides": 4737,
+            "observations": 32152,
+            "censored_observations": 1129,
+            "studies": 168,
+            "targets": 2316
+          },
+          "calibration": {
+            "peptides": 1421,
+            "observations": 8263,
+            "censored_observations": 256,
+            "studies": 52,
+            "targets": 1124
+          },
+          "confirmation": {
+            "peptides": 3316,
+            "observations": 22202,
+            "censored_observations": 648,
+            "studies": 112,
+            "targets": 2021
+          }
+        },
+        "region_observation_digest": {
+          "development": "a79a6c7c978d7f22",
+          "calibration": "f52283a16e5eb776",
+          "confirmation": "877738c6ef087f17"
+        },
+        "catalogue_payload_sha256": "87f9c8c41b5ca74f1f87790b7e0b544602637886772fb57ffacc8c4a88b4c6b9",
+        "re_splitting": "A region that has been measured on may not be re-split. The digests above identify each region's rows, so a later run either reproduces this partition or reports that it did not."
+      },
+      "base_treatment": "B_per_reading_censored_dropped",
+      "base_training_readings": 31023,
+      "base_calibration_readings": 8007,
+      "base_predictive_sd_log2": 2.355,
+      "study_basis_dimensions": [
+        1,
+        2,
+        3
+      ],
+      "default_study_basis_dimension": 3,
+      "study_offset_prior_sd_log2": 1.3932,
+      "study_slope_prior_sd_log2": 1.9562,
+      "within_study_sigma_log2": 1.9184,
+      "repeat_measurement_sigma_log2": 1.0583,
+      "prior_studies": 43,
+      "planning_bound_keys": 305,
+      "contrast_rank_by_dimension": {
+        "1": 0,
+        "2": 1,
+        "3": 2
+      }
+    }
+  }
+}

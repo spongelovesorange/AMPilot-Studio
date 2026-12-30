@@ -1,0 +1,11 @@
+{
+  "python": "3.10.21 (main, Aug 12 2026, 23:03:10) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "packages": {
+    "torch": "2.1.0",
+    "transformers": "4.43.3",
+    "numpy": "1.26.4",
+    "biopython": "1.84",
+    "ml-collections": "0.1.1"
+  },
+  "note": "Installed environment reused; this is not a clean dependency installation."
+}

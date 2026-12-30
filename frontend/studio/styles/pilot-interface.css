@@ -1,0 +1,200 @@
+/* Pixel artwork and stepped surfaces retain the brand identity.
+   Everyday controls and research text use the readable text face; only display titles use pixels. */
+
+/* Controls, navigation, metadata and scientific content share the readable text face. */
+:is(.workspace, .sequence-dialog) button,
+:is(.workspace, .sequence-dialog) :is(.quiet, .primary, .eyebrow, .sequence-eyebrow, kbd, .count) {
+  font-family: var(--pilot-ui-font); font-weight: 400; letter-spacing: 0;
+}
+:is(.workspace, .sequence-dialog) :is(.primary, .quiet, .pixel-button, .materials-button, .text-button, .save-document) { font-size: 15px; }
+:is(.workspace, .sequence-dialog) :is(.small-button, .popover > button, .popover > a, .reader-size) { font-family: var(--pilot-ui-font); font-size: 13px; }
+.workspace .brand { font-family: var(--pilot-display-font); font-size: 30px; letter-spacing: -1px; gap: 10px; font-weight: 500; }
+.workspace .new-research { font-size: 15px; font-weight: 500; }
+.workspace :is(.workspace-nav > button, .nav-link, .nav-search, .project-picker select) { font-family: var(--pilot-ui-font); font-size: 13px; }
+.workspace :is(.nav-link, .nav-search) { font-size: 13px; }
+.workspace .nav-search > span { white-space: nowrap; }
+.workspace .sidebar .nav-search kbd { white-space: nowrap; flex-shrink: 0; font-family: var(--pilot-text-font); font-size: 12px; }
+.workspace :is(.project-label, .history-heading, .connection strong, .connection small, .count, .nav-search kbd) { font-family: var(--pilot-ui-font); font-size: 12px; letter-spacing: 0; }
+.workspace :is(.thread-list > button, .thread-title, .document-list > button, .message-files > button, .research-search-results > button, .peptide-cell, .collection-list > div > button, .research-links button),
+.sequence-dialog .sequence-feature-list button { font-family: var(--pilot-text-font); }
+.workspace :is(.welcome h1, .database-heading h1) { font-family: var(--pilot-display-font); font-weight: 500; letter-spacing: -.03em; }
+.workspace :is(.modal > h2, .panel-intro h2),
+.sequence-dialog .sequence-header h2 { font-family: var(--pilot-text-font); font-weight: 500; letter-spacing: -.02em; }
+.workspace .welcome h1 { font-size: clamp(31px, 3vw, 40px); line-height: 1.25; }
+.workspace .database-heading h1 { font-size: clamp(28px, 2.8vw, 36px); }
+.workspace :is(.welcome-eyebrow) { font-family: var(--pilot-ui-font); font-size: 12px; letter-spacing: .06em; }
+.workspace .starters strong { font-family: var(--pilot-ui-font); font-size: 15px; font-weight: 400; }
+.workspace .starters small { font-family: var(--pilot-text-font); }
+.workspace .database-stats strong { font-family: var(--pilot-ui-font); font-size: 30px; font-weight: 500; }
+.workspace :is(.inspector-tabs > button, .record-tabs > button, .analysis-tabs > button, .evidence-scope > button, .pilot-segmented > button) { font-size: 13px; }
+.workspace .results-tools .small-button { font-size: 13px; min-height: 32px; }
+.workspace .database-table th { font-family: var(--pilot-ui-font); font-size: 12px; font-weight: 400; }
+.workspace .database-table th > button { font-size: 12px; }
+
+/* The stepped shell is gone.
+ *
+ * It painted a notched keycap behind six surfaces with two pseudo-elements -- ::before for the
+ * edge, ::after inset 2px for the face -- after flattening each one to `border: 0` so the paint
+ * had a clean ground. That is why the composer still showed a hard-cornered rectangle around
+ * itself after its own border was removed: the border was never what drew it.
+ *
+ * Every one of those six already carries a real border, radius and ground in its own file. The
+ * shell was overriding them to repaint the same shape in the pixel idiom, so deleting it is not
+ * a redesign of anything -- it hands each surface back the edge it already had.
+ */
+.workspace .popover { position: absolute; padding: 7px; }
+.workspace .modal { overflow: auto; }
+.workspace .modal > .modal-close { position: absolute; top: 13px; right: 13px; z-index: 1; }
+.workspace .modal .settings-details { grid-template-columns: 105px minmax(0,1fr); }
+.workspace .research-search-field { min-height: 48px; padding: 12px; }
+.workspace .research-search-footer kbd { border-color: var(--line); }
+
+/* ---------------------------------------------------------------- fields
+ *
+ * Four variables this file reached for -- --key-signal, --key-focus, --key-corner and
+ * --key-inset -- are referenced fourteen times and defined nowhere. An undefined var() does
+ * not fall back, it invalidates the whole declaration, so these were not mistints: the active
+ * tab's underline, the selected research option's marker, the selected sequence feature's
+ * marker and the connection light each resolved to nothing and never drew. Every one of them
+ * wanted the accent, which exists.
+ */
+:is(.workspace, .sequence-dialog) :is(input, textarea, select) { border-radius: var(--radius-sm); }
+:is(.workspace, .sequence-dialog) :is(.field-label input, .field-label textarea, .field-label select, .db-filter-label input, .db-filter-label select, .research-question textarea, .sequence-feature-search input, .sequence-toolbar input, .sequence-sourcebar select) {
+  border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface);
+  transition: border-color .15s var(--ease);
+}
+:is(.workspace, .sequence-dialog) :is(.field-label input, .field-label textarea, .field-label select, .research-question textarea, .sequence-feature-search input, .sequence-toolbar input):focus { border-color: var(--line-strong); }
+:is(.workspace, .sequence-dialog) :is(input, textarea, select):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.workspace :is(.database-searchbar input, .research-search-field input, .evidence-search input) { border: 0; background: transparent; box-shadow: none; }
+.workspace :is(.database-searchbar input, .research-search-field input, .evidence-search input):focus { outline: none; }
+.workspace .composer textarea:focus { outline: none; }
+.workspace .composer textarea:placeholder-shown { overflow-y: hidden; }
+
+/* A tick, not a staircase: the checkmark was five stacked squares, drawn to read as aliased. */
+:is(.workspace, .sequence-dialog) input[type='checkbox'] {
+  appearance: none; width: 16px; height: 16px; flex-shrink: 0; vertical-align: middle;
+  border: 1px solid var(--line-strong); border-radius: 4px;
+  background-color: var(--surface); background-position: center; background-repeat: no-repeat;
+  background-size: 12px 12px;
+  transition: background-color .12s var(--ease), border-color .12s var(--ease);
+}
+:is(.workspace, .sequence-dialog) input[type='checkbox']:checked {
+  border-color: var(--accent); background-color: var(--accent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.6 6.3 4.9 8.6 9.4 3.5'/%3E%3C/svg%3E");
+}
+:is(.workspace, .sequence-dialog) input[type='checkbox']:indeterminate {
+  border-color: var(--accent); background-color: var(--accent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M3 6h6'/%3E%3C/svg%3E");
+}
+:is(.workspace, .sequence-dialog) input[type='checkbox']:disabled { opacity: .4; cursor: not-allowed; }
+
+/* A radio is a circle. This one was a twenty-point polygon spelling a circle out of pixels. */
+.workspace .research-options input[type='radio'] {
+  appearance: none; width: 16px; height: 16px; flex-shrink: 0; border-radius: 50%;
+  border: 1px solid var(--line-strong); background: var(--surface);
+  transition: border-color .12s var(--ease), border-width .12s var(--ease);
+}
+.workspace .research-options input[type='radio']:checked { border: 5px solid var(--accent); }
+.workspace .research-options label:focus-within { outline-color: var(--accent); }
+
+/* ---------------------------------------------------------------- rules, marks, edges
+ *
+ * What stood here was a squaring pass: roughly fifty kinds of element listed across six
+ * `border-radius: 0` rules, plus 2px borders and hard offset shadows. Every one of those
+ * elements already has a radius in the file that defines it, so this section does not set
+ * them -- it stops overriding them.
+ */
+/* <small> with no rule of its own takes the browser's 0.83em, which off a 12px parent lands
+   at 10 -- below the floor by default rather than by decision. Anything that styles its own
+   small still wins on specificity. */
+:is(.workspace, .sequence-dialog) small { font-size: var(--t-sm); }
+
+.workspace .topbar { border-bottom: 1px solid var(--line); }
+.workspace .starters > button { padding-inline: 12px; margin-inline: -12px; width: calc(100% + 24px); }
+.workspace .starters > button:hover { padding-left: 12px; }
+.workspace :is(.inspector-tabs > button, .record-tabs > button) { position: relative; border-bottom: 0; }
+.workspace :is(.inspector-tabs > button, .record-tabs > button).active::after {
+  content: ''; position: absolute; bottom: -1px; height: 2px; left: 0; right: 0;
+  background: var(--accent); border-radius: 1px;
+}
+.workspace .connection-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ok); }
+.workspace .connection-dot.off { background: var(--muted); }
+:is(.workspace, .sequence-dialog) ::-webkit-scrollbar { width: 8px; height: 8px; }
+:is(.workspace, .sequence-dialog) ::-webkit-scrollbar-thumb { background: var(--line-strong); border: 2px solid var(--paper); border-radius: 4px; }
+:is(.workspace, .sequence-dialog) ::-webkit-scrollbar-track { background: var(--paper); }
+.workspace .upload-zone { border: 1px dashed var(--line-strong); background: var(--sunken); }
+.workspace .upload-zone:hover { border-color: var(--accent); }
+.workspace .upload-zone strong { font-family: var(--pilot-ui-font); font-size: 15px; font-weight: 400; }
+.workspace .upload-zone small { font-family: var(--pilot-text-font); }
+.workspace .toast { border: 1px solid var(--line); box-shadow: var(--lift-lg); }
+.workspace .error-banner { border-left: 3px solid var(--stop); }
+.workspace .research-options label.selected { box-shadow: inset 2px 0 0 var(--accent); }
+.workspace .evidence-search.evidence-search--scoped .evidence-scope { margin: 2px 2px 0; padding: 6px; }
+.workspace .evidence-search.evidence-search--scoped .evidence-query { background: transparent; }
+.workspace .pilot-drop-overlay { border: 1px dashed var(--accent); }
+.workspace .pilot-drop-overlay strong { font-family: var(--pilot-ui-font); font-size: 24px; }
+.workspace .focus-reader, .sequence-dialog { border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--lift-lg); }
+.sequence-dialog .sequence-modes { gap: 8px; padding: 5px; }
+.sequence-dialog .sequence-header { background: var(--sunken); }
+.sequence-dialog .sequence-feature-list > button.selected { box-shadow: inset 2px 0 0 var(--accent); }
+
+/* Fast, stepped transitions reinforce actions; they never animate research figures. */
+@keyframes pilot-menu-in { from { opacity: 0; translate: 0 4px; } to { opacity: 1; translate: 0 0; } }
+@keyframes pilot-panel-in { from { opacity: 0; translate: 6px 0; } to { opacity: 1; translate: 0 0; } }
+:root[data-pilot-motion='full'] .workspace :is(.popover, .modal, .research-search-results) { animation: pilot-menu-in .16s var(--ease) both; }
+:root[data-pilot-motion='full'] .workspace :is(.inspector, .record-panel, .collection-drawer) { animation: pilot-panel-in .18s var(--ease) both; }
+@media (hover: hover) and (pointer: fine) {
+  :root[data-pilot-motion='full'] :is(.workspace, .sequence-dialog) :is(.sequence-modes > button, .analysis-tabs > button, .evidence-scope > button):hover:not(:disabled) { transform: translateY(-1px); }
+}
+:root:not([data-pilot-motion='off']) :is(.workspace, .sequence-dialog) :is(.sequence-modes > button, .analysis-tabs > button, .evidence-scope > button):active:not(:disabled) { transform: translateY(2px); transition-duration: .05s; }
+:root[data-pilot-paused='true'] :is(.workspace, .sequence-dialog) :is(.spin, .popover, .modal, .inspector, .record-panel, .collection-drawer) { animation-play-state: paused; }
+:root[data-pilot-motion='off'] :is(.workspace, .sequence-dialog) :is(.spin, .popover, .modal, .inspector, .record-panel, .collection-drawer) { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  :is(.workspace, .sequence-dialog) :is(.spin, .popover, .modal, .inspector, .record-panel, .collection-drawer) { animation: none !important; transition: none !important; }
+  :is(.workspace, .sequence-dialog) :is(.sequence-modes > button, .analysis-tabs > button, .evidence-scope > button):is(:hover, :active) { transform: none !important; }
+}
+@media (min-width: 851px) {
+  .workspace .sidebar { width: 224px; min-width: 224px; }
+}
+/* Short screens must not squeeze the research list to zero between the nav and footer. */
+.workspace .sidebar { overflow-y: auto; overscroll-behavior-y: contain; scrollbar-width: thin; }
+.workspace .sidebar > * { flex-shrink: 0; }
+.workspace .sidebar .thread-list { flex: 1 0 176px; min-height: 176px; }
+.workspace .history-heading { align-items: center; text-align: left; padding: 4px 0; }
+.workspace .history-heading:hover { color: var(--ink); }
+.workspace .history-count { display: inline-flex; align-items: center; gap: 5px; }
+.workspace .recent-research-button { display: none; align-items: center; gap: 6px; padding: 7px 8px; border-radius: 6px; color: var(--secondary); font-size: 12px; white-space: nowrap; }
+.workspace .recent-research-button:hover { background: var(--hover); color: var(--ink); }
+.workspace .history-modal { display: flex; flex-direction: column; max-height: calc(100dvh - 30px); }
+.workspace .history-modal .research-search { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+.workspace .history-modal .research-search > * { flex-shrink: 0; }
+.workspace .history-modal .research-search-results { flex: 1 1 auto; min-height: 64px; }
+@media (max-height: 600px) {
+  .workspace .history-modal { padding-top: 20px; padding-bottom: 20px; }
+  .workspace .history-modal h2 { font-size: 18px; margin: 4px 0 14px; }
+  .workspace .history-modal .research-search-label { margin: 12px 0 6px; }
+  .workspace .history-modal .research-search-footer { margin-top: 8px; padding-top: 8px; }
+}
+@media (max-width: 850px), (max-height: 780px) {
+  .workspace .recent-research-button { display: inline-flex; }
+}
+@media (max-width: 850px) {
+  .workspace .recent-research-button { min-height: 44px; }
+  .workspace .sidebar .thread-open { min-height: 44px; }
+}
+@media (max-width: 650px) {
+  .workspace .welcome h1 { font-size: 24px; line-height: 1.3; }
+  .workspace .database-heading h1 { font-size: 30px; }
+  .workspace .pilot-segmented > button { min-height: 44px; }
+  .workspace .starters strong { font-size: 15px; }
+  .workspace .materials-button { min-width: 44px; }
+  .workspace .database-searchbar form { min-height: 44px; }
+  .workspace .database-searchbar input { font-size: 15px; }
+  .workspace .results-tools .small-button { min-height: 44px; }
+  .workspace .focus-reader, .sequence-dialog { border: 0; }
+}
+@media (forced-colors: active) {
+  :is(.workspace, .sequence-dialog) input[type='checkbox'], .workspace .research-options input[type='radio'] { appearance: auto; }
+  .workspace :is(.composer-field textarea, .modal, .popover, .research-search-field, .database-searchbar form),
+  .workspace .evidence-search.evidence-search--scoped { border: 1px solid CanvasText; background: Canvas; }
+}

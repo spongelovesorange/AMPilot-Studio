@@ -1,0 +1,189 @@
+{
+  "health": {
+    "status": "ok",
+    "service": "ampilot",
+    "title": "AMPilot",
+    "revision": "541fa8f",
+    "runtime": ".amp_runtime"
+  },
+  "plan": {
+    "schema": "amp_measurement_plan_v1",
+    "validation_status": "experimental_planning",
+    "planning_assumptions": {
+      "measurement_cost": "equal unit cost; heterogeneous costs are not evaluated here",
+      "posterior": "approximate update for censored observations",
+      "defaults": "threshold and budget are editable scenario settings, not validated optima",
+      "policy_comparison": "shuffle and corrected threshold-policy comparisons remain to be evaluated"
+    },
+    "selection_policy": {
+      "name": "greedy_mean",
+      "status": "baseline",
+      "evidence_scope": "Corrected ranking replay supports greedy_mean versus random; no direct superiority test against target_contrast and no corrected threshold-policy advantage are claimed."
+    },
+    "context_scope": {
+      "encoded": [
+        "organism",
+        "organism_class",
+        "training_only_target_statistics"
+      ],
+      "not_explicitly_encoded": [
+        "strain",
+        "culture_medium",
+        "salt_concentration"
+      ],
+      "adaptation": "Reference readings update a study-level distribution; they do not identify separate strain, medium or salt effects.",
+      "interpretation": "This estimate is not a validated MIC prediction for a specified high-salt or other assay environment."
+    },
+    "decision": "ranking",
+    "threshold_um": null,
+    "tolerance_log2": 1.0,
+    "study_state": {
+      "reference_readings_used": 0,
+      "censored_reference_readings": 0,
+      "study_offset_log2": 0.0,
+      "study_offset_sd_log2": 1.3932,
+      "study_offset_prior_sd_log2": 1.3932,
+      "within_study_sigma_log2": 1.9184,
+      "study_basis_dimension": 1,
+      "what_the_offset_means": "How far this laboratory's readings sit above the base model's, in doublings of concentration. It cancels in a ranking and is the whole of a threshold decision."
+    },
+    "candidates": [
+      {
+        "sequence": "GIGKFLHSAKKFGKAFVGEIMNS",
+        "organism": "Staphylococcus aureus",
+        "predicted_mic_um": 18.414,
+        "predicted_log2_mic": 4.2027,
+        "predictive_sd_log2": 2.3709,
+        "central_68_percent_um": [
+          3.5598,
+          95.2517
+        ]
+      }
+    ],
+    "recommendation": {
+      "sequence": "GIGKFLHSAKKFGKAFVGEIMNS",
+      "organism": "Staphylococcus aureus",
+      "posterior_mean_log2_mic": 4.2027,
+      "margin_over_runner_up_log2": null,
+      "note": "The lowest posterior mean. The margin is this model's own, not a confidence interval."
+    },
+    "next_measurements": [
+      {
+        "sequence": "GIGKFLHSAKKFGKAFVGEIMNS",
+        "organism": "Staphylococcus aureus",
+        "retained_after_detection_bound": 0.9416,
+        "detection_bound_um": 64.0,
+        "bears_on": [],
+        "selection_policy": "greedy_mean",
+        "why": "Simple baseline: measure the lowest current predicted mean among remaining candidates. This is not a validated biological ranking."
+      }
+    ],
+    "model": {
+      "base": "B_per_reading_censored_dropped",
+      "base_training_rows": 31023,
+      "prediction_study_basis_dimension": 1,
+      "planning_study_basis_dimension": 3,
+      "why_two": "Prediction and planning basis dimensions are named separately. The scalar offset cancels in ranking contrasts. No superiority of one dimension is claimed from the withdrawn comparison.",
+      "schema": "amp_measurement_bundle_v1",
+      "fitted_at": "2026-10-15T09:42:28Z",
+      "catalogue_payload_sha256": "87f9c8c41b5ca74f1f87790b7e0b544602637886772fb57ffacc8c4a88b4c6b9",
+      "base_treatment": "B_per_reading_censored_dropped",
+      "base_training_readings": 31023,
+      "base_calibration_readings": 8007,
+      "base_predictive_sd_log2": 2.355,
+      "study_basis_dimensions": [
+        1,
+        2,
+        3
+      ],
+      "default_study_basis_dimension": 3,
+      "study_offset_prior_sd_log2": 1.3932,
+      "study_slope_prior_sd_log2": 1.9562,
+      "within_study_sigma_log2": 1.9184,
+      "repeat_measurement_sigma_log2": 1.0583,
+      "prior_studies": 43,
+      "planning_bound_keys": 305,
+      "contrast_rank_by_dimension": {
+        "1": 0,
+        "2": 1,
+        "3": 2
+      }
+    },
+    "limits": [
+      "MIC values are model estimates, not measured concentrations. Inspect the predictive interval and target scope before deciding on an assay.",
+      "The proposed target_contrast policy is experimental; the default greedy_mean is a transparent baseline, not a claim of optimal measurement selection.",
+      "Every number here is a model's statement about its own posterior, not a measurement.",
+      "A reference reading cannot improve a ranking: the study's offset cancels in the comparison between two candidates, measured at exactly 0.0000 over 30 held-out studies. What it improves is an absolute question -- whether a candidate clears a threshold -- where the offset is the whole of it.",
+      "Predictions come from the r = 1 study basis and the next-measurement suggestions from r = 3. The two are different questions: the historical r=1/r=2/r=3 superiority comparison is withdrawn. A scalar offset cannot distinguish ranking contrasts; this does not preclude a simple greedy baseline.",
+      "The study model is fitted on this catalogue's organisms. It does not extrapolate to a target nobody has measured.",
+      "The declared target of the measurements behind this is log2 MIC truncated at the study's own top tested dose. It is not a latent mean and not a clinical outcome."
+    ],
+    "claims": [
+      {
+        "quantity": "study_offset",
+        "value": 0.0,
+        "unit": "log2_uM",
+        "endpoint": "study_effect",
+        "subject": "this study",
+        "target": "",
+        "basis": "model_posterior",
+        "conditions": {
+          "readings": 0
+        },
+        "model_version": "B_per_reading_censored_dropped/r1",
+        "fitted_on": "31023 development-region readings",
+        "scope": "How far this laboratory's readings sit from the base model's. It cancels in a ranking comparison and is the whole of an absolute threshold call.",
+        "statement": "this study's readings sit 0.00 doublings above the base model's",
+        "statement_zh": "\u8fd9\u6279\u6d4b\u91cf\u76f8\u5bf9\u57fa\u7840\u6a21\u578b\u6574\u4f53\u504f\u9ad8 0.00 \u4e2a\u500d\u6bd4\u7a00\u91ca"
+      },
+      {
+        "quantity": "mic",
+        "value": 18.414,
+        "unit": "uM",
+        "endpoint": "mic",
+        "subject": "GIGKFLHSAKKFGKAFVGEIMNS",
+        "target": "Staphylococcus aureus",
+        "basis": "model_posterior",
+        "conditions": {},
+        "model_version": "B_per_reading_censored_dropped/r1",
+        "fitted_on": "31023 development-region readings",
+        "scope": "A model's posterior under this study's own readings. Not a measurement, not a latent mean, and not a clinical outcome.",
+        "statement": "predicted MIC of GIGKFLHSAKKFGKAFVGEIMNS against Staphylococcus aureus is 18.414 \u00b5M",
+        "statement_zh": "GIGKFLHSAKKFGKAFVGEIMNS \u5bf9 Staphylococcus aureus \u7684\u9884\u6d4b MIC \u4e3a 18.414 \u00b5M"
+      },
+      {
+        "quantity": "mic_interval",
+        "value": 3.5598,
+        "unit": "uM",
+        "endpoint": "mic",
+        "subject": "GIGKFLHSAKKFGKAFVGEIMNS",
+        "target": "Staphylococcus aureus",
+        "basis": "model_posterior",
+        "conditions": {},
+        "model_version": "B_per_reading_censored_dropped/r1",
+        "fitted_on": "31023 development-region readings",
+        "scope": "A model's posterior under this study's own readings. Not a measurement, not a latent mean, and not a clinical outcome.",
+        "statement": "the 68% interval for the predicted MIC of GIGKFLHSAKKFGKAFVGEIMNS against Staphylococcus aureus is 3.5598\u201395.2517 \u00b5M",
+        "statement_zh": "GIGKFLHSAKKFGKAFVGEIMNS \u5bf9 Staphylococcus aureus \u7684\u9884\u6d4b MIC \u7684 68% \u533a\u95f4\u4e3a 3.5598\u201395.2517 \u00b5M",
+        "upper": 95.2517
+      },
+      {
+        "quantity": "information_retained",
+        "value": 0.9416,
+        "unit": "fraction",
+        "endpoint": "decision",
+        "subject": "GIGKFLHSAKKFGKAFVGEIMNS",
+        "target": "Staphylococcus aureus",
+        "basis": "model_posterior",
+        "conditions": {
+          "detection_bound_um": 64.0
+        },
+        "model_version": "B_per_reading_censored_dropped/r1",
+        "fitted_on": "31023 development-region readings",
+        "scope": "What the assay's detection bound would leave of this measurement, under the planning posterior.",
+        "statement": "after its detection bound, measuring GIGKFLHSAKKFGKAFVGEIMNS retains 94% of the information",
+        "statement_zh": "\u5728\u68c0\u51fa\u4e0a\u9650\u4e4b\u540e\uff0c\u6d4b\u91cf GIGKFLHSAKKFGKAFVGEIMNS \u4ecd\u4fdd\u7559 94% \u7684\u4fe1\u606f"
+      }
+    ]
+  }
+}

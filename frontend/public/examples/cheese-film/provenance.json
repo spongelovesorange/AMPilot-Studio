@@ -1,0 +1,132 @@
+{
+  "title": "Chilled fresh-cheese AMP film: two production designs",
+  "date": "2026-11-13",
+  "public_url": "https://ampilotlab.com/public/examples/cheese-film/",
+  "public_conversation_url": "https://ampilotlab.com/#example/cheese-film",
+  "presentation": "Curated from a real AMPilot agent run; sequence files independently verified. The public presentation is edited for clarity and layout, not a verbatim chat transcript.",
+  "agent_model": "claude-sonnet-5-5",
+  "batch_id": "batch_7dd83623f00b45e5ad37",
+  "generation": {
+    "requested_count": 50,
+    "returned_count": 50,
+    "requested_length_range": [
+      12,
+      30
+    ],
+    "generation_seconds": 40.183,
+    "filter_summary": {
+      "schema": "candidate_batch_filter_summary_v1",
+      "scope": "all_generation_chunks",
+      "total": 52,
+      "passed": 51,
+      "filtered": 1,
+      "flag_counts": {
+        "excessive_repeated_residue": 1
+      },
+      "additional_cysteine_or_duplicate_exclusions": 0,
+      "returned_count": 50,
+      "chunk_count": 2,
+      "role": "sanity_gate_only_not_final_ranking"
+    },
+    "unverified_objectives": [
+      "target-specific activity",
+      "toxicity",
+      "salt tolerance",
+      "surface retention",
+      "formulation performance"
+    ]
+  },
+  "selected_candidates": [
+    "AMP-e5ad37-010",
+    "AMP-e5ad37-038",
+    "AMP-e5ad37-041"
+  ],
+  "selection_basis": "composition and diversity; not measured efficacy or safety",
+  "saved_items": [
+    {
+      "id": "research_4541f8003f164f679c67",
+      "kind": "generation",
+      "title": "Candidate generation \u00b7 e5ad37"
+    },
+    {
+      "id": "research_8db00e9a8ba84dec9b12",
+      "kind": "evaluation",
+      "title": "Candidate evaluation \u00b7 pH 7.4"
+    },
+    {
+      "id": "research_419354475cbe49579be8",
+      "kind": "formulation",
+      "title": "Formulation review \u00b7 Chilled fresh cheese, conventional barrier package: compare a\u2026"
+    },
+    {
+      "id": "research_828e1efdc7934377a490",
+      "kind": "figure",
+      "title": "Candidate design space"
+    },
+    {
+      "id": "research_00e97681fb9f425fb9c1",
+      "kind": "figure",
+      "title": "Candidate design space"
+    },
+    {
+      "id": "research_308446bb056e42af9ce6",
+      "kind": "figure",
+      "title": "Candidate design space"
+    },
+    {
+      "id": "research_339a5ed469244d6b9293",
+      "kind": "plan",
+      "title": "Design an antimicrobial peptide-based packaging film for chilled fresh cheese against Gram-negative bacterial spoilage: compare chemical syn"
+    }
+  ],
+  "saved_documents": [
+    {
+      "id": "artifact_86b50c2eec644239962c",
+      "title": "Chemical-synthesis specification: AMP-e5ad37-010 / 038 / 041",
+      "version": 1
+    },
+    {
+      "id": "artifact_65ceeea6c7a24dbeb11b",
+      "title": "Recombinant production note: AMP-e5ad37-038 (E. coli His6\u2013SUMO, 1S backbone)",
+      "version": 2
+    },
+    {
+      "id": "artifact_f29a6d04320849bf81fc",
+      "title": "Antimicrobial-peptide whey film for chilled fresh cheese: three-peptide panel, two production routes, validation matrix",
+      "version": 4
+    }
+  ],
+  "final_report_receipt": {
+    "artifact_id": "artifact_f29a6d04320849bf81fc",
+    "version": 3,
+    "delivery_kind": "illustrated_report",
+    "status": "saved"
+  },
+  "final_task_status": "completed",
+  "experimental_status": "No synthesis, expression, antimicrobial testing, toxicity testing, migration study or food-contact approval has been completed.",
+  "privacy": "Only this purpose-created demonstration is included. No account credentials or private workspace checkpoint is distributed.",
+  "backbone_source": {
+    "name": "UC Berkeley QB3 MacroLab 1S",
+    "url": "https://qb3.berkeley.edu/facility/qb3-macrolab/addgene-plasmids/",
+    "reference_bp": 5661,
+    "designed_bp": 5745,
+    "reuse": "Source attribution retained. Consult source terms when obtaining or redistributing materials."
+  },
+  "files_sha256": {
+    "AMP-e5ad37-038.ecoli-lic.designed.gb": "b6d94563beedd5387af3df66a360cc8de14b1816ba9cbef15d8f88c250a710fc",
+    "AMPilot-food-film-report.pdf": "c3b3ea1ee8f190edd1971f5f7eafc17d3017ad36ce3a6782367b0c96f781e5c0",
+    "ampilot-avatar.svg": "5727b9672ad8121868e424b44d49573fb242380400fc07dbeee489f797c9ad2f",
+    "candidates.csv": "9d2fb4e898c89cc936dc8f5014c9d6d5dd99c9d1a465120fb25a7dc91a1903e8",
+    "case.css": "48fb6bed3f29f71db8b8c3821f50f3135ce016fbc95833a39e9a351916758483",
+    "construct-verification.json": "dd802d974badd9ad1d450ff322380d52f23756d2dccc99f24ac3a650e02ec606",
+    "conversation.json": "2fd862bfbb0aacf095f6b62f7a2994d585fc8a8f8f7110277f4fc700ad712ea2",
+    "index.html": "6d3b27802473cb4473df89daa6a93072fb255f26dc909bfd03904a46fb3bf00e",
+    "plasmid.html": "5bc1c11fd8a2d76566b8bdacf5fea00639ecf3b9b8b1ab4048c2d6b3ba66f89a",
+    "plasmid.svg": "6ec5313ae1d5b3c1813c5ec151fe25e00402c594c2ee5b2d1a37ec92e2bffefc",
+    "report.html": "b0c2afcf15746dc3352a689064e7990178e8f4652a9f7c7b46e58ef6d6f5b37a",
+    "selected-candidate-descriptors.csv": "8b7d0b17d783d88250af5444607a67089d29aaf25aaebb5865580d5eeb8240fe",
+    "synthesis-specification.csv": "50060588df5e6c23a706e5e7f7b17f7eceb854aaa7ef0cd1d0fcd35c68e261fd",
+    "synthesis.html": "82e5421f4cd5814a59c57dd9faa8b0b98453476b73bce888a4810958bbd37c2a",
+    "synthesis.svg": "79ba9b2bd34edf4456e9e40f21c49e54f0e93439ea600869edad8bee2e325d61"
+  }
+}

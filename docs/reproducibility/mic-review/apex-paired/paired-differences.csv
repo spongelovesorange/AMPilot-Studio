@@ -1,0 +1,1431 @@
+peptide_id,strain,channel,D_minus_B_log_score
+Equusin-4,Acinetobacter baumannii|ATCC 19606,exact,-0.07997190073462201
+Equusin-4,Escherichia coli|ATCC 11775,right,0.14288628426136496
+Equusin-4,Escherichia coli|AIC221,right,0.14288628426136496
+Equusin-4,Escherichia coli|AIC222 - CRE,right,0.14288628426136496
+Equusin-4,Klebsiella pneumoniae|ATCC 13883,right,0.388907246527038
+Equusin-4,Pseudomonas aeruginosa|PAO1,right,0.27249102785097223
+Equusin-4,Pseudomonas aeruginosa|PA14,right,0.27249102785097223
+Equusin-4,Staphylococcus aureus|ATCC 12600,right,0.0020497788972000386
+Equusin-4,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.0020497788972000386
+Equusin-4,Enterococcus faecalis|ATCC 700802 - VRE,right,0.2792614503205715
+Equusin-4,Enterococcus faecium|ATCC 700221 - VRE,right,0.19973045805306855
+Equusin-4-1,Acinetobacter baumannii|ATCC 19606,exact,-0.003082535298894795
+Equusin-4-1,Escherichia coli|ATCC 11775,exact,0.06203898236817462
+Equusin-4-1,Escherichia coli|AIC221,exact,0.034271835733934886
+Equusin-4-1,Escherichia coli|AIC222 - CRE,exact,0.06203898236817462
+Equusin-4-1,Klebsiella pneumoniae|ATCC 13883,right,0.2790046967718287
+Equusin-4-1,Pseudomonas aeruginosa|PAO1,exact,0.13469625666828122
+Equusin-4-1,Pseudomonas aeruginosa|PA14,exact,0.091401357034814
+Equusin-4-1,Staphylococcus aureus|ATCC 12600,right,0.16252170395283638
+Equusin-4-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.16252170395283638
+Equusin-4-1,Enterococcus faecalis|ATCC 700802 - VRE,right,0.2565961687284233
+Equusin-4-1,Enterococcus faecium|ATCC 700221 - VRE,right,0.008099908523576005
+Equusin-4-2,Acinetobacter baumannii|ATCC 19606,exact,-0.0032729464255716323
+Equusin-4-2,Escherichia coli|ATCC 11775,exact,0.04657447641855583
+Equusin-4-2,Escherichia coli|AIC221,exact,0.04657447641855583
+Equusin-4-2,Escherichia coli|AIC222 - CRE,exact,0.08046524760108031
+Equusin-4-2,Klebsiella pneumoniae|ATCC 13883,right,0.32267708057927935
+Equusin-4-2,Pseudomonas aeruginosa|PAO1,exact,0.13097865711289858
+Equusin-4-2,Pseudomonas aeruginosa|PA14,exact,0.07526922827008997
+Equusin-4-2,Staphylococcus aureus|ATCC 12600,right,0.2530601768698344
+Equusin-4-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.2530601768698344
+Equusin-4-2,Enterococcus faecalis|ATCC 700802 - VRE,right,0.268599765634951
+Equusin-4-2,Enterococcus faecium|ATCC 700221 - VRE,right,0.13354312042172412
+Equusin-4-3,Acinetobacter baumannii|ATCC 19606,exact,-0.003082535298894795
+Equusin-4-3,Escherichia coli|ATCC 11775,exact,0.06203898236817462
+Equusin-4-3,Escherichia coli|AIC221,exact,0.009023911465436463
+Equusin-4-3,Escherichia coli|AIC222 - CRE,exact,0.034271835733934886
+Equusin-4-3,Klebsiella pneumoniae|ATCC 13883,right,0.2790046967718287
+Equusin-4-3,Pseudomonas aeruginosa|PAO1,exact,0.091401357034814
+Equusin-4-3,Pseudomonas aeruginosa|PA14,exact,0.091401357034814
+Equusin-4-3,Staphylococcus aureus|ATCC 12600,right,0.16252170395283638
+Equusin-4-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.16252170395283638
+Equusin-4-3,Enterococcus faecalis|ATCC 700802 - VRE,right,0.2565961687284233
+Equusin-4-3,Enterococcus faecium|ATCC 700221 - VRE,right,0.008099908523576005
+Equusin-4-4,Acinetobacter baumannii|ATCC 19606,exact,-0.003082535298894795
+Equusin-4-4,Escherichia coli|ATCC 11775,exact,0.06203898236817462
+Equusin-4-4,Escherichia coli|AIC221,exact,0.009023911465436463
+Equusin-4-4,Escherichia coli|AIC222 - CRE,exact,0.06203898236817462
+Equusin-4-4,Klebsiella pneumoniae|ATCC 13883,right,0.2790046967718287
+Equusin-4-4,Pseudomonas aeruginosa|PAO1,exact,0.091401357034814
+Equusin-4-4,Pseudomonas aeruginosa|PA14,exact,0.050625679767088094
+Equusin-4-4,Staphylococcus aureus|ATCC 12600,right,0.16252170395283638
+Equusin-4-4,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.16252170395283638
+Equusin-4-4,Enterococcus faecalis|ATCC 700802 - VRE,right,0.2565961687284233
+Equusin-4-4,Enterococcus faecium|ATCC 700221 - VRE,right,0.008099908523576005
+Equusin-4-5,Acinetobacter baumannii|ATCC 19606,exact,0.0032579985628102826
+Equusin-4-5,Escherichia coli|ATCC 11775,exact,0.13562245149522623
+Equusin-4-5,Escherichia coli|AIC221,exact,0.03915909681078089
+Equusin-4-5,Escherichia coli|AIC222 - CRE,exact,0.08613116297013246
+Equusin-4-5,Klebsiella pneumoniae|ATCC 13883,right,0.054234371551802774
+Equusin-4-5,Pseudomonas aeruginosa|PAO1,exact,0.046283648137710465
+Equusin-4-5,Pseudomonas aeruginosa|PA14,exact,0.028505660914324604
+Equusin-4-5,Staphylococcus aureus|ATCC 12600,right,0.3040277567256675
+Equusin-4-5,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.3040277567256675
+Equusin-4-5,Enterococcus faecalis|ATCC 700802 - VRE,right,0.1381653970315786
+Equusin-4-5,Enterococcus faecium|ATCC 700221 - VRE,right,0.26710897159322533
+Equusin-4-6,Acinetobacter baumannii|ATCC 19606,exact,0.002311792149923164
+Equusin-4-6,Escherichia coli|ATCC 11775,exact,-0.061163463108464544
+Equusin-4-6,Escherichia coli|AIC221,exact,-0.03821476604419649
+Equusin-4-6,Escherichia coli|AIC222 - CRE,exact,-0.061163463108464544
+Equusin-4-6,Klebsiella pneumoniae|ATCC 13883,exact,-0.11174314208589431
+Equusin-4-6,Pseudomonas aeruginosa|PAO1,exact,-0.19371966469241686
+Equusin-4-6,Pseudomonas aeruginosa|PA14,exact,-0.09476281278661847
+Equusin-4-6,Staphylococcus aureus|ATCC 12600,right,-0.05775061572971163
+Equusin-4-6,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.05775061572971163
+Equusin-4-6,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.0009511508398953872
+Equusin-4-6,Enterococcus faecium|ATCC 700221 - VRE,right,0.2658938324849629
+Equusin-4-7,Acinetobacter baumannii|ATCC 19606,exact,0.1123845712664826
+Equusin-4-7,Escherichia coli|ATCC 11775,right,0.23889727638590008
+Equusin-4-7,Escherichia coli|AIC221,exact,0.12765766110388688
+Equusin-4-7,Escherichia coli|AIC222 - CRE,exact,0.12765766110388688
+Equusin-4-7,Klebsiella pneumoniae|ATCC 13883,right,0.0601728124220946
+Equusin-4-7,Pseudomonas aeruginosa|PAO1,exact,0.029439615726619905
+Equusin-4-7,Pseudomonas aeruginosa|PA14,exact,0.029439615726619905
+Equusin-4-7,Staphylococcus aureus|ATCC 12600,right,0.13511567442909023
+Equusin-4-7,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.13511567442909023
+Equusin-4-7,Enterococcus faecalis|ATCC 700802 - VRE,right,0.1266656602658185
+Equusin-4-7,Enterococcus faecium|ATCC 700221 - VRE,right,0.4289831239479356
+Equusin-4-8,Acinetobacter baumannii|ATCC 19606,exact,0.0422587169378672
+Equusin-4-8,Escherichia coli|ATCC 11775,right,0.2946894728316245
+Equusin-4-8,Escherichia coli|AIC221,exact,0.09891595561616429
+Equusin-4-8,Escherichia coli|AIC222 - CRE,right,0.2946894728316245
+Equusin-4-8,Klebsiella pneumoniae|ATCC 13883,right,0.10269760852202969
+Equusin-4-8,Pseudomonas aeruginosa|PAO1,exact,0.10504073209722575
+Equusin-4-8,Pseudomonas aeruginosa|PA14,exact,0.10504073209722575
+Equusin-4-8,Staphylococcus aureus|ATCC 12600,right,0.17703756212823185
+Equusin-4-8,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.17703756212823185
+Equusin-4-8,Enterococcus faecalis|ATCC 700802 - VRE,right,0.1462786286710105
+Equusin-4-8,Enterococcus faecium|ATCC 700221 - VRE,right,0.32874422638393286
+Equusin-4-9,Acinetobacter baumannii|ATCC 19606,exact,-0.010008035681817518
+Equusin-4-9,Escherichia coli|ATCC 11775,exact,0.036907203252704246
+Equusin-4-9,Escherichia coli|AIC221,exact,-0.005768538109833354
+Equusin-4-9,Escherichia coli|AIC222 - CRE,exact,-0.005768538109833354
+Equusin-4-9,Klebsiella pneumoniae|ATCC 13883,exact,-0.022375099565913104
+Equusin-4-9,Pseudomonas aeruginosa|PAO1,exact,0.01826794371525775
+Equusin-4-9,Pseudomonas aeruginosa|PA14,exact,0.01826794371525775
+Equusin-4-9,Staphylococcus aureus|ATCC 12600,right,0.16135543569644684
+Equusin-4-9,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.16135543569644684
+Equusin-4-9,Enterococcus faecalis|ATCC 700802 - VRE,right,0.20322877130753936
+Equusin-4-9,Enterococcus faecium|ATCC 700221 - VRE,right,0.4152364102621888
+Equusin-4-10,Acinetobacter baumannii|ATCC 19606,exact,0.17748521246394278
+Equusin-4-10,Escherichia coli|ATCC 11775,exact,0.18106101164844768
+Equusin-4-10,Escherichia coli|AIC221,exact,0.11783697948069793
+Equusin-4-10,Escherichia coli|AIC222 - CRE,right,0.3130918847523021
+Equusin-4-10,Klebsiella pneumoniae|ATCC 13883,exact,0.12186974091897751
+Equusin-4-10,Pseudomonas aeruginosa|PAO1,exact,0.014188675623839853
+Equusin-4-10,Pseudomonas aeruginosa|PA14,exact,0.0003154364229951412
+Equusin-4-10,Staphylococcus aureus|ATCC 12600,right,0.43736495361760896
+Equusin-4-10,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.43736495361760896
+Equusin-4-10,Enterococcus faecalis|ATCC 700802 - VRE,right,0.5254873812697589
+Equusin-4-10,Enterococcus faecium|ATCC 700221 - VRE,right,0.35441316271740897
+Arctoterin-1,Acinetobacter baumannii|ATCC 19606,exact,0.07482249778679817
+Arctoterin-1,Escherichia coli|ATCC 11775,exact,-0.01959322245480921
+Arctoterin-1,Escherichia coli|AIC221,exact,-0.01959322245480921
+Arctoterin-1,Escherichia coli|AIC222 - CRE,exact,-0.01959322245480921
+Arctoterin-1,Klebsiella pneumoniae|ATCC 13883,right,-0.0668916690053083
+Arctoterin-1,Pseudomonas aeruginosa|PAO1,right,-0.07397975903751064
+Arctoterin-1,Pseudomonas aeruginosa|PA14,right,-0.07397975903751064
+Arctoterin-1,Staphylococcus aureus|ATCC 12600,right,-0.017468542586060343
+Arctoterin-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.017468542586060343
+Arctoterin-1,Enterococcus faecalis|ATCC 700802 - VRE,right,0.03322181958597681
+Arctoterin-1,Enterococcus faecium|ATCC 700221 - VRE,exact,0.015395526630113121
+Arctoterin-1-1,Acinetobacter baumannii|ATCC 19606,exact,-0.09858969616485158
+Arctoterin-1-1,Escherichia coli|ATCC 11775,exact,0.06990701826724699
+Arctoterin-1-1,Escherichia coli|AIC221,exact,0.030556961170029595
+Arctoterin-1-1,Escherichia coli|AIC222 - CRE,exact,0.06990701826724699
+Arctoterin-1-1,Klebsiella pneumoniae|ATCC 13883,exact,0.026186733277547614
+Arctoterin-1-1,Pseudomonas aeruginosa|PAO1,exact,0.001712973435089804
+Arctoterin-1-1,Pseudomonas aeruginosa|PA14,exact,-0.00652957522594555
+Arctoterin-1-1,Staphylococcus aureus|ATCC 12600,right,-0.060357171103464946
+Arctoterin-1-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.060357171103464946
+Arctoterin-1-1,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.332621237493963
+Arctoterin-1-1,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.11040468941743642
+Arctoterin-1-2,Acinetobacter baumannii|ATCC 19606,exact,-0.05712613081362772
+Arctoterin-1-2,Escherichia coli|ATCC 11775,exact,-0.020385004664442707
+Arctoterin-1-2,Escherichia coli|AIC221,exact,-0.020385004664442707
+Arctoterin-1-2,Escherichia coli|AIC222 - CRE,exact,-0.020385004664442707
+Arctoterin-1-2,Klebsiella pneumoniae|ATCC 13883,exact,0.044680844952200705
+Arctoterin-1-2,Pseudomonas aeruginosa|PAO1,right,-0.0769680129010113
+Arctoterin-1-2,Pseudomonas aeruginosa|PA14,right,-0.0769680129010113
+Arctoterin-1-2,Staphylococcus aureus|ATCC 12600,right,-0.039567360783988814
+Arctoterin-1-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.039567360783988814
+Arctoterin-1-2,Enterococcus faecalis|ATCC 700802 - VRE,exact,0.04449871952411044
+Arctoterin-1-2,Enterococcus faecium|ATCC 700221 - VRE,exact,0.02673398516844694
+Arctoterin-1-3,Acinetobacter baumannii|ATCC 19606,exact,-0.017472391002411936
+Arctoterin-1-3,Escherichia coli|ATCC 11775,exact,-0.022874573201544735
+Arctoterin-1-3,Escherichia coli|AIC221,exact,-0.022874573201544735
+Arctoterin-1-3,Escherichia coli|AIC222 - CRE,exact,-0.022874573201544735
+Arctoterin-1-3,Klebsiella pneumoniae|ATCC 13883,exact,-0.024378018122371614
+Arctoterin-1-3,Pseudomonas aeruginosa|PAO1,exact,-0.10583224540132097
+Arctoterin-1-3,Pseudomonas aeruginosa|PA14,exact,-0.10583224540132097
+Arctoterin-1-3,Staphylococcus aureus|ATCC 12600,right,-0.29000776565792563
+Arctoterin-1-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.29000776565792563
+Arctoterin-1-3,Enterococcus faecalis|ATCC 700802 - VRE,exact,-0.09967671379517773
+Arctoterin-1-3,Enterococcus faecium|ATCC 700221 - VRE,right,-0.09586176011156855
+Arctoterin-1-4,Acinetobacter baumannii|ATCC 19606,exact,-0.03646053270754601
+Arctoterin-1-4,Escherichia coli|ATCC 11775,exact,-0.03033702345595568
+Arctoterin-1-4,Escherichia coli|AIC221,exact,-0.00597175550518525
+Arctoterin-1-4,Escherichia coli|AIC222 - CRE,exact,-0.00597175550518525
+Arctoterin-1-4,Klebsiella pneumoniae|ATCC 13883,exact,-0.03565467882018325
+Arctoterin-1-4,Pseudomonas aeruginosa|PAO1,right,-0.1105036748794701
+Arctoterin-1-4,Pseudomonas aeruginosa|PA14,right,-0.1105036748794701
+Arctoterin-1-4,Staphylococcus aureus|ATCC 12600,right,0.0552085409856824
+Arctoterin-1-4,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.0552085409856824
+Arctoterin-1-4,Enterococcus faecalis|ATCC 700802 - VRE,exact,-0.006987927033271557
+Arctoterin-1-4,Enterococcus faecium|ATCC 700221 - VRE,exact,0.015972392816594905
+Arctoterin-1-5,Acinetobacter baumannii|ATCC 19606,exact,0.09656234170282207
+Arctoterin-1-5,Escherichia coli|ATCC 11775,exact,-0.11884161526061376
+Arctoterin-1-5,Escherichia coli|AIC221,exact,-0.021400109106379794
+Arctoterin-1-5,Escherichia coli|AIC222 - CRE,exact,-0.021400109106379794
+Arctoterin-1-5,Klebsiella pneumoniae|ATCC 13883,exact,-0.0011510364583133814
+Arctoterin-1-5,Pseudomonas aeruginosa|PAO1,right,-0.07168048167796925
+Arctoterin-1-5,Pseudomonas aeruginosa|PA14,right,-0.07168048167796925
+Arctoterin-1-5,Staphylococcus aureus|ATCC 12600,right,-0.2192332166111397
+Arctoterin-1-5,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.2192332166111397
+Arctoterin-1-5,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.1979017138152912
+Arctoterin-1-5,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.16847861380416607
+Arctoterin-1-6,Acinetobacter baumannii|ATCC 19606,right,0.24730682532804393
+Arctoterin-1-6,Escherichia coli|ATCC 11775,right,0.1872645304508549
+Arctoterin-1-6,Escherichia coli|AIC221,right,0.1872645304508549
+Arctoterin-1-6,Escherichia coli|AIC222 - CRE,right,0.1872645304508549
+Arctoterin-1-6,Klebsiella pneumoniae|ATCC 13883,right,0.09888719068506568
+Arctoterin-1-6,Pseudomonas aeruginosa|PAO1,right,0.06128645175192382
+Arctoterin-1-6,Pseudomonas aeruginosa|PA14,right,0.06128645175192382
+Arctoterin-1-6,Staphylococcus aureus|ATCC 12600,right,-0.10101069590004963
+Arctoterin-1-6,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.10101069590004963
+Arctoterin-1-6,Enterococcus faecalis|ATCC 700802 - VRE,exact,-0.025162954607423682
+Arctoterin-1-6,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.006505244443415492
+Arctoterin-1-7,Acinetobacter baumannii|ATCC 19606,exact,0.002954870710540014
+Arctoterin-1-7,Escherichia coli|ATCC 11775,right,-0.18391391050874972
+Arctoterin-1-7,Escherichia coli|AIC221,exact,-0.09989316684594796
+Arctoterin-1-7,Escherichia coli|AIC222 - CRE,exact,-0.00901757063623787
+Arctoterin-1-7,Klebsiella pneumoniae|ATCC 13883,exact,-0.014209641266376583
+Arctoterin-1-7,Pseudomonas aeruginosa|PAO1,right,-0.2516623889433607
+Arctoterin-1-7,Pseudomonas aeruginosa|PA14,right,-0.2516623889433607
+Arctoterin-1-7,Staphylococcus aureus|ATCC 12600,right,0.14538998074525322
+Arctoterin-1-7,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.14538998074525322
+Arctoterin-1-7,Enterococcus faecalis|ATCC 700802 - VRE,exact,-0.002019972075817833
+Arctoterin-1-7,Enterococcus faecium|ATCC 700221 - VRE,exact,0.01409571763063111
+Arctoterin-1-8,Acinetobacter baumannii|ATCC 19606,right,-0.060249760987829415
+Arctoterin-1-8,Escherichia coli|ATCC 11775,right,0.06799114967899622
+Arctoterin-1-8,Escherichia coli|AIC221,exact,0.03771380705291838
+Arctoterin-1-8,Escherichia coli|AIC222 - CRE,exact,-0.0008185700799183682
+Arctoterin-1-8,Klebsiella pneumoniae|ATCC 13883,exact,-0.12169591543679736
+Arctoterin-1-8,Pseudomonas aeruginosa|PAO1,right,-0.25799507323844684
+Arctoterin-1-8,Pseudomonas aeruginosa|PA14,right,-0.25799507323844684
+Arctoterin-1-8,Staphylococcus aureus|ATCC 12600,right,-0.03300317277440179
+Arctoterin-1-8,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.03300317277440179
+Arctoterin-1-8,Enterococcus faecalis|ATCC 700802 - VRE,exact,0.007238165005849506
+Arctoterin-1-8,Enterococcus faecium|ATCC 700221 - VRE,exact,0.040484475547976295
+Arctoterin-1-9,Acinetobacter baumannii|ATCC 19606,exact,0.09381579741579671
+Arctoterin-1-9,Escherichia coli|ATCC 11775,right,0.35684506224102863
+Arctoterin-1-9,Escherichia coli|AIC221,exact,0.20105581497724323
+Arctoterin-1-9,Escherichia coli|AIC222 - CRE,exact,0.08927809719452462
+Arctoterin-1-9,Klebsiella pneumoniae|ATCC 13883,exact,0.1099776915621371
+Arctoterin-1-9,Pseudomonas aeruginosa|PAO1,right,0.21341421912367986
+Arctoterin-1-9,Pseudomonas aeruginosa|PA14,right,0.21341421912367986
+Arctoterin-1-9,Staphylococcus aureus|ATCC 12600,exact,-0.128380711370919
+Arctoterin-1-9,Staphylococcus aureus|ATCC BAA-1556 - MRSA,exact,-0.128380711370919
+Arctoterin-1-9,Enterococcus faecalis|ATCC 700802 - VRE,right,0.08252507490092209
+Arctoterin-1-9,Enterococcus faecium|ATCC 700221 - VRE,exact,0.02869281334171525
+Arctoterin-1-10,Acinetobacter baumannii|ATCC 19606,right,0.07809595576438477
+Arctoterin-1-10,Escherichia coli|ATCC 11775,right,-0.024023565341174447
+Arctoterin-1-10,Escherichia coli|AIC221,exact,-0.018093566807798833
+Arctoterin-1-10,Escherichia coli|AIC222 - CRE,exact,-0.010744992458883385
+Arctoterin-1-10,Klebsiella pneumoniae|ATCC 13883,exact,-0.09012691301379405
+Arctoterin-1-10,Pseudomonas aeruginosa|PAO1,right,-0.10843929064062374
+Arctoterin-1-10,Pseudomonas aeruginosa|PA14,right,-0.10843929064062374
+Arctoterin-1-10,Staphylococcus aureus|ATCC 12600,right,-0.26809163358708243
+Arctoterin-1-10,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.26809163358708243
+Arctoterin-1-10,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.23151307363700724
+Arctoterin-1-10,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.004181903860378533
+Lophiosin-1,Acinetobacter baumannii|ATCC 19606,right,0.07758828688450592
+Lophiosin-1,Escherichia coli|ATCC 11775,right,0.2591890784705584
+Lophiosin-1,Escherichia coli|AIC221,exact,0.0845998090483242
+Lophiosin-1,Escherichia coli|AIC222 - CRE,exact,0.012095222138157169
+Lophiosin-1,Klebsiella pneumoniae|ATCC 13883,right,0.38629984158831854
+Lophiosin-1,Pseudomonas aeruginosa|PAO1,right,0.35162893761173253
+Lophiosin-1,Pseudomonas aeruginosa|PA14,right,0.35162893761173253
+Lophiosin-1,Staphylococcus aureus|ATCC 12600,right,0.23227203906027194
+Lophiosin-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.23227203906027194
+Lophiosin-1,Enterococcus faecalis|ATCC 700802 - VRE,exact,0.15188672185498797
+Lophiosin-1,Enterococcus faecium|ATCC 700221 - VRE,exact,0.18901834664873585
+Lophiosin-1-1,Acinetobacter baumannii|ATCC 19606,right,0.25320234247671847
+Lophiosin-1-1,Escherichia coli|ATCC 11775,right,0.07047638989964744
+Lophiosin-1-1,Escherichia coli|AIC221,exact,0.02187527613667939
+Lophiosin-1-1,Escherichia coli|AIC222 - CRE,exact,0.04215976282889944
+Lophiosin-1-1,Klebsiella pneumoniae|ATCC 13883,right,0.024024183609234973
+Lophiosin-1-1,Pseudomonas aeruginosa|PAO1,right,0.12019762378661603
+Lophiosin-1-1,Pseudomonas aeruginosa|PA14,right,0.12019762378661603
+Lophiosin-1-1,Staphylococcus aureus|ATCC 12600,right,-0.043533040248968646
+Lophiosin-1-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.043533040248968646
+Lophiosin-1-1,Enterococcus faecalis|ATCC 700802 - VRE,right,0.1682715537331534
+Lophiosin-1-1,Enterococcus faecium|ATCC 700221 - VRE,right,-0.18700892794883517
+Lophiosin-1-2,Acinetobacter baumannii|ATCC 19606,right,-0.26662140492222575
+Lophiosin-1-2,Escherichia coli|ATCC 11775,right,0.5086745997262128
+Lophiosin-1-2,Escherichia coli|AIC221,right,0.5086745997262128
+Lophiosin-1-2,Escherichia coli|AIC222 - CRE,right,0.5086745997262128
+Lophiosin-1-2,Klebsiella pneumoniae|ATCC 13883,right,0.4618836792855321
+Lophiosin-1-2,Pseudomonas aeruginosa|PAO1,right,0.4954942875292523
+Lophiosin-1-2,Pseudomonas aeruginosa|PA14,right,0.4954942875292523
+Lophiosin-1-2,Staphylococcus aureus|ATCC 12600,right,0.7103955246618792
+Lophiosin-1-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.7103955246618792
+Lophiosin-1-2,Enterococcus faecalis|ATCC 700802 - VRE,right,0.5652436983106206
+Lophiosin-1-2,Enterococcus faecium|ATCC 700221 - VRE,right,0.23564196613127875
+Lophiosin-1-3,Acinetobacter baumannii|ATCC 19606,exact,-0.44416430929329653
+Lophiosin-1-3,Escherichia coli|ATCC 11775,exact,-0.27853718709796427
+Lophiosin-1-3,Escherichia coli|AIC221,exact,-0.04300959983599828
+Lophiosin-1-3,Escherichia coli|AIC222 - CRE,exact,-0.27853718709796427
+Lophiosin-1-3,Klebsiella pneumoniae|ATCC 13883,exact,0.18231495838521594
+Lophiosin-1-3,Pseudomonas aeruginosa|PAO1,right,-0.3757780547201506
+Lophiosin-1-3,Pseudomonas aeruginosa|PA14,right,-0.3757780547201506
+Lophiosin-1-3,Staphylococcus aureus|ATCC 12600,right,-0.1203059202198431
+Lophiosin-1-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.1203059202198431
+Lophiosin-1-3,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.07861997540098864
+Lophiosin-1-3,Enterococcus faecium|ATCC 700221 - VRE,right,-0.260214266454883
+Lophiosin-1-4,Acinetobacter baumannii|ATCC 19606,right,0.06953519386948503
+Lophiosin-1-4,Escherichia coli|ATCC 11775,right,0.174299581707821
+Lophiosin-1-4,Escherichia coli|AIC221,right,0.174299581707821
+Lophiosin-1-4,Escherichia coli|AIC222 - CRE,right,0.174299581707821
+Lophiosin-1-4,Klebsiella pneumoniae|ATCC 13883,right,0.3598071473998701
+Lophiosin-1-4,Pseudomonas aeruginosa|PAO1,right,0.26861772305959297
+Lophiosin-1-4,Pseudomonas aeruginosa|PA14,right,0.26861772305959297
+Lophiosin-1-4,Staphylococcus aureus|ATCC 12600,right,0.11660576366318742
+Lophiosin-1-4,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.11660576366318742
+Lophiosin-1-4,Enterococcus faecalis|ATCC 700802 - VRE,right,0.26515690981131157
+Lophiosin-1-4,Enterococcus faecium|ATCC 700221 - VRE,right,0.2433159717794542
+Lophiosin-1-5,Acinetobacter baumannii|ATCC 19606,right,0.07486917478815691
+Lophiosin-1-5,Escherichia coli|ATCC 11775,right,0.39603607971936317
+Lophiosin-1-5,Escherichia coli|AIC221,right,0.39603607971936317
+Lophiosin-1-5,Escherichia coli|AIC222 - CRE,right,0.39603607971936317
+Lophiosin-1-5,Klebsiella pneumoniae|ATCC 13883,right,0.33663317125198544
+Lophiosin-1-5,Pseudomonas aeruginosa|PAO1,right,0.4274484308547313
+Lophiosin-1-5,Pseudomonas aeruginosa|PA14,right,0.4274484308547313
+Lophiosin-1-5,Staphylococcus aureus|ATCC 12600,right,0.24741531205618972
+Lophiosin-1-5,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.24741531205618972
+Lophiosin-1-5,Enterococcus faecalis|ATCC 700802 - VRE,right,0.3959186958031309
+Lophiosin-1-5,Enterococcus faecium|ATCC 700221 - VRE,right,0.12222610389561472
+Lophiosin-1-6,Acinetobacter baumannii|ATCC 19606,right,-0.10407362517673002
+Lophiosin-1-6,Escherichia coli|ATCC 11775,right,0.30314794760076635
+Lophiosin-1-6,Escherichia coli|AIC221,right,0.30314794760076635
+Lophiosin-1-6,Escherichia coli|AIC222 - CRE,right,0.30314794760076635
+Lophiosin-1-6,Klebsiella pneumoniae|ATCC 13883,right,0.33915922878705507
+Lophiosin-1-6,Pseudomonas aeruginosa|PAO1,right,0.30692556802674953
+Lophiosin-1-6,Pseudomonas aeruginosa|PA14,right,0.30692556802674953
+Lophiosin-1-6,Staphylococcus aureus|ATCC 12600,right,0.2595272141534568
+Lophiosin-1-6,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.2595272141534568
+Lophiosin-1-6,Enterococcus faecalis|ATCC 700802 - VRE,right,0.32873755962871254
+Lophiosin-1-6,Enterococcus faecium|ATCC 700221 - VRE,right,0.4285121571332229
+Lophiosin-1-7,Acinetobacter baumannii|ATCC 19606,right,0.16517714817618812
+Lophiosin-1-7,Escherichia coli|ATCC 11775,right,0.3824499285633811
+Lophiosin-1-7,Escherichia coli|AIC221,right,0.3824499285633811
+Lophiosin-1-7,Escherichia coli|AIC222 - CRE,right,0.3824499285633811
+Lophiosin-1-7,Klebsiella pneumoniae|ATCC 13883,right,0.2703574517292402
+Lophiosin-1-7,Pseudomonas aeruginosa|PAO1,right,0.20495510313275123
+Lophiosin-1-7,Pseudomonas aeruginosa|PA14,right,0.20495510313275123
+Lophiosin-1-7,Staphylococcus aureus|ATCC 12600,right,0.4047479759819719
+Lophiosin-1-7,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.4047479759819719
+Lophiosin-1-7,Enterococcus faecalis|ATCC 700802 - VRE,right,0.31795129895029883
+Lophiosin-1-7,Enterococcus faecium|ATCC 700221 - VRE,right,0.5484991802872452
+Lophiosin-1-8,Acinetobacter baumannii|ATCC 19606,right,-0.031587516008987127
+Lophiosin-1-8,Escherichia coli|ATCC 11775,right,-0.33026001671235683
+Lophiosin-1-8,Escherichia coli|AIC221,right,-0.33026001671235683
+Lophiosin-1-8,Escherichia coli|AIC222 - CRE,right,-0.33026001671235683
+Lophiosin-1-8,Klebsiella pneumoniae|ATCC 13883,right,-0.1712820462895397
+Lophiosin-1-8,Pseudomonas aeruginosa|PAO1,right,-0.22453524036444117
+Lophiosin-1-8,Pseudomonas aeruginosa|PA14,right,-0.22453524036444117
+Lophiosin-1-8,Staphylococcus aureus|ATCC 12600,right,-0.450405905853684
+Lophiosin-1-8,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.450405905853684
+Lophiosin-1-8,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.37817510091664897
+Lophiosin-1-8,Enterococcus faecium|ATCC 700221 - VRE,right,-0.37963613105606386
+Lophiosin-1-9,Acinetobacter baumannii|ATCC 19606,right,0.012707595605739641
+Lophiosin-1-9,Escherichia coli|ATCC 11775,right,-0.019595578837886984
+Lophiosin-1-9,Escherichia coli|AIC221,right,-0.019595578837886984
+Lophiosin-1-9,Escherichia coli|AIC222 - CRE,right,-0.019595578837886984
+Lophiosin-1-9,Klebsiella pneumoniae|ATCC 13883,right,-0.09466631451673946
+Lophiosin-1-9,Pseudomonas aeruginosa|PAO1,right,0.0941742972561539
+Lophiosin-1-9,Pseudomonas aeruginosa|PA14,right,0.0941742972561539
+Lophiosin-1-9,Staphylococcus aureus|ATCC 12600,right,0.002927921470247119
+Lophiosin-1-9,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.002927921470247119
+Lophiosin-1-9,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.1896810006764864
+Lophiosin-1-9,Enterococcus faecium|ATCC 700221 - VRE,right,-0.36674453343937996
+Lophiosin-1-10,Acinetobacter baumannii|ATCC 19606,right,-0.07090286835664816
+Lophiosin-1-10,Escherichia coli|ATCC 11775,right,-0.311543491020835
+Lophiosin-1-10,Escherichia coli|AIC221,right,-0.311543491020835
+Lophiosin-1-10,Escherichia coli|AIC222 - CRE,right,-0.311543491020835
+Lophiosin-1-10,Klebsiella pneumoniae|ATCC 13883,right,-0.11339633380336855
+Lophiosin-1-10,Pseudomonas aeruginosa|PAO1,right,-0.20252702136137235
+Lophiosin-1-10,Pseudomonas aeruginosa|PA14,right,-0.20252702136137235
+Lophiosin-1-10,Staphylococcus aureus|ATCC 12600,right,-0.42936630083362193
+Lophiosin-1-10,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.42936630083362193
+Lophiosin-1-10,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.3007598394577642
+Lophiosin-1-10,Enterococcus faecium|ATCC 700221 - VRE,right,-0.3420481085184308
+Mylodonin-3,Acinetobacter baumannii|ATCC 19606,exact,0.08584433233115218
+Mylodonin-3,Escherichia coli|ATCC 11775,right,-0.26315460133048907
+Mylodonin-3,Escherichia coli|AIC221,exact,-0.21832527185521222
+Mylodonin-3,Escherichia coli|AIC222 - CRE,exact,-0.21832527185521222
+Mylodonin-3,Klebsiella pneumoniae|ATCC 13883,right,-0.17176389413695192
+Mylodonin-3,Pseudomonas aeruginosa|PAO1,right,-0.08101201313195716
+Mylodonin-3,Pseudomonas aeruginosa|PA14,right,-0.08101201313195716
+Mylodonin-3,Staphylococcus aureus|ATCC 12600,right,0.026705522605150023
+Mylodonin-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.026705522605150023
+Mylodonin-3,Enterococcus faecalis|ATCC 700802 - VRE,right,0.030303368415861787
+Mylodonin-3,Enterococcus faecium|ATCC 700221 - VRE,right,0.028583978453626813
+Mylodonin-3-1,Acinetobacter baumannii|ATCC 19606,exact,0.04394806582172528
+Mylodonin-3-1,Escherichia coli|ATCC 11775,exact,-2.1542364022408833e-05
+Mylodonin-3-1,Escherichia coli|AIC221,exact,-0.007332139436685647
+Mylodonin-3-1,Escherichia coli|AIC222 - CRE,exact,-2.1542364022408833e-05
+Mylodonin-3-1,Klebsiella pneumoniae|ATCC 13883,right,0.3568040376345074
+Mylodonin-3-1,Pseudomonas aeruginosa|PAO1,exact,0.026164530688082444
+Mylodonin-3-1,Pseudomonas aeruginosa|PA14,exact,0.00419724251938125
+Mylodonin-3-1,Staphylococcus aureus|ATCC 12600,right,-0.019727606338129533
+Mylodonin-3-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.019727606338129533
+Mylodonin-3-1,Enterococcus faecalis|ATCC 700802 - VRE,right,0.12668797636101914
+Mylodonin-3-1,Enterococcus faecium|ATCC 700221 - VRE,right,-0.03940379884917533
+Mylodonin-3-2,Acinetobacter baumannii|ATCC 19606,exact,0.09580636367407758
+Mylodonin-3-2,Escherichia coli|ATCC 11775,exact,0.15860514741725495
+Mylodonin-3-2,Escherichia coli|AIC221,exact,0.023874979049359313
+Mylodonin-3-2,Escherichia coli|AIC222 - CRE,exact,0.11117586892888154
+Mylodonin-3-2,Klebsiella pneumoniae|ATCC 13883,right,0.28905458568574893
+Mylodonin-3-2,Pseudomonas aeruginosa|PAO1,exact,0.18902128687625064
+Mylodonin-3-2,Pseudomonas aeruginosa|PA14,exact,0.12472706621864793
+Mylodonin-3-2,Staphylococcus aureus|ATCC 12600,right,0.21787698434363856
+Mylodonin-3-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.21787698434363856
+Mylodonin-3-2,Enterococcus faecalis|ATCC 700802 - VRE,right,0.4000163689237395
+Mylodonin-3-2,Enterococcus faecium|ATCC 700221 - VRE,exact,0.07814252882525574
+Mylodonin-3-3,Acinetobacter baumannii|ATCC 19606,exact,0.5325548405787139
+Mylodonin-3-3,Escherichia coli|ATCC 11775,right,0.02424749371015933
+Mylodonin-3-3,Escherichia coli|AIC221,right,0.02424749371015933
+Mylodonin-3-3,Escherichia coli|AIC222 - CRE,right,0.02424749371015933
+Mylodonin-3-3,Klebsiella pneumoniae|ATCC 13883,right,0.36130330305536607
+Mylodonin-3-3,Pseudomonas aeruginosa|PAO1,right,0.114773169556186
+Mylodonin-3-3,Pseudomonas aeruginosa|PA14,right,0.114773169556186
+Mylodonin-3-3,Staphylococcus aureus|ATCC 12600,right,0.011637487322686546
+Mylodonin-3-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.011637487322686546
+Mylodonin-3-3,Enterococcus faecalis|ATCC 700802 - VRE,right,0.15735258512279593
+Mylodonin-3-3,Enterococcus faecium|ATCC 700221 - VRE,right,0.021900407589328097
+Mylodonin-3-4,Acinetobacter baumannii|ATCC 19606,exact,0.13659778369584297
+Mylodonin-3-4,Escherichia coli|ATCC 11775,right,-0.1812883813853401
+Mylodonin-3-4,Escherichia coli|AIC221,exact,-0.12095811355382224
+Mylodonin-3-4,Escherichia coli|AIC222 - CRE,exact,-0.12095811355382224
+Mylodonin-3-4,Klebsiella pneumoniae|ATCC 13883,right,0.15247862228004871
+Mylodonin-3-4,Pseudomonas aeruginosa|PAO1,right,-0.0471306772686404
+Mylodonin-3-4,Pseudomonas aeruginosa|PA14,right,-0.0471306772686404
+Mylodonin-3-4,Staphylococcus aureus|ATCC 12600,right,-0.1920906158737381
+Mylodonin-3-4,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.1920906158737381
+Mylodonin-3-4,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.07813052471646742
+Mylodonin-3-4,Enterococcus faecium|ATCC 700221 - VRE,right,-0.19508006178655313
+Mylodonin-3-5,Acinetobacter baumannii|ATCC 19606,exact,0.06319659563393776
+Mylodonin-3-5,Escherichia coli|ATCC 11775,right,-0.09423233077346893
+Mylodonin-3-5,Escherichia coli|AIC221,exact,-0.06666514667069112
+Mylodonin-3-5,Escherichia coli|AIC222 - CRE,exact,-0.08227988122680685
+Mylodonin-3-5,Klebsiella pneumoniae|ATCC 13883,right,0.2224584053617651
+Mylodonin-3-5,Pseudomonas aeruginosa|PAO1,right,0.17109083614234333
+Mylodonin-3-5,Pseudomonas aeruginosa|PA14,right,0.17109083614234333
+Mylodonin-3-5,Staphylococcus aureus|ATCC 12600,right,0.1495878781800779
+Mylodonin-3-5,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.1495878781800779
+Mylodonin-3-5,Enterococcus faecalis|ATCC 700802 - VRE,right,0.27897947496510467
+Mylodonin-3-5,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.04822106821332284
+Mylodonin-3-6,Acinetobacter baumannii|ATCC 19606,exact,-0.053021668853125314
+Mylodonin-3-6,Escherichia coli|ATCC 11775,right,-0.4673819564802071
+Mylodonin-3-6,Escherichia coli|AIC221,exact,-0.24265849828878716
+Mylodonin-3-6,Escherichia coli|AIC222 - CRE,exact,-0.4015553121827553
+Mylodonin-3-6,Klebsiella pneumoniae|ATCC 13883,right,0.3437605221951756
+Mylodonin-3-6,Pseudomonas aeruginosa|PAO1,right,0.06554029781413773
+Mylodonin-3-6,Pseudomonas aeruginosa|PA14,right,0.06554029781413773
+Mylodonin-3-6,Staphylococcus aureus|ATCC 12600,right,0.26179989385952585
+Mylodonin-3-6,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.26179989385952585
+Mylodonin-3-6,Enterococcus faecalis|ATCC 700802 - VRE,right,0.32792050973385267
+Mylodonin-3-6,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.09329375889695646
+Mylodonin-3-7,Acinetobacter baumannii|ATCC 19606,exact,-0.24337066299321908
+Mylodonin-3-7,Escherichia coli|ATCC 11775,right,-0.6699640519995378
+Mylodonin-3-7,Escherichia coli|AIC221,right,-0.6699640519995378
+Mylodonin-3-7,Escherichia coli|AIC222 - CRE,right,-0.6699640519995378
+Mylodonin-3-7,Klebsiella pneumoniae|ATCC 13883,right,0.1013750479251998
+Mylodonin-3-7,Pseudomonas aeruginosa|PAO1,right,-0.23282474713251133
+Mylodonin-3-7,Pseudomonas aeruginosa|PA14,right,-0.23282474713251133
+Mylodonin-3-7,Staphylococcus aureus|ATCC 12600,right,0.09715502029432654
+Mylodonin-3-7,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.09715502029432654
+Mylodonin-3-7,Enterococcus faecalis|ATCC 700802 - VRE,right,0.2570302745254951
+Mylodonin-3-7,Enterococcus faecium|ATCC 700221 - VRE,right,-0.335551079377832
+Mylodonin-3-8,Acinetobacter baumannii|ATCC 19606,exact,-0.024176290444345216
+Mylodonin-3-8,Escherichia coli|ATCC 11775,right,-0.23133056441357613
+Mylodonin-3-8,Escherichia coli|AIC221,exact,-0.0824545222636126
+Mylodonin-3-8,Escherichia coli|AIC222 - CRE,exact,-0.1641801712184212
+Mylodonin-3-8,Klebsiella pneumoniae|ATCC 13883,exact,0.21328990604026687
+Mylodonin-3-8,Pseudomonas aeruginosa|PAO1,right,0.04630352895969203
+Mylodonin-3-8,Pseudomonas aeruginosa|PA14,right,0.04630352895969203
+Mylodonin-3-8,Staphylococcus aureus|ATCC 12600,right,0.19532513532725693
+Mylodonin-3-8,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.19532513532725693
+Mylodonin-3-8,Enterococcus faecalis|ATCC 700802 - VRE,right,0.3944590676268507
+Mylodonin-3-8,Enterococcus faecium|ATCC 700221 - VRE,right,-0.07329748645548051
+Mylodonin-3-9,Acinetobacter baumannii|ATCC 19606,exact,-0.006086527276757847
+Mylodonin-3-9,Escherichia coli|ATCC 11775,exact,-0.000415888982797874
+Mylodonin-3-9,Escherichia coli|AIC221,exact,-0.008983257789745291
+Mylodonin-3-9,Escherichia coli|AIC222 - CRE,exact,-0.000415888982797874
+Mylodonin-3-9,Klebsiella pneumoniae|ATCC 13883,exact,0.007025393212399145
+Mylodonin-3-9,Pseudomonas aeruginosa|PAO1,exact,0.02024700656017986
+Mylodonin-3-9,Pseudomonas aeruginosa|PA14,exact,0.02024700656017986
+Mylodonin-3-9,Staphylococcus aureus|ATCC 12600,right,0.13581665698870315
+Mylodonin-3-9,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.13581665698870315
+Mylodonin-3-9,Enterococcus faecalis|ATCC 700802 - VRE,right,0.06633593698584006
+Mylodonin-3-9,Enterococcus faecium|ATCC 700221 - VRE,right,0.1620275277552068
+Mylodonin-3-10,Acinetobacter baumannii|ATCC 19606,exact,-0.006377071287494207
+Mylodonin-3-10,Escherichia coli|ATCC 11775,right,-0.5317943549207338
+Mylodonin-3-10,Escherichia coli|AIC221,exact,-0.1761702294653662
+Mylodonin-3-10,Escherichia coli|AIC222 - CRE,exact,-0.27157109055170014
+Mylodonin-3-10,Klebsiella pneumoniae|ATCC 13883,exact,0.08075289951777886
+Mylodonin-3-10,Pseudomonas aeruginosa|PAO1,exact,-0.066162637758171
+Mylodonin-3-10,Pseudomonas aeruginosa|PA14,exact,-0.057010611400046596
+Mylodonin-3-10,Staphylococcus aureus|ATCC 12600,right,-0.0799364647126124
+Mylodonin-3-10,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.0799364647126124
+Mylodonin-3-10,Enterococcus faecalis|ATCC 700802 - VRE,right,0.07514332631265175
+Mylodonin-3-10,Enterococcus faecium|ATCC 700221 - VRE,right,-0.40154872823299215
+Mylodonin-2,Acinetobacter baumannii|ATCC 19606,exact,-0.4659361633323069
+Mylodonin-2,Escherichia coli|ATCC 11775,right,-0.3021558435808174
+Mylodonin-2,Escherichia coli|AIC221,exact,-0.138554466789373
+Mylodonin-2,Escherichia coli|AIC222 - CRE,exact,-0.21541575025993254
+Mylodonin-2,Klebsiella pneumoniae|ATCC 13883,right,-0.03219132767519173
+Mylodonin-2,Pseudomonas aeruginosa|PAO1,right,-0.19220759908970098
+Mylodonin-2,Pseudomonas aeruginosa|PA14,right,-0.19220759908970098
+Mylodonin-2,Staphylococcus aureus|ATCC 12600,right,-0.27885081817509216
+Mylodonin-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.27885081817509216
+Mylodonin-2,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.43308112396838827
+Mylodonin-2,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.4423097030134895
+Mylodonin-2-1,Acinetobacter baumannii|ATCC 19606,exact,-0.3314453529121475
+Mylodonin-2-1,Escherichia coli|ATCC 11775,right,0.2344415423000199
+Mylodonin-2-1,Escherichia coli|AIC221,exact,0.16893484324834906
+Mylodonin-2-1,Escherichia coli|AIC222 - CRE,exact,0.16893484324834906
+Mylodonin-2-1,Klebsiella pneumoniae|ATCC 13883,right,-0.09546056497130806
+Mylodonin-2-1,Pseudomonas aeruginosa|PAO1,right,0.1753719439037491
+Mylodonin-2-1,Pseudomonas aeruginosa|PA14,right,0.1753719439037491
+Mylodonin-2-1,Staphylococcus aureus|ATCC 12600,right,0.14859883485637004
+Mylodonin-2-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.14859883485637004
+Mylodonin-2-1,Enterococcus faecalis|ATCC 700802 - VRE,right,0.16824282722109718
+Mylodonin-2-1,Enterococcus faecium|ATCC 700221 - VRE,right,0.11066738493183692
+Mylodonin-2-2,Acinetobacter baumannii|ATCC 19606,exact,-0.39060015922322844
+Mylodonin-2-2,Escherichia coli|ATCC 11775,exact,-0.12426642147472444
+Mylodonin-2-2,Escherichia coli|AIC221,exact,-0.031085681161424628
+Mylodonin-2-2,Escherichia coli|AIC222 - CRE,exact,-0.07893566250094564
+Mylodonin-2-2,Klebsiella pneumoniae|ATCC 13883,exact,-0.02017666415999697
+Mylodonin-2-2,Pseudomonas aeruginosa|PAO1,right,0.1476467318643233
+Mylodonin-2-2,Pseudomonas aeruginosa|PA14,exact,0.10140714319480448
+Mylodonin-2-2,Staphylococcus aureus|ATCC 12600,right,0.05118191068937339
+Mylodonin-2-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.05118191068937339
+Mylodonin-2-2,Enterococcus faecalis|ATCC 700802 - VRE,right,0.16812936943466772
+Mylodonin-2-2,Enterococcus faecium|ATCC 700221 - VRE,right,0.2080159537849977
+Mylodonin-2-3,Acinetobacter baumannii|ATCC 19606,exact,-0.09914039990305845
+Mylodonin-2-3,Escherichia coli|ATCC 11775,exact,0.0009026506352993735
+Mylodonin-2-3,Escherichia coli|AIC221,exact,0.0009026506352993735
+Mylodonin-2-3,Escherichia coli|AIC222 - CRE,exact,0.0009026506352993735
+Mylodonin-2-3,Klebsiella pneumoniae|ATCC 13883,exact,-0.05284870650698403
+Mylodonin-2-3,Pseudomonas aeruginosa|PAO1,exact,0.058346333760267655
+Mylodonin-2-3,Pseudomonas aeruginosa|PA14,exact,-0.012887506590355091
+Mylodonin-2-3,Staphylococcus aureus|ATCC 12600,right,0.22430906296104913
+Mylodonin-2-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.22430906296104913
+Mylodonin-2-3,Enterococcus faecalis|ATCC 700802 - VRE,right,0.17388329372093203
+Mylodonin-2-3,Enterococcus faecium|ATCC 700221 - VRE,right,0.03570565425739902
+Mylodonin-2-4,Acinetobacter baumannii|ATCC 19606,exact,-0.11816486829637984
+Mylodonin-2-4,Escherichia coli|ATCC 11775,right,-0.05493259807848849
+Mylodonin-2-4,Escherichia coli|AIC221,exact,-0.037141934797177534
+Mylodonin-2-4,Escherichia coli|AIC222 - CRE,exact,-0.04753700682390338
+Mylodonin-2-4,Klebsiella pneumoniae|ATCC 13883,right,0.05978581190301169
+Mylodonin-2-4,Pseudomonas aeruginosa|PAO1,right,-0.010878261381356058
+Mylodonin-2-4,Pseudomonas aeruginosa|PA14,right,-0.010878261381356058
+Mylodonin-2-4,Staphylococcus aureus|ATCC 12600,right,-0.1759213063486582
+Mylodonin-2-4,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.1759213063486582
+Mylodonin-2-4,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.12202178534649732
+Mylodonin-2-4,Enterococcus faecium|ATCC 700221 - VRE,right,-0.051473403070204427
+Mylodonin-2-5,Acinetobacter baumannii|ATCC 19606,exact,-0.10833099380892319
+Mylodonin-2-5,Escherichia coli|ATCC 11775,right,0.07386182978162781
+Mylodonin-2-5,Escherichia coli|AIC221,exact,0.011038102410886541
+Mylodonin-2-5,Escherichia coli|AIC222 - CRE,exact,0.011038102410886541
+Mylodonin-2-5,Klebsiella pneumoniae|ATCC 13883,right,-0.06806349371513498
+Mylodonin-2-5,Pseudomonas aeruginosa|PAO1,right,0.03216991171382011
+Mylodonin-2-5,Pseudomonas aeruginosa|PA14,exact,0.015937852818757037
+Mylodonin-2-5,Staphylococcus aureus|ATCC 12600,right,-0.16789927201375532
+Mylodonin-2-5,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.16789927201375532
+Mylodonin-2-5,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.12972024698925555
+Mylodonin-2-5,Enterococcus faecium|ATCC 700221 - VRE,right,-0.1705740789188166
+Mylodonin-2-6,Acinetobacter baumannii|ATCC 19606,exact,0.018991177798068026
+Mylodonin-2-6,Escherichia coli|ATCC 11775,right,-0.5799676814579726
+Mylodonin-2-6,Escherichia coli|AIC221,exact,-0.17417173777212103
+Mylodonin-2-6,Escherichia coli|AIC222 - CRE,exact,-0.440433523363164
+Mylodonin-2-6,Klebsiella pneumoniae|ATCC 13883,exact,-0.12937063147086691
+Mylodonin-2-6,Pseudomonas aeruginosa|PAO1,right,-0.21854666674864465
+Mylodonin-2-6,Pseudomonas aeruginosa|PA14,right,-0.21854666674864465
+Mylodonin-2-6,Staphylococcus aureus|ATCC 12600,right,-0.1192438422953832
+Mylodonin-2-6,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.1192438422953832
+Mylodonin-2-6,Enterococcus faecalis|ATCC 700802 - VRE,right,0.0008104471592496054
+Mylodonin-2-6,Enterococcus faecium|ATCC 700221 - VRE,right,-0.17205476559716137
+Mylodonin-2-7,Acinetobacter baumannii|ATCC 19606,exact,0.09566649660957083
+Mylodonin-2-7,Escherichia coli|ATCC 11775,exact,-0.4473920818692747
+Mylodonin-2-7,Escherichia coli|AIC221,exact,-0.027986966018693993
+Mylodonin-2-7,Escherichia coli|AIC222 - CRE,exact,-0.31010959895148904
+Mylodonin-2-7,Klebsiella pneumoniae|ATCC 13883,exact,-0.06022741416814448
+Mylodonin-2-7,Pseudomonas aeruginosa|PAO1,right,-0.24611442222316615
+Mylodonin-2-7,Pseudomonas aeruginosa|PA14,exact,-0.1827614258307988
+Mylodonin-2-7,Staphylococcus aureus|ATCC 12600,exact,-0.05513645424298508
+Mylodonin-2-7,Staphylococcus aureus|ATCC BAA-1556 - MRSA,exact,-0.05513645424298508
+Mylodonin-2-7,Enterococcus faecalis|ATCC 700802 - VRE,right,0.04033767602995075
+Mylodonin-2-7,Enterococcus faecium|ATCC 700221 - VRE,right,-0.12272066205880705
+Mylodonin-2-8,Acinetobacter baumannii|ATCC 19606,exact,-0.058437853229720504
+Mylodonin-2-8,Escherichia coli|ATCC 11775,right,-0.5469822672010434
+Mylodonin-2-8,Escherichia coli|AIC221,exact,-0.09327569857413565
+Mylodonin-2-8,Escherichia coli|AIC222 - CRE,exact,-0.2104280724609633
+Mylodonin-2-8,Klebsiella pneumoniae|ATCC 13883,exact,-0.10550695739394289
+Mylodonin-2-8,Pseudomonas aeruginosa|PAO1,right,-0.16712547786810417
+Mylodonin-2-8,Pseudomonas aeruginosa|PA14,right,-0.16712547786810417
+Mylodonin-2-8,Staphylococcus aureus|ATCC 12600,right,-0.26542307644019125
+Mylodonin-2-8,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.26542307644019125
+Mylodonin-2-8,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.2528850146104604
+Mylodonin-2-8,Enterococcus faecium|ATCC 700221 - VRE,right,-0.35728328609785187
+Mylodonin-2-9,Acinetobacter baumannii|ATCC 19606,exact,-0.23233118296162836
+Mylodonin-2-9,Escherichia coli|ATCC 11775,right,-0.45398293163071335
+Mylodonin-2-9,Escherichia coli|AIC221,exact,-0.36619471732448217
+Mylodonin-2-9,Escherichia coli|AIC222 - CRE,right,-0.45398293163071335
+Mylodonin-2-9,Klebsiella pneumoniae|ATCC 13883,exact,-0.08248453219036733
+Mylodonin-2-9,Pseudomonas aeruginosa|PAO1,right,-0.20593348200868533
+Mylodonin-2-9,Pseudomonas aeruginosa|PA14,right,-0.20593348200868533
+Mylodonin-2-9,Staphylococcus aureus|ATCC 12600,right,-0.07370229533878225
+Mylodonin-2-9,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.07370229533878225
+Mylodonin-2-9,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.0869350506584623
+Mylodonin-2-9,Enterococcus faecium|ATCC 700221 - VRE,right,-0.30814539950642095
+Mylodonin-2-10,Acinetobacter baumannii|ATCC 19606,exact,-0.026566799249930773
+Mylodonin-2-10,Escherichia coli|ATCC 11775,right,-0.48659631111221024
+Mylodonin-2-10,Escherichia coli|AIC221,exact,-0.09926427487362832
+Mylodonin-2-10,Escherichia coli|AIC222 - CRE,exact,0.11058176542751297
+Mylodonin-2-10,Klebsiella pneumoniae|ATCC 13883,exact,-0.06490656884608281
+Mylodonin-2-10,Pseudomonas aeruginosa|PAO1,right,-0.22618731175263873
+Mylodonin-2-10,Pseudomonas aeruginosa|PA14,right,-0.22618731175263873
+Mylodonin-2-10,Staphylococcus aureus|ATCC 12600,right,-0.31538697805979954
+Mylodonin-2-10,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.31538697805979954
+Mylodonin-2-10,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.391872155684156
+Mylodonin-2-10,Enterococcus faecium|ATCC 700221 - VRE,right,-0.4535888804590824
+Mammuthusin-3,Acinetobacter baumannii|ATCC 19606,exact,0.04086452157963594
+Mammuthusin-3,Escherichia coli|ATCC 11775,exact,-0.08978305184296254
+Mammuthusin-3,Escherichia coli|AIC221,exact,-0.03280480540101527
+Mammuthusin-3,Escherichia coli|AIC222 - CRE,exact,-0.03280480540101527
+Mammuthusin-3,Klebsiella pneumoniae|ATCC 13883,right,-0.08950517502205302
+Mammuthusin-3,Pseudomonas aeruginosa|PAO1,right,-0.20272228428905925
+Mammuthusin-3,Pseudomonas aeruginosa|PA14,exact,-0.1366347566745798
+Mammuthusin-3,Staphylococcus aureus|ATCC 12600,right,-0.07036305272841337
+Mammuthusin-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.07036305272841337
+Mammuthusin-3,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.19966183012864636
+Mammuthusin-3,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.06858020991310276
+Mammuthusin-3-1,Acinetobacter baumannii|ATCC 19606,exact,-0.016540749809101918
+Mammuthusin-3-1,Escherichia coli|ATCC 11775,exact,0.005283725858495014
+Mammuthusin-3-1,Escherichia coli|AIC221,exact,-0.002384305336083692
+Mammuthusin-3-1,Escherichia coli|AIC222 - CRE,exact,0.005283725858495014
+Mammuthusin-3-1,Klebsiella pneumoniae|ATCC 13883,exact,-0.02063166134017047
+Mammuthusin-3-1,Pseudomonas aeruginosa|PAO1,right,0.08943746744074899
+Mammuthusin-3-1,Pseudomonas aeruginosa|PA14,right,0.08943746744074899
+Mammuthusin-3-1,Staphylococcus aureus|ATCC 12600,right,0.28258727599887257
+Mammuthusin-3-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.28258727599887257
+Mammuthusin-3-1,Enterococcus faecalis|ATCC 700802 - VRE,right,0.11979174145913318
+Mammuthusin-3-1,Enterococcus faecium|ATCC 700221 - VRE,exact,0.06262660569796408
+Mammuthusin-3-2,Acinetobacter baumannii|ATCC 19606,exact,0.10383426780364591
+Mammuthusin-3-2,Escherichia coli|ATCC 11775,exact,0.184216013364094
+Mammuthusin-3-2,Escherichia coli|AIC221,exact,0.08075740902877837
+Mammuthusin-3-2,Escherichia coli|AIC222 - CRE,exact,0.184216013364094
+Mammuthusin-3-2,Klebsiella pneumoniae|ATCC 13883,right,0.20116632813883895
+Mammuthusin-3-2,Pseudomonas aeruginosa|PAO1,right,0.23179372841381518
+Mammuthusin-3-2,Pseudomonas aeruginosa|PA14,exact,0.12059464815041032
+Mammuthusin-3-2,Staphylococcus aureus|ATCC 12600,right,0.14183402940688006
+Mammuthusin-3-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.14183402940688006
+Mammuthusin-3-2,Enterococcus faecalis|ATCC 700802 - VRE,right,0.11822841858858757
+Mammuthusin-3-2,Enterococcus faecium|ATCC 700221 - VRE,right,0.17651657459283232
+Mammuthusin-3-3,Acinetobacter baumannii|ATCC 19606,exact,0.05718649773289375
+Mammuthusin-3-3,Escherichia coli|ATCC 11775,exact,0.007733258784444086
+Mammuthusin-3-3,Escherichia coli|AIC221,exact,-0.0050722138673962025
+Mammuthusin-3-3,Escherichia coli|AIC222 - CRE,exact,7.09112756527297e-05
+Mammuthusin-3-3,Klebsiella pneumoniae|ATCC 13883,right,0.039076213589957165
+Mammuthusin-3-3,Pseudomonas aeruginosa|PAO1,right,0.0793847572365658
+Mammuthusin-3-3,Pseudomonas aeruginosa|PA14,right,0.0793847572365658
+Mammuthusin-3-3,Staphylococcus aureus|ATCC 12600,right,0.0384161487300374
+Mammuthusin-3-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.0384161487300374
+Mammuthusin-3-3,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.023518074850191084
+Mammuthusin-3-3,Enterococcus faecium|ATCC 700221 - VRE,right,0.09429229398233074
+Mammuthusin-3-4,Acinetobacter baumannii|ATCC 19606,right,0.023126765065021315
+Mammuthusin-3-4,Escherichia coli|ATCC 11775,right,-0.048192602196093004
+Mammuthusin-3-4,Escherichia coli|AIC221,right,-0.048192602196093004
+Mammuthusin-3-4,Escherichia coli|AIC222 - CRE,right,-0.048192602196093004
+Mammuthusin-3-4,Klebsiella pneumoniae|ATCC 13883,right,0.0638267226291993
+Mammuthusin-3-4,Pseudomonas aeruginosa|PAO1,right,0.10549876245020462
+Mammuthusin-3-4,Pseudomonas aeruginosa|PA14,right,0.10549876245020462
+Mammuthusin-3-4,Staphylococcus aureus|ATCC 12600,right,0.05044344344940277
+Mammuthusin-3-4,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.05044344344940277
+Mammuthusin-3-4,Enterococcus faecalis|ATCC 700802 - VRE,right,0.0003695057131190005
+Mammuthusin-3-4,Enterococcus faecium|ATCC 700221 - VRE,right,0.04092878984336834
+Mammuthusin-3-5,Acinetobacter baumannii|ATCC 19606,right,0.1220523697667999
+Mammuthusin-3-5,Escherichia coli|ATCC 11775,right,0.38943826841250884
+Mammuthusin-3-5,Escherichia coli|AIC221,right,0.38943826841250884
+Mammuthusin-3-5,Escherichia coli|AIC222 - CRE,right,0.38943826841250884
+Mammuthusin-3-5,Klebsiella pneumoniae|ATCC 13883,right,0.28385265473222066
+Mammuthusin-3-5,Pseudomonas aeruginosa|PAO1,right,0.2846904437531901
+Mammuthusin-3-5,Pseudomonas aeruginosa|PA14,right,0.2846904437531901
+Mammuthusin-3-5,Staphylococcus aureus|ATCC 12600,right,0.2869551817097977
+Mammuthusin-3-5,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.2869551817097977
+Mammuthusin-3-5,Enterococcus faecalis|ATCC 700802 - VRE,right,0.2855433616629319
+Mammuthusin-3-5,Enterococcus faecium|ATCC 700221 - VRE,right,0.22385414162415618
+Mammuthusin-3-6,Acinetobacter baumannii|ATCC 19606,exact,-0.1583577081554033
+Mammuthusin-3-6,Escherichia coli|ATCC 11775,exact,0.010094680896072905
+Mammuthusin-3-6,Escherichia coli|AIC221,exact,0.010094680896072905
+Mammuthusin-3-6,Escherichia coli|AIC222 - CRE,exact,-0.023328070716859495
+Mammuthusin-3-6,Klebsiella pneumoniae|ATCC 13883,exact,-0.02920886586141913
+Mammuthusin-3-6,Pseudomonas aeruginosa|PAO1,exact,-0.09894062046678931
+Mammuthusin-3-6,Pseudomonas aeruginosa|PA14,exact,-0.06332674674172001
+Mammuthusin-3-6,Staphylococcus aureus|ATCC 12600,right,0.17660727119770092
+Mammuthusin-3-6,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.17660727119770092
+Mammuthusin-3-6,Enterococcus faecalis|ATCC 700802 - VRE,right,0.18131705281908883
+Mammuthusin-3-6,Enterococcus faecium|ATCC 700221 - VRE,exact,0.07894438774136381
+Mammuthusin-3-7,Acinetobacter baumannii|ATCC 19606,exact,-0.12297640386422382
+Mammuthusin-3-7,Escherichia coli|ATCC 11775,exact,-0.02640731307026778
+Mammuthusin-3-7,Escherichia coli|AIC221,exact,-0.02640731307026778
+Mammuthusin-3-7,Escherichia coli|AIC222 - CRE,exact,-0.02640731307026778
+Mammuthusin-3-7,Klebsiella pneumoniae|ATCC 13883,exact,-0.013694596691581129
+Mammuthusin-3-7,Pseudomonas aeruginosa|PAO1,exact,-0.29084746497583813
+Mammuthusin-3-7,Pseudomonas aeruginosa|PA14,exact,-0.29084746497583813
+Mammuthusin-3-7,Staphylococcus aureus|ATCC 12600,right,0.08455331789351161
+Mammuthusin-3-7,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.08455331789351161
+Mammuthusin-3-7,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.03423973363249111
+Mammuthusin-3-7,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.013548412369877472
+Mammuthusin-3-8,Acinetobacter baumannii|ATCC 19606,exact,0.019269648945245077
+Mammuthusin-3-8,Escherichia coli|ATCC 11775,exact,0.04107997046024714
+Mammuthusin-3-8,Escherichia coli|AIC221,exact,-0.0012845793337556977
+Mammuthusin-3-8,Escherichia coli|AIC222 - CRE,exact,-0.0012845793337556977
+Mammuthusin-3-8,Klebsiella pneumoniae|ATCC 13883,exact,0.048622181274030396
+Mammuthusin-3-8,Pseudomonas aeruginosa|PAO1,right,0.024714334941236427
+Mammuthusin-3-8,Pseudomonas aeruginosa|PA14,right,0.024714334941236427
+Mammuthusin-3-8,Staphylococcus aureus|ATCC 12600,right,-0.06927973921555175
+Mammuthusin-3-8,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.06927973921555175
+Mammuthusin-3-8,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.017182540620950704
+Mammuthusin-3-8,Enterococcus faecium|ATCC 700221 - VRE,exact,0.05419295188163886
+Mammuthusin-3-9,Acinetobacter baumannii|ATCC 19606,exact,-0.124730453738358
+Mammuthusin-3-9,Escherichia coli|ATCC 11775,exact,-0.02640731307026778
+Mammuthusin-3-9,Escherichia coli|AIC221,exact,-0.02640731307026778
+Mammuthusin-3-9,Escherichia coli|AIC222 - CRE,exact,-0.08057085516940177
+Mammuthusin-3-9,Klebsiella pneumoniae|ATCC 13883,exact,-0.012049846225307359
+Mammuthusin-3-9,Pseudomonas aeruginosa|PAO1,right,-0.3764644865440876
+Mammuthusin-3-9,Pseudomonas aeruginosa|PA14,exact,-0.29084746497583813
+Mammuthusin-3-9,Staphylococcus aureus|ATCC 12600,right,0.09972313083891171
+Mammuthusin-3-9,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.09972313083891171
+Mammuthusin-3-9,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.017422709148513515
+Mammuthusin-3-9,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.007067812580792587
+Mammuthusin-3-10,Acinetobacter baumannii|ATCC 19606,exact,0.00661282080580694
+Mammuthusin-3-10,Escherichia coli|ATCC 11775,exact,-0.05802403605187623
+Mammuthusin-3-10,Escherichia coli|AIC221,exact,0.00789172973865604
+Mammuthusin-3-10,Escherichia coli|AIC222 - CRE,exact,0.00789172973865604
+Mammuthusin-3-10,Klebsiella pneumoniae|ATCC 13883,exact,-0.013761027739143117
+Mammuthusin-3-10,Pseudomonas aeruginosa|PAO1,right,-0.12694080672047336
+Mammuthusin-3-10,Pseudomonas aeruginosa|PA14,right,-0.12694080672047336
+Mammuthusin-3-10,Staphylococcus aureus|ATCC 12600,right,-0.14432877559258994
+Mammuthusin-3-10,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.14432877559258994
+Mammuthusin-3-10,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.18181120558005714
+Mammuthusin-3-10,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.03203309168267454
+Mammuthusin-2,Acinetobacter baumannii|ATCC 19606,exact,0.07182152544896603
+Mammuthusin-2,Escherichia coli|ATCC 11775,right,-0.0862328151902636
+Mammuthusin-2,Escherichia coli|AIC221,right,-0.0862328151902636
+Mammuthusin-2,Escherichia coli|AIC222 - CRE,right,-0.0862328151902636
+Mammuthusin-2,Klebsiella pneumoniae|ATCC 13883,right,0.2592661099150466
+Mammuthusin-2,Pseudomonas aeruginosa|PAO1,right,0.2561799601281858
+Mammuthusin-2,Pseudomonas aeruginosa|PA14,right,0.2561799601281858
+Mammuthusin-2,Staphylococcus aureus|ATCC 12600,right,0.022571388595559405
+Mammuthusin-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.022571388595559405
+Mammuthusin-2,Enterococcus faecalis|ATCC 700802 - VRE,right,0.2796934514594831
+Mammuthusin-2,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.08980353653051942
+Mammuthusin-2-1,Acinetobacter baumannii|ATCC 19606,exact,-0.02812432881082727
+Mammuthusin-2-1,Escherichia coli|ATCC 11775,right,-0.0708562464733018
+Mammuthusin-2-1,Escherichia coli|AIC221,exact,-0.04505543598299422
+Mammuthusin-2-1,Escherichia coli|AIC222 - CRE,exact,-0.05660467973431471
+Mammuthusin-2-1,Klebsiella pneumoniae|ATCC 13883,exact,-0.03088201468196905
+Mammuthusin-2-1,Pseudomonas aeruginosa|PAO1,exact,-0.027544925774301454
+Mammuthusin-2-1,Pseudomonas aeruginosa|PA14,exact,-0.027544925774301454
+Mammuthusin-2-1,Staphylococcus aureus|ATCC 12600,right,0.01656369905415156
+Mammuthusin-2-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.01656369905415156
+Mammuthusin-2-1,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.055387367341895644
+Mammuthusin-2-1,Enterococcus faecium|ATCC 700221 - VRE,right,-0.4083895636869568
+Mammuthusin-2-2,Acinetobacter baumannii|ATCC 19606,exact,-0.06392341924490008
+Mammuthusin-2-2,Escherichia coli|ATCC 11775,right,-0.2835255095967737
+Mammuthusin-2-2,Escherichia coli|AIC221,exact,-0.1785264611246946
+Mammuthusin-2-2,Escherichia coli|AIC222 - CRE,exact,-0.233076601464548
+Mammuthusin-2-2,Klebsiella pneumoniae|ATCC 13883,right,0.1828061609621603
+Mammuthusin-2-2,Pseudomonas aeruginosa|PAO1,right,0.18523322558540922
+Mammuthusin-2-2,Pseudomonas aeruginosa|PA14,right,0.18523322558540922
+Mammuthusin-2-2,Staphylococcus aureus|ATCC 12600,right,0.3223072059718728
+Mammuthusin-2-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.3223072059718728
+Mammuthusin-2-2,Enterococcus faecalis|ATCC 700802 - VRE,right,0.41752846668837096
+Mammuthusin-2-2,Enterococcus faecium|ATCC 700221 - VRE,right,-0.09045707181207696
+Mammuthusin-2-3,Acinetobacter baumannii|ATCC 19606,exact,-0.0014606572895323744
+Mammuthusin-2-3,Escherichia coli|ATCC 11775,right,-0.2835255095967737
+Mammuthusin-2-3,Escherichia coli|AIC221,exact,-0.06186851334776211
+Mammuthusin-2-3,Escherichia coli|AIC222 - CRE,exact,-0.12145709841909946
+Mammuthusin-2-3,Klebsiella pneumoniae|ATCC 13883,exact,0.1341563065871476
+Mammuthusin-2-3,Pseudomonas aeruginosa|PAO1,right,0.18523322558540922
+Mammuthusin-2-3,Pseudomonas aeruginosa|PA14,right,0.18523322558540922
+Mammuthusin-2-3,Staphylococcus aureus|ATCC 12600,right,0.3223072059718728
+Mammuthusin-2-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.3223072059718728
+Mammuthusin-2-3,Enterococcus faecalis|ATCC 700802 - VRE,right,0.41752846668837096
+Mammuthusin-2-3,Enterococcus faecium|ATCC 700221 - VRE,right,-0.09045707181207696
+Mammuthusin-2-4,Acinetobacter baumannii|ATCC 19606,exact,-0.007514637554688841
+Mammuthusin-2-4,Escherichia coli|ATCC 11775,right,-0.10145289086491127
+Mammuthusin-2-4,Escherichia coli|AIC221,exact,-0.03082313282416571
+Mammuthusin-2-4,Escherichia coli|AIC222 - CRE,exact,-0.052578978123291265
+Mammuthusin-2-4,Klebsiella pneumoniae|ATCC 13883,exact,0.0716311668455174
+Mammuthusin-2-4,Pseudomonas aeruginosa|PAO1,right,-0.0264475055072797
+Mammuthusin-2-4,Pseudomonas aeruginosa|PA14,exact,-0.02776146216883202
+Mammuthusin-2-4,Staphylococcus aureus|ATCC 12600,right,0.03524432037078551
+Mammuthusin-2-4,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.03524432037078551
+Mammuthusin-2-4,Enterococcus faecalis|ATCC 700802 - VRE,right,0.40137669677269994
+Mammuthusin-2-4,Enterococcus faecium|ATCC 700221 - VRE,exact,0.021763149163850137
+Mammuthusin-2-5,Acinetobacter baumannii|ATCC 19606,exact,-0.01039091760684352
+Mammuthusin-2-5,Escherichia coli|ATCC 11775,right,0.07880148808872356
+Mammuthusin-2-5,Escherichia coli|AIC221,right,0.07880148808872356
+Mammuthusin-2-5,Escherichia coli|AIC222 - CRE,right,0.07880148808872356
+Mammuthusin-2-5,Klebsiella pneumoniae|ATCC 13883,right,0.09271235622787621
+Mammuthusin-2-5,Pseudomonas aeruginosa|PAO1,right,0.128899339936563
+Mammuthusin-2-5,Pseudomonas aeruginosa|PA14,right,0.128899339936563
+Mammuthusin-2-5,Staphylococcus aureus|ATCC 12600,right,0.006408140984298427
+Mammuthusin-2-5,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.006408140984298427
+Mammuthusin-2-5,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.005674226673265892
+Mammuthusin-2-5,Enterococcus faecium|ATCC 700221 - VRE,right,-0.31012760664952577
+Mammuthusin-2-6,Acinetobacter baumannii|ATCC 19606,exact,-0.038275179198418385
+Mammuthusin-2-6,Escherichia coli|ATCC 11775,right,-0.29832808213423867
+Mammuthusin-2-6,Escherichia coli|AIC221,exact,-0.009178882354689
+Mammuthusin-2-6,Escherichia coli|AIC222 - CRE,exact,-0.07256990292202659
+Mammuthusin-2-6,Klebsiella pneumoniae|ATCC 13883,exact,-0.03151805413119191
+Mammuthusin-2-6,Pseudomonas aeruginosa|PAO1,right,-0.23392395826902446
+Mammuthusin-2-6,Pseudomonas aeruginosa|PA14,right,-0.23392395826902446
+Mammuthusin-2-6,Staphylococcus aureus|ATCC 12600,right,-0.14749399682196174
+Mammuthusin-2-6,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.14749399682196174
+Mammuthusin-2-6,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.19742733737614904
+Mammuthusin-2-6,Enterococcus faecium|ATCC 700221 - VRE,right,-0.3081325498553875
+Mammuthusin-2-7,Acinetobacter baumannii|ATCC 19606,exact,-0.15372034061285067
+Mammuthusin-2-7,Escherichia coli|ATCC 11775,right,-0.3056221644492054
+Mammuthusin-2-7,Escherichia coli|AIC221,exact,-0.1939759343688876
+Mammuthusin-2-7,Escherichia coli|AIC222 - CRE,exact,-0.1332900851901253
+Mammuthusin-2-7,Klebsiella pneumoniae|ATCC 13883,exact,-0.1774324252806747
+Mammuthusin-2-7,Pseudomonas aeruginosa|PAO1,right,-0.22958140196656052
+Mammuthusin-2-7,Pseudomonas aeruginosa|PA14,right,-0.22958140196656052
+Mammuthusin-2-7,Staphylococcus aureus|ATCC 12600,right,-0.1713878651938332
+Mammuthusin-2-7,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.1713878651938332
+Mammuthusin-2-7,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.2302447954053597
+Mammuthusin-2-7,Enterococcus faecium|ATCC 700221 - VRE,right,-0.35966604548718584
+Mammuthusin-2-8,Acinetobacter baumannii|ATCC 19606,exact,-0.028481817750481087
+Mammuthusin-2-8,Escherichia coli|ATCC 11775,right,-0.08483747053411816
+Mammuthusin-2-8,Escherichia coli|AIC221,exact,-0.0638886173624269
+Mammuthusin-2-8,Escherichia coli|AIC222 - CRE,exact,-0.0638886173624269
+Mammuthusin-2-8,Klebsiella pneumoniae|ATCC 13883,exact,-0.09714907116145266
+Mammuthusin-2-8,Pseudomonas aeruginosa|PAO1,right,-0.20558726450826903
+Mammuthusin-2-8,Pseudomonas aeruginosa|PA14,right,-0.20558726450826903
+Mammuthusin-2-8,Staphylococcus aureus|ATCC 12600,right,-0.24066368399722915
+Mammuthusin-2-8,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.24066368399722915
+Mammuthusin-2-8,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.2222528007887261
+Mammuthusin-2-8,Enterococcus faecium|ATCC 700221 - VRE,right,-0.296390809645914
+Mammuthusin-2-9,Acinetobacter baumannii|ATCC 19606,exact,-0.03663811489261404
+Mammuthusin-2-9,Escherichia coli|ATCC 11775,exact,-0.17932268806707086
+Mammuthusin-2-9,Escherichia coli|AIC221,exact,-0.12516449935370488
+Mammuthusin-2-9,Escherichia coli|AIC222 - CRE,exact,-0.17932268806707086
+Mammuthusin-2-9,Klebsiella pneumoniae|ATCC 13883,exact,-0.05666672571899678
+Mammuthusin-2-9,Pseudomonas aeruginosa|PAO1,right,-0.12042229438595875
+Mammuthusin-2-9,Pseudomonas aeruginosa|PA14,right,-0.12042229438595875
+Mammuthusin-2-9,Staphylococcus aureus|ATCC 12600,right,-0.06862068018126388
+Mammuthusin-2-9,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.06862068018126388
+Mammuthusin-2-9,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.07639082539436304
+Mammuthusin-2-9,Enterococcus faecium|ATCC 700221 - VRE,right,-0.23965497444085848
+Mammuthusin-2-10,Acinetobacter baumannii|ATCC 19606,exact,-0.030895980900327746
+Mammuthusin-2-10,Escherichia coli|ATCC 11775,exact,-0.26534098901736636
+Mammuthusin-2-10,Escherichia coli|AIC221,exact,-0.13986627754685932
+Mammuthusin-2-10,Escherichia coli|AIC222 - CRE,exact,-0.13986627754685932
+Mammuthusin-2-10,Klebsiella pneumoniae|ATCC 13883,exact,-0.08221059418954724
+Mammuthusin-2-10,Pseudomonas aeruginosa|PAO1,right,-0.19360149597319465
+Mammuthusin-2-10,Pseudomonas aeruginosa|PA14,right,-0.19360149597319465
+Mammuthusin-2-10,Staphylococcus aureus|ATCC 12600,right,-0.1179501155249234
+Mammuthusin-2-10,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.1179501155249234
+Mammuthusin-2-10,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.13349247949711884
+Mammuthusin-2-10,Enterococcus faecium|ATCC 700221 - VRE,right,-0.29197121884909105
+Hydrodamin-2,Acinetobacter baumannii|ATCC 19606,exact,0.045340299504391446
+Hydrodamin-2,Escherichia coli|ATCC 11775,right,0.28368760015055816
+Hydrodamin-2,Escherichia coli|AIC221,exact,0.21938901455480497
+Hydrodamin-2,Escherichia coli|AIC222 - CRE,exact,0.21938901455480497
+Hydrodamin-2,Klebsiella pneumoniae|ATCC 13883,right,-0.1566636868181308
+Hydrodamin-2,Pseudomonas aeruginosa|PAO1,exact,0.28024209489170193
+Hydrodamin-2,Pseudomonas aeruginosa|PA14,right,0.3599317796134951
+Hydrodamin-2,Staphylococcus aureus|ATCC 12600,right,0.35867944082318903
+Hydrodamin-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.35867944082318903
+Hydrodamin-2,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.09625976298984318
+Hydrodamin-2,Enterococcus faecium|ATCC 700221 - VRE,exact,0.07928838048801445
+Hydrodamin-2-1,Acinetobacter baumannii|ATCC 19606,exact,0.1464416027595381
+Hydrodamin-2-1,Escherichia coli|ATCC 11775,right,-0.3183841032483121
+Hydrodamin-2-1,Escherichia coli|AIC221,exact,-0.21299345712473494
+Hydrodamin-2-1,Escherichia coli|AIC222 - CRE,exact,-0.2692607496735375
+Hydrodamin-2-1,Klebsiella pneumoniae|ATCC 13883,right,0.00684399539858882
+Hydrodamin-2-1,Pseudomonas aeruginosa|PAO1,right,-0.06663754755165252
+Hydrodamin-2-1,Pseudomonas aeruginosa|PA14,exact,-0.06158105562050231
+Hydrodamin-2-1,Staphylococcus aureus|ATCC 12600,right,0.08659808233824284
+Hydrodamin-2-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.08659808233824284
+Hydrodamin-2-1,Enterococcus faecalis|ATCC 700802 - VRE,right,0.1263722802220606
+Hydrodamin-2-1,Enterococcus faecium|ATCC 700221 - VRE,exact,0.17238703379131826
+Hydrodamin-2-2,Acinetobacter baumannii|ATCC 19606,exact,-0.13690850018502942
+Hydrodamin-2-2,Escherichia coli|ATCC 11775,right,-0.10458686374466941
+Hydrodamin-2-2,Escherichia coli|AIC221,exact,-0.0730235746242589
+Hydrodamin-2-2,Escherichia coli|AIC222 - CRE,exact,-0.09066639385476005
+Hydrodamin-2-2,Klebsiella pneumoniae|ATCC 13883,exact,0.04097087018052825
+Hydrodamin-2-2,Pseudomonas aeruginosa|PAO1,right,0.31287566053138116
+Hydrodamin-2-2,Pseudomonas aeruginosa|PA14,right,0.31287566053138116
+Hydrodamin-2-2,Staphylococcus aureus|ATCC 12600,right,-0.178232498029522
+Hydrodamin-2-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.178232498029522
+Hydrodamin-2-2,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.293018516901689
+Hydrodamin-2-2,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.055764766585798764
+Hydrodamin-2-3,Acinetobacter baumannii|ATCC 19606,exact,0.0603585409841596
+Hydrodamin-2-3,Escherichia coli|ATCC 11775,right,0.02872333980307351
+Hydrodamin-2-3,Escherichia coli|AIC221,exact,0.007055932820641875
+Hydrodamin-2-3,Escherichia coli|AIC222 - CRE,exact,0.007055932820641875
+Hydrodamin-2-3,Klebsiella pneumoniae|ATCC 13883,right,-0.2300956377446819
+Hydrodamin-2-3,Pseudomonas aeruginosa|PAO1,right,0.20294624446172893
+Hydrodamin-2-3,Pseudomonas aeruginosa|PA14,right,0.20294624446172893
+Hydrodamin-2-3,Staphylococcus aureus|ATCC 12600,right,0.47150604037035215
+Hydrodamin-2-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.47150604037035215
+Hydrodamin-2-3,Enterococcus faecalis|ATCC 700802 - VRE,right,0.43338507485545597
+Hydrodamin-2-3,Enterococcus faecium|ATCC 700221 - VRE,exact,0.47331648460825315
+Hydrodamin-2-4,Acinetobacter baumannii|ATCC 19606,exact,0.01485031315535057
+Hydrodamin-2-4,Escherichia coli|ATCC 11775,right,0.0691887818497472
+Hydrodamin-2-4,Escherichia coli|AIC221,exact,0.0045460509914008185
+Hydrodamin-2-4,Escherichia coli|AIC222 - CRE,exact,0.0045460509914008185
+Hydrodamin-2-4,Klebsiella pneumoniae|ATCC 13883,exact,-0.004835908912651288
+Hydrodamin-2-4,Pseudomonas aeruginosa|PAO1,right,0.17921764871412416
+Hydrodamin-2-4,Pseudomonas aeruginosa|PA14,right,0.17921764871412416
+Hydrodamin-2-4,Staphylococcus aureus|ATCC 12600,right,0.10330229023202886
+Hydrodamin-2-4,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.10330229023202886
+Hydrodamin-2-4,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.10206489868797064
+Hydrodamin-2-4,Enterococcus faecium|ATCC 700221 - VRE,exact,0.08443445757387114
+Hydrodamin-2-5,Acinetobacter baumannii|ATCC 19606,exact,0.15965735423206606
+Hydrodamin-2-5,Escherichia coli|ATCC 11775,right,0.10994161642166
+Hydrodamin-2-5,Escherichia coli|AIC221,exact,0.011478724918803085
+Hydrodamin-2-5,Escherichia coli|AIC222 - CRE,exact,0.011478724918803085
+Hydrodamin-2-5,Klebsiella pneumoniae|ATCC 13883,right,0.18262374507030366
+Hydrodamin-2-5,Pseudomonas aeruginosa|PAO1,right,0.21581417280646198
+Hydrodamin-2-5,Pseudomonas aeruginosa|PA14,exact,0.16226235897854835
+Hydrodamin-2-5,Staphylococcus aureus|ATCC 12600,right,0.07837453608705358
+Hydrodamin-2-5,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.07837453608705358
+Hydrodamin-2-5,Enterococcus faecalis|ATCC 700802 - VRE,right,0.1632676167346565
+Hydrodamin-2-5,Enterococcus faecium|ATCC 700221 - VRE,right,0.47319889855343344
+Hydrodamin-2-6,Acinetobacter baumannii|ATCC 19606,exact,-0.03035572919988594
+Hydrodamin-2-6,Escherichia coli|ATCC 11775,right,0.15821522201298244
+Hydrodamin-2-6,Escherichia coli|AIC221,exact,0.026364855650371055
+Hydrodamin-2-6,Escherichia coli|AIC222 - CRE,exact,0.055905193033472855
+Hydrodamin-2-6,Klebsiella pneumoniae|ATCC 13883,right,0.14558415007314807
+Hydrodamin-2-6,Pseudomonas aeruginosa|PAO1,exact,0.14895943145336776
+Hydrodamin-2-6,Pseudomonas aeruginosa|PA14,exact,0.14895943145336776
+Hydrodamin-2-6,Staphylococcus aureus|ATCC 12600,right,0.12151857726934256
+Hydrodamin-2-6,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.12151857726934256
+Hydrodamin-2-6,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.06339244730442006
+Hydrodamin-2-6,Enterococcus faecium|ATCC 700221 - VRE,exact,0.004157782071121607
+Hydrodamin-2-7,Acinetobacter baumannii|ATCC 19606,exact,-0.01078018696095584
+Hydrodamin-2-7,Escherichia coli|ATCC 11775,right,0.3245689055474843
+Hydrodamin-2-7,Escherichia coli|AIC221,exact,0.061126729956798354
+Hydrodamin-2-7,Escherichia coli|AIC222 - CRE,exact,0.18898607621174168
+Hydrodamin-2-7,Klebsiella pneumoniae|ATCC 13883,right,0.2644403309188208
+Hydrodamin-2-7,Pseudomonas aeruginosa|PAO1,exact,0.07582075945231681
+Hydrodamin-2-7,Pseudomonas aeruginosa|PA14,exact,0.07582075945231681
+Hydrodamin-2-7,Staphylococcus aureus|ATCC 12600,right,0.0530665705511284
+Hydrodamin-2-7,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.0530665705511284
+Hydrodamin-2-7,Enterococcus faecalis|ATCC 700802 - VRE,right,0.2709982335027816
+Hydrodamin-2-7,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.003987734957960232
+Hydrodamin-2-8,Acinetobacter baumannii|ATCC 19606,exact,-0.0024535642895213705
+Hydrodamin-2-8,Escherichia coli|ATCC 11775,right,0.620584485319847
+Hydrodamin-2-8,Escherichia coli|AIC221,exact,0.2642735990744449
+Hydrodamin-2-8,Escherichia coli|AIC222 - CRE,exact,0.3833340726863592
+Hydrodamin-2-8,Klebsiella pneumoniae|ATCC 13883,right,0.1719090866327475
+Hydrodamin-2-8,Pseudomonas aeruginosa|PAO1,exact,0.17826051791953512
+Hydrodamin-2-8,Pseudomonas aeruginosa|PA14,exact,0.24379644563902225
+Hydrodamin-2-8,Staphylococcus aureus|ATCC 12600,exact,0.096745690352261
+Hydrodamin-2-8,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.1338971645180962
+Hydrodamin-2-8,Enterococcus faecalis|ATCC 700802 - VRE,right,0.13846964296809894
+Hydrodamin-2-8,Enterococcus faecium|ATCC 700221 - VRE,exact,0.1084971951139293
+Hydrodamin-2-9,Acinetobacter baumannii|ATCC 19606,exact,-0.014910515991963358
+Hydrodamin-2-9,Escherichia coli|ATCC 11775,right,-0.044582685250256215
+Hydrodamin-2-9,Escherichia coli|AIC221,exact,-0.03137951302119424
+Hydrodamin-2-9,Escherichia coli|AIC222 - CRE,exact,-0.03862018951673152
+Hydrodamin-2-9,Klebsiella pneumoniae|ATCC 13883,right,0.08948051130012713
+Hydrodamin-2-9,Pseudomonas aeruginosa|PAO1,right,0.01292859814850189
+Hydrodamin-2-9,Pseudomonas aeruginosa|PA14,right,0.01292859814850189
+Hydrodamin-2-9,Staphylococcus aureus|ATCC 12600,right,0.14656535370425194
+Hydrodamin-2-9,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.14656535370425194
+Hydrodamin-2-9,Enterococcus faecalis|ATCC 700802 - VRE,right,0.3231759624298176
+Hydrodamin-2-9,Enterococcus faecium|ATCC 700221 - VRE,right,0.41618577112052746
+Hydrodamin-2-10,Acinetobacter baumannii|ATCC 19606,exact,-0.01633440574931555
+Hydrodamin-2-10,Escherichia coli|ATCC 11775,right,0.0891742308393133
+Hydrodamin-2-10,Escherichia coli|AIC221,exact,-0.0001711375709356755
+Hydrodamin-2-10,Escherichia coli|AIC222 - CRE,exact,0.013007726691752541
+Hydrodamin-2-10,Klebsiella pneumoniae|ATCC 13883,right,-0.09882009557978311
+Hydrodamin-2-10,Pseudomonas aeruginosa|PAO1,exact,-0.009154300373210855
+Hydrodamin-2-10,Pseudomonas aeruginosa|PA14,exact,-0.007881284955254308
+Hydrodamin-2-10,Staphylococcus aureus|ATCC 12600,exact,-0.114172923923479
+Hydrodamin-2-10,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.16750634330100356
+Hydrodamin-2-10,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.3220674057055066
+Hydrodamin-2-10,Enterococcus faecium|ATCC 700221 - VRE,exact,0.03517684956806866
+Hydrodamin-3,Acinetobacter baumannii|ATCC 19606,exact,-0.0675462112928451
+Hydrodamin-3,Escherichia coli|ATCC 11775,right,-0.28174565756029146
+Hydrodamin-3,Escherichia coli|AIC221,right,-0.28174565756029146
+Hydrodamin-3,Escherichia coli|AIC222 - CRE,exact,-0.20379964771642278
+Hydrodamin-3,Klebsiella pneumoniae|ATCC 13883,right,0.10335278466221531
+Hydrodamin-3,Pseudomonas aeruginosa|PAO1,right,0.06439832343180507
+Hydrodamin-3,Pseudomonas aeruginosa|PA14,right,0.06439832343180507
+Hydrodamin-3,Staphylococcus aureus|ATCC 12600,right,-0.5783072828606177
+Hydrodamin-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.5783072828606177
+Hydrodamin-3,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.5817797259281874
+Hydrodamin-3,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.44350962862936605
+Hydrodamin-3-1,Acinetobacter baumannii|ATCC 19606,exact,-0.01877337171541571
+Hydrodamin-3-1,Escherichia coli|ATCC 11775,right,0.06393054145610044
+Hydrodamin-3-1,Escherichia coli|AIC221,exact,0.019063702602428734
+Hydrodamin-3-1,Escherichia coli|AIC222 - CRE,exact,0.03241192844272023
+Hydrodamin-3-1,Klebsiella pneumoniae|ATCC 13883,right,-0.15473428577591752
+Hydrodamin-3-1,Pseudomonas aeruginosa|PAO1,exact,-0.08249960928861588
+Hydrodamin-3-1,Pseudomonas aeruginosa|PA14,exact,-0.09646902899277787
+Hydrodamin-3-1,Staphylococcus aureus|ATCC 12600,right,-0.46025290123115914
+Hydrodamin-3-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.46025290123115914
+Hydrodamin-3-1,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.30523000379045273
+Hydrodamin-3-1,Enterococcus faecium|ATCC 700221 - VRE,right,-0.15583982025738097
+Hydrodamin-3-2,Acinetobacter baumannii|ATCC 19606,exact,-0.027259454817288198
+Hydrodamin-3-2,Escherichia coli|ATCC 11775,right,-0.05226886769780048
+Hydrodamin-3-2,Escherichia coli|AIC221,exact,-0.04964179865820739
+Hydrodamin-3-2,Escherichia coli|AIC222 - CRE,exact,-0.05249704282004153
+Hydrodamin-3-2,Klebsiella pneumoniae|ATCC 13883,exact,0.12143439054152605
+Hydrodamin-3-2,Pseudomonas aeruginosa|PAO1,exact,0.18617106516385462
+Hydrodamin-3-2,Pseudomonas aeruginosa|PA14,right,0.2261253160983614
+Hydrodamin-3-2,Staphylococcus aureus|ATCC 12600,right,-0.17325814063576894
+Hydrodamin-3-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.17325814063576894
+Hydrodamin-3-2,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.13483051296960857
+Hydrodamin-3-2,Enterococcus faecium|ATCC 700221 - VRE,right,-0.4089233257245728
+Hydrodamin-3-3,Acinetobacter baumannii|ATCC 19606,right,-0.17325134641400908
+Hydrodamin-3-3,Escherichia coli|ATCC 11775,right,-0.2627346158816195
+Hydrodamin-3-3,Escherichia coli|AIC221,right,-0.2627346158816195
+Hydrodamin-3-3,Escherichia coli|AIC222 - CRE,right,-0.2627346158816195
+Hydrodamin-3-3,Klebsiella pneumoniae|ATCC 13883,right,-0.08583365600859061
+Hydrodamin-3-3,Pseudomonas aeruginosa|PAO1,right,0.07052207184792358
+Hydrodamin-3-3,Pseudomonas aeruginosa|PA14,right,0.07052207184792358
+Hydrodamin-3-3,Staphylococcus aureus|ATCC 12600,right,-0.15400546622091005
+Hydrodamin-3-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.15400546622091005
+Hydrodamin-3-3,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.10648900836717434
+Hydrodamin-3-3,Enterococcus faecium|ATCC 700221 - VRE,right,-0.5482747806171173
+Hydrodamin-3-4,Acinetobacter baumannii|ATCC 19606,exact,0.15444763530881733
+Hydrodamin-3-4,Escherichia coli|ATCC 11775,right,-0.05907919376964177
+Hydrodamin-3-4,Escherichia coli|AIC221,right,-0.05907919376964177
+Hydrodamin-3-4,Escherichia coli|AIC222 - CRE,right,-0.05907919376964177
+Hydrodamin-3-4,Klebsiella pneumoniae|ATCC 13883,exact,0.042746709633605384
+Hydrodamin-3-4,Pseudomonas aeruginosa|PAO1,exact,-0.016499026813350248
+Hydrodamin-3-4,Pseudomonas aeruginosa|PA14,exact,-0.014852813398447573
+Hydrodamin-3-4,Staphylococcus aureus|ATCC 12600,right,-0.1895748493924061
+Hydrodamin-3-4,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.1895748493924061
+Hydrodamin-3-4,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.1191021434323134
+Hydrodamin-3-4,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.009489809601242793
+Hydrodamin-3-5,Acinetobacter baumannii|ATCC 19606,right,0.05365890255664407
+Hydrodamin-3-5,Escherichia coli|ATCC 11775,right,0.21695250938058352
+Hydrodamin-3-5,Escherichia coli|AIC221,right,0.21695250938058352
+Hydrodamin-3-5,Escherichia coli|AIC222 - CRE,right,0.21695250938058352
+Hydrodamin-3-5,Klebsiella pneumoniae|ATCC 13883,right,-0.10489594317673401
+Hydrodamin-3-5,Pseudomonas aeruginosa|PAO1,right,-0.10727562584812622
+Hydrodamin-3-5,Pseudomonas aeruginosa|PA14,right,-0.10727562584812622
+Hydrodamin-3-5,Staphylococcus aureus|ATCC 12600,right,-0.4494791553347026
+Hydrodamin-3-5,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.4494791553347026
+Hydrodamin-3-5,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.2615471323376646
+Hydrodamin-3-5,Enterococcus faecium|ATCC 700221 - VRE,right,-0.15937573817535222
+Hydrodamin-3-6,Acinetobacter baumannii|ATCC 19606,exact,0.1044546079643367
+Hydrodamin-3-6,Escherichia coli|ATCC 11775,right,-0.04458715677377523
+Hydrodamin-3-6,Escherichia coli|AIC221,exact,-0.03289275681040049
+Hydrodamin-3-6,Escherichia coli|AIC222 - CRE,exact,-0.03289275681040049
+Hydrodamin-3-6,Klebsiella pneumoniae|ATCC 13883,right,-0.14765704025183668
+Hydrodamin-3-6,Pseudomonas aeruginosa|PAO1,exact,0.005839005483820436
+Hydrodamin-3-6,Pseudomonas aeruginosa|PA14,right,0.027516996729009868
+Hydrodamin-3-6,Staphylococcus aureus|ATCC 12600,right,0.32775223576122725
+Hydrodamin-3-6,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.32775223576122725
+Hydrodamin-3-6,Enterococcus faecalis|ATCC 700802 - VRE,right,0.20178978611333243
+Hydrodamin-3-6,Enterococcus faecium|ATCC 700221 - VRE,right,-0.19776492918978983
+Hydrodamin-3-7,Acinetobacter baumannii|ATCC 19606,exact,0.12921315786408716
+Hydrodamin-3-7,Escherichia coli|ATCC 11775,right,0.20220426696743932
+Hydrodamin-3-7,Escherichia coli|AIC221,exact,0.07296444592421647
+Hydrodamin-3-7,Escherichia coli|AIC222 - CRE,exact,0.07296444592421647
+Hydrodamin-3-7,Klebsiella pneumoniae|ATCC 13883,right,0.07736833221202488
+Hydrodamin-3-7,Pseudomonas aeruginosa|PAO1,exact,0.11442167812117177
+Hydrodamin-3-7,Pseudomonas aeruginosa|PA14,right,0.1517049985765344
+Hydrodamin-3-7,Staphylococcus aureus|ATCC 12600,right,0.3667171171001886
+Hydrodamin-3-7,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.3667171171001886
+Hydrodamin-3-7,Enterococcus faecalis|ATCC 700802 - VRE,right,0.34598615459553406
+Hydrodamin-3-7,Enterococcus faecium|ATCC 700221 - VRE,right,0.06715966664936035
+Hydrodamin-3-8,Acinetobacter baumannii|ATCC 19606,exact,-0.06570509332660457
+Hydrodamin-3-8,Escherichia coli|ATCC 11775,exact,-0.3385076608298787
+Hydrodamin-3-8,Escherichia coli|AIC221,exact,-0.12466735172052967
+Hydrodamin-3-8,Escherichia coli|AIC222 - CRE,exact,-0.269746780159172
+Hydrodamin-3-8,Klebsiella pneumoniae|ATCC 13883,right,-0.3691084781372531
+Hydrodamin-3-8,Pseudomonas aeruginosa|PAO1,exact,-0.18150263947253809
+Hydrodamin-3-8,Pseudomonas aeruginosa|PA14,exact,-0.12622786166715105
+Hydrodamin-3-8,Staphylococcus aureus|ATCC 12600,right,-0.0786755324381434
+Hydrodamin-3-8,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.0786755324381434
+Hydrodamin-3-8,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.2443795960418531
+Hydrodamin-3-8,Enterococcus faecium|ATCC 700221 - VRE,right,-0.47683032453973784
+Hydrodamin-3-9,Acinetobacter baumannii|ATCC 19606,exact,-0.05236880804736321
+Hydrodamin-3-9,Escherichia coli|ATCC 11775,right,-0.3468588071129357
+Hydrodamin-3-9,Escherichia coli|AIC221,exact,-0.11431365881592415
+Hydrodamin-3-9,Escherichia coli|AIC222 - CRE,exact,-0.11431365881592415
+Hydrodamin-3-9,Klebsiella pneumoniae|ATCC 13883,right,-0.31214828420436413
+Hydrodamin-3-9,Pseudomonas aeruginosa|PAO1,exact,-0.051773387961837614
+Hydrodamin-3-9,Pseudomonas aeruginosa|PA14,exact,-0.09728751105060818
+Hydrodamin-3-9,Staphylococcus aureus|ATCC 12600,right,-0.16405927351589034
+Hydrodamin-3-9,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.16405927351589034
+Hydrodamin-3-9,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.27854567105438877
+Hydrodamin-3-9,Enterococcus faecium|ATCC 700221 - VRE,right,-0.6800150442346591
+Hydrodamin-3-10,Acinetobacter baumannii|ATCC 19606,exact,0.09834195725536832
+Hydrodamin-3-10,Escherichia coli|ATCC 11775,right,-0.07543900783702151
+Hydrodamin-3-10,Escherichia coli|AIC221,exact,-0.031241597219977102
+Hydrodamin-3-10,Escherichia coli|AIC222 - CRE,exact,-0.04640395992032387
+Hydrodamin-3-10,Klebsiella pneumoniae|ATCC 13883,right,-0.15265150429509555
+Hydrodamin-3-10,Pseudomonas aeruginosa|PAO1,exact,-0.0010667713955050395
+Hydrodamin-3-10,Pseudomonas aeruginosa|PA14,exact,-0.0010667713955050395
+Hydrodamin-3-10,Staphylococcus aureus|ATCC 12600,right,0.2748387800063803
+Hydrodamin-3-10,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.2748387800063803
+Hydrodamin-3-10,Enterococcus faecalis|ATCC 700802 - VRE,right,0.14892006714959116
+Hydrodamin-3-10,Enterococcus faecium|ATCC 700221 - VRE,right,-0.24135295138902801
+Hesperelin-3,Acinetobacter baumannii|ATCC 19606,exact,0.23262127070958538
+Hesperelin-3,Escherichia coli|ATCC 11775,right,0.20543476679365869
+Hesperelin-3,Escherichia coli|AIC221,right,0.20543476679365869
+Hesperelin-3,Escherichia coli|AIC222 - CRE,exact,0.14815345549949033
+Hesperelin-3,Klebsiella pneumoniae|ATCC 13883,right,0.15013789936522426
+Hesperelin-3,Pseudomonas aeruginosa|PAO1,right,0.0009844160621419462
+Hesperelin-3,Pseudomonas aeruginosa|PA14,right,0.0009844160621419462
+Hesperelin-3,Staphylococcus aureus|ATCC 12600,right,-0.12264230967830891
+Hesperelin-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.12264230967830891
+Hesperelin-3,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.1429341735545766
+Hesperelin-3,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.2235173090124314
+Hesperelin-3-1,Acinetobacter baumannii|ATCC 19606,right,-0.00880646600262125
+Hesperelin-3-1,Escherichia coli|ATCC 11775,right,0.050993749999793
+Hesperelin-3-1,Escherichia coli|AIC221,right,0.050993749999793
+Hesperelin-3-1,Escherichia coli|AIC222 - CRE,right,0.050993749999793
+Hesperelin-3-1,Klebsiella pneumoniae|ATCC 13883,right,-0.035118809321373234
+Hesperelin-3-1,Pseudomonas aeruginosa|PAO1,right,-0.22024444327356285
+Hesperelin-3-1,Pseudomonas aeruginosa|PA14,right,-0.22024444327356285
+Hesperelin-3-1,Staphylococcus aureus|ATCC 12600,right,0.193519772844283
+Hesperelin-3-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.193519772844283
+Hesperelin-3-1,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.040461420598241205
+Hesperelin-3-1,Enterococcus faecium|ATCC 700221 - VRE,right,0.374725161040081
+Hesperelin-3-2,Acinetobacter baumannii|ATCC 19606,exact,0.3736588648711403
+Hesperelin-3-2,Escherichia coli|ATCC 11775,right,0.34225475418351703
+Hesperelin-3-2,Escherichia coli|AIC221,right,0.34225475418351703
+Hesperelin-3-2,Escherichia coli|AIC222 - CRE,exact,0.2698351032784245
+Hesperelin-3-2,Klebsiella pneumoniae|ATCC 13883,right,0.08132564579184143
+Hesperelin-3-2,Pseudomonas aeruginosa|PAO1,right,0.1046059138252935
+Hesperelin-3-2,Pseudomonas aeruginosa|PA14,right,0.1046059138252935
+Hesperelin-3-2,Staphylococcus aureus|ATCC 12600,right,0.12531248755618352
+Hesperelin-3-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.12531248755618352
+Hesperelin-3-2,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.023470416864336485
+Hesperelin-3-2,Enterococcus faecium|ATCC 700221 - VRE,right,0.4325868485939073
+Hesperelin-3-3,Acinetobacter baumannii|ATCC 19606,exact,-0.10295754976244043
+Hesperelin-3-3,Escherichia coli|ATCC 11775,right,0.22893760164119126
+Hesperelin-3-3,Escherichia coli|AIC221,exact,0.1665851189438814
+Hesperelin-3-3,Escherichia coli|AIC222 - CRE,exact,0.1665851189438814
+Hesperelin-3-3,Klebsiella pneumoniae|ATCC 13883,right,-0.08953030766059289
+Hesperelin-3-3,Pseudomonas aeruginosa|PAO1,right,-0.007265008705448217
+Hesperelin-3-3,Pseudomonas aeruginosa|PA14,right,-0.007265008705448217
+Hesperelin-3-3,Staphylococcus aureus|ATCC 12600,right,0.4048649319577251
+Hesperelin-3-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.4048649319577251
+Hesperelin-3-3,Enterococcus faecalis|ATCC 700802 - VRE,right,0.0970141170780554
+Hesperelin-3-3,Enterococcus faecium|ATCC 700221 - VRE,right,0.34874275163312785
+Hesperelin-3-4,Acinetobacter baumannii|ATCC 19606,exact,-0.014016905851657047
+Hesperelin-3-4,Escherichia coli|ATCC 11775,right,0.050993749999793
+Hesperelin-3-4,Escherichia coli|AIC221,exact,0.03367928387493402
+Hesperelin-3-4,Escherichia coli|AIC222 - CRE,right,0.050993749999793
+Hesperelin-3-4,Klebsiella pneumoniae|ATCC 13883,right,-0.035118809321373234
+Hesperelin-3-4,Pseudomonas aeruginosa|PAO1,right,-0.22024444327356285
+Hesperelin-3-4,Pseudomonas aeruginosa|PA14,right,-0.22024444327356285
+Hesperelin-3-4,Staphylococcus aureus|ATCC 12600,right,0.193519772844283
+Hesperelin-3-4,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.193519772844283
+Hesperelin-3-4,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.040461420598241205
+Hesperelin-3-4,Enterococcus faecium|ATCC 700221 - VRE,right,0.374725161040081
+Hesperelin-3-5,Acinetobacter baumannii|ATCC 19606,right,0.005571984071763403
+Hesperelin-3-5,Escherichia coli|ATCC 11775,right,0.13057471557744593
+Hesperelin-3-5,Escherichia coli|AIC221,right,0.13057471557744593
+Hesperelin-3-5,Escherichia coli|AIC222 - CRE,right,0.13057471557744593
+Hesperelin-3-5,Klebsiella pneumoniae|ATCC 13883,right,-0.32355825423914997
+Hesperelin-3-5,Pseudomonas aeruginosa|PAO1,right,-0.39900515730640085
+Hesperelin-3-5,Pseudomonas aeruginosa|PA14,right,-0.39900515730640085
+Hesperelin-3-5,Staphylococcus aureus|ATCC 12600,right,-0.16869883055422985
+Hesperelin-3-5,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.16869883055422985
+Hesperelin-3-5,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.3912943165958602
+Hesperelin-3-5,Enterococcus faecium|ATCC 700221 - VRE,right,-0.31230484079710674
+Hesperelin-3-6,Acinetobacter baumannii|ATCC 19606,exact,-0.015369279518785195
+Hesperelin-3-6,Escherichia coli|ATCC 11775,right,-0.08956006221994173
+Hesperelin-3-6,Escherichia coli|AIC221,exact,-0.07266063513628573
+Hesperelin-3-6,Escherichia coli|AIC222 - CRE,right,-0.08956006221994173
+Hesperelin-3-6,Klebsiella pneumoniae|ATCC 13883,right,0.08150048155817569
+Hesperelin-3-6,Pseudomonas aeruginosa|PAO1,right,0.15721915575528378
+Hesperelin-3-6,Pseudomonas aeruginosa|PA14,right,0.15721915575528378
+Hesperelin-3-6,Staphylococcus aureus|ATCC 12600,right,0.03142800072846352
+Hesperelin-3-6,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.03142800072846352
+Hesperelin-3-6,Enterococcus faecalis|ATCC 700802 - VRE,right,0.1971296114571761
+Hesperelin-3-6,Enterococcus faecium|ATCC 700221 - VRE,right,0.06438725661410105
+Hesperelin-3-7,Acinetobacter baumannii|ATCC 19606,exact,-0.010754920393727385
+Hesperelin-3-7,Escherichia coli|ATCC 11775,right,-0.08482589972107757
+Hesperelin-3-7,Escherichia coli|AIC221,right,-0.08482589972107757
+Hesperelin-3-7,Escherichia coli|AIC222 - CRE,right,-0.08482589972107757
+Hesperelin-3-7,Klebsiella pneumoniae|ATCC 13883,right,0.08868510678721586
+Hesperelin-3-7,Pseudomonas aeruginosa|PAO1,right,0.1389746862366663
+Hesperelin-3-7,Pseudomonas aeruginosa|PA14,right,0.1389746862366663
+Hesperelin-3-7,Staphylococcus aureus|ATCC 12600,right,0.03302957688334107
+Hesperelin-3-7,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.03302957688334107
+Hesperelin-3-7,Enterococcus faecalis|ATCC 700802 - VRE,right,0.17333612900311302
+Hesperelin-3-7,Enterococcus faecium|ATCC 700221 - VRE,exact,0.0393986190558393
+Hesperelin-3-8,Acinetobacter baumannii|ATCC 19606,exact,0.36028298849400553
+Hesperelin-3-8,Escherichia coli|ATCC 11775,right,0.18735688093181668
+Hesperelin-3-8,Escherichia coli|AIC221,exact,0.12871720690659982
+Hesperelin-3-8,Escherichia coli|AIC222 - CRE,exact,0.08052624955149223
+Hesperelin-3-8,Klebsiella pneumoniae|ATCC 13883,right,-0.016255237642815112
+Hesperelin-3-8,Pseudomonas aeruginosa|PAO1,right,0.019525581049682383
+Hesperelin-3-8,Pseudomonas aeruginosa|PA14,right,0.019525581049682383
+Hesperelin-3-8,Staphylococcus aureus|ATCC 12600,right,0.1555626821214875
+Hesperelin-3-8,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.1555626821214875
+Hesperelin-3-8,Enterococcus faecalis|ATCC 700802 - VRE,right,0.08760724809298281
+Hesperelin-3-8,Enterococcus faecium|ATCC 700221 - VRE,right,0.04290931880631099
+Hesperelin-3-9,Acinetobacter baumannii|ATCC 19606,exact,-0.12497421951689969
+Hesperelin-3-9,Escherichia coli|ATCC 11775,exact,-0.003921328757050313
+Hesperelin-3-9,Escherichia coli|AIC221,exact,-0.018400909509740826
+Hesperelin-3-9,Escherichia coli|AIC222 - CRE,exact,0.03259549984555665
+Hesperelin-3-9,Klebsiella pneumoniae|ATCC 13883,exact,0.011504735772051466
+Hesperelin-3-9,Pseudomonas aeruginosa|PAO1,exact,-0.038345814844148673
+Hesperelin-3-9,Pseudomonas aeruginosa|PA14,exact,-0.038345814844148673
+Hesperelin-3-9,Staphylococcus aureus|ATCC 12600,right,0.1332123136001213
+Hesperelin-3-9,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.1332123136001213
+Hesperelin-3-9,Enterococcus faecalis|ATCC 700802 - VRE,right,0.061506918968396995
+Hesperelin-3-9,Enterococcus faecium|ATCC 700221 - VRE,right,-0.06379180064317502
+Hesperelin-3-10,Acinetobacter baumannii|ATCC 19606,exact,-0.05045755572515276
+Hesperelin-3-10,Escherichia coli|ATCC 11775,exact,0.09717676699873135
+Hesperelin-3-10,Escherichia coli|AIC221,exact,-0.008196640296568747
+Hesperelin-3-10,Escherichia coli|AIC222 - CRE,right,0.1439586705951692
+Hesperelin-3-10,Klebsiella pneumoniae|ATCC 13883,exact,-0.06171885672775268
+Hesperelin-3-10,Pseudomonas aeruginosa|PAO1,right,-0.0016135936726007216
+Hesperelin-3-10,Pseudomonas aeruginosa|PA14,right,-0.0016135936726007216
+Hesperelin-3-10,Staphylococcus aureus|ATCC 12600,right,0.16404633935150148
+Hesperelin-3-10,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.16404633935150148
+Hesperelin-3-10,Enterococcus faecalis|ATCC 700802 - VRE,right,0.06787173771321608
+Hesperelin-3-10,Enterococcus faecium|ATCC 700221 - VRE,right,0.07399524579124117
+Free-1,Acinetobacter baumannii|ATCC 19606,right,0.204162750708754
+Free-1,Escherichia coli|ATCC 11775,exact,0.24667372891070016
+Free-1,Escherichia coli|AIC221,exact,0.16095928926376324
+Free-1,Escherichia coli|AIC222 - CRE,exact,0.24667372891070016
+Free-1,Klebsiella pneumoniae|ATCC 13883,exact,0.20625438685564612
+Free-1,Pseudomonas aeruginosa|PAO1,exact,0.370865433801594
+Free-1,Pseudomonas aeruginosa|PA14,exact,0.370865433801594
+Free-1,Staphylococcus aureus|ATCC 12600,right,0.31823091272277604
+Free-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.31823091272277604
+Free-1,Enterococcus faecalis|ATCC 700802 - VRE,right,0.06280866679737906
+Free-1,Enterococcus faecium|ATCC 700221 - VRE,right,0.0746513557862527
+Free-2,Acinetobacter baumannii|ATCC 19606,right,0.5627936060430545
+Free-2,Escherichia coli|ATCC 11775,exact,0.1072358779111311
+Free-2,Escherichia coli|AIC221,exact,-0.01318928876511305
+Free-2,Escherichia coli|AIC222 - CRE,exact,0.04576368339013803
+Free-2,Klebsiella pneumoniae|ATCC 13883,right,0.5750926554342886
+Free-2,Pseudomonas aeruginosa|PAO1,exact,0.32453970559796996
+Free-2,Pseudomonas aeruginosa|PA14,right,0.4626357986505192
+Free-2,Staphylococcus aureus|ATCC 12600,right,0.21326882719393003
+Free-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.21326882719393003
+Free-2,Enterococcus faecalis|ATCC 700802 - VRE,right,0.2552332126452961
+Free-2,Enterococcus faecium|ATCC 700221 - VRE,right,0.15001168566803091
+Free-3,Acinetobacter baumannii|ATCC 19606,right,-0.08141823947890625
+Free-3,Escherichia coli|ATCC 11775,right,0.15238267055914934
+Free-3,Escherichia coli|AIC221,right,0.15238267055914934
+Free-3,Escherichia coli|AIC222 - CRE,right,0.15238267055914934
+Free-3,Klebsiella pneumoniae|ATCC 13883,right,0.04950198496955882
+Free-3,Pseudomonas aeruginosa|PAO1,exact,0.16696668230187317
+Free-3,Pseudomonas aeruginosa|PA14,right,0.2409498504085401
+Free-3,Staphylococcus aureus|ATCC 12600,right,-0.09446795272259711
+Free-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.09446795272259711
+Free-3,Enterococcus faecalis|ATCC 700802 - VRE,right,0.08050798010837701
+Free-3,Enterococcus faecium|ATCC 700221 - VRE,right,0.13130960154793492
+Free-4,Acinetobacter baumannii|ATCC 19606,exact,0.0984798317639839
+Free-4,Escherichia coli|ATCC 11775,exact,0.3166137021094899
+Free-4,Escherichia coli|AIC221,exact,0.0008895382458065093
+Free-4,Escherichia coli|AIC222 - CRE,exact,0.0008895382458065093
+Free-4,Klebsiella pneumoniae|ATCC 13883,exact,-0.043957765190118625
+Free-4,Pseudomonas aeruginosa|PAO1,exact,0.19574310909892834
+Free-4,Pseudomonas aeruginosa|PA14,exact,0.19574310909892834
+Free-4,Staphylococcus aureus|ATCC 12600,right,0.025851520865494138
+Free-4,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.025851520865494138
+Free-4,Enterococcus faecalis|ATCC 700802 - VRE,right,0.10423265716638408
+Free-4,Enterococcus faecium|ATCC 700221 - VRE,right,0.43296574678363875
+Free-5,Acinetobacter baumannii|ATCC 19606,exact,0.029619902416988975
+Free-5,Escherichia coli|ATCC 11775,exact,-0.002997851174204591
+Free-5,Escherichia coli|AIC221,exact,-0.009092439347328174
+Free-5,Escherichia coli|AIC222 - CRE,exact,-0.012667805154709999
+Free-5,Klebsiella pneumoniae|ATCC 13883,exact,0.18463873084815763
+Free-5,Pseudomonas aeruginosa|PAO1,exact,-0.021631775008648102
+Free-5,Pseudomonas aeruginosa|PA14,exact,-0.021631775008648102
+Free-5,Staphylococcus aureus|ATCC 12600,right,-0.46322719376204446
+Free-5,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.46322719376204446
+Free-5,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.44851061929529745
+Free-5,Enterococcus faecium|ATCC 700221 - VRE,right,-0.06422281203731028
+Broad-free-1,Acinetobacter baumannii|ATCC 19606,exact,0.1405127576018086
+Broad-free-1,Escherichia coli|ATCC 11775,exact,-0.0389586727721527
+Broad-free-1,Escherichia coli|AIC221,exact,0.007117906478399272
+Broad-free-1,Escherichia coli|AIC222 - CRE,exact,0.055713708094693004
+Broad-free-1,Klebsiella pneumoniae|ATCC 13883,exact,0.09236125337982082
+Broad-free-1,Pseudomonas aeruginosa|PAO1,exact,-0.17751479212728083
+Broad-free-1,Pseudomonas aeruginosa|PA14,exact,-0.038225791549338695
+Broad-free-1,Staphylococcus aureus|ATCC 12600,exact,-0.24905540882937816
+Broad-free-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.33030833099924317
+Broad-free-1,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.2929968126140938
+Broad-free-1,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.009164088065522158
+Broad-free-2,Acinetobacter baumannii|ATCC 19606,right,-0.24668269426065925
+Broad-free-2,Escherichia coli|ATCC 11775,right,-0.23009262545457476
+Broad-free-2,Escherichia coli|AIC221,right,-0.23009262545457476
+Broad-free-2,Escherichia coli|AIC222 - CRE,right,-0.23009262545457476
+Broad-free-2,Klebsiella pneumoniae|ATCC 13883,right,-0.15223618642044856
+Broad-free-2,Pseudomonas aeruginosa|PAO1,right,-0.09959463678542779
+Broad-free-2,Pseudomonas aeruginosa|PA14,right,-0.09959463678542779
+Broad-free-2,Staphylococcus aureus|ATCC 12600,right,-0.03529323112032401
+Broad-free-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.03529323112032401
+Broad-free-2,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.05084816577370277
+Broad-free-2,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.005986450842946578
+Broad-free-3,Acinetobacter baumannii|ATCC 19606,exact,-0.01586669704348731
+Broad-free-3,Escherichia coli|ATCC 11775,exact,0.01577711389006753
+Broad-free-3,Escherichia coli|AIC221,exact,-0.007348670892351805
+Broad-free-3,Escherichia coli|AIC222 - CRE,exact,-0.007348670892351805
+Broad-free-3,Klebsiella pneumoniae|ATCC 13883,exact,-0.0005040188082683361
+Broad-free-3,Pseudomonas aeruginosa|PAO1,right,0.07322966973982648
+Broad-free-3,Pseudomonas aeruginosa|PA14,exact,0.04312016453103773
+Broad-free-3,Staphylococcus aureus|ATCC 12600,exact,0.14392121480492026
+Broad-free-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,exact,0.14392121480492026
+Broad-free-3,Enterococcus faecalis|ATCC 700802 - VRE,right,0.16182914533868087
+Broad-free-3,Enterococcus faecium|ATCC 700221 - VRE,exact,0.022356846345571668
+Broad-free-4,Acinetobacter baumannii|ATCC 19606,exact,-0.021671533858108383
+Broad-free-4,Escherichia coli|ATCC 11775,exact,-0.0237985506218803
+Broad-free-4,Escherichia coli|AIC221,exact,0.014118337991670504
+Broad-free-4,Escherichia coli|AIC222 - CRE,exact,0.014118337991670504
+Broad-free-4,Klebsiella pneumoniae|ATCC 13883,exact,-0.003057494969187502
+Broad-free-4,Pseudomonas aeruginosa|PAO1,exact,0.03747383457834452
+Broad-free-4,Pseudomonas aeruginosa|PA14,exact,-0.0020782847076710187
+Broad-free-4,Staphylococcus aureus|ATCC 12600,exact,0.0759351328261677
+Broad-free-4,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.11938641875841105
+Broad-free-4,Enterococcus faecalis|ATCC 700802 - VRE,right,0.35223680681946834
+Broad-free-4,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.014946125496472895
+Broad-free-5,Acinetobacter baumannii|ATCC 19606,exact,-0.042370312741218275
+Broad-free-5,Escherichia coli|ATCC 11775,exact,-0.031829453859777423
+Broad-free-5,Escherichia coli|AIC221,exact,-0.012980779743192672
+Broad-free-5,Escherichia coli|AIC222 - CRE,exact,0.00022239086371200756
+Broad-free-5,Klebsiella pneumoniae|ATCC 13883,exact,-0.0006923627257990894
+Broad-free-5,Pseudomonas aeruginosa|PAO1,exact,0.043464271537370536
+Broad-free-5,Pseudomonas aeruginosa|PA14,exact,0.005358338101893123
+Broad-free-5,Staphylococcus aureus|ATCC 12600,exact,-0.03636748572701398
+Broad-free-5,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.03947942621716427
+Broad-free-5,Enterococcus faecalis|ATCC 700802 - VRE,right,0.12920027136199952
+Broad-free-5,Enterococcus faecium|ATCC 700221 - VRE,right,0.17583576784150612
+Free-75diff-1,Acinetobacter baumannii|ATCC 19606,exact,0.3204772049026703
+Free-75diff-1,Escherichia coli|ATCC 11775,right,0.1153774859896779
+Free-75diff-1,Escherichia coli|AIC221,exact,-0.007391844052738961
+Free-75diff-1,Escherichia coli|AIC222 - CRE,exact,0.018132162491829584
+Free-75diff-1,Klebsiella pneumoniae|ATCC 13883,right,0.4504149575550134
+Free-75diff-1,Pseudomonas aeruginosa|PAO1,right,0.15375799105621502
+Free-75diff-1,Pseudomonas aeruginosa|PA14,right,0.15375799105621502
+Free-75diff-1,Staphylococcus aureus|ATCC 12600,right,0.16850881459717426
+Free-75diff-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.16850881459717426
+Free-75diff-1,Enterococcus faecalis|ATCC 700802 - VRE,right,0.08453883199504686
+Free-75diff-1,Enterococcus faecium|ATCC 700221 - VRE,right,0.054609851549000776
+Free-75diff-2,Acinetobacter baumannii|ATCC 19606,exact,-0.0582063674670541
+Free-75diff-2,Escherichia coli|ATCC 11775,exact,0.03523661853759097
+Free-75diff-2,Escherichia coli|AIC221,exact,-0.10357252492512137
+Free-75diff-2,Escherichia coli|AIC222 - CRE,exact,-0.03542756437663619
+Free-75diff-2,Klebsiella pneumoniae|ATCC 13883,exact,-0.04092088344270772
+Free-75diff-2,Pseudomonas aeruginosa|PAO1,exact,-0.010705055233975802
+Free-75diff-2,Pseudomonas aeruginosa|PA14,exact,-0.010705055233975802
+Free-75diff-2,Staphylococcus aureus|ATCC 12600,right,-0.22803640380554313
+Free-75diff-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.22803640380554313
+Free-75diff-2,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.31125716413407956
+Free-75diff-2,Enterococcus faecium|ATCC 700221 - VRE,exact,-0.07496784171377868
+Free-75diff-3,Acinetobacter baumannii|ATCC 19606,exact,-0.04595988446753729
+Free-75diff-3,Escherichia coli|ATCC 11775,exact,-0.07990454246614132
+Free-75diff-3,Escherichia coli|AIC221,exact,-0.02263950763086675
+Free-75diff-3,Escherichia coli|AIC222 - CRE,exact,-0.02263950763086675
+Free-75diff-3,Klebsiella pneumoniae|ATCC 13883,exact,-0.2256711123839894
+Free-75diff-3,Pseudomonas aeruginosa|PAO1,right,-0.31588067727318725
+Free-75diff-3,Pseudomonas aeruginosa|PA14,exact,-0.17806541687200372
+Free-75diff-3,Staphylococcus aureus|ATCC 12600,right,0.3428370583121514
+Free-75diff-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.3428370583121514
+Free-75diff-3,Enterococcus faecalis|ATCC 700802 - VRE,right,0.13241829301612595
+Free-75diff-3,Enterococcus faecium|ATCC 700221 - VRE,right,0.15529916179569714
+Free-75diff-4,Acinetobacter baumannii|ATCC 19606,exact,-0.03526196877562571
+Free-75diff-4,Escherichia coli|ATCC 11775,exact,0.32554964607198267
+Free-75diff-4,Escherichia coli|AIC221,exact,0.06891998920515041
+Free-75diff-4,Escherichia coli|AIC222 - CRE,exact,0.15194398579501955
+Free-75diff-4,Klebsiella pneumoniae|ATCC 13883,exact,0.16035715612698587
+Free-75diff-4,Pseudomonas aeruginosa|PAO1,exact,0.23656040261870181
+Free-75diff-4,Pseudomonas aeruginosa|PA14,exact,0.23656040261870181
+Free-75diff-4,Staphylococcus aureus|ATCC 12600,right,0.4748896327511689
+Free-75diff-4,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.4748896327511689
+Free-75diff-4,Enterococcus faecalis|ATCC 700802 - VRE,right,0.38056611599671
+Free-75diff-4,Enterococcus faecium|ATCC 700221 - VRE,right,0.38421157144796547
+Free-75diff-5,Acinetobacter baumannii|ATCC 19606,exact,-0.15244466754236452
+Free-75diff-5,Escherichia coli|ATCC 11775,right,0.009102614857576352
+Free-75diff-5,Escherichia coli|AIC221,exact,5.340330502079382e-05
+Free-75diff-5,Escherichia coli|AIC222 - CRE,right,0.009102614857576352
+Free-75diff-5,Klebsiella pneumoniae|ATCC 13883,right,-0.021444803799210543
+Free-75diff-5,Pseudomonas aeruginosa|PAO1,exact,0.13117648964454443
+Free-75diff-5,Pseudomonas aeruginosa|PA14,right,0.1839577791222311
+Free-75diff-5,Staphylococcus aureus|ATCC 12600,right,-0.0315719441297615
+Free-75diff-5,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.0315719441297615
+Free-75diff-5,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.23838051690003592
+Free-75diff-5,Enterococcus faecium|ATCC 700221 - VRE,right,0.1151853806793075
+Broad-free-75diff-1,Acinetobacter baumannii|ATCC 19606,exact,-0.009870319858774401
+Broad-free-75diff-1,Escherichia coli|ATCC 11775,right,-0.007130799198882709
+Broad-free-75diff-1,Escherichia coli|AIC221,exact,-0.01302349237055811
+Broad-free-75diff-1,Escherichia coli|AIC222 - CRE,exact,-0.01302349237055811
+Broad-free-75diff-1,Klebsiella pneumoniae|ATCC 13883,exact,0.036702615876808675
+Broad-free-75diff-1,Pseudomonas aeruginosa|PAO1,right,0.16443006002159422
+Broad-free-75diff-1,Pseudomonas aeruginosa|PA14,exact,0.10603255054148697
+Broad-free-75diff-1,Staphylococcus aureus|ATCC 12600,exact,0.18568854010557168
+Broad-free-75diff-1,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.3600234703708103
+Broad-free-75diff-1,Enterococcus faecalis|ATCC 700802 - VRE,right,0.29648694606250103
+Broad-free-75diff-1,Enterococcus faecium|ATCC 700221 - VRE,exact,0.06420886574813078
+Broad-free-75diff-2,Acinetobacter baumannii|ATCC 19606,exact,-0.06023876890426383
+Broad-free-75diff-2,Escherichia coli|ATCC 11775,exact,0.1082795306101505
+Broad-free-75diff-2,Escherichia coli|AIC221,exact,0.036627095038987534
+Broad-free-75diff-2,Escherichia coli|AIC222 - CRE,exact,0.07119370164169814
+Broad-free-75diff-2,Klebsiella pneumoniae|ATCC 13883,right,0.35165421591070034
+Broad-free-75diff-2,Pseudomonas aeruginosa|PAO1,exact,0.013794121676939941
+Broad-free-75diff-2,Pseudomonas aeruginosa|PA14,exact,0.013794121676939941
+Broad-free-75diff-2,Staphylococcus aureus|ATCC 12600,right,0.10335863626816222
+Broad-free-75diff-2,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.10335863626816222
+Broad-free-75diff-2,Enterococcus faecalis|ATCC 700802 - VRE,right,0.06995630458941893
+Broad-free-75diff-2,Enterococcus faecium|ATCC 700221 - VRE,exact,0.02086286511915958
+Broad-free-75diff-3,Acinetobacter baumannii|ATCC 19606,exact,-0.17418058970711137
+Broad-free-75diff-3,Escherichia coli|ATCC 11775,exact,0.21974137647872993
+Broad-free-75diff-3,Escherichia coli|AIC221,exact,0.13250167607183228
+Broad-free-75diff-3,Escherichia coli|AIC222 - CRE,exact,0.13250167607183228
+Broad-free-75diff-3,Klebsiella pneumoniae|ATCC 13883,exact,0.12296669842121855
+Broad-free-75diff-3,Pseudomonas aeruginosa|PAO1,right,0.4595189985283281
+Broad-free-75diff-3,Pseudomonas aeruginosa|PA14,right,0.4595189985283281
+Broad-free-75diff-3,Staphylococcus aureus|ATCC 12600,right,0.5742729094428816
+Broad-free-75diff-3,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.5742729094428816
+Broad-free-75diff-3,Enterococcus faecalis|ATCC 700802 - VRE,right,0.07843390247016169
+Broad-free-75diff-3,Enterococcus faecium|ATCC 700221 - VRE,right,0.29234983353558563
+Broad-free-75diff-4,Acinetobacter baumannii|ATCC 19606,exact,-0.06670696913877672
+Broad-free-75diff-4,Escherichia coli|ATCC 11775,right,-0.1059235899589539
+Broad-free-75diff-4,Escherichia coli|AIC221,exact,-0.08710694978336475
+Broad-free-75diff-4,Escherichia coli|AIC222 - CRE,exact,-0.08710694978336475
+Broad-free-75diff-4,Klebsiella pneumoniae|ATCC 13883,exact,0.21299475098143894
+Broad-free-75diff-4,Pseudomonas aeruginosa|PAO1,right,0.27352298654399543
+Broad-free-75diff-4,Pseudomonas aeruginosa|PA14,right,0.27352298654399543
+Broad-free-75diff-4,Staphylococcus aureus|ATCC 12600,right,0.24163446955772505
+Broad-free-75diff-4,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,0.24163446955772505
+Broad-free-75diff-4,Enterococcus faecalis|ATCC 700802 - VRE,right,0.3332381393905641
+Broad-free-75diff-4,Enterococcus faecium|ATCC 700221 - VRE,exact,0.25553583140608627
+Broad-free-75diff-5,Acinetobacter baumannii|ATCC 19606,exact,0.01621548582979848
+Broad-free-75diff-5,Escherichia coli|ATCC 11775,exact,0.12971814340245214
+Broad-free-75diff-5,Escherichia coli|AIC221,exact,0.12971814340245214
+Broad-free-75diff-5,Escherichia coli|AIC222 - CRE,exact,0.12971814340245214
+Broad-free-75diff-5,Klebsiella pneumoniae|ATCC 13883,exact,0.10287967864232384
+Broad-free-75diff-5,Pseudomonas aeruginosa|PAO1,right,0.09880719124632886
+Broad-free-75diff-5,Pseudomonas aeruginosa|PA14,right,0.09880719124632886
+Broad-free-75diff-5,Staphylococcus aureus|ATCC 12600,right,-0.2148917916141886
+Broad-free-75diff-5,Staphylococcus aureus|ATCC BAA-1556 - MRSA,right,-0.2148917916141886
+Broad-free-75diff-5,Enterococcus faecalis|ATCC 700802 - VRE,right,-0.06189780047309812
+Broad-free-75diff-5,Enterococcus faecium|ATCC 700221 - VRE,right,-0.025406912586999564

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "AMPilot: an evidence-first antimicrobial peptide design workbench with the researcher in the loop"
+message: "If you use this software, please cite it, and cite TC-SRF-AMP separately if you use the generator."
+type: software
+authors:
+  - name: "iGEM Team XJTLU-Software 2026"
+repository-code: "https://github.com/spongelovesorange/AMPilot-Studio"
+url: "https://ampilotlab.com/"
+license: Apache-2.0
+keywords:
+  - antimicrobial peptides
+  - synthetic biology
+  - human-in-the-loop
+  - iGEM
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23029749"
+    description: "Trained models and knowledge-base explorers, archived on Zenodo. This DOI resolves to the latest version; ops/assets.json pins the exact one."
+references:
+  - type: software
+    title: "TC-SRF-AMP: Text-Conditioned Semantic Rectified Flow for Controllable Antimicrobial Peptide Generation"
+    authors:
+      - family-names: Qiu
+        given-names: Shi
+    repository-code: "https://gitlab.igem.org/2026/software/xjtlu-software/tc-srf-amp"
+    license: MIT
+    notes: "The conditional generator AMPilot calls. Weights: https://huggingface.co/Canana040217/tc-srf-amp-models"

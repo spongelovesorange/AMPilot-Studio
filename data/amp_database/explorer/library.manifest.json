@@ -1,0 +1,86 @@
+{
+  "schema": "ampilot_curated_library_v1",
+  "sources": {
+    "drugs": {
+      "source_name": "AMP_Drug_Explorer.html",
+      "source_sha256": "a18ff10be5c7e684eaff523bdc22d0fd1f3f85165feb096098f9a561c2b7d5c9"
+    },
+    "trials": {
+      "source_name": "AMP_Trial_Explorer(1).html",
+      "source_sha256": "9d4b24123712af239614d7967d26deb8b31c730074e7ec11557dd5ae7fbb7cd4"
+    },
+    "papers": {
+      "source_name": "AMP_Literature_Explorer.html",
+      "source_sha256": "61f9cde593687e9a970af19e8931cd3e2f031820a674e24282ddd382076f2dff"
+    }
+  },
+  "counts": {
+    "drugs": {
+      "kept": 243,
+      "dropped": 48,
+      "drop_reasons": {
+        "hepcidin_axis": "hepcidin 轴药物 —— 靶点确实是抗菌肽(铁调素),但研发意图是贫血 / 铁过载,不是抗菌。",
+        "vaccine": "脂肽只是疫苗的载体或佐剂,该药本身不是抗菌肽。由 AMP_REGEX 里的 lipopeptide 误召回。",
+        "oncology": "适应症为纯肿瘤,无感染适应症。多为烯二炔类抗肿瘤抗生素或防御素偶联物。",
+        "trial_arm": "上游把临床试验的给药臂登记成了药物实体,不是一个独立药物。"
+      },
+      "drop_labels": {
+        "hepcidin_axis": "铁代谢",
+        "vaccine": "疫苗",
+        "oncology": "肿瘤",
+        "trial_arm": "试验臂"
+      },
+      "patent_ids_referenced": 548,
+      "patents_described": 425
+    },
+    "trials": {
+      "total": 575,
+      "with_start_date": 432,
+      "with_outcome": 256
+    },
+    "papers": {
+      "total": 19188,
+      "journals": 2544,
+      "authors": 62046,
+      "terms": 42422,
+      "term_categories": [
+        "device",
+        "disease",
+        "drug",
+        "other"
+      ],
+      "topics": [
+        "耐药性/ESKAPE",
+        "作用机制/膜生物物理",
+        "计算设计/机器学习",
+        "构效关系/肽工程",
+        "制剂/递送",
+        "生物材料/涂层/伤口",
+        "抗生物膜",
+        "免疫调节/宿主防御",
+        "天然来源/基因组挖掘",
+        "重组表达/生产",
+        "毒性/安全性",
+        "抗真菌/病毒/寄生虫",
+        "抗肿瘤",
+        "食品/农业/兽用",
+        "临床/体内疗效",
+        "数据库/工具资源",
+        "肠道菌群"
+      ],
+      "groups": [
+        "研究论文",
+        "综述",
+        "系统综述 / Meta 分析",
+        "临床试验",
+        "观察 / 对照研究",
+        "预印本",
+        "评论 / 社论 / 通信",
+        "会议 / 其他载体"
+      ],
+      "undated": 3,
+      "chunk": 400
+    }
+  },
+  "library_sha256": "1f86be47e02d0f013e99ebd050147ab4b4ccddf51791d54678a3057b3095823b"
+}

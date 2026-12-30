@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>AEGIS_RUNTIME_ROOT</key>
+		<string>__AMPILOT_ROOT__/.amp_runtime</string>
+		<key>AMPILOT_AGENT_ENGINE</key>
+		<string>compatible</string>
+		<key>AMPILOT_AUTH_MODE</key>
+		<string>guest</string>
+		<key>AMPILOT_DAILY_MODEL_REQUESTS</key>
+		<string>100000000</string>
+		<key>AMPILOT_DAILY_TURNS</key>
+		<string>0</string>
+		<key>AMPILOT_EMBEDDING_BASE_URL</key>
+		<string>http://127.0.0.1:8770/v1</string>
+		<key>DYLD_LIBRARY_PATH</key>
+		<string>/opt/homebrew/opt/expat/lib</string>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/usr/bin:/bin</string>
+		<key>PYTHONUNBUFFERED</key>
+		<string>1</string>
+	</dict>
+	<key>KeepAlive</key>
+	<true/>
+	<key>Label</key>
+	<string>org.ampilot.app</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>__AMPILOT_ROOT__/.venv/bin/python</string>
+		<string>-m</string>
+		<string>uvicorn</string>
+		<string>backend.server:app</string>
+		<string>--host</string>
+		<string>127.0.0.1</string>
+		<string>--port</string>
+		<string>8765</string>
+		<string>--no-access-log</string>
+		<string>--timeout-graceful-shutdown</string>
+		<string>5</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>__HOME__/Library/Logs/AMPilot/app.stderr.log</string>
+	<key>StandardOutPath</key>
+	<string>__HOME__/Library/Logs/AMPilot/app.stdout.log</string>
+	<key>ThrottleInterval</key>
+	<integer>10</integer>
+	<key>Umask</key>
+	<integer>63</integer>
+	<key>WorkingDirectory</key>
+	<string>__AMPILOT_ROOT__</string>
+</dict>
+</plist>

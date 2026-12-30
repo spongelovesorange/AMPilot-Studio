@@ -1,0 +1,48 @@
+[
+  {
+    "url": "http://127.0.0.1:8765/api/health",
+    "status": 200,
+    "seconds": 0.012
+  },
+  {
+    "url": "http://127.0.0.1:8765/",
+    "status": 200,
+    "seconds": 0.012,
+    "matches_release_index": true,
+    "assets": [
+      {
+        "path": "/studio/assets/index-DzLed_dC.js",
+        "status": 200,
+        "matches_release": true
+      },
+      {
+        "path": "/studio/assets/index-v018dMd1.css",
+        "status": 200,
+        "matches_release": true
+      }
+    ]
+  },
+  {
+    "url": "https://ampilotlab.com/api/health",
+    "status": 200,
+    "seconds": 0.38
+  },
+  {
+    "url": "https://ampilotlab.com/",
+    "status": 200,
+    "seconds": 0.282,
+    "matches_release_index": true,
+    "assets": [
+      {
+        "path": "/studio/assets/index-DzLed_dC.js",
+        "status": 200,
+        "matches_release": true
+      },
+      {
+        "path": "/studio/assets/index-v018dMd1.css",
+        "status": 200,
+        "matches_release": true
+      }
+    ]
+  }
+]

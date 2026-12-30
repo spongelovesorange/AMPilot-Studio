@@ -1,0 +1,14 @@
+{
+  "schema": "ampilot-deployment-smoke-v1",
+  "python": "3.11.16",
+  "platform": "macOS-26.0-arm64-arm-64bit",
+  "checks": {
+    "predictors": {
+      "status": "failed",
+      "error_type": "RuntimeError",
+      "error": "Trained model failed: macrel_amp_classifier_external",
+      "seconds": 19.344
+    }
+  },
+  "agent": "not tested: requires a separate provider/tool-call acceptance test"
+}

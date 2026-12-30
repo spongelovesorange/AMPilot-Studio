@@ -1,0 +1,39 @@
+{
+  "title": "AMPilot: trained models and knowledge-base explorers",
+  "description": "<p>Supporting artefacts for <strong>AMPilot</strong>, the antimicrobial-peptide design workbench built by iGEM Team XJTLU-Software for the 2026 Software &amp; AI Village. The source code is at <a href=\"https://gitlab.igem.org/2026/software/xjtlu-software/ampilot\">iGEM GitLab</a>; iGEM's GitLab caps a push at 11 MiB, so these files are archived here and fetched by <code>ops/fetch_assets.py</code>, which verifies every file against the SHA-256 recorded in <code>ops/assets.json</code>.</p><p><strong>ampilot-models.tar.gz</strong> — ten scikit-learn regressors trained by this team on its own curated corpus: MIC (pooled, Gram-negative, Gram-positive, <em>E. coli</em>, <em>K. pneumoniae</em>, <em>S. aureus</em>, <em>S. epidermidis</em>), haemolysis (% lysis, HC50) and mammalian cytotoxicity, with the model card for each one stating what it was trained on, how the split was made, and its held-out rank correlation. A model whose rank correlation falls below the 0.25 screening floor is not used and its card says so; all ten here clear it. Three further targets — antifungal, <em>A. baumannii</em> and <em>P. aeruginosa</em> — were trained and measured against the pooled model on their own held-out splits, were not served, and so ship no model at all; <code>organism_model_decisions.json</code> records each decision with its bootstrap interval, because a target that was measured and turned down is a result rather than an absence. Full evaluation: <code>docs/evaluation.md</code>.</p><p><strong>ampilot-explorer.tar.gz</strong> — the standalone knowledge-base explorers the interface links to (AMP catalogue, drugs, trials, literature).</p><p>These are <em>not</em> the neural generator. TC-SRF-AMP is a separate project with its own repository and weights: <a href=\"https://github.com/canwang217/TC-SRF-AMP\">github.com/canwang217/TC-SRF-AMP</a>.</p>",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "creators": [
+    {
+      "name": "Wang, Can"
+    },
+    {
+      "name": "Qiu, Shi"
+    }
+  ],
+  "keywords": [
+    "antimicrobial peptides",
+    "machine learning",
+    "synthetic biology",
+    "iGEM",
+    "AMPilot"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://gitlab.igem.org/2026/software/xjtlu-software/ampilot",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/canwang217/TC-SRF-AMP",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://2026.igem.wiki/xjtlu-software",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

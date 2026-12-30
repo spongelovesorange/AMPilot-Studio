@@ -1,0 +1,7 @@
+# Template only. Replace UUID and hostname AFTER Cloudflare login and named-tunnel creation.
+tunnel: YOUR-TUNNEL-UUID
+credentials-file: $HOME/.cloudflared/YOUR-TUNNEL-UUID.json
+ingress:
+  - hostname: YOUR-OWNED-HOSTNAME
+    service: http://127.0.0.1:8765
+  - service: http_status:404

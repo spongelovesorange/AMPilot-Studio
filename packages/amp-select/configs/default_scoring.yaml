@@ -1,0 +1,108 @@
+filters:
+  min_length: 8
+  max_length: 35
+  preferred_charge_min: 2.0
+  preferred_charge_max: 7.0
+  allow_charge_min: 0.0
+  allow_charge_max: 10.0
+  max_identical_run: 4
+  max_gravy: 1.2
+  max_hydrophobic_ratio: 0.72
+  max_aggregation_proxy: 0.82
+  max_low_complexity: 0.58
+
+reference_handling:
+  drop_exact_reference_match: true
+  exact_match_identity: 1.0
+
+weights:
+  activity: 0.29
+  safety: 0.27
+  stability: 0.20
+  developability: 0.16
+  novelty: 0.08
+  consistency_penalty: 0.12
+
+activity_model:
+  blend:
+    amp_likeness: 0.65
+    target_specific: 0.25
+    mic_proxy: 0.10
+
+novelty_confidence:
+  enabled: true
+  activation_threshold: 0.70
+  min_activity_score: 0.78
+  min_safety_score: 0.66
+  min_stability_score: 0.55
+  min_selectivity_proxy: 0.22
+  consistency_midpoint: 0.18
+  max_penalty: 0.35
+
+red_flags:
+  hemolysis_risk: 0.78
+  toxicity_risk: 0.80
+  aggregation_risk: 0.82
+  protease_vulnerability: 0.80
+  novelty_identity: 0.98
+
+selection:
+  mode: bucketed
+  strategy: balanced
+  candidate_batch_size: 16
+  enable_cluster_diversity: true
+  min_safety_for_selection: 0.0
+  min_stability_for_selection: 0.0
+  min_developability_for_selection: 0.0
+  min_selectivity_for_selection: 0.0
+  bucket_threshold_floor:
+    enabled: false
+    min_total_score: 0.50
+    min_activity_score: 0.55
+    min_safety_score: 0.58
+    min_stability_score: 0.45
+    min_developability_score: 0.45
+    min_selectivity_proxy: 0.20
+  cluster_quota:
+    enabled: false
+    default_max_per_cluster: 1
+    high_confidence_max_per_cluster: 2
+    high_confidence_total_score: 0.76
+    high_confidence_activity_score: 0.82
+    high_confidence_safety_score: 0.68
+    high_confidence_selectivity_proxy: 0.22
+  bucket_quotas:
+    balanced: 5
+    safety_first: 4
+    novelty_first: 4
+    diversity_representative: 3
+  strategy_ratios:
+    conservative:
+      balanced: 0.25
+      safety_first: 0.42
+      novelty_first: 0.08
+      diversity_representative: 0.25
+    balanced:
+      balanced: 0.38
+      safety_first: 0.19
+      novelty_first: 0.19
+      diversity_representative: 0.24
+    exploratory:
+      balanced: 0.25
+      safety_first: 0.15
+      novelty_first: 0.35
+      diversity_representative: 0.25
+  min_activity_for_selection: 0.50
+  min_safety_for_tier1: 0.55
+  min_stability_for_tier1: 0.45
+  min_total_for_tier2: 0.45
+
+clustering:
+  identity_threshold: 0.70
+
+references:
+  apd_source_names:
+    - apd
+    - apd6
+  dbaasp_source_names:
+    - dbaasp

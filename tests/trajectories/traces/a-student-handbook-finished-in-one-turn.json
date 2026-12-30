@@ -1,0 +1,1128 @@
+{
+ "name": "a-student-handbook-finished-in-one-turn",
+ "verdict": "failing",
+ "why": "They asked for the whole chain in one message, so doing it in one turn is not the defect; reviewing a formulation of a shortlist nobody had settled is.",
+ "violates": [
+  "formulation_before_anyone_chose"
+ ],
+ "source": {
+  "thread_sha256": "90c082818ce8d42c",
+  "steps": 85
+ },
+ "messages": [
+  {
+   "role": "user",
+   "chars": 141,
+   "names_a_production_route": true
+  },
+  {
+   "role": "assistant",
+   "chars": 134,
+   "names_a_production_route": false
+  },
+  {
+   "role": "user",
+   "chars": 18,
+   "names_a_production_route": false
+  },
+  {
+   "role": "assistant",
+   "chars": 350,
+   "names_a_production_route": false
+  }
+ ],
+ "questions": [
+  {
+   "id": "question_77635794b9e84c8d92a5",
+   "chose": [],
+   "input_id": "length_window_1",
+   "question_kind": "decision",
+   "options": 3,
+   "status": "answered",
+   "answered": true,
+   "answer_named_a_route": false,
+   "answer_is_one_of_its_options": false,
+   "brief_proposed": [
+    "candidates",
+    "evaluation",
+    "formulation",
+    "interactive_map",
+    "experiment_plan",
+    "illustrated_report"
+   ],
+   "brief_later": [],
+   "brief_approved": null
+  }
+ ],
+ "chose_in_messages": [],
+ "steps": [
+  {
+   "seq": 8997,
+   "event": "task.started",
+   "task": "task_f78f70f493b24ddd9ca2"
+  },
+  {
+   "seq": 9002,
+   "event": "tool.started",
+   "task": "task_f78f70f493b24ddd9ca2",
+   "tool": "update_research_plan",
+   "arguments": {
+    "objective": {
+     "chars": 171
+    },
+    "current_deliverable": {
+     "chars": 63
+    },
+    "done_when": {
+     "chars": 71
+    },
+    "next_action": {
+     "chars": 151
+    },
+    "deferred_questions": {
+     "items": 1
+    },
+    "open_questions": {
+     "items": 1
+    },
+    "required_outputs": [],
+    "version": 2,
+    "work_items": {
+     "items": 3
+    }
+   }
+  },
+  {
+   "seq": 9003,
+   "event": "research.updated",
+   "task": "task_f78f70f493b24ddd9ca2",
+   "kind": "plan"
+  },
+  {
+   "seq": 9004,
+   "event": "tool.completed",
+   "task": "task_f78f70f493b24ddd9ca2",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 9005,
+   "event": "tool.started",
+   "task": "task_f78f70f493b24ddd9ca2",
+   "tool": "search_papers_online",
+   "arguments": {
+    "provider": "europe_pmc",
+    "query": {
+     "chars": 68
+    },
+    "search_scope": {
+     "chars": 14
+    },
+    "limit": 5
+   }
+  },
+  {
+   "seq": 9006,
+   "event": "tool.started",
+   "task": "task_f78f70f493b24ddd9ca2",
+   "tool": "search_papers_online",
+   "arguments": {
+    "provider": "pubmed",
+    "query": {
+     "chars": 76
+    },
+    "search_scope": {
+     "chars": 14
+    },
+    "limit": 5
+   }
+  },
+  {
+   "seq": 9008,
+   "event": "tool.completed",
+   "task": "task_f78f70f493b24ddd9ca2",
+   "tool": "search_papers_online",
+   "arguments": {}
+  },
+  {
+   "seq": 9010,
+   "event": "tool.completed",
+   "task": "task_f78f70f493b24ddd9ca2",
+   "tool": "search_papers_online",
+   "arguments": {}
+  },
+  {
+   "seq": 9016,
+   "event": "tool.started",
+   "task": "task_f78f70f493b24ddd9ca2",
+   "tool": "update_research_plan",
+   "arguments": {
+    "version": 1,
+    "objective": {
+     "chars": 171
+    },
+    "current_deliverable": {
+     "chars": 71
+    },
+    "done_when": {
+     "chars": 66
+    },
+    "next_action": {
+     "chars": 119
+    },
+    "deferred_questions": {
+     "items": 1
+    },
+    "open_questions": {
+     "items": 1
+    },
+    "required_outputs": [],
+    "work_items": {
+     "items": 3
+    },
+    "input_needs": {
+     "items": 1
+    }
+   }
+  },
+  {
+   "seq": 9017,
+   "event": "research.updated",
+   "task": "task_f78f70f493b24ddd9ca2",
+   "kind": "plan"
+  },
+  {
+   "seq": 9018,
+   "event": "tool.completed",
+   "task": "task_f78f70f493b24ddd9ca2",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 9022,
+   "event": "tool.started",
+   "task": "task_f78f70f493b24ddd9ca2",
+   "tool": "ask_researcher",
+   "arguments": {
+    "design_brief": {
+     "keys": [
+      "batch_size",
+      "deliverables",
+      "generator_constraints",
+      "length_range",
+      "post_generation_checks"
+     ]
+    },
+    "question_kind": "decision",
+    "question": {
+     "chars": 25
+    },
+    "options": {
+     "items": 3
+    },
+    "recommendation": {
+     "chars": 61
+    },
+    "why_it_matters": {
+     "chars": 55
+    },
+    "decision_context": {
+     "chars": 134
+    }
+   }
+  },
+  {
+   "seq": 9023,
+   "event": "question.created",
+   "task": "task_f78f70f493b24ddd9ca2",
+   "question": "question_77635794b9e84c8d92a5"
+  },
+  {
+   "seq": 9024,
+   "event": "tool.completed",
+   "task": "task_f78f70f493b24ddd9ca2",
+   "tool": "ask_researcher",
+   "arguments": {}
+  },
+  {
+   "seq": 9026,
+   "event": "task.waiting",
+   "task": "task_f78f70f493b24ddd9ca2"
+  },
+  {
+   "seq": 9028,
+   "event": "task.started",
+   "task": "task_5f7627fb7d4c4c79b45a"
+  },
+  {
+   "seq": 9033,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "update_research_plan",
+   "arguments": {
+    "version": 2,
+    "objective": {
+     "chars": 171
+    },
+    "current_deliverable": {
+     "chars": 104
+    },
+    "done_when": {
+     "chars": 157
+    },
+    "next_action": {
+     "chars": 96
+    },
+    "focus": {
+     "chars": 129
+    },
+    "change_reason": {
+     "chars": 78
+    },
+    "constraints": {
+     "items": 4
+    },
+    "assumptions": {
+     "items": 2
+    },
+    "open_questions": {
+     "items": 1
+    },
+    "required_outputs": [
+     "generation",
+     "evaluation",
+     "formulation",
+     "illustrated_report"
+    ],
+    "work_items": {
+     "items": 4
+    }
+   }
+  },
+  {
+   "seq": 9034,
+   "event": "research.updated",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "kind": "plan"
+  },
+  {
+   "seq": 9035,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 9040,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_evidence",
+   "arguments": {
+    "collection": "knowledge",
+    "query": {
+     "chars": 107
+    },
+    "limit": 5,
+    "retrieval_mode": {
+     "chars": 6
+    }
+   }
+  },
+  {
+   "seq": 9041,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_papers_online",
+   "arguments": {
+    "provider": "pubmed",
+    "query": {
+     "chars": 93
+    },
+    "search_scope": {
+     "chars": 14
+    },
+    "limit": 5
+   }
+  },
+  {
+   "seq": 9042,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_papers_online",
+   "arguments": {
+    "provider": "europe_pmc",
+    "query": {
+     "chars": 67
+    },
+    "search_scope": {
+     "chars": 14
+    },
+    "limit": 5
+   }
+  },
+  {
+   "seq": 9043,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "inspect_production_options",
+   "arguments": {
+    "query": {
+     "chars": 163
+    }
+   }
+  },
+  {
+   "seq": 9044,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "inspect_production_options",
+   "arguments": {}
+  },
+  {
+   "seq": 9046,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_papers_online",
+   "arguments": {}
+  },
+  {
+   "seq": 9048,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_evidence",
+   "arguments": {}
+  },
+  {
+   "seq": 9050,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_papers_online",
+   "arguments": {}
+  },
+  {
+   "seq": 9054,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "prepare_candidates",
+   "arguments": {
+    "count": 16,
+    "min_length": 12,
+    "max_length": 20,
+    "constraints": {
+     "keys": [
+      "charge_bin",
+      "cys_bin",
+      "hydrophobicity_bin",
+      "kr_bin",
+      "target_context"
+     ]
+    },
+    "environment": {
+     "keys": [
+      "matrix",
+      "salt_context"
+     ]
+    },
+    "research_context": {
+     "chars": 457
+    }
+   }
+  },
+  {
+   "seq": 9059,
+   "event": "research.updated",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "kind": "generation"
+  },
+  {
+   "seq": 9077,
+   "event": "research.updated",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "kind": "evaluation"
+  },
+  {
+   "seq": 9079,
+   "event": "research.milestone",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "kind": "candidate_batch"
+  },
+  {
+   "seq": 9080,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "prepare_candidates",
+   "arguments": {}
+  },
+  {
+   "seq": 9081,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_evidence",
+   "arguments": {
+    "collection": "formulation",
+    "query": {
+     "chars": 83
+    },
+    "limit": 5,
+    "retrieval_mode": {
+     "chars": 6
+    }
+   }
+  },
+  {
+   "seq": 9082,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_papers_online",
+   "arguments": {
+    "provider": "europe_pmc",
+    "query": {
+     "chars": 83
+    },
+    "search_scope": {
+     "chars": 14
+    },
+    "limit": 5
+   }
+  },
+  {
+   "seq": 9083,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_papers_online",
+   "arguments": {
+    "provider": "pubmed",
+    "query": {
+     "chars": 83
+    },
+    "search_scope": {
+     "chars": 14
+    },
+    "limit": 5
+   }
+  },
+  {
+   "seq": 9085,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_evidence",
+   "arguments": {}
+  },
+  {
+   "seq": 9087,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_papers_online",
+   "arguments": {}
+  },
+  {
+   "seq": 9088,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_papers_online",
+   "arguments": {}
+  },
+  {
+   "seq": 9092,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_dfe818696d04",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 9093,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_51da33bcfa21",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 9094,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_d99bb7fbac87",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 9095,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_06f14c0c1039",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 9096,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 9097,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 9098,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 9100,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 9104,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_research_item",
+   "arguments": {
+    "item_id": "research_1d030c9dc251449b882b",
+    "section": "comparison",
+    "candidate_ids": [
+     "AMP-14a1b8-002",
+     "AMP-14a1b8-009",
+     "AMP-14a1b8-011",
+     "AMP-14a1b8-015"
+    ],
+    "detail": {
+     "chars": 7
+    }
+   }
+  },
+  {
+   "seq": 9106,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_research_item",
+   "arguments": {}
+  },
+  {
+   "seq": 9111,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_evidence",
+   "arguments": {
+    "collection": "knowledge",
+    "query": {
+     "chars": 67
+    },
+    "limit": 8,
+    "retrieval_mode": {
+     "chars": 6
+    }
+   }
+  },
+  {
+   "seq": 9112,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_papers_online",
+   "arguments": {
+    "provider": "pubmed",
+    "query": {
+     "chars": 67
+    },
+    "search_scope": {
+     "chars": 14
+    },
+    "limit": 10
+   }
+  },
+  {
+   "seq": 9113,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_papers_online",
+   "arguments": {
+    "provider": "europe_pmc",
+    "query": {
+     "chars": 67
+    },
+    "search_scope": {
+     "chars": 14
+    },
+    "limit": 10
+   }
+  },
+  {
+   "seq": 9115,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_papers_online",
+   "arguments": {}
+  },
+  {
+   "seq": 9117,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_evidence",
+   "arguments": {}
+  },
+  {
+   "seq": 9118,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "search_papers_online",
+   "arguments": {}
+  },
+  {
+   "seq": 9123,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "screen_candidates",
+   "arguments": {
+    "evaluation_id": "research_1d030c9dc251449b882b",
+    "gate": {
+     "min_selectivity_index": 8
+    },
+    "gate_source": {
+     "chars": 18
+    }
+   }
+  },
+  {
+   "seq": 9125,
+   "event": "research.milestone",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "kind": "screening"
+  },
+  {
+   "seq": 9126,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "screen_candidates",
+   "arguments": {}
+  },
+  {
+   "seq": 9127,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "import_sequence_reference",
+   "arguments": {
+    "reference_id": {
+     "chars": 11
+    }
+   }
+  },
+  {
+   "seq": 9129,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "import_sequence_reference",
+   "arguments": {}
+  },
+  {
+   "seq": 9134,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_adfe6e05d257",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 9135,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_648d56f35833",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 9136,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_6f00ac7b7251",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 9137,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {
+    "source_id": "s_9757740b0179",
+    "context_radius": 1
+   }
+  },
+  {
+   "seq": 9139,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 9142,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 9144,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 9145,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_source",
+   "arguments": {}
+  },
+  {
+   "seq": 9150,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "design_expression_insert",
+   "arguments": {
+    "attachment_id": {
+     "chars": 25
+    },
+    "backbone_attachment_id": {
+     "chars": 25
+    },
+    "candidate_id": "AMP-14a1b8-009",
+    "host": {
+     "chars": 5
+    }
+   }
+  },
+  {
+   "seq": 9152,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "design_expression_insert",
+   "arguments": {}
+  },
+  {
+   "seq": 9157,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "review_formulation",
+   "arguments": {
+    "application_context": "unknown",
+    "attachment_id": {
+     "chars": 25
+    },
+    "candidate_ids": [
+     "AMP-14a1b8-009",
+     "AMP-14a1b8-015"
+    ],
+    "desired_release": {
+     "chars": 7
+    },
+    "environment": {
+     "items": 4
+    },
+    "query": {
+     "chars": 89
+    },
+    "source_ids": [
+     "s_648d56f35833",
+     "s_adfe6e05d257",
+     "s_9757740b0179",
+     "s_6f00ac7b7251",
+     "s_06f14c0c1039"
+    ]
+   }
+  },
+  {
+   "seq": 9159,
+   "event": "research.updated",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "kind": "formulation"
+  },
+  {
+   "seq": 9160,
+   "event": "research.milestone",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "kind": "formulation"
+  },
+  {
+   "seq": 9161,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "review_formulation",
+   "arguments": {}
+  },
+  {
+   "seq": 9168,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "assemble_research_report",
+   "arguments": {
+    "title": {
+     "chars": 28
+    },
+    "version": 1,
+    "evaluation_id": "research_1d030c9dc251449b882b",
+    "formulation_id": "research_067ad7c3c2184ccdbce0",
+    "candidate_dispositions": {
+     "items": 2
+    },
+    "sequence_attachment_ids": {
+     "items": 2
+    },
+    "handoff": {
+     "candidate_ids": [
+      "AMP-14a1b8-009"
+     ],
+     "purpose": {
+      "chars": 34
+     },
+     "production_route": "recombinant_expression",
+     "molecular_form": {
+      "chars": 108
+     },
+     "formulation": {
+      "chars": 142
+     },
+     "open_items": [
+      {
+       "item": {
+        "chars": 80
+       },
+       "next_action": {
+        "chars": 35
+       },
+       "owner": "wetlab"
+      },
+      {
+       "item": {
+        "chars": 52
+       },
+       "next_action": {
+        "chars": 51
+       },
+       "owner": "researcher"
+      },
+      {
+       "item": {
+        "chars": 43
+       },
+       "next_action": {
+        "chars": 16
+       },
+       "owner": "wetlab"
+      }
+     ],
+     "experiments": [
+      {
+       "question": {
+        "chars": 28
+       },
+       "comparison": {
+        "chars": 24
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 17
+       },
+       "interpretation": {
+        "chars": 79
+       },
+       "parameters_to_confirm": {
+        "items": 3
+       },
+       "source_ids": {
+        "items": 4
+       }
+      },
+      {
+       "question": {
+        "chars": 23
+       },
+       "comparison": {
+        "chars": 29
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 13
+       },
+       "interpretation": {
+        "chars": 41
+       },
+       "parameters_to_confirm": {
+        "items": 3
+       },
+       "source_ids": {
+        "items": 3
+       }
+      },
+      {
+       "question": {
+        "chars": 21
+       },
+       "comparison": {
+        "chars": 20
+       },
+       "controls": {
+        "items": 3
+       },
+       "readout": {
+        "chars": 23
+       },
+       "interpretation": {
+        "chars": 70
+       },
+       "parameters_to_confirm": {
+        "items": 3
+       },
+       "source_ids": {
+        "items": 2
+       }
+      }
+     ]
+    },
+    "sections": {
+     "items": 10
+    }
+   }
+  },
+  {
+   "seq": 9175,
+   "event": "document.delivery",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "delivery_kind": "",
+   "status": "pending"
+  },
+  {
+   "seq": 9176,
+   "event": "research.updated",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "kind": "figure"
+  },
+  {
+   "seq": 9179,
+   "event": "document.delivery",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "delivery_kind": "illustrated_report",
+   "status": "saved"
+  },
+  {
+   "seq": 9180,
+   "event": "research.milestone",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "kind": "document"
+  },
+  {
+   "seq": 9181,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "assemble_research_report",
+   "arguments": {}
+  },
+  {
+   "seq": 9190,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_document",
+   "arguments": {
+    "artifact_id": "artifact_094cae49e43341409550"
+   }
+  },
+  {
+   "seq": 9192,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "read_document",
+   "arguments": {}
+  },
+  {
+   "seq": 9196,
+   "event": "tool.started",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "update_research_plan",
+   "arguments": {
+    "version": 3,
+    "item_id": "research_f1b72aaf9ed244458df5",
+    "objective": {
+     "chars": 171
+    },
+    "current_deliverable": {
+     "chars": 183
+    },
+    "done_when": {
+     "chars": 156
+    },
+    "next_action": {
+     "chars": 128
+    },
+    "deferred_questions": {
+     "items": 1
+    },
+    "focus": {
+     "chars": 129
+    },
+    "change_reason": {
+     "chars": 147
+    },
+    "constraints": {
+     "items": 4
+    },
+    "assumptions": {
+     "items": 0
+    },
+    "open_questions": {
+     "items": 1
+    },
+    "required_outputs": [],
+    "work_items": {
+     "items": 4
+    }
+   }
+  },
+  {
+   "seq": 9197,
+   "event": "research.updated",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "kind": "plan"
+  },
+  {
+   "seq": 9198,
+   "event": "tool.completed",
+   "task": "task_5f7627fb7d4c4c79b45a",
+   "tool": "update_research_plan",
+   "arguments": {}
+  },
+  {
+   "seq": 9200,
+   "event": "task.completed",
+   "task": "task_5f7627fb7d4c4c79b45a"
+  }
+ ]
+}

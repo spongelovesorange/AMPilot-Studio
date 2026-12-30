@@ -1,0 +1,582 @@
+[
+  {
+    "phase": "baseline",
+    "case": "hello_zh",
+    "repeat": 1,
+    "model": "claude-sonnet-5-5",
+    "seconds": 8.78,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      154523
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "baseline",
+    "case": "hello_zh",
+    "repeat": 1,
+    "model": "gpt-6.1-sol",
+    "seconds": 8.133,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      154517
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "baseline",
+    "case": "hello_en",
+    "repeat": 1,
+    "model": "claude-sonnet-5-5",
+    "seconds": 7.972,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      154597
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "baseline",
+    "case": "hello_en",
+    "repeat": 1,
+    "model": "gpt-6.1-sol",
+    "seconds": 6.519,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      154591
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "baseline",
+    "case": "explanation",
+    "repeat": 1,
+    "model": "claude-sonnet-5-5",
+    "seconds": 8.681,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      155198
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "baseline",
+    "case": "explanation",
+    "repeat": 1,
+    "model": "gpt-6.1-sol",
+    "seconds": 5.917,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      155192
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "optimized",
+    "case": "hello_zh",
+    "repeat": 1,
+    "model": "claude-sonnet-5-5",
+    "seconds": 5.864,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1611
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "optimized",
+    "case": "hello_zh",
+    "repeat": 1,
+    "model": "gpt-6.1-sol",
+    "seconds": 5.058,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1605
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "optimized",
+    "case": "hello_en",
+    "repeat": 1,
+    "model": "claude-sonnet-5-5",
+    "seconds": 5.336,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1622
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "optimized",
+    "case": "hello_en",
+    "repeat": 1,
+    "model": "gpt-6.1-sol",
+    "seconds": 4.496,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1616
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "optimized",
+    "case": "hello_zh",
+    "repeat": 2,
+    "model": "claude-sonnet-5-5",
+    "seconds": 5.223,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1611
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "optimized",
+    "case": "hello_zh",
+    "repeat": 2,
+    "model": "gpt-6.1-sol",
+    "seconds": 4.866,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1605
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "optimized",
+    "case": "hello_en",
+    "repeat": 2,
+    "model": "claude-sonnet-5-5",
+    "seconds": 12.947,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 2,
+    "input_chars": [
+      1622,
+      6819
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "optimized",
+    "case": "hello_en",
+    "repeat": 2,
+    "model": "gpt-6.1-sol",
+    "seconds": 4.398,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1616
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "final-introductions",
+    "case": "hello_zh",
+    "repeat": 1,
+    "model": "claude-sonnet-5-5",
+    "seconds": 5.039,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1611
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "final-introductions",
+    "case": "hello_zh",
+    "repeat": 1,
+    "model": "gpt-6.1-sol",
+    "seconds": 5.33,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1605
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "final-introductions",
+    "case": "hello_en",
+    "repeat": 1,
+    "model": "claude-sonnet-5-5",
+    "seconds": 5.412,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1622
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "final-introductions",
+    "case": "hello_en",
+    "repeat": 1,
+    "model": "gpt-6.1-sol",
+    "seconds": 3.918,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1616
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "final-introductions",
+    "case": "hello_zh",
+    "repeat": 2,
+    "model": "claude-sonnet-5-5",
+    "seconds": 12.156,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 2,
+    "input_chars": [
+      1611,
+      6079
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "final-introductions",
+    "case": "hello_zh",
+    "repeat": 2,
+    "model": "gpt-6.1-sol",
+    "seconds": 5.842,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1605
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "final-introductions",
+    "case": "hello_en",
+    "repeat": 2,
+    "model": "claude-sonnet-5-5",
+    "seconds": 5.727,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1622
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "final-introductions",
+    "case": "hello_en",
+    "repeat": 2,
+    "model": "gpt-6.1-sol",
+    "seconds": 3.906,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1616
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "capture-introductions",
+    "case": "hello_zh",
+    "repeat": 1,
+    "model": "claude-sonnet-5-5",
+    "seconds": 5.672,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1611
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "capture-introductions",
+    "case": "hello_zh",
+    "repeat": 1,
+    "model": "gpt-6.1-sol",
+    "seconds": 5.08,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1605
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "capture-introductions",
+    "case": "hello_en",
+    "repeat": 1,
+    "model": "claude-sonnet-5-5",
+    "seconds": 4.43,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1622
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "capture-introductions",
+    "case": "hello_en",
+    "repeat": 1,
+    "model": "gpt-6.1-sol",
+    "seconds": 4.703,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1616
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "capture-introductions",
+    "case": "hello_zh",
+    "repeat": 2,
+    "model": "claude-sonnet-5-5",
+    "seconds": 5.315,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1611
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "capture-introductions",
+    "case": "hello_zh",
+    "repeat": 2,
+    "model": "gpt-6.1-sol",
+    "seconds": 4.955,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1605
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "capture-introductions",
+    "case": "hello_en",
+    "repeat": 2,
+    "model": "claude-sonnet-5-5",
+    "seconds": 5.45,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1622
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "capture-introductions",
+    "case": "hello_en",
+    "repeat": 2,
+    "model": "gpt-6.1-sol",
+    "seconds": 4.152,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1616
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "final-validation",
+    "case": "hello_zh",
+    "repeat": 1,
+    "model": "claude-sonnet-5-5",
+    "seconds": 5.07,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1697
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "final-validation",
+    "case": "hello_zh",
+    "repeat": 1,
+    "model": "gpt-6.1-sol",
+    "seconds": 6.396,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1691
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "final-validation",
+    "case": "hello_en",
+    "repeat": 1,
+    "model": "claude-sonnet-5-5",
+    "seconds": 6.16,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1708
+    ],
+    "tool_calls": []
+  },
+  {
+    "phase": "final-validation",
+    "case": "hello_en",
+    "repeat": 1,
+    "model": "gpt-6.1-sol",
+    "seconds": 4.238,
+    "status": "completed",
+    "error": "",
+    "questions": 0,
+    "research_items": 0,
+    "artifacts": 0,
+    "calls": 1,
+    "input_chars": [
+      1702
+    ],
+    "tool_calls": []
+  }
+]

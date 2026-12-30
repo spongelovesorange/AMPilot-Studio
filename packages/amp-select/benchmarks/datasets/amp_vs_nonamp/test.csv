@@ -1,0 +1,19 @@
+seq_id,sequence,split,label_main,label_sub,source,cluster_id,nearest_ref_identity,notes
+amp_real_001,GIGKFLHSAKKFGKAFVGEIMNS,test,1,known_amp,APD6,cluster_magainin,,Magainin-2 reference sequence from bundled reference library.
+amp_real_002,GIGKFLKKAKKFGKAFVKILKK,test,1,known_amp,PMCID:PMC10221476,cluster_pexiganan,,Pexiganan sequence reported as a magainin-derived AMP.
+amp_real_003,FVQWFSKFLGRIL,test,1,known_amp,DBAASP,cluster_temporin,,Temporin-L reference sequence from bundled reference library.
+amp_real_004,GIGAVLKVLTTGLPALISWIKRKRQQ,test,1,known_amp,PMID:19010301,cluster_melittin,,Melittin sequence reported in PubMed abstract.
+amp_real_005,GLFDVIKKVASVIGGL,test,1,known_amp,PMID:19616100,cluster_citropin,,Citropin 1.1 sequence reported in PubMed abstract.
+amp_real_006,ILPWKWPWWPWRR,test,1,known_amp,PMID:1537821,cluster_indolicidin,,Indolicidin sequence reported in PubMed abstract.
+decoy_001,STTQKQGNNPKTQSA,test,0,matched_decoy,synthetic_decoy,cluster_decoy_001,,Length-matched polar decoy.
+decoy_002,QNPKTRGQPNRPGQK,test,0,matched_decoy,synthetic_decoy,cluster_decoy_002,,Length-matched proline-rich decoy.
+decoy_003,NQSKPRTGNQKSTAN,test,0,matched_decoy,synthetic_decoy,cluster_decoy_003,,Length-matched low-hydrophobicity decoy.
+decoy_004,GQNRTPQKSTNQGPK,test,0,matched_decoy,synthetic_decoy,cluster_decoy_004,,Length-matched low-amphipathicity decoy.
+decoy_005,AKTNSQGPRKSTQNA,test,0,matched_decoy,synthetic_decoy,cluster_decoy_005,,Length-matched low-hydrophobicity decoy.
+decoy_006,RQGTSNQPKTRGNAS,test,0,matched_decoy,synthetic_decoy,cluster_decoy_006,,Length-matched weakly cationic decoy.
+decoy_007,KKGGPPGGKKGGPPG,test,0,matched_decoy,synthetic_decoy,cluster_decoy_007,,Low-complexity decoy control.
+decoy_008,SYSVQDQYQALLQQHAQYK,test,0,non_amp_control,PMCID:PMC5786147,cluster_control_001,,Unrelated control peptide reported as non-LL37 control.
+decoy_009,GLKLRFEFSKIKGEFLKTPEVRFRDIKLKDNRISVQR,test,0,scrambled_control,PMCID:PMC5786147,cluster_control_002,,Scrambled LL-37 control peptide.
+decoy_010,QNTSGGQQAANNTTSSGGQQAA,test,0,matched_decoy,synthetic_decoy,cluster_decoy_010,,Length-matched long decoy for pexiganan scale.
+decoy_011,TSQNGQPATNQGS,test,0,matched_decoy,synthetic_decoy,cluster_decoy_011,,Short decoy for Temporin-L scale.
+decoy_012,TQGNSKQATNPGQSQTANQPGKS,test,0,matched_decoy,synthetic_decoy,cluster_decoy_012,,Length-matched decoy for Magainin-2 scale.

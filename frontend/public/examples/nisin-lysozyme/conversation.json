@@ -1,0 +1,1552 @@
+{
+  "schema": "ampilot.public-conversation.v1",
+  "title": "Nisin vs lysozyme",
+  "subtitle": "A literature comparison that adapts to a change of use",
+  "completion_label": "Completed literature feasibility comparison",
+  "date": "13 November 2026",
+  "status": "completed",
+  "turns": [
+    {
+      "id": "turn-1",
+      "title": "Compare the literature",
+      "created": "2026-11-13T20:21:36.280734+00:00",
+      "messages": [
+        {
+          "id": "msg_20353f5d133942938a97",
+          "seq": 95,
+          "task_id": "task_423b8aa3932b4bc28fba",
+          "role": "user",
+          "text": "Compare nisin and lysozyme for a packaging film for chilled cheese. Save a concise English report with a comparison table, source links, evidence limits and open questions. I only want a literature-based feasibility comparison, not new peptide sequences.",
+          "created": "2026-11-13T20:21:36.280734+00:00"
+        },
+        {
+          "id": "msg_2b420da00d6341538655",
+          "seq": 97,
+          "task_id": "task_423b8aa3932b4bc28fba",
+          "role": "assistant",
+          "text": "Saved the editable report: [Nisin versus lysozyme for chilled-cheese packaging films](document:artifact_7acb7077deff413aa4f3).\n\n**Main finding:** Nisin is the more directly supported starting point for investigating *Listeria* control at around 4 °C. A ricotta study tested a nisin-containing coating at that temperature with carrier-only and uncoated controls. Lysozyme remains a plausible composite-film alternative: adding it to chitosan improved antimicrobial effects on mozzarella, but that study used 10 °C.\n\nThis is not evidence that nisin outperforms lysozyme in a matched comparison—the cheese, carriers and storage conditions differed. The report includes a comparison table, linked primary sources, abstract-level evidence limits, and open questions about the cheese, film, microbial objective and regulatory context. No new sequences were generated and no formulation was selected.",
+          "created": "2026-11-13T20:25:53.095942+00:00"
+        }
+      ],
+      "questions": [],
+      "activity": [
+        {
+          "id": "event-3118",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:21:41.983709+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-3119",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:21:41.987645+00:00",
+          "name": "search_evidence",
+          "summary": ""
+        },
+        {
+          "id": "event-3120",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:21:41.991614+00:00",
+          "name": "search_evidence",
+          "summary": ""
+        },
+        {
+          "id": "event-3122",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:21:42.696688+00:00",
+          "name": "search_evidence",
+          "summary": "Found 3 relevant sources · nisin lysozyme cheese film"
+        },
+        {
+          "id": "event-3124",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:21:43.815483+00:00",
+          "name": "search_evidence",
+          "summary": "Corpus · semantic + keyword · 4 documents · nisin lysozyme cheese packaging films"
+        },
+        {
+          "id": "event-3126",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:21:44.946559+00:00",
+          "name": "search_papers_online",
+          "summary": "Europe PMC · 5 papers retrieved · nisin lysozyme antimicrobial packaging film cheese refrigerated"
+        },
+        {
+          "id": "event-3131",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:21:57.874522+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-3133",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:21:57.924510+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-3151",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:03.220680+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3152",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:03.227021+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-3153",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:03.229907+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-3155",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:03.264474+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial Compounds in Food Packaging"
+        },
+        {
+          "id": "event-3157",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:04.493277+00:00",
+          "name": "search_papers_online",
+          "summary": "PubMed · 4 papers retrieved · nisin film cheese Listeria"
+        },
+        {
+          "id": "event-3159",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:04.965353+00:00",
+          "name": "search_papers_online",
+          "summary": "PubMed · 1 papers retrieved · lysozyme film cheese"
+        },
+        {
+          "id": "event-3164",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:11.341080+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-3165",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:11.344081+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3166",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:11.351021+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3167",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:11.355080+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3168",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:11.402440+00:00",
+          "name": "read_source",
+          "summary": "Read source · Shelf life extension of ricotta cheese using coatings of…"
+        },
+        {
+          "id": "event-3169",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:11.406824+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Full-text passages unavailable · existing source retained"
+        },
+        {
+          "id": "event-3170",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:11.409069+00:00",
+          "name": "read_source",
+          "summary": "Read source · Potential of nisin-incorporated sodium caseinate films to control…"
+        },
+        {
+          "id": "event-3171",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:11.412996+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial chitosan-lysozyme (CL) films and coatings for…"
+        },
+        {
+          "id": "event-3176",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:16.108754+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3177",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:16.114065+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-3178",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:16.119010+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3179",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:16.190474+00:00",
+          "name": "read_source",
+          "summary": "Read source · Potential of nisin-incorporated sodium caseinate films to control…"
+        },
+        {
+          "id": "event-3180",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:16.192398+00:00",
+          "name": "read_source",
+          "summary": "Read source · Shelf life extension of ricotta cheese using coatings of…"
+        },
+        {
+          "id": "event-3182",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:16.598300+00:00",
+          "name": "search_papers_online",
+          "summary": "Europe PMC · 1 papers retrieved · DOI:10.3390/ijms24032457"
+        },
+        {
+          "id": "event-3187",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:22.451168+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-3188",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:22.459057+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3189",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:22.494258+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial chitosan-lysozyme (CL) films and coatings for…"
+        },
+        {
+          "id": "event-3205",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:25.582108+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · Antimicrobial Compounds in Food Packaging."
+        },
+        {
+          "id": "event-3210",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:31.905775+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3211",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:31.914363+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3212",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:31.947641+00:00",
+          "name": "read_source",
+          "summary": "Read source · Potential of nisin-incorporated sodium caseinate films to control…"
+        },
+        {
+          "id": "event-3213",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:31.950814+00:00",
+          "name": "read_source",
+          "summary": "Read source · Shelf life extension of ricotta cheese using coatings of…"
+        },
+        {
+          "id": "event-3218",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:35.919127+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3219",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:35.922706+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3220",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:35.978474+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial chitosan-lysozyme (CL) films and coatings for…"
+        },
+        {
+          "id": "event-3221",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:35.979942+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial Compounds in Food Packaging."
+        },
+        {
+          "id": "event-3226",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:42.403482+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3227",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:42.413159+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3228",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:42.441392+00:00",
+          "name": "read_source",
+          "summary": "Read source · Potential of nisin-incorporated sodium caseinate films to control…"
+        },
+        {
+          "id": "event-3229",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:42.445478+00:00",
+          "name": "read_source",
+          "summary": "Read source · Shelf life extension of ricotta cheese using coatings of…"
+        },
+        {
+          "id": "event-3234",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:47.424163+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-3235",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:47.433193+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3237",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:47.482963+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial chitosan-lysozyme (CL) films and coatings for…"
+        },
+        {
+          "id": "event-3238",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:47.493077+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · Antimicrobial Compounds in Food Packaging."
+        },
+        {
+          "id": "event-3244",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:52.171778+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3245",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:52.176893+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3246",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:52.218819+00:00",
+          "name": "read_source",
+          "summary": "Read source · Shelf life extension of ricotta cheese using coatings of…"
+        },
+        {
+          "id": "event-3247",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:52.225118+00:00",
+          "name": "read_source",
+          "summary": "Read source · Potential of nisin-incorporated sodium caseinate films to control…"
+        },
+        {
+          "id": "event-3252",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:56.608480+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3253",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:22:56.616619+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3254",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:56.662756+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial Compounds in Food Packaging."
+        },
+        {
+          "id": "event-3255",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:22:56.663780+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial chitosan-lysozyme (CL) films and coatings for…"
+        },
+        {
+          "id": "event-3260",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:05.242496+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3261",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:05.251986+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3262",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:05.278830+00:00",
+          "name": "read_source",
+          "summary": "Read source · Shelf life extension of ricotta cheese using coatings of…"
+        },
+        {
+          "id": "event-3263",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:05.288649+00:00",
+          "name": "read_source",
+          "summary": "Read source · Potential of nisin-incorporated sodium caseinate films to control…"
+        },
+        {
+          "id": "event-3268",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:11.022701+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-3269",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:11.027230+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3271",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:11.087009+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial chitosan-lysozyme (CL) films and coatings for…"
+        },
+        {
+          "id": "event-3272",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:11.096194+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · Antimicrobial Compounds in Food Packaging."
+        },
+        {
+          "id": "event-3284",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:29.261775+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3285",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:29.269227+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3286",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:29.313462+00:00",
+          "name": "read_source",
+          "summary": "Read source · Potential of nisin-incorporated sodium caseinate films to control…"
+        },
+        {
+          "id": "event-3287",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:29.321217+00:00",
+          "name": "read_source",
+          "summary": "Read source · Shelf life extension of ricotta cheese using coatings of…"
+        },
+        {
+          "id": "event-3292",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:34.905352+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-3293",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:34.914266+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3295",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:34.961280+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial chitosan-lysozyme (CL) films and coatings for…"
+        },
+        {
+          "id": "event-3296",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:34.963579+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · Antimicrobial Compounds in Food Packaging."
+        },
+        {
+          "id": "event-3302",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:42.692255+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3303",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:42.697398+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3304",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:42.744585+00:00",
+          "name": "read_source",
+          "summary": "Read source · Potential of nisin-incorporated sodium caseinate films to control…"
+        },
+        {
+          "id": "event-3305",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:42.744847+00:00",
+          "name": "read_source",
+          "summary": "Read source · Shelf life extension of ricotta cheese using coatings of…"
+        },
+        {
+          "id": "event-3310",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:47.025824+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-3311",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:47.030196+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3313",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:47.103580+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial chitosan-lysozyme (CL) films and coatings for…"
+        },
+        {
+          "id": "event-3314",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:47.109086+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · Antimicrobial Compounds in Food Packaging."
+        },
+        {
+          "id": "event-3319",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:52.019034+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3320",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:52.029749+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3321",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:52.064656+00:00",
+          "name": "read_source",
+          "summary": "Read source · Shelf life extension of ricotta cheese using coatings of…"
+        },
+        {
+          "id": "event-3322",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:52.066663+00:00",
+          "name": "read_source",
+          "summary": "Read source · Potential of nisin-incorporated sodium caseinate films to control…"
+        },
+        {
+          "id": "event-3327",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:58.073578+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3328",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:23:58.082199+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-3329",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:58.131591+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial chitosan-lysozyme (CL) films and coatings for…"
+        },
+        {
+          "id": "event-3331",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:23:58.151733+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · Antimicrobial Compounds in Food Packaging."
+        },
+        {
+          "id": "event-3337",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:24:11.985693+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3338",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:24:11.993589+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3339",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:24:12.035084+00:00",
+          "name": "read_source",
+          "summary": "Read source · Potential of nisin-incorporated sodium caseinate films to control…"
+        },
+        {
+          "id": "event-3340",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:24:12.037747+00:00",
+          "name": "read_source",
+          "summary": "Read source · Shelf life extension of ricotta cheese using coatings of…"
+        },
+        {
+          "id": "event-3345",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:24:19.856791+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3346",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:24:19.862989+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-3348",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:24:19.929110+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial chitosan-lysozyme (CL) films and coatings for…"
+        },
+        {
+          "id": "event-3349",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:24:19.935064+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Read 5 passages · Antimicrobial Compounds in Food Packaging."
+        },
+        {
+          "id": "event-3354",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:24:25.569147+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-3356",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:24:26.828762+00:00",
+          "name": "search_papers_online",
+          "summary": "Europe PMC · 2 papers retrieved · EXT_ID:20688236 OR EXT_ID:20085273"
+        },
+        {
+          "id": "event-3365",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:24:32.636541+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3366",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:24:32.642171+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3367",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:24:32.683402+00:00",
+          "name": "read_source",
+          "summary": "Read source · Shelf life extension of ricotta cheese using coatings of…"
+        },
+        {
+          "id": "event-3368",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:24:32.685340+00:00",
+          "name": "read_source",
+          "summary": "Read source · Potential of nisin-incorporated sodium caseinate films to control…"
+        },
+        {
+          "id": "event-3373",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:24:38.113781+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-3375",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:24:40.189882+00:00",
+          "name": "search_papers_online",
+          "summary": "Europe PMC · 1 papers retrieved · EXT_ID:18034728"
+        },
+        {
+          "id": "event-3380",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:24:45.121742+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3381",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:24:45.156295+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial chitosan-lysozyme (CL) films and coatings for…"
+        },
+        {
+          "id": "event-3407",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:25:31.188874+00:00",
+          "name": "assemble_research_report",
+          "summary": ""
+        },
+        {
+          "id": "event-3415",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:25:34.789422+00:00",
+          "name": "assemble_research_report",
+          "summary": "Illustrated research document saved"
+        },
+        {
+          "id": "event-3428",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:25:44.334643+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-3433",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:25:44.423492+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "document",
+          "title": "Nisin versus lysozyme for dry-cracker packaging at room temperature: literature feasibility comparison",
+          "document_id": "artifact_7acb7077deff413aa4f3",
+          "saved_version": 1,
+          "current_version": 2
+        }
+      ],
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "id": "turn-2",
+      "title": "Change the food and update the report",
+      "created": "2026-11-13T20:26:27.372466+00:00",
+      "messages": [
+        {
+          "id": "msg_c994d94439c44778af5e",
+          "seq": 99,
+          "task_id": "task_af2ca85ff3f6470b94a7",
+          "role": "user",
+          "text": "Actually, this is for dry crackers stored at room temperature. Please update the saved comparison for that use.",
+          "created": "2026-11-13T20:26:27.372466+00:00"
+        },
+        {
+          "id": "msg_69d3d283be4649d2a239",
+          "seq": 102,
+          "task_id": "task_af2ca85ff3f6470b94a7",
+          "role": "assistant",
+          "text": "Updated the existing report: [Nisin versus lysozyme for dry-cracker packaging at room temperature](document:artifact_7acb7077deff413aa4f3).\n\nThe earlier cheese-based nisin-first recommendation no longer applies. Neither agent has established dry-cracker performance in the inspected evidence. Nisin has an ambient-temperature starch-film study worth following, but it does not demonstrate efficacy on dry crackers; the lysozyme–chitosan cheese study remains only an analogy.\n\nThe revised comparison separates antimicrobial benefit from moisture-barrier performance and crispness preservation, and distinguishes preventing microbial growth from reducing surviving contamination. It includes source links, evidence limits and cracker-specific open questions. No sequences were generated and no formulation was selected.\n\nThis is a proposal for pre-experiment review, not an experimentally validated design.",
+          "created": "2026-11-13T20:29:01.127897+00:00"
+        }
+      ],
+      "questions": [],
+      "activity": [
+        {
+          "id": "event-3459",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:26:39.438274+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-3461",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:26:39.481901+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-3473",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:26:45.981738+00:00",
+          "name": "search_evidence",
+          "summary": ""
+        },
+        {
+          "id": "event-3474",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:26:45.985091+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-3475",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:26:45.988051+00:00",
+          "name": "search_evidence",
+          "summary": ""
+        },
+        {
+          "id": "event-3476",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:26:45.991916+00:00",
+          "name": "read_document",
+          "summary": ""
+        },
+        {
+          "id": "event-3479",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:26:46.739982+00:00",
+          "name": "search_evidence",
+          "summary": "Found 3 relevant sources · nisin lysozyme dry food packaging film moisture release"
+        },
+        {
+          "id": "event-3480",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:26:46.740819+00:00",
+          "name": "read_document",
+          "summary": "Read complete. Reviewing the research context."
+        },
+        {
+          "id": "event-3482",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:26:47.281243+00:00",
+          "name": "search_papers_online",
+          "summary": "Europe PMC · 5 papers retrieved · (nisin OR lysozyme) (crackers OR biscuits OR \"low moisture\")"
+        },
+        {
+          "id": "event-3492",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:26:51.962746+00:00",
+          "name": "search_evidence",
+          "summary": "Corpus · semantic + keyword · 4 documents · low moisture food antimicrobial packaging nisin lysozyme water activity"
+        },
+        {
+          "id": "event-3497",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:26:58.236387+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3498",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:26:58.239364+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-3499",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:26:58.240882+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-3500",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:26:58.245476+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3501",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:26:58.251183+00:00",
+          "name": "search_papers_online",
+          "summary": ""
+        },
+        {
+          "id": "event-3503",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:26:58.366295+00:00",
+          "name": "read_source",
+          "summary": "Read source · Improving nisin production by encapsulated Lactococcus lactis with…"
+        },
+        {
+          "id": "event-3504",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:26:58.367977+00:00",
+          "name": "read_source",
+          "summary": "Read source · Combination of Enzymes with Materials to Give Them Antimicrobial…"
+        },
+        {
+          "id": "event-3506",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:26:59.505041+00:00",
+          "name": "search_papers_online",
+          "summary": "PubMed · 1 papers retrieved · low moisture foods pathogen survival water activity review"
+        },
+        {
+          "id": "event-3508",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:26:59.929487+00:00",
+          "name": "search_papers_online",
+          "summary": "Europe PMC · 1 papers retrieved · (nisin OR lysozyme) film release relative humidity"
+        },
+        {
+          "id": "event-3510",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:27:01.193733+00:00",
+          "name": "search_papers_online",
+          "summary": "PubMed · 3 papers retrieved · cracker packaging moisture crispness oxidation"
+        },
+        {
+          "id": "event-3515",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:27:10.702346+00:00",
+          "name": "read_paper_full_text",
+          "summary": ""
+        },
+        {
+          "id": "event-3516",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:27:10.704944+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3517",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:27:10.706947+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3518",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:27:10.710047+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3519",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:27:10.714017+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3520",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:27:10.864347+00:00",
+          "name": "read_source",
+          "summary": "Read source · Study of the performance of nisin supported in edible films"
+        },
+        {
+          "id": "event-3521",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:27:10.866896+00:00",
+          "name": "read_source",
+          "summary": "Read source · Practice and Progress: Updates on Outbreaks, Advances in Research,…"
+        },
+        {
+          "id": "event-3522",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:27:10.867375+00:00",
+          "name": "read_source",
+          "summary": "Read source · Antimicrobial chitosan-lysozyme (CL) films and coatings for…"
+        },
+        {
+          "id": "event-3523",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:27:10.875412+00:00",
+          "name": "read_source",
+          "summary": "Read source · Effect of powdering on critical water activity estimate from dynamic…"
+        },
+        {
+          "id": "event-3524",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:27:15.185849+00:00",
+          "name": "read_paper_full_text",
+          "summary": "Full-text passages unavailable · existing source retained"
+        },
+        {
+          "id": "event-3535",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:27:28.160267+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3536",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:27:28.163068+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3537",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:27:28.165403+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3538",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:27:28.171390+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3540",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:27:28.313945+00:00",
+          "name": "read_source",
+          "summary": "Read source · Practice and Progress: Updates on Outbreaks, Advances in Research,…"
+        },
+        {
+          "id": "event-3541",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:27:28.314576+00:00",
+          "name": "read_source",
+          "summary": "Read source · Study of the performance of nisin supported in edible films"
+        },
+        {
+          "id": "event-3542",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:27:28.317152+00:00",
+          "name": "read_source",
+          "summary": "Read source · Effect of powdering on critical water activity estimate from dynamic…"
+        },
+        {
+          "id": "event-3543",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:27:28.326501+00:00",
+          "name": "read_source",
+          "summary": "Read source · Combination of Enzymes with Materials to Give Them Antimicrobial…"
+        },
+        {
+          "id": "event-3548",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:27:33.444813+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3549",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:27:33.447313+00:00",
+          "name": "read_source",
+          "summary": ""
+        },
+        {
+          "id": "event-3550",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:27:33.591583+00:00",
+          "name": "read_source",
+          "summary": "Read source · Practice and Progress: Updates on Outbreaks, Advances in Research,…"
+        },
+        {
+          "id": "event-3551",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:27:33.601104+00:00",
+          "name": "read_source",
+          "summary": "Read source · Study of the performance of nisin supported in edible films"
+        },
+        {
+          "id": "event-3574",
+          "kind": "agent.commentary",
+          "created": "2026-11-13T20:28:22.715394+00:00",
+          "text": "The cheese-based nisin-first conclusion does not carry over directly. For dry crackers, the comparison needs to distinguish antimicrobial benefit from moisture-barrier performance and crispness preservation. An ambient-temperature nisin-film study provides a useful lead, but it did not establish performance on dry crackers."
+        },
+        {
+          "id": "event-3575",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:28:22.722063+00:00",
+          "name": "assemble_research_report",
+          "summary": ""
+        },
+        {
+          "id": "event-3583",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:28:30.022183+00:00",
+          "name": "assemble_research_report",
+          "summary": "Illustrated research document saved"
+        },
+        {
+          "id": "event-3588",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:28:42.086616+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-3590",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:28:42.155673+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        },
+        {
+          "id": "event-3600",
+          "kind": "agent.commentary",
+          "created": "2026-11-13T20:28:48.998653+00:00",
+          "text": "Checking the remaining research work and decisions before wrapping up."
+        },
+        {
+          "id": "event-3605",
+          "kind": "tool.started",
+          "created": "2026-11-13T20:28:58.724565+00:00",
+          "name": "update_research_plan",
+          "summary": ""
+        },
+        {
+          "id": "event-3607",
+          "kind": "tool.completed",
+          "created": "2026-11-13T20:28:58.793126+00:00",
+          "name": "update_research_plan",
+          "summary": "Research plan updated"
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "document",
+          "title": "Nisin versus lysozyme for dry-cracker packaging at room temperature: literature feasibility comparison",
+          "document_id": "artifact_7acb7077deff413aa4f3",
+          "saved_version": 2,
+          "current_version": 2
+        }
+      ],
+      "model": "gpt-6.1-sol"
+    }
+  ],
+  "documents": {
+    "artifact_7acb7077deff413aa4f3": {
+      "id": "artifact_7acb7077deff413aa4f3",
+      "title": "Nisin versus lysozyme for dry-cracker packaging at room temperature: literature feasibility comparison",
+      "content": "# Nisin versus lysozyme for dry-cracker packaging at room temperature: literature feasibility comparison\n\n*Research design draft · proposed work, not experimental validation. Editable with the researcher.*\n\n## Summary and corrected scope\n\nThe earlier cheese-based nisin-first recommendation is withdrawn for this application. For dry crackers stored at room temperature, neither agent is established by the inspected evidence as a useful packaging addition. Nisin has a relevant ambient-temperature film-study lead, but not demonstrated cracker performance; lysozyme remains an alternative with food-film evidence from a substantially different, moist matrix.\n\nThe appropriate starting point is to establish the cracker's failure mode and required moisture barrier before prioritizing an antimicrobial. This is an application-fit recommendation, not a measured comparison between the agents. Scope remains a concise literature-only feasibility comparison: no new sequences, formulation selection or manufacturing/challenge-test protocol.\n\n## Comparison table\n\n| Criterion | Nisin | Lysozyme |\n|---|---|---|\n| Closest inspected film evidence | Tapioca-starch/glycerol film tested against Listeria innocua at 25 °C after equilibration at 57.5% relative humidity [1]. | Chitosan–lysozyme films/coatings on vacuum-packaged mozzarella at 10 °C [2]. |\n| Supporting result | Abstract reports active nisin in starch film and gradual release; supports an ambient-film research lead, not dry-cracker efficacy [1]. | Adding lysozyme improved effects against L. monocytogenes and P. fluorescens compared with chitosan alone [2]. |\n| Dry-cracker transfer gap | Film equilibration humidity is not cracker water activity or proof of dry-contact exposure. | Moist cheese, acidic film solutions and active chitosan differ from a dry cracker surface. |\n| Packaging constraint | Antimicrobial availability must be established without compromising the required moisture barrier. | Same barrier requirement; enzyme presence alone does not establish accessible activity. |\n| Feasibility judgment | Conditional lead if the chosen bacterial endpoint is relevant; no product-level superiority established. | Retain as an alternative only if it adds benefit over the chosen carrier under actual storage conditions. |\n\n[1] [Nisin in starch-based edible films](source:s_fccfafd414db). [2] [Chitosan–lysozyme on mozzarella](source:s_a4b2d0479e73).\n\nNo matched nisin-versus-lysozyme comparison on dry crackers was identified in this bounded search. This is a retrieval limit, not proof that none exists.\n\n## Why the application correction changes the judgment\n\n**Dryness changes the question.** A low-moisture-food safety review reports that some foodborne pathogens can survive in low-water-activity foods for months to years. Therefore, inhibition of growth and reduction of surviving contamination are different objectives; lack of growth cannot be interpreted as decontamination. This is review-level context, not a cracker-film measurement. [Low-moisture food safety review](source:s_c767b841516a).\n\n**Moisture protection is a separate performance axis.** A primary fish-cracker study identifies moisture-sorption behavior and critical water activity as inputs to packaging moisture-barrier requirements. Its abstract describes measurements at 25 and 35 °C and effects of sample preparation. This supports evaluating the intended cracker's own moisture sensitivity; it does not supply a universal water-activity threshold for other crackers. [Fish-cracker moisture-sorption study](source:s_78d6172cece5).\n\nFor either agent, limited moisture could constrain release or contact with microorganisms; this is a transferability hypothesis, not an observed failure in the cited studies. Deliberately increasing hydration to enable delivery could conflict with crispness preservation. Accessible activity under the intended package conditions is the missing evidence—not nominal antimicrobial loading alone.\n\n## Supporting evidence and contrary considerations\n\nSanjurjo and colleagues studied nisin in cast tapioca-starch/glycerol films against L. innocua at 25 °C, after film equilibration at 57.5% relative humidity. The abstract reports antimicrobial activity and a potential benefit of gradual release compared with directly added nisin. It does not establish activity on crackers, dry-surface killing, or performance at an unspecified package humidity. Equilibration humidity must not be converted into a cracker water-activity specification. [Primary-study abstract](source:s_fccfafd414db).\n\nThe earlier lysozyme evidence remains relevant only as a film-feasibility analogy: the mozzarella study used vacuum packaging at 10 °C and compared chitosan with and without lysozyme. Its positive incremental effect means lysozyme should not be dismissed as ineffective. Chitosan itself contributes antimicrobial effects, so composite results cannot all be assigned to the enzyme or transferred to a different carrier. [Primary-study abstract](source:s_a4b2d0479e73).\n\nThere is no directly retrieved contrary head-to-head result. The principal reason not to carry forward the earlier nisin-first product recommendation is the application mismatch and missing dry-cracker evidence, not a demonstrated failure of either molecule. If the real endpoint is mold, oxidation or texture loss, these bacterial film findings do not establish a solution.\n\n## Evidence limits\n\nThe comparison rests on inspected abstracts and available excerpts, not verified primary methods. Focused full-text retrieval for the fish-cracker paper was unavailable; original methods, exact antimicrobial grades, release conditions and dry-contact assay details remain unverified. Local knowledge/formulation libraries and online literature were consulted; no directly applicable cracker study was established. Indexed duplicates are not independent publications.\n\nCross-study effect sizes cannot rank the agents because carriers, organisms, food matrices, temperature and endpoints differ. Neither recoverable antimicrobial nor a hydrated inhibition assay alone establishes activity on an intact dry package. Reduced activity could reflect limited exposure, binding, degradation or assay interference; the mechanism remains unresolved.\n\nFood-additive precedent is not authorization of a particular active-packaging use. Jurisdiction, migration/release, labeling and source-specific documentation—including egg-source considerations for lysozyme—require separate checking. No compliance or safety conclusion is made.\n\n## Open questions and what would change the judgment\n\n1. What are the cracker's initial and end-of-shelf-life water activity, moisture sensitivity and actual package temperature/humidity range?\n2. Is the objective contamination survival reduction, bacterial growth control after moisture ingress, mold control, or nonmicrobial shelf-life preservation? No target organism is assumed.\n3. What film/substrate and contact arrangement are intended, and what moisture-barrier, oxygen-barrier and crispness requirements must remain unchanged?\n4. What shelf-life duration, acceptable migration, jurisdiction and allergen constraints apply?\n5. Can either agent provide incremental benefit over the carrier-only film under the intended dry-storage conditions, rather than only after assay hydration?\n\nWhat would change the judgment: directly relevant evidence showing reproducible incremental antimicrobial benefit on the intended cracker and film at the actual storage humidity, while preserving texture/barrier performance and satisfying the chosen endpoint. A matched result could justify prioritizing either agent. If the carrier-only barrier achieves the desired shelf life, or neither active adds a relevant benefit, the evidence would favor omitting the antimicrobial rather than choosing a nominal winner. These are decision-changing evidence needs, not a finalized experiment plan.\n\n## Linked sources\n\n1. Sanjurjo K et al. (2006). *Study of the performance of nisin supported in edible films.* DOI: 10.1016/j.foodres.2006.01.016. [Primary-study abstract](source:s_fccfafd414db).\n2. Duan J et al. (2007). *Antimicrobial chitosan-lysozyme (CL) films and coatings for enhancing microbial safety of mozzarella cheese.* DOI: 10.1111/j.1750-3841.2007.00556.x. [Primary-study abstract; moist-food analogy only](source:s_a4b2d0479e73).\n3. Acuff JC et al. (2023). *Practice and Progress: Updates on Outbreaks, Advances in Research, and Processing Technologies for Low-moisture Food Safety.* DOI: 10.1016/j.jfp.2022.11.010. [Review abstract](source:s_c767b841516a).\n4. *Effect of powdering on critical water activity estimate from dynamic dewpoint isotherm of a crispy starch-based snack: a case study with fish cracker* (2020). DOI: 10.1007/s13197-020-04448-9. [Primary-study abstract](source:s_78d6172cece5).\n\nThe earlier ricotta-based recommendation is superseded for this corrected application; refrigerated cheese evidence is not treated as dry-cracker validation.\n\n## Research handoff · review status\n\nThis is a proposed review packet, not an experimentally validated design or approved protocol.\n\n| Check | Record status | Responsible role |\n| --- | --- | --- |\n| molecular\\_form | recorded | researcher |\n\nNot evaluated this round, because nothing was handed off: candidate scope, candidate identity, predictive evidence, production route, formulation, experiment brief.\n\n**Purpose：** Feasibility discussion only; no recipe, sequence generation or experimental handoff.\n\n**Proposed molecular form：** Published nisin preparations and lysozyme-containing composites; exact grades, molecular forms and source documentation remain unverified.\n\n**Proposed formulation/comparison：** Literature-only comparison of nisin and lysozyme films for dry crackers stored at room temperature; no formulation adopted.\n\n\n---\n\n## Appendix · saved records\n\nEverything below is generated from saved results rather than written for this report: candidate tables, per-candidate evidence, the decision record, sources, sequence maps and provenance. The argument ends here.\n\n\n### Researcher decision record\n\nNo choices have been recorded through the decision controls. Explicit choices made in conversation should be stated above; unresolved choices remain open.\n\n\n### Open questions\n\n- Is there directly relevant cracker-film evidence for either agent?\n- How does limited moisture affect accessible antimicrobial exposure, and is microbial growth the relevant shelf-life endpoint?\n\n### Source notes\n\n- [Effect of powdering on critical water activity estimate from dynamic dewpoint isotherm of a crispy starch-based snack: a case study with fish cracker.](source:s_78d6172cece5) · abstract. Full text, experimental conditions, and original data have not been verified.\n    - Scope · This source names no specific organism. It may still hold, but what it supports is not a number on any particular organism.\n- [Antimicrobial chitosan-lysozyme (CL) films and coatings for enhancing microbial safety of mozzarella cheese.](source:s_a4b2d0479e73) · abstract. Full text, experimental conditions, and original data have not been verified.\n- [Practice and Progress: Updates on Outbreaks, Advances in Research, and Processing Technologies for Low-moisture Food Safety.](source:s_c767b841516a) · abstract. Full text, experimental conditions, and original data have not been verified.\n    - Scope · This source names no specific organism. It may still hold, but what it supports is not a number on any particular organism.\n- [Study of the performance of nisin supported in edible films](source:s_fccfafd414db) · abstract. Full text, experimental conditions, and original data have not been verified.\n    - Scope · This source names no specific organism. It may still hold, but what it supports is not a number on any particular organism.\n\n\n### Analysis provenance\n\n",
+      "version": 2,
+      "html_url": "/public/examples/nisin-lysozyme/report.html"
+    }
+  },
+  "sources": {
+    "s_14dbb4552d97": {
+      "id": "s_14dbb4552d97",
+      "title": "Potential probiotics and postbiotic characteristics including immunomodulatory effects of lactic acid bacteria isolated from traditional yogurt-like products",
+      "url": "https://europepmc.org/article/AGR/IND607670595",
+      "doi": "10.1016/j.lwt.2022.113207",
+      "year": "2022"
+    },
+    "s_18bf4281879b": {
+      "id": "s_18bf4281879b",
+      "title": "Potential of nisin-incorporated sodium caseinate films to control Listeria in artificially contaminated cheese.",
+      "url": "https://europepmc.org/article/MED/20688236",
+      "doi": "10.1016/j.fm.2010.05.025",
+      "year": "2010"
+    },
+    "s_1aeeb5409f31": {
+      "id": "s_1aeeb5409f31",
+      "title": "Investigation of Potential Risks in Bio-Based Food Contact Materials (FCMs) From Microbial Exploitation of Agricultural Wastes: Case Studies of Bacterial Cellulose and Nisin",
+      "url": "https://doi.org/10.1111/1541-4337.70480",
+      "doi": "10.1111/1541-4337.70480",
+      "year": "2026"
+    },
+    "s_1d4dae7860cb": {
+      "id": "s_1d4dae7860cb",
+      "title": "Harnessing Probiotic LAB and Bacteriocins for Clean-Label Food Processing and Biopreservation: Omics, Molecular Innovations and Industrial Applications",
+      "url": "https://doi.org/10.1007/s12602-026-11201-9",
+      "doi": "10.1007/s12602-026-11201-9",
+      "year": "2026"
+    },
+    "s_20a4be64dfea": {
+      "id": "s_20a4be64dfea",
+      "title": "Natural Control of Food-Borne Pathogens Using Chitosan.",
+      "url": "https://europepmc.org/article/MED/41011367",
+      "doi": "10.3390/microorganisms13092036",
+      "year": "2025"
+    },
+    "s_2675262a5165": {
+      "id": "s_2675262a5165",
+      "title": "Active Antimicrobial Packaging Systems: Mechanisms of Microbial Control and Applications in Food Preservation.",
+      "url": "https://europepmc.org/article/MED/41744634",
+      "doi": "10.3390/biology15040325",
+      "year": "2026"
+    },
+    "s_2a114fee51ba": {
+      "id": "s_2a114fee51ba",
+      "title": "Investigation of Potential Risks in Bio-Based Food Contact Materials (FCMs) From Microbial Exploitation of Agricultural Wastes: Case Studies of Bacterial Cellulose and Nisin",
+      "url": "https://doi.org/10.1111/1541-4337.70480",
+      "doi": "10.1111/1541-4337.70480",
+      "year": "2026"
+    },
+    "s_2e16ab69db4d": {
+      "id": "s_2e16ab69db4d",
+      "title": "Improving nisin production by encapsulated Lactococcus lactis with starch/carboxymethyl cellulose edible films.",
+      "url": "https://europepmc.org/article/MED/33142614",
+      "doi": "10.1016/j.carbpol.2020.117062",
+      "year": "2021"
+    },
+    "s_31fa5631d64e": {
+      "id": "s_31fa5631d64e",
+      "title": "Antimicrobial Compounds in Food Packaging",
+      "url": "https://doi.org/10.3390/ijms24032457",
+      "doi": "10.3390/ijms24032457",
+      "year": "2023"
+    },
+    "s_3a11edd41e93": {
+      "id": "s_3a11edd41e93",
+      "title": "Carboxymethyl chitosan-gelatin edible films incorporating fava bean antimicrobial peptides for active food preservation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41667003/",
+      "doi": "10.1016/j.ijbiomac.2026.150832",
+      "year": "2026"
+    },
+    "s_3be61b6d3835": {
+      "id": "s_3be61b6d3835",
+      "title": "Incorporation and antimicrobial activity of nisin Z within carrageenan/chitosan multilayers.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33462270/",
+      "doi": "10.1038/s41598-020-79702-3",
+      "year": "2021"
+    },
+    "s_3bf2d2cf06b3": {
+      "id": "s_3bf2d2cf06b3",
+      "title": "Cold plasma treatment to prepare active polylactic acid/ethyl cellulose film using wheat germ peptides and chitosan.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36395951/",
+      "doi": "10.1016/j.ijbiomac.2022.11.112",
+      "year": "2022"
+    },
+    "s_3e87fb7a351f": {
+      "id": "s_3e87fb7a351f",
+      "title": "Antimicrobial Peptides, Bacteriocins and Mycocins as Natural Antimicrobials: Applications in Food Safety, Agriculture and Healthcare",
+      "url": "https://doi.org/10.3390/antibiotics15070649",
+      "doi": "10.3390/antibiotics15070649",
+      "year": "2026"
+    },
+    "s_3ea12c46d5eb": {
+      "id": "s_3ea12c46d5eb",
+      "title": "Protein Nanofibrils as Emerging Biomaterials for Sustainable Food Packaging: Advances, Challenges, and Future Opportunities.",
+      "url": "https://europepmc.org/article/MED/42639830",
+      "doi": "10.1111/1541-4337.70610",
+      "year": "2026"
+    },
+    "s_3ff38134dc0b": {
+      "id": "s_3ff38134dc0b",
+      "title": "Antimicrobial chitosan-lysozyme (CL) films and coatings for enhancing microbial safety of mozzarella cheese.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18034728/",
+      "doi": "10.1111/j.1750-3841.2007.00556.x",
+      "year": "2007"
+    },
+    "s_41f5e56fc03f": {
+      "id": "s_41f5e56fc03f",
+      "title": "Improving nisin production by encapsulated Lactococcus lactis with starch/carboxymethyl cellulose edible films",
+      "url": "https://europepmc.org/article/AGR/IND607107211",
+      "doi": "",
+      "year": "2021"
+    },
+    "s_422647ac419f": {
+      "id": "s_422647ac419f",
+      "title": "Phenolic-Enriched Pullulan Coatings: Molecular Interactions and Functional Properties for Active Food Packaging Applications.",
+      "url": "https://europepmc.org/article/MED/41867551",
+      "doi": "10.1021/acsomega.6c00375",
+      "year": "2026"
+    },
+    "s_43048f565c23": {
+      "id": "s_43048f565c23",
+      "title": "Milk-derived antimicrobial peptides incorporated whey protein film as active coating to improve microbial stability of refrigerated soft cheese",
+      "url": "https://doi.org/10.1016/j.ijfoodmicro.2024.110751",
+      "doi": "10.1016/j.ijfoodmicro.2024.110751",
+      "year": "2024"
+    },
+    "s_4372a5e030ed": {
+      "id": "s_4372a5e030ed",
+      "title": "Antimicrobial Compounds in Food Packaging",
+      "url": "https://doi.org/10.3390/ijms24032457",
+      "doi": "10.3390/ijms24032457",
+      "year": "2023"
+    },
+    "s_48dfae521503": {
+      "id": "s_48dfae521503",
+      "title": "Shelf life extension of ricotta cheese using coatings of galactomannans from nonconventional sources incorporating nisin against Listeria monocytogenes.",
+      "url": "https://europepmc.org/article/MED/20085273",
+      "doi": "10.1021/jf902774z",
+      "year": "2010"
+    },
+    "s_53ee06288952": {
+      "id": "s_53ee06288952",
+      "title": "Combination of Enzymes with Materials to Give Them Antimicrobial Features: Modern Trends and Perspectives",
+      "url": "https://doi.org/10.3390/jfb14020064",
+      "doi": "10.3390/jfb14020064",
+      "year": "2023"
+    },
+    "s_58020c55ce06": {
+      "id": "s_58020c55ce06",
+      "title": "Development of chitosan/konjac glucomannan/tragacanth gum tri-layer food packaging films incorporated with tannic acid and ε-polylysine based on mussel-inspired strategy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37236557/",
+      "doi": "10.1016/j.ijbiomac.2023.125100",
+      "year": "2023"
+    },
+    "s_5a05511b2a7d": {
+      "id": "s_5a05511b2a7d",
+      "title": "Antimicrobial Peptides, Bacteriocins and Mycocins as Natural Antimicrobials: Applications in Food Safety, Agriculture and Healthcare",
+      "url": "https://doi.org/10.3390/antibiotics15070649",
+      "doi": "10.3390/antibiotics15070649",
+      "year": "2026"
+    },
+    "s_5f177aa93891": {
+      "id": "s_5f177aa93891",
+      "title": "Beyond Barriers: Active Packaging Strategies for Sustainable Food Protection.",
+      "url": "https://europepmc.org/article/MED/42280608",
+      "doi": "10.3390/polym18111399",
+      "year": "2026"
+    },
+    "s_5f2aca44ca1d": {
+      "id": "s_5f2aca44ca1d",
+      "title": "Shelf-life of pasteurized process cheese spreads made from cheddar cheese manufactured with a nisin-producing starter culture.",
+      "url": "https://europepmc.org/article/MED/8345121",
+      "doi": "10.3168/jds.s0022-0302(93)77515-3",
+      "year": "1993"
+    },
+    "s_71084faa8fcc": {
+      "id": "s_71084faa8fcc",
+      "title": "Potential of nisin-incorporated sodium caseinate films to control Listeria in artificially contaminated cheese.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20688236/",
+      "doi": "10.1016/j.fm.2010.05.025",
+      "year": "2010"
+    },
+    "s_752203f549db": {
+      "id": "s_752203f549db",
+      "title": "Antimicrobial Compounds in Food Packaging",
+      "url": "https://doi.org/10.3390/ijms24032457",
+      "doi": "10.3390/ijms24032457",
+      "year": "2023"
+    },
+    "s_78d6172cece5": {
+      "id": "s_78d6172cece5",
+      "title": "Effect of powdering on critical water activity estimate from dynamic dewpoint isotherm of a crispy starch-based snack: a case study with fish cracker.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33071333/",
+      "doi": "10.1007/s13197-020-04448-9",
+      "year": "2020"
+    },
+    "s_9a7162c1929c": {
+      "id": "s_9a7162c1929c",
+      "title": "Dry-powder formulations of non-covalent protein complexes with linear or miktoarm copolymers for pulmonary delivery.",
+      "url": "https://europepmc.org/article/MED/29425761",
+      "doi": "10.1016/j.ijpharm.2018.02.008",
+      "year": "2018"
+    },
+    "s_a4b2d0479e73": {
+      "id": "s_a4b2d0479e73",
+      "title": "Antimicrobial chitosan-lysozyme (CL) films and coatings for enhancing microbial safety of mozzarella cheese.",
+      "url": "https://europepmc.org/article/MED/18034728",
+      "doi": "10.1111/j.1750-3841.2007.00556.x",
+      "year": "2007"
+    },
+    "s_a5ce942e7297": {
+      "id": "s_a5ce942e7297",
+      "title": "Carboxymethyl chitosan-gelatin edible films incorporating fava bean antimicrobial peptides for active food preservation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41667003/",
+      "doi": "10.1016/j.ijbiomac.2026.150832",
+      "year": "2026"
+    },
+    "s_a9e8b5208b6a": {
+      "id": "s_a9e8b5208b6a",
+      "title": "Shelf life extension of ricotta cheese using coatings of galactomannans from nonconventional sources incorporating nisin against Listeria monocytogenes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20085273/",
+      "doi": "10.1021/jf902774z",
+      "year": "2010"
+    },
+    "s_aa310ec45731": {
+      "id": "s_aa310ec45731",
+      "title": "Combination of Enzymes with Materials to Give Them Antimicrobial Features: Modern Trends and Perspectives",
+      "url": "https://doi.org/10.3390/jfb14020064",
+      "doi": "10.3390/jfb14020064",
+      "year": "2023"
+    },
+    "s_b67fdb8e4ef7": {
+      "id": "s_b67fdb8e4ef7",
+      "title": "Characterization of cellulosic paper coated with chitosan-zinc oxide nanocomposite containing nisin and its application in packaging of UF cheese.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29175522/",
+      "doi": "10.1016/j.ijbiomac.2017.11.145",
+      "year": "2018"
+    },
+    "s_c5637a094dc5": {
+      "id": "s_c5637a094dc5",
+      "title": "Starch-based cryogels incorporating cobalt chloride as colorimetric moisture sensors for food packaging.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42379002/",
+      "doi": "10.1016/j.foodchem.2026.150237",
+      "year": "2026"
+    },
+    "s_c767b841516a": {
+      "id": "s_c767b841516a",
+      "title": "Practice and Progress: Updates on Outbreaks, Advances in Research, and Processing Technologies for Low-moisture Food Safety.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36916598/",
+      "doi": "10.1016/j.jfp.2022.11.010",
+      "year": "2023"
+    },
+    "s_cb284cb0f94f": {
+      "id": "s_cb284cb0f94f",
+      "title": "Investigation of Potential Risks in Bio-Based Food Contact Materials (FCMs) From Microbial Exploitation of Agricultural Wastes: Case Studies of Bacterial Cellulose and Nisin",
+      "url": "https://doi.org/10.1111/1541-4337.70480",
+      "doi": "10.1111/1541-4337.70480",
+      "year": "2026"
+    },
+    "s_cf9a3333b55d": {
+      "id": "s_cf9a3333b55d",
+      "title": "Harnessing Probiotic LAB and Bacteriocins for Clean-Label Food Processing and Biopreservation: Omics, Molecular Innovations and Industrial Applications",
+      "url": "https://doi.org/10.1007/s12602-026-11201-9",
+      "doi": "10.1007/s12602-026-11201-9",
+      "year": "2026"
+    },
+    "s_d8b0af7e4939": {
+      "id": "s_d8b0af7e4939",
+      "title": "Milk-derived antimicrobial peptides incorporated whey protein film as active coating to improve microbial stability of refrigerated soft cheese",
+      "url": "https://doi.org/10.1016/j.ijfoodmicro.2024.110751",
+      "doi": "10.1016/j.ijfoodmicro.2024.110751",
+      "year": "2024"
+    },
+    "s_dc3768a95a72": {
+      "id": "s_dc3768a95a72",
+      "title": "Antimicrobial Compounds in Food Packaging.",
+      "url": "https://europepmc.org/article/MED/36768788",
+      "doi": "10.3390/ijms24032457",
+      "year": "2023"
+    },
+    "s_e28e0f044d21": {
+      "id": "s_e28e0f044d21",
+      "title": "Potential novel food-related and biomedical applications of nanomaterials combined with bacteriocins",
+      "url": "https://doi.org/10.3390/pharmaceutics13010086",
+      "doi": "10.3390/pharmaceutics13010086",
+      "year": "2021"
+    },
+    "s_e2f2e515c554": {
+      "id": "s_e2f2e515c554",
+      "title": "Phenolic-Enriched Pullulan Coatings: Molecular Interactions and Functional Properties for Active Food Packaging Applications.",
+      "url": "https://europepmc.org/article/MED/41867551",
+      "doi": "10.1021/acsomega.6c00375",
+      "year": "2026"
+    },
+    "s_e76d9b9e0ee7": {
+      "id": "s_e76d9b9e0ee7",
+      "title": "Probiotics and Their Antimicrobial Metabolites: A Collegial Strategy for Food Bio-Preservation - A Review.",
+      "url": "https://europepmc.org/article/MED/41356233",
+      "doi": "10.1002/fsn3.71318",
+      "year": "2025"
+    },
+    "s_f063ccbe61c9": {
+      "id": "s_f063ccbe61c9",
+      "title": "Cold plasma treatment to prepare active polylactic acid/ethyl cellulose film using wheat germ peptides and chitosan.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36395951/",
+      "doi": "10.1016/j.ijbiomac.2022.11.112",
+      "year": "2022"
+    },
+    "s_f15be145ea1d": {
+      "id": "s_f15be145ea1d",
+      "title": "Development of bioactive food packaging materials using immobilised bacteriocins lacticin 3147 and nisaplin.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11016613/",
+      "doi": "10.1016/s0168-1605(00)00314-7",
+      "year": "2000"
+    },
+    "s_f49cdb38cba9": {
+      "id": "s_f49cdb38cba9",
+      "title": "Combination of Enzymes with Materials to Give Them Antimicrobial Features: Modern Trends and Perspectives",
+      "url": "https://doi.org/10.3390/jfb14020064",
+      "doi": "10.3390/jfb14020064",
+      "year": "2023"
+    },
+    "s_fccfafd414db": {
+      "id": "s_fccfafd414db",
+      "title": "Study of the performance of nisin supported in edible films",
+      "url": "https://europepmc.org/article/AGR/IND43813450",
+      "doi": "10.1016/j.foodres.2006.01.016",
+      "year": "2006"
+    }
+  },
+  "candidates": [],
+  "evaluation": [],
+  "files": {},
+  "sequences": {},
+  "materials": [
+    {
+      "title": "Final report",
+      "href": "/public/examples/nisin-lysozyme/report.html"
+    }
+  ],
+  "materials_url": "/public/examples/nisin-lysozyme/design-materials.zip",
+  "notice": "Original user messages, agent replies and choices from a completed AMPilot test conversation. Tool activity is retained, including self-corrections. Documents open at their latest saved version; earlier messages remain unchanged. Figures come from the saved report. This is computational research and planning, not laboratory validation."
+}

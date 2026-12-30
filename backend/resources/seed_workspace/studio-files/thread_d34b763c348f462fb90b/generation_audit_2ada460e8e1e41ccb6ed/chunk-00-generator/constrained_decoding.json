@@ -1,0 +1,84 @@
+{
+  "status": "decoded",
+  "constraint_set": "constraints",
+  "constraints": {
+    "length": [
+      12,
+      24
+    ],
+    "counts": {
+      "C": [
+        0,
+        0
+      ],
+      "cysteine": [
+        0,
+        0
+      ]
+    },
+    "net_charge": [
+      3,
+      7
+    ]
+  },
+  "max_edits": null,
+  "max_len": 48,
+  "runs": [
+    {
+      "constraint_set": "constraints",
+      "prompt_name": "mas_condition",
+      "seed": 42,
+      "requested": 16,
+      "constraints": {
+        "length": [
+          12,
+          24
+        ],
+        "counts": {
+          "C": [
+            0,
+            0
+          ],
+          "cysteine": [
+            0,
+            0
+          ]
+        },
+        "net_charge": [
+          3,
+          7
+        ]
+      },
+      "feasible_lengths": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "produced": 16,
+      "refused": 0,
+      "refusals": {},
+      "refusal_note": "A refusal is the decoder declining to emit rather than relaxing the constraint. It is not a violation and must not be counted as one.",
+      "max_edits": null,
+      "lengths_emitted": [
+        12,
+        14,
+        17,
+        18,
+        19,
+        21
+      ],
+      "decode_seconds": 0.011,
+      "grading": "Admissibility is decided by the calling workbench's own checker, which shares no code with these decoders. Nothing here is a verdict on activity, which no sequence alone can settle."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "fixture": "wholly synthetic teaching observations",
+  "checks": {
+    "original_uncertainty_claim": {
+      "status": "revise",
+      "uncertainty_dominance_detected": true,
+      "total_count_density_error_detected": false,
+      "no_viability_readout_assertion_detected": false
+    },
+    "original_density_and_readout_claims": {
+      "status": "revise",
+      "uncertainty_dominance_detected": false,
+      "total_count_density_error_detected": true,
+      "no_viability_readout_assertion_detected": false
+    }
+  },
+  "limitations": [
+    "A review verdict is not comprehensive scientific validation.",
+    "The separate no-viability-readout assertion was missed in the second original draft."
+  ]
+}

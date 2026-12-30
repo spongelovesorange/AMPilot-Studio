@@ -1,0 +1,23 @@
+{
+  "scope": "Local dev checkout verification; skipped tests are not counted as passed. No new biological validation.",
+  "backend": {
+    "command": "python -m pytest -q",
+    "passed": 2671,
+    "skipped": 6,
+    "seconds": 113.09
+  },
+  "frontend": {
+    "command": "npm test",
+    "passed": 154,
+    "failed": 0
+  },
+  "typecheck": "passed",
+  "production_build": "passed; bundle-size warnings only",
+  "api_acceptance": "product-acceptance.json: actual installed bundle with synthetic inputs, three policies",
+  "log_sha256": {
+    "backend": "0253fdcedbd16a2201ecbbd5c810d5a07f6686319efc47a58db8005a2ab872d0",
+    "frontend": "124405ed516cc96d349467151554d9bad7624188e0fa569cbea488739212b66b",
+    "typecheck": "e1394088a2fcf670215b690df4d720f1167e8544f04baf3355f5df84342436c2",
+    "build": "8ed910bf3d24cc7f48903aa8cb3a706d2988b3f061a19de3ea14720a1b1bc1e0"
+  }
+}

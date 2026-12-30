@@ -1,0 +1,13 @@
+{
+  "backup": {
+    "files": 2,
+    "sha256": "f36eb5623d2a219f6b7cf940e9c41f9c60818c15dbc40c7194ec44a34d250772"
+  },
+  "restore": {
+    "files": 2,
+    "sqlite_integrity": "passed"
+  },
+  "restored_account_login": true,
+  "attachment_matches": true,
+  "scope": "native temp directories, not Docker volume"
+}

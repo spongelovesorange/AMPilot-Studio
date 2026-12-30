@@ -1,0 +1,22 @@
+Some weights of EsmModel were not initialized from the model checkpoint at <application-root>/models/tc_srf_amp/esm2_t12_35M_UR50D and are newly initialized: ['esm.pooler.dense.bias', 'esm.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+<application-root>/.venv-generator/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+        5.98 real         3.78 user         1.18 sys
+          2493153280  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              358936  page reclaims
+                2574  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2014  voluntary context switches
+               13938  involuntary context switches
+         52211900001  instructions retired
+         19353632430  cycles elapsed
+          3154448152  peak memory footprint

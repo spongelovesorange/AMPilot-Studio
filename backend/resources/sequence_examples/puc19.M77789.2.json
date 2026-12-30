@@ -1,0 +1,9 @@
+{
+  "accession": "M77789.2",
+  "title": "Cloning vector pUC19, complete sequence",
+  "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/M77789.2",
+  "retrieval_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=M77789.2&rettype=gbwithparts&retmode=text",
+  "retrieved_at": "2026-09-12T01:43:49.116211+00:00",
+  "sha256": "14b0b5ba06c7e24e0e2c2205c63f58155c17ea74e3ec5806243aba87e8394c22",
+  "example_only": true
+}

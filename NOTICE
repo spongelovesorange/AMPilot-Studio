@@ -1,0 +1,59 @@
+AMPilot
+Copyright 2026 Team XJTLU-Software, iGEM 2026
+
+This product includes software developed by Team XJTLU-Software for the
+2026 International Genetically Engineered Machine (iGEM) competition,
+Software & AI Village.
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not
+use this file except in compliance with the License. You may obtain a copy of
+the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Third-party dependency licences are in two files, because they come from two
+package managers. The interface's are written to /studio/THIRD_PARTY_NOTICES.txt
+by `npm run build`; the Python ones are in THIRD_PARTY_NOTICES.python.txt, written
+by `python tools/python_third_party_notices.py`. The peptide records are aggregated from the public antimicrobial-peptide databases this
+product recognises by name -- APD, DBAASP, DRAMP, DBAMP, CAMP and LAMP, in
+backend/amp/datahub/provenance.py -- and every record carries the source it came from.
+What this product does NOT claim is to have established their licence terms: where a
+source record states none, its attribution is carried as `database_terms_unknown` rather
+than as a permission. Anyone redistributing this data, or using it beyond research,
+should check each database's own terms. An earlier version of this file said those terms
+were "recorded in data/amp_database/"; they are not, and that sentence was wrong.
+
+Two of those Python packages do the scientific computation, so they are named here
+and not only in a generated list:
+
+  Biopython          Every net charge and isoelectric point this product reports
+                     comes from its ProteinAnalysis and IsoelectricPoint, on the
+                     Bjellqvist pKa model over ionisable side chains and free
+                     termini. Biopython License Agreement, with some files dual
+                     licensed BSD-3-Clause; full text in the notices file.
+  scikit-learn       The ten regression models below are its estimators.
+                     BSD-3-Clause.
+
+The optional neural routes call models this product did not train, obtained
+separately and not redistributed with it:
+
+  SciBERT            Allen Institute for AI. Apache-2.0.
+                     Beltagy, Lo & Cohan, EMNLP 2019.
+  ESM2               Meta AI. MIT.
+  HemoPI2 2.0        GPL-3.0. Rathore et al., Commun Biol 8, 176 (2025),
+                     doi:10.1038/s42003-025-07615-w. Invoked as a separate
+                     process; no HemoPI2 code is imported into or linked with
+                     this product.
+
+Built by Team XJTLU-Software, and released separately:
+
+  TC-SRF-AMP  Text-Conditioned Semantic Rectified Flow for Controllable
+              Antimicrobial Peptide Generation. Shi Qiu. MIT.
+              https://github.com/canwang217/TC-SRF-AMP
+              Weights: https://huggingface.co/Canana040217/tc-srf-amp-models
+              Its implementation adapts a ProtFlow-style peptide latent
+              pipeline; that upstream MIT notice is preserved in that
+              project's prot_flow/LICENSE.
+
+The ten regression models in backend/amp/data/trained_models/ were trained by
+Team XJTLU-Software on the curated corpus described in data/amp_database/.

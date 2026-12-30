@@ -1,0 +1,21 @@
+[
+  {
+    "prompt_name": "mas_condition",
+    "natural_prompt": "activity: active; target: gram_negative; length_bin: medium; charge: positive; kr_ratio: medium; hydrophobicity: medium; cys: none; toxicity: screen_later",
+    "structured_prompt": "activity: active; target: gram_negative; length_bin: medium; charge: positive; kr_ratio: medium; hydrophobicity: medium; cys: none; toxicity: screen_later",
+    "activity": "active",
+    "target": "gram_negative",
+    "length_bin": "medium",
+    "charge_bin": "positive",
+    "kr_bin": "medium",
+    "hydrophobicity_bin": "medium",
+    "cys_bin": "none",
+    "toxicity": "screen_later",
+    "label": 1,
+    "length_bin_id": 2,
+    "charge_bin_id": 2,
+    "kr_bin_id": 1,
+    "hydrophobicity_bin_id": 1,
+    "cys_bin_id": 0
+  }
+]

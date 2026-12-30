@@ -1,0 +1,147 @@
+{
+  "created_utc": "2026-12-23T14:21:20.050380+00:00",
+  "physical_calls": 11,
+  "turns": [
+    {
+      "model": "claude-sonnet-5-5",
+      "turn": 1,
+      "status": "completed",
+      "elapsed_seconds": 11.469,
+      "timeout": false,
+      "returncode": 0,
+      "physical_calls": 1,
+      "question_count": 0,
+      "tool_names": [],
+      "review_statuses": [],
+      "engine_context_input_chars": [
+        155755
+      ],
+      "requested_models": [
+        "claude-sonnet-5-5"
+      ],
+      "returned_models": [
+        "claude-sonnet-5-5"
+      ]
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "turn": 2,
+      "status": "completed",
+      "elapsed_seconds": 15.162,
+      "timeout": false,
+      "returncode": 0,
+      "physical_calls": 1,
+      "question_count": 0,
+      "tool_names": [],
+      "review_statuses": [],
+      "engine_context_input_chars": [
+        158438
+      ],
+      "requested_models": [
+        "claude-sonnet-5-5"
+      ],
+      "returned_models": [
+        "claude-sonnet-5-5"
+      ]
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "turn": 3,
+      "status": "completed",
+      "elapsed_seconds": 46.592,
+      "timeout": false,
+      "returncode": 0,
+      "physical_calls": 4,
+      "question_count": 0,
+      "tool_names": [
+        "create_document"
+      ],
+      "review_statuses": [
+        "revise",
+        "pass"
+      ],
+      "engine_context_input_chars": [
+        161886,
+        172266
+      ],
+      "requested_models": [
+        "claude-sonnet-5-5",
+        "claude-sonnet-5-5"
+      ],
+      "returned_models": [
+        "claude-sonnet-5-5",
+        "claude-sonnet-5-5"
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "turn": 1,
+      "status": "completed",
+      "elapsed_seconds": 7.463,
+      "timeout": false,
+      "returncode": 0,
+      "physical_calls": 1,
+      "question_count": 0,
+      "tool_names": [],
+      "review_statuses": [],
+      "engine_context_input_chars": [
+        155749
+      ],
+      "requested_models": [
+        "gpt-6.1-sol"
+      ],
+      "returned_models": [
+        "gpt-6.1-sol"
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "turn": 2,
+      "status": "completed",
+      "elapsed_seconds": 7.823,
+      "timeout": false,
+      "returncode": 0,
+      "physical_calls": 1,
+      "question_count": 0,
+      "tool_names": [],
+      "review_statuses": [],
+      "engine_context_input_chars": [
+        157484
+      ],
+      "requested_models": [
+        "gpt-6.1-sol"
+      ],
+      "returned_models": [
+        "gpt-6.1-sol"
+      ]
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "turn": 3,
+      "status": "completed",
+      "elapsed_seconds": 18.428,
+      "timeout": false,
+      "returncode": 0,
+      "physical_calls": 3,
+      "question_count": 0,
+      "tool_names": [
+        "create_document"
+      ],
+      "review_statuses": [
+        "pass"
+      ],
+      "engine_context_input_chars": [
+        159581,
+        166400
+      ],
+      "requested_models": [
+        "gpt-6.1-sol",
+        "gpt-6.1-sol"
+      ],
+      "returned_models": [
+        "gpt-6.1-sol",
+        "gpt-6.1-sol"
+      ]
+    }
+  ]
+}

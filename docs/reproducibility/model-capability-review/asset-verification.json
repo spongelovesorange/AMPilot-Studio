@@ -1,0 +1,86 @@
+{
+  "lock": "ops/tcsrf-assets.lock.json",
+  "revision": "91dbbb7106deb64ac6cae1e7cb4441a24ba1a7c3",
+  "files": [
+    {
+      "path": "esm2_t12_35M_UR50D/.gitattributes",
+      "sha256": "20cb01c2bd9b0ae0863422f9da41b20f10f93e009e657f411a41402f51ccf391",
+      "matches_lock": true
+    },
+    {
+      "path": "esm2_t12_35M_UR50D/README.md",
+      "sha256": "462a2f24724e19c6be0efab926315c294a863c9a9770e2c8b3d859b2d81a07de",
+      "matches_lock": true
+    },
+    {
+      "path": "esm2_t12_35M_UR50D/config.json",
+      "sha256": "ae07364efa51e0fa1d81da3fe608f6d948abdbbb69785ba6e1df379a458e58ee",
+      "matches_lock": true
+    },
+    {
+      "path": "esm2_t12_35M_UR50D/model.safetensors",
+      "sha256": "e35647818e0e064351d4531ed480d225a002567b4b2b93ad3a9246d753150fc0",
+      "matches_lock": true
+    },
+    {
+      "path": "esm2_t12_35M_UR50D/pytorch_model.bin",
+      "sha256": "4e62e632f8e625ec86d5f82925afdab71fdf9f1378666a953ad3ab22f5f51b3e",
+      "matches_lock": true
+    },
+    {
+      "path": "esm2_t12_35M_UR50D/special_tokens_map.json",
+      "sha256": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+      "matches_lock": true
+    },
+    {
+      "path": "esm2_t12_35M_UR50D/tokenizer_config.json",
+      "sha256": "7e9161ecdb548ec45a41cbc6b24aa4476fdd418461f491c4207baa99419a29ad",
+      "matches_lock": true
+    },
+    {
+      "path": "esm2_t12_35M_UR50D/vocab.txt",
+      "sha256": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03",
+      "matches_lock": true
+    },
+    {
+      "path": "prot_flow/checkpoints/compressor/compressor-esm2-35M-peptides_pretrain.pth",
+      "sha256": "f6e0e37fc3a8cbb63712563adcc9eb6319ec8bbc78a638acf890362b10f7e16b",
+      "matches_lock": true
+    },
+    {
+      "path": "prot_flow/checkpoints/decoder-esm2-35M-peptides_pretrain.pth",
+      "sha256": "af256e29e58c60513e63f4941be08fcd047e42c5fed471cbd7d8936134e27fdc",
+      "matches_lock": true
+    },
+    {
+      "path": "prot_flow/checkpoints/tc_srf_amp_strict_frozen_text_10k/tc_srf_amp_finetune_last_.pth",
+      "sha256": "7844641c72de4dc16978c1ee2f898651ae85bd31d4d3c46e33ecd6cd354410d6",
+      "matches_lock": true
+    },
+    {
+      "path": "scibert_scivocab_uncased/.gitattributes",
+      "sha256": "0441e38c416cb84be774e963898fe5e19d4a3ed854c1f5e4f4938b5d08220aaa",
+      "matches_lock": true
+    },
+    {
+      "path": "scibert_scivocab_uncased/README.md",
+      "sha256": "dbf7cf7e4365de6032a9677a4e305113c46f4597ea7f2f25b9ca4e4e6dafcfe5",
+      "matches_lock": true
+    },
+    {
+      "path": "scibert_scivocab_uncased/config.json",
+      "sha256": "488e7dbd68e27a38337ecb16358810da6df4226ac3b8880a0fde44bfdc37ccf0",
+      "matches_lock": true
+    },
+    {
+      "path": "scibert_scivocab_uncased/pytorch_model.bin",
+      "sha256": "e492944d88ac97dee6baa547671d3c526a3d067676883efb058311f4e5882e1a",
+      "matches_lock": true
+    },
+    {
+      "path": "scibert_scivocab_uncased/vocab.txt",
+      "sha256": "f0a650346e51ede8996710f79ba65d83fdb8da05b159f17037b74ba4e3a36c6f",
+      "matches_lock": true
+    }
+  ]
+}

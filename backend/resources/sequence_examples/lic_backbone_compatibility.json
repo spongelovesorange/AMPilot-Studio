@@ -1,0 +1,12 @@
+{
+  "schema": "ampilot_lic_backbone_compatibility_v1",
+  "checked_at": "2026-09-22",
+  "method": "Every one of the 157 real MacroLab catalog records was fetched, checksum-verified against the catalog manifest, and parsed with Biopython. A record is listed here only if it carries real Lic_v1_For and Lic_v1_rev features immediately adjacent to each other AND a 'His6 tag' feature whose distance to Lic_v1_For is a whole number of codons -- the same requirement design_lic_fusion_insert() itself enforces at request time. This index is for search/planning convenience only; design_expression_insert always re-derives and re-verifies the frame from the actual imported file, never trusts this list alone.",
+  "spot_checked_end_to_end": ["1S", "14C", "12-URA-B", "13K-B", "1GFP", "2BT", "12-ADE-C", "14S"],
+  "spot_check_note": "These 8 were additionally run through a full design + self-verification pass (in-frame translation, TEV-motif-confirmed cleavage, correct peptide match), not just the label/coordinate check every entry below passed.",
+  "counts": {"total_catalog_records": 157, "compatible_v1": 82, "licv2_or_other_junction": 12, "licv1_without_his6_anchor": 32, "no_lic_junction": 31},
+  "compatible_v1": ["11B", "11C", "12-ADE-B", "12-ADE-C", "12-TRP-B", "12-TRP-C", "12-URA-B", "12-URA-C", "13K-B", "13K-C", "13K-HR", "13K-O", "13K-S", "13K-T", "13S-B", "13S-C", "13S-HR", "13S-O", "13S-S", "13S-T", "14B", "14C", "14O", "14S", "14T", "1B", "1C", "1G", "1GFP", "1M", "1N", "1O", "1P", "1S", "1X", "2BT", "2BT-10", "2CT", "2CT-10", "2GFPT", "2GT", "2-HpI-1", "2-HpI-68", "2-HpI-69", "2-HpI-85", "2HRT", "2JT", "2KT", "2MT", "2NT", "2NTL", "2OT", "2PT", "2ST", "2TT", "2XT", "371-B", "371-C", "371-GFP", "371-O", "371-S", "371-T", "438-B", "438-C", "4B", "4C", "5B", "5C", "8B", "8BT", "8C", "8CT", "8HR", "8O", "8S", "8T", "9B", "9C", "9GFP", "9O", "9S", "9T"],
+  "licv2_or_other_junction_examples": ["13S-A", "13SA-csy4", "14A", "2AT", "371-A", "8A", "9A", "u-mCerulean", "u-mCherry", "u-mCitrine", "u-mOrange", "u-msfGFP"],
+  "licv1_without_his6_anchor_examples": ["11A", "11R-GFP", "11-snap-v1", "12-ADE-U", "12-TRP-U", "12-URA-U", "13K-R", "13S-R", "14Q", "14R", "14W"],
+  "no_lic_junction_examples": ["11-snap-v3", "2Bc-T", "2Cc-T", "2D", "2E", "2Oc-T", "2Tc-T", "2Z", "371-Bc", "438-SNAP-V3", "6B", "6C", "6D", "6E", "8D", "9Bc", "GFPC11", "H6-mCerulean", "H6-mCherry", "H6-mCitrine"]
+}

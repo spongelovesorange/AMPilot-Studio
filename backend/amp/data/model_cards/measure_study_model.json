@@ -1,0 +1,179 @@
+{
+  "model_name": "measure_study_model",
+  "version": "v1.0",
+  "task": "MIC per reading, with a per-study adaptation and a measurement-planning rule over it",
+  "model_artifact": "backend/amp/data/trained_models/measure_study_model.joblib",
+  "built_by": "tools/scripts/train_measurement_model.py",
+  "artifact_bytes": 18130344,
+  "training_dataset": "ampilot_explorer_catalog observation table, wet-lab tier",
+  "observation_channels": {
+    "exact": 60584,
+    "interval": 752,
+    "left": 33,
+    "right": 1248
+  },
+  "what_each_piece_was_fitted_on": {
+    "base_model": "development region, 31023 readings",
+    "predictive_scale": "calibration region, 8007 readings, which the base model never saw",
+    "study_basis": "development region peptides",
+    "prior_scales": "calibration region, 43 studies",
+    "planning_bounds": "development region, 305 organism keys",
+    "confirmation_region": "not touched by this script"
+  },
+  "manifest": {
+    "schema": "amp_measurement_bundle_v1",
+    "fitted_at": "2026-10-15T09:42:28Z",
+    "catalogue_payload_sha256": "87f9c8c41b5ca74f1f87790b7e0b544602637886772fb57ffacc8c4a88b4c6b9",
+    "split": {
+      "schema": "amp_measure_split_manifest_v1",
+      "seed": 20261015,
+      "similarity_threshold": 0.8,
+      "fractions": {
+        "development": 0.5,
+        "calibration": 0.15,
+        "confirmation": 0.35
+      },
+      "isolation": "joint connected components of the bipartite family-study graph; no sequence family and no study spans two regions",
+      "components": 3668,
+      "families": 3965,
+      "largest_component_share_of_peptides": 0.067,
+      "counts": {
+        "development": {
+          "peptides": 4737,
+          "observations": 32152,
+          "censored_observations": 1129,
+          "studies": 168,
+          "targets": 2316
+        },
+        "calibration": {
+          "peptides": 1421,
+          "observations": 8263,
+          "censored_observations": 256,
+          "studies": 52,
+          "targets": 1124
+        },
+        "confirmation": {
+          "peptides": 3316,
+          "observations": 22202,
+          "censored_observations": 648,
+          "studies": 112,
+          "targets": 2021
+        }
+      },
+      "region_observation_digest": {
+        "development": "a79a6c7c978d7f22",
+        "calibration": "f52283a16e5eb776",
+        "confirmation": "877738c6ef087f17"
+      },
+      "catalogue_payload_sha256": "87f9c8c41b5ca74f1f87790b7e0b544602637886772fb57ffacc8c4a88b4c6b9",
+      "re_splitting": "A region that has been measured on may not be re-split. The digests above identify each region's rows, so a later run either reproduces this partition or reports that it did not."
+    },
+    "base_treatment": "B_per_reading_censored_dropped",
+    "base_training_readings": 31023,
+    "base_calibration_readings": 8007,
+    "base_predictive_sd_log2": 2.355,
+    "study_basis_dimensions": [
+      1,
+      2,
+      3
+    ],
+    "default_study_basis_dimension": 3,
+    "study_offset_prior_sd_log2": 1.3932,
+    "study_slope_prior_sd_log2": 1.9562,
+    "within_study_sigma_log2": 1.9184,
+    "repeat_measurement_sigma_log2": 1.0583,
+    "prior_studies": 43,
+    "planning_bound_keys": 305,
+    "contrast_rank_by_dimension": {
+      "1": 0,
+      "2": 1,
+      "3": 2
+    }
+  },
+  "measured": {
+    "where": "docs/measurement_decision_method.md",
+    "h2_threshold_probability_error": {
+      "no_adaptation": 0.4244,
+      "plug_in_offset_k5": 0.3683,
+      "bayes_r1_k5": 0.3687,
+      "paired_gain_over_plug_in": 0.0004,
+      "ci95": [
+        -0.0114,
+        0.0116
+      ],
+      "studies": 30,
+      "improved_in": 17,
+      "withdrawn_predecessor": {
+        "no_adaptation": 0.2702,
+        "plug_in_offset_k5": 0.2776,
+        "bayes_r1_k5": 0.1584,
+        "paired_gain_over_plug_in": -0.1192,
+        "why": "base model fitted on the region it evaluated; arms measured two different random variables"
+      },
+      "ci95_resampling_unit": "study",
+      "component_ci95": [
+        -0.0086,
+        0.007
+      ]
+    },
+    "h2_undetermined_share": {
+      "no_adaptation": 0.9448,
+      "bayes_r1_k5": 0.7515,
+      "plug_in_offset_k5": 0.7016,
+      "paired_gain_over_plug_in": 0.0499,
+      "ci95": [
+        -0.0087,
+        0.1133
+      ],
+      "studies": 30,
+      "improved_in": 12,
+      "note": "At the 8 uM threshold, the corrected five-reference comparison does not establish a difference from plug-in in undetermined share or probability error. The positive log-score contrast is a separate result; lack of significance does not establish equivalence.",
+      "withdrawn_predecessor": {
+        "no_adaptation": 0.585,
+        "bayes_r1_k5": 0.1443,
+        "paired_gain_over_plug_in": -0.4494,
+        "why": "the 0.1443 was read off a 10-node grid for a quantity it could not resolve, and the arms did not share an event"
+      },
+      "ci95_resampling_unit": "study",
+      "component_ci95": [
+        -0.0527,
+        0.1047
+      ]
+    },
+    "h2_log_score": {
+      "no_adaptation": -2.2012,
+      "plug_in_offset_k5": -2.101,
+      "bayes_r1_k5": -2.0624,
+      "paired_gain_over_plug_in": 0.0386,
+      "ci95": [
+        0.0064,
+        0.0706
+      ],
+      "studies": 30,
+      "improved_in": 23,
+      "why": "the proper score, and the one metric on which the adaptation does beat the plug-in after the fold isolation and the unified event",
+      "ci95_resampling_unit": "study",
+      "component_ci95": [
+        0.0131,
+        0.0605
+      ]
+    },
+    "ranking_loss_under_an_offset_correction": {
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "studies": 30,
+      "why": "a common intercept is zero in every ranking contrast"
+    }
+  },
+  "evidence_grade": "E4",
+  "limitations": [
+    "A reference reading cannot improve a ranking; it improves an absolute threshold question. Measured at exactly 0.0000 over 30 held-out studies.",
+    "The earlier r=1/2/3 accuracy comparison is withdrawn. Prediction defaults to r=1; planning uses r=3 to retain sequence-dependent contrasts. These are implementation choices, not a demonstrated optimal dimension.",
+    "The study basis has an intercept and two molecular directions. It does not extrapolate to an organism nobody has measured.",
+    "The declared evaluation target is log2 MIC truncated at a study's own top tested dose; it is not a latent mean and not a clinical outcome.",
+    "Fitted on literature readings whose assay conditions are heterogeneous and not interchangeable."
+  ]
+}

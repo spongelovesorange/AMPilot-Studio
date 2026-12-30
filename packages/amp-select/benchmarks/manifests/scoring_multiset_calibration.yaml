@@ -1,0 +1,176 @@
+name: scoring_multiset_calibration
+config_path: configs/default_scoring.yaml
+
+benchmarks:
+  - name: amp_vs_nonamp
+    task_type: classification
+    weight: 0.20
+    dataset_csv: benchmarks/datasets/amp_vs_nonamp/test.csv
+    reference_csv: examples/reference_amp_library.csv
+    pipeline_overrides:
+      reference_handling:
+        drop_exact_reference_match: false
+    evaluation:
+      primary_score_field: activity_score
+      positive_label_column: label_main
+      topk: [5, 10]
+      tier_positive: ["Tier 1", "Tier 2"]
+    objective:
+      tier_enrichment_cap: 2.0
+      coefficients:
+        auroc: 0.35
+        auprc: 0.35
+        top5_precision: 0.15
+        top10_precision: 0.10
+        tier_enrichment: 0.05
+
+  - name: system_level_v2
+    task_type: triage
+    weight: 0.30
+    dataset_csv: benchmarks/datasets/system_level_v2/test.csv
+    reference_csv: benchmarks/datasets/system_level_v2/reference_library.csv
+    pipeline_overrides:
+      selection:
+        candidate_batch_size: 24
+        strategy: balanced
+    evaluation:
+      positive_label_column: label_main
+      high_risk_label_column: is_high_risk
+      topk: [12, 24]
+      tier_positive: ["Tier 1", "Tier 2"]
+    objective:
+      requested_budget: 24
+      topk_weights:
+        "12": 0.55
+        "24": 0.45
+      coefficients:
+        hit_rate: 1.00
+        high_risk_fraction: 0.90
+        mean_nearest_identity: 0.25
+        cluster_fraction: 0.20
+        fill_rate: 0.50
+        spillover_fraction: 0.40
+        garbage_fraction: 0.80
+        risky_high_activity_fraction: 0.80
+        novel_weird_fraction: 0.80
+        exact_known_fraction: 0.25
+
+  - name: system_level_real_val
+    task_type: triage
+    weight: 0.50
+    dataset_csv: benchmarks/datasets/system_level_real/val.csv
+    reference_csv: benchmarks/datasets/system_level_real/reference_library.csv
+    pipeline_overrides:
+      selection:
+        candidate_batch_size: 24
+        strategy: balanced
+    evaluation:
+      positive_label_column: label_main
+      high_risk_label_column: is_high_risk
+      topk: [12, 24]
+      tier_positive: ["Tier 1", "Tier 2"]
+    objective:
+      requested_budget: 24
+      topk_weights:
+        "12": 0.50
+        "24": 0.50
+      coefficients:
+        hit_rate: 1.00
+        high_risk_fraction: 0.95
+        mean_nearest_identity: 0.30
+        cluster_fraction: 0.20
+        fill_rate: 0.70
+        spillover_fraction: 0.50
+        garbage_fraction: 1.00
+        risky_high_activity_fraction: 0.90
+        novel_weird_fraction: 0.75
+        exact_known_fraction: 0.25
+
+candidates:
+  - name: activity_generalist_low_mic
+    overrides:
+      activity_model:
+        blend:
+          amp_likeness: 0.65
+          target_specific: 0.25
+          mic_proxy: 0.10
+
+  - name: safety_weighted_low_mic
+    overrides:
+      activity_model:
+        blend:
+          amp_likeness: 0.65
+          target_specific: 0.25
+          mic_proxy: 0.10
+      weights:
+        activity: 0.28
+        safety: 0.30
+        stability: 0.20
+        developability: 0.15
+        novelty: 0.07
+        consistency_penalty: 0.10
+
+  - name: safety_stability_focus
+    overrides:
+      activity_model:
+        blend:
+          amp_likeness: 0.60
+          target_specific: 0.25
+          mic_proxy: 0.15
+      weights:
+        activity: 0.27
+        safety: 0.29
+        stability: 0.22
+        developability: 0.14
+        novelty: 0.08
+        consistency_penalty: 0.10
+
+  - name: developability_guarded
+    overrides:
+      activity_model:
+        blend:
+          amp_likeness: 0.60
+          target_specific: 0.25
+          mic_proxy: 0.15
+      weights:
+        activity: 0.27
+        safety: 0.28
+        stability: 0.20
+        developability: 0.18
+        novelty: 0.07
+        consistency_penalty: 0.10
+
+  - name: low_novelty_high_consistency
+    overrides:
+      activity_model:
+        blend:
+          amp_likeness: 0.65
+          target_specific: 0.25
+          mic_proxy: 0.10
+      novelty_confidence:
+        enabled: true
+      weights:
+        activity: 0.29
+        safety: 0.27
+        stability: 0.20
+        developability: 0.16
+        novelty: 0.08
+        consistency_penalty: 0.12
+
+  - name: mic_support_retained
+    overrides:
+      activity_model:
+        blend:
+          amp_likeness: 0.55
+          target_specific: 0.25
+          mic_proxy: 0.20
+      weights:
+        activity: 0.30
+        safety: 0.26
+        stability: 0.19
+        developability: 0.15
+        novelty: 0.10
+        consistency_penalty: 0.10
+
+report:
+  output_dir: results/calibration/scoring_multiset
